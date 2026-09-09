@@ -73,11 +73,13 @@
 
     .progress { position: fixed; top: 0; left: 0; height: 3px; z-index: 100; background: var(--accent); width: 0%; transition: width 0.1s linear; }
 
-    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: rgba(22,18,15,0.88); backdrop-filter: blur(12px); border-bottom: 1px solid var(--rule-light); transition: transform 0.3s ease; }
-    @media (prefers-color-scheme: light) { .nav { background: rgba(245,240,232,0.92); } }
-    :root[data-theme="light"] .nav { background: rgba(245,240,232,0.92); }
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: url('tapA.png') center center / cover no-repeat; background-attachment: fixed; border-bottom: 1px solid var(--rule-light); transition: transform 0.3s ease; }
+    .nav::before { content: ''; position: absolute; inset: 0; background: rgba(22,18,15,0.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); z-index: -1; }
+    @media (prefers-color-scheme: light) { .nav::before { background: rgba(245,240,232,0.85); } }
+    :root[data-theme="light"] .nav::before { background: rgba(245,240,232,0.85); }
+    :root[data-theme="dark"] .nav::before { background: rgba(22,18,15,0.82); }
 
-    .nav-inner { max-width: var(--max-w); margin: 0 auto; padding: 0.6rem 1rem; display: flex; justify-content: space-between; align-items: center; }
+    .nav-inner { max-width: var(--max-w); margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
     .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
     .nav-mark { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 1.5px solid var(--text-dim); font-family: var(--sans); font-weight: 800; font-size: 0.82rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; }
     .nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
@@ -219,7 +221,7 @@
     .pol-btn.active[data-type="protesta"] { background: rgba(200,120,50,0.12); border-color: #C87832; color: #C87832; }
     .pol-btn.active[data-type="propuesta"] { background: rgba(100,160,100,0.12); border-color: #64A064; color: #64A064; }
     .pol-btn.active[data-type="nota"] { background: rgba(140,130,120,0.12); border-color: #8C8278; color: #8C8278; }
-    /* Eje C active colors */
+    /* Additional policy type colors */
     .pol-btn.active[data-type="plan"] { background: rgba(90,130,180,0.12); border-color: #5A82B4; color: #5A82B4; }
     .pol-btn.active[data-type="expropiacion"] { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
     .pol-btn.active[data-type="diagnostico"] { background: rgba(200,120,50,0.12); border-color: #C87832; color: #C87832; }
@@ -292,11 +294,11 @@
 
 <!-- FLOATING TOC -->
 <div class="toc-float" id="tocFloat">
-  <a href="#sA"><span class="dot"></span><span class="tl">A - Inicio del Fin</span></a>
-  <a href="#sB"><span class="dot"></span><span class="tl">B - Forestal</span></a>
-  <a href="#sC"><span class="dot"></span><span class="tl">C - Imperial</span></a>
-  <a href="#sD"><span class="dot"></span><span class="tl">D - Reconv.</span></a>
-  <a href="#sE"><span class="dot"></span><span class="tl">E - Exodos</span></a>
+  <a href="#sA"><span class="dot"></span><span class="tl">Inicio del Fin</span></a>
+  <a href="#sB"><span class="dot"></span><span class="tl">Forestal</span></a>
+  <a href="#sC"><span class="dot"></span><span class="tl">Imperial</span></a>
+  <a href="#sD"><span class="dot"></span><span class="tl">Reconv.</span></a>
+  <a href="#sE"><span class="dot"></span><span class="tl">Éxodos</span></a>
 </div>
 
 <!-- ============ HERO ============ -->
@@ -322,8 +324,6 @@
 
 <!-- ============ A — PERONISMO Y REACCIÓN ============ -->
 <section class="section fade-in" id="sA">
-  <div class="section-label">Eje A</div>
-  <h2 class="section-num">A. Inicio del Fin</h2>
 
   <!-- TAB BAR -->
   <div class="tab-bar" id="sATabs" style="margin-bottom:1.5rem;">
@@ -396,7 +396,7 @@
   <div class="tab-panel" id="a-politicas">
     <h3>Politicas sociales del peronismo &mdash; antes del cierre (1943&ndash;1948)</h3>
     <p style="margin-bottom:1rem; color:var(--text-dim); font-size:0.92rem;">
-      El peronismo llego al norte santafesino como un intento de avanzar sobre el paternalismo empresario con conquistas sociales y convenios colectivos. Estos son los documentos y hechos cronologicos anteriores a la crisis de cierres de 1949. Lo que vino despues &mdash;la cooptacion sindical, las negociaciones bajo amenaza de cierre, la expulsion de los comunistas&mdash; se ve en el Eje D.
+      El peronismo llego al norte santafesino como un intento de avanzar sobre el paternalismo empresario con conquistas sociales y convenios colectivos. Estos son los documentos y hechos cronologicos anteriores a la crisis de cierres de 1949. Lo que vino despues &mdash;la cooptacion sindical, las negociaciones bajo amenaza de cierre, la expulsion de los comunistas&mdash; se ve en la sección Crisis y reconversión.
     </p>
 
     <ul style="list-style:none; padding-left:0; margin-top:1rem;">
@@ -430,8 +430,7 @@
 
 <!-- ============ B — POLÍTICA FORESTAL ============ -->
 <section class="section fade-in" id="sB">
-  <div class="section-label">Eje B</div>
-  <h2 class="section-num">B. Politica forestal y agotamiento del bosque</h2>
+  <h2 class="section-num">Inicio del Fin</h2>
 
   <p>Uno de los factores menos visibilizados pero mas determinantes de la decision de La Forestal de salir del pais fue la politica forestal &mdash;o mas bien, la ausencia de una politica forestal eficaz durante decadas, seguida de una legislacion tardia que la empresa ya no necesitaba cumplir porque estaba en proceso de retirada. La pregunta que guia este eje es: &#191;como interactuaron las politicas estatales sobre el bosque con la estrategia empresarial de La Forestal?</p>
 
@@ -708,8 +707,7 @@
 
 <!-- ============ C — POLÍTICA IMPERIAL ============ -->
 <section class="section" id="sC">
-  <div class="section-label">Eje C</div>
-  <h2 class="section-num">C. Politica imperial: la salida sin consecuencias</h2>
+  <h2 class="section-num">Política imperial: la salida sin consecuencias</h2>
 
   <div class="split">
     <div class="split-main">
@@ -1015,8 +1013,7 @@
 
 <!-- ============ D — CRISIS Y RECONVERSIÓN ============ -->
 <section class="section fade-in" id="sD">
-  <div class="section-label">Eje D</div>
-  <h2 class="section-num">D. Crisis y lucha por la reconversion productiva</h2>
+  <h2 class="section-num">Crisis y lucha por la reconversion productiva</h2>
 
   <div class="split">
     <div class="split-main">
@@ -1460,8 +1457,7 @@
 
 <!-- ============ E — ÉXODOS SOCIALES ============ -->
 <section class="section fade-in" id="sE">
-  <div class="section-label">Eje E</div>
-  <h2 class="section-num">E. Exodos sociales: no desocupacion, despoblamiento</h2>
+  <h2 class="section-num">Éxodos sociales: no desocupación, despoblamiento</h2>
 
   <div class="split">
     <div class="split-main">
@@ -1660,7 +1656,7 @@
 
         <h3>El imperialismo como estructura: el mismo patrón, dos escalas</h3>
         <p>
-          Si miramos los cierres de ingenios tucumanos a través de la lente del imperialismo que hemos construido en el Eje B, el paralelo con La Forestal emerge con una claridad contundente. En ambos casos, el discurso de la "modernización" y la "racionalización" operó como máscara de un proceso de concentración monopolista y despojo. En ambos casos, la promesa de nuevas fuentes de trabajo fue la cortina de humo que ocultó el despoblamiento. Y en ambos casos, el Estado —provincial o nacional— fue cómplice o impotente.
+          Si miramos los cierres de ingenios tucumanos a través de la lente del imperialismo que hemos construido en la sección Política forestal, el paralelo con La Forestal emerge con una claridad contundente. En ambos casos, el discurso de la "modernización" y la "racionalización" operó como máscara de un proceso de concentración monopolista y despojo. En ambos casos, la promesa de nuevas fuentes de trabajo fue la cortina de humo que ocultó el despoblamiento. Y en ambos casos, el Estado —provincial o nacional— fue cómplice o impotente.
         </p>
 
         <div class="data-table-wrap">
@@ -1774,21 +1770,21 @@
 
   <div class="split">
     <div class="split-main">
-      <h3>Eje A &#8212; Inicio del Fin</h3>
+      <h3>Inicio del Fin</h3>
       <ul class="biblio">
         <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Cap. 17: "Los sindicatos peronistas"; Cap. 16: "Fin del tanino o del quebracho".</li>
         <li>Vargas, J. B. (1977). <em>Sudor y sangre de quebracho</em>.</li>
         <li>Marzorati, R. (1960). <em>La industria del extracto de quebracho en la Argentina</em>. Impacto Grafico (seleccion).</li>
       </ul>
 
-      <h3 style="margin-top:2rem;">Eje B &#8212; Politica forestal</h3>
+      <h3 style="margin-top:2rem;">Política forestal</h3>
       <ul class="biblio">
         <li>Ross, C. (2017). <em>Ecology and Power in the Age of Empire</em>. Oxford University Press.</li>
         <li>Zarrilli, A. (2018). El bosque perdido. Una historia ambiental del Norte santafesino (1890&#8211;2010). En Brac (Comp.), <em>El norte forestal</em>. CFI.</li>
         <li>Valentini, J. A. (1960). La reforestacion con quebracho colorado. <em>Bonplandia</em>, 1(1), 51-69.</li>
       </ul>
 
-      <h3 style="margin-top:2rem;">Eje C &#8212; Politica imperial</h3>
+      <h3 style="margin-top:2rem;">Política imperial</h3>
       <ul class="biblio">
         <li>Silver, B. J. (2003/2005). <em>Fuerzas de trabajo. Los movimientos obreros y la globalizacion desde 1870</em>. Akal.</li>
         <li>Nash, J. (1979). <em>We Eat the Mines and the Mines Eat Us</em>. Columbia University Press.</li>
@@ -1796,7 +1792,7 @@
         <li>Cowen, M. (1990). Capital, nation and commodities: the case of Forestal Land, Timber and Railway Company in Argentina and Africa, 1900&#8211;1945. En <em>Capitalism in a mature economy</em>. Edward Elgar.</li>
       </ul>
 
-      <h3 style="margin-top:2rem;">Eje D &#8212; Crisis y reconversion</h3>
+      <h3 style="margin-top:2rem;">Crisis y reconversión</h3>
       <ul class="biblio">
         <li>Gori, G. (1991). <em>La Forestal, la tragedia del quebracho colorado</em> (ed. orig. 1965). Distribuidora Litar.</li>
         <li>Sanchez, L. &amp; Sanchez, G. (2019). Cierre de fabricas de tanino y exodo. En Brac (Comp.), <em>Pueblos forestales del norte santafesino</em>. CFI, pp. 132-144.</li>
@@ -1805,7 +1801,7 @@
         <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Quinta Parte: "El mito de la fabrica y las misiones de George P. Taylor".</li>
       </ul>
 
-      <h3 style="margin-top:2rem;">Eje E &#8212; Exodos sociales</h3>
+      <h3 style="margin-top:2rem;">Éxodos sociales</h3>
       <ul class="biblio">
         <li>Rinaldi, V. (2021). <em>Tejiendo historias. El colectivo de mujeres tejedoras de Fortin Olmos (1963&#8211;1975)</em>. Tesis UBA.</li>
         <li>Sanchez, L. (2025). <em>Rafael Yacuzzi. Un sacerdote por la liberacion</em>. Anamembui.</li>
