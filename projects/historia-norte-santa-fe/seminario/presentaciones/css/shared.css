@@ -169,6 +169,16 @@ body {
 .section-cover .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
 .section-intro { font-size: 1.3rem; line-height: 1.7; color: var(--text-dim); max-width: 62ch; margin-top: 1.5rem; }
 
+/* Cover TOC panel — inside section-cover / section-hero */
+.cover-toc { margin-top: 2rem; padding: 1rem 1.4rem; background: rgba(22,18,15,0.6); backdrop-filter: blur(8px); border-radius: 6px; max-width: 420px; }
+.cover-toc-label { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
+.cover-toc-link { display: block; font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); text-decoration: none; padding: 0.35rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s; }
+.cover-toc-link:last-child { border-bottom: none; }
+.cover-toc-link:hover { color: var(--text); }
+@media (prefers-color-scheme: light) { .cover-toc { background: rgba(245,240,232,0.6); } .cover-toc-link { border-bottom-color: rgba(0,0,0,0.06); } }
+:root[data-theme="light"] .cover-toc { background: rgba(245,240,232,0.6); }
+:root[data-theme="light"] .cover-toc-link { border-bottom-color: rgba(0,0,0,0.06); }
+
 .split { display: grid; gap: 3rem; grid-template-columns: 1fr 340px; align-items: start; }
 @media (max-width: 768px) { .split { grid-template-columns: 1fr; } }
 .split-main p { max-width: 62ch; }
