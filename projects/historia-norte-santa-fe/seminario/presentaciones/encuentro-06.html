@@ -86,7 +86,7 @@
     .nav-t1 { font-family: var(--sans); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; line-height: 1; color: var(--text); }
     .nav-t2 { font-size: 0.65rem; letter-spacing: 0.06em; color: var(--text-dim); line-height: 1; }
     .nav-links { display: flex; align-items: center; gap: 0.8rem; }
-    .nav-links a { font-family: var(--sans); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
+    .nav-links a { font-family: var(--sans); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; display: inline-block; text-align: center; min-width: 9.5rem; }
     .nav-links a:hover, .nav-links a.active { color: var(--accent); }
     .nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
     .theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--sans); flex-shrink: 0; }
@@ -329,16 +329,17 @@
 <section class="section fade-in" id="sA">
   <h2 class="section-num">Inicio del Fin</h2>
 
-  <!-- TAB BAR -->
-  <div class="tab-bar" id="sATabs" style="margin-bottom:1.5rem;">
-    <button class="tab-btn active" data-tab="a-period">1.1 Periodizacion</button>
-    <button class="tab-btn" data-tab="a-mercado">1.2 Mercado global</button>
-    <button class="tab-btn" data-tab="a-disputa">1.3 Disputa social</button>
-    <button class="tab-btn" data-tab="a-politicas">1.4 Politicas sociales</button>
-  </div>
+  <div class="split split-toc no-sidebar">
+    <nav class="toc-section">
+      <a href="#a-period" class="toc-section-link active">Periodización</a>
+      <a href="#a-mercado" class="toc-section-link">Mercado global</a>
+      <a href="#a-disputa" class="toc-section-link">Disputa social</a>
+      <a href="#a-politicas" class="toc-section-link">Políticas sociales</a>
+    </nav>
+    <div class="toc-content">
 
-  <!-- TAB 1: Periodizacion -->
-  <div class="tab-panel active" id="a-period">
+  <!-- 1: Periodizacion -->
+  <div class="toc-subsection" id="a-period">
     <h3>Tabla de periodizacion &mdash; Norte de Santa Fe</h3>
 
     <img src="tabla-periodizacion.png" alt="Tabla de periodización del Norte de Santa Fe" style="width:100%; border-radius:6px; margin-top:1rem;">
@@ -353,8 +354,8 @@
     </p>
   </div>
 
-  <!-- TAB 2: Mercado global -->
-  <div class="tab-panel" id="a-mercado">
+  <!-- 2: Mercado global -->
+  <div class="toc-subsection" id="a-mercado">
     <h3>Mercado global del tanino</h3>
     <p style="margin-bottom:1rem;">
       El mercado mundial de taninos vegetales movia unas 400.000 toneladas anuales. Tres grupos competian: el quebracho, la mimosa y el castano. Hacia 1936&ndash;38, el quebracho dominaba con el 61,7%; la mimosa apenas el 10,4%. Para 1958, el quebracho habia caido al 42,2% y la mimosa subia al 36,3%. The Forestal controlaba simultaneamente el 55,2% del quebracho argentino y la mayoria de la mimosa africana. Los competidores de la mimosa y el castano controlaban el 78,7% de la industria quebrachera argentina: usaban el quebracho como trampolin para introducir la mimosa.
@@ -365,8 +366,8 @@
     <p style="margin-top:0.5rem; font-family:var(--sans); font-size:0.78rem; color:var(--muted);">Visualizador interactivo: mercado global, fabricas argentinas por grupo (decreto 1948 vs 1959), tendencia historica 1895&ndash;1970, cronologia.</p>
   </div>
 
-  <!-- TAB 3: Disputa social -->
-  <div class="tab-panel" id="a-disputa">
+  <!-- 3: Disputa social -->
+  <div class="toc-subsection" id="a-disputa">
     <h3>De la Forestal benefactora a la fuga de 1939</h3>
     <p>
       Durante la etapa de &laquo;La Forestal benefactora&raquo; (1921&ndash;1943), se formo una fuerza social de oposicion: los sindicatos comunistas &mdash;el SOIQ en Villa Guillermina, Villa Ana y Las Toscas&mdash;, los radicales personalistas, los caudillos obreros como Rogelio Lamazon. Las huelgas de 1936 marcaron un punto alto de la combatividad. Pero la respuesta de La Forestal fue implacable: Lamazon fue asesinado, los sindicatos sufrieron represion, y la empresa recurrio al lockout como arma disciplinadora.
@@ -383,8 +384,8 @@
     </p>
   </div>
 
-  <!-- TAB 4: Politicas sociales (pre-1949) -->
-  <div class="tab-panel" id="a-politicas">
+  <!-- 4: Politicas sociales (pre-1949) -->
+  <div class="toc-subsection" id="a-politicas">
     <h3>Politicas sociales del peronismo &mdash; antes del cierre (1943&ndash;1948)</h3>
     <p style="margin-bottom:1rem; color:var(--text-dim); font-size:0.92rem;">
       El peronismo llego al norte santafesino como un intento de avanzar sobre el paternalismo empresario con conquistas sociales y convenios colectivos. Estos son los documentos y hechos cronologicos anteriores a la crisis de cierres de 1949. Lo que vino despues &mdash;la cooptacion sindical, las negociaciones bajo amenaza de cierre, la expulsion de los comunistas&mdash; se ve en la sección Crisis y reconversión.
@@ -417,6 +418,9 @@
       </li>
     </ul>
   </div>
+
+    </div><!-- /toc-content -->
+  </div><!-- /split-toc -->
 </section>
 
 <!-- ============ B — POLÍTICA FORESTAL ============ -->
@@ -425,18 +429,16 @@
 
   <p>Uno de los factores menos visibilizados pero mas determinantes de la decision de La Forestal de salir del pais fue la politica forestal &mdash;o mas bien, la ausencia de una politica forestal eficaz durante decadas, seguida de una legislacion tardia que la empresa ya no necesitaba cumplir porque estaba en proceso de retirada. La pregunta que guia este eje es: &#191;como interactuaron las politicas estatales sobre el bosque con la estrategia empresarial de La Forestal?</p>
 
-  <div class="split">
-    <div class="split-main">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#b-marco" class="toc-section-link active">Marco conceptual</a>
+      <a href="#b-zarrilli" class="toc-section-link">Tesis de Zarrilli</a>
+      <a href="#b-crono" class="toc-section-link">Cronología</a>
+    </nav>
+    <div class="toc-content">
 
-      <!-- TAB BAR -->
-      <div class="tab-bar" id="sBTabs">
-        <button class="tab-btn active" data-tab="b-marco">Marco conceptual</button>
-        <button class="tab-btn" data-tab="b-zarrilli">Tesis de Zarrilli</button>
-        <button class="tab-btn" data-tab="b-crono">Cronologia</button>
-      </div>
-
-      <!-- TAB 1: Marco conceptual -->
-      <div class="tab-panel active" id="b-marco">
+      <!-- 1: Marco conceptual -->
+      <div class="toc-subsection" id="b-marco">
         <h3>Ross: ecologia y poder en la era del imperio</h3>
         <p>
           Corey Ross, en <em>Ecology and Power in the Age of Empire</em> (2017), analiza como el imperialismo europeo transformo los ecosistemas tropicales a traves de la extraccion de recursos, la plantacion de monocultivos y la construccion de infraestructura. Ross muestra que la transformacion ecologica no fue un subproducto del imperio sino una condicion de su posibilidad: el poder imperial dependia de la capacidad de reconfigurar paisajes para la acumulacion de capital. La Forestal es un caso paradigmatico de esta logica: la empresa reconfiguro el paisaje del Chaco santafesino &mdash;de bosque de quebracho a monte depletionado&mdash; para extraer valor, y cuando el paisaje se agoto, simplemente se traslado a otro paisaje &mdash;las plantaciones de mimosa en Africa&mdash; repitiendo el patron.
