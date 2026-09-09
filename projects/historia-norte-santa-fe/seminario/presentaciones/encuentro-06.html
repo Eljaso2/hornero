@@ -100,18 +100,13 @@
 
     .hero {
       min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end;
-      padding: 6rem var(--pad-x) 2rem; position: relative; overflow: hidden;
+      padding: 5rem var(--pad-x) 1.5rem; position: relative; overflow: hidden;
     }
     .hero-bg {
       position: absolute; inset: 0; z-index: 0;
       background: url('tapA.png') center center / cover no-repeat;
       background-attachment: fixed;
       filter: contrast(1.04);
-      animation: ken 26s ease-out forwards;
-    }
-    @keyframes ken {
-      from { transform: scale(1.08); }
-      to   { transform: scale(1); }
     }
     @media (max-width: 768px) { .hero-bg { background-attachment: scroll; } }
     .hero-bg::after {
@@ -130,21 +125,21 @@
     :root[data-theme="light"] .hero-eyebrow { background: rgba(245,240,232,0.6); }
     :root[data-theme="dark"] .hero-eyebrow { background: rgba(22,18,15,0.55); }
     .hero-eyebrow span { color: var(--text-dim); }
-    .hero-title { font-family: var(--disp); font-weight: 800; font-size: clamp(2.7rem, 7.6vw, 6.8rem); line-height: 0.92; letter-spacing: -0.028em; color: var(--text); max-width: 15ch; text-wrap: balance; }
-    .hero-sub { font-family: var(--disp); font-weight: 600; font-size: clamp(1.05rem, 2vw, 1.7rem); color: var(--text-dim); max-width: 40ch; margin-top: 1.5rem; line-height: 1.45; letter-spacing: -0.01em; }
+    .hero-title { font-family: var(--disp); font-weight: 800; font-size: clamp(2.4rem, 6vw, 5rem); line-height: 0.92; letter-spacing: -0.028em; color: var(--text); max-width: 15ch; text-wrap: balance; }
+    .hero-sub { font-family: var(--disp); font-weight: 600; font-size: clamp(0.98rem, 1.6vw, 1.35rem); color: var(--text-dim); max-width: 52ch; margin-top: 1.2rem; line-height: 1.5; letter-spacing: -0.01em; }
     .hero-meta { margin-top: 2rem; display: flex; gap: 2rem; flex-wrap: wrap; font-family: var(--body); font-size: 0.78rem; color: var(--muted); }
     .hero-meta div { display: flex; flex-direction: column; gap: 0.15rem; }
     .hero-meta strong { color: var(--text-dim); font-size: 0.82rem; }
-    .hero-coord { position: relative; z-index: 1; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule-light); font-family: var(--body); font-size: 11px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
-    .hero-epigraph { margin-top: 2.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 6px 0 6px 36px; font-family: var(--disp); font-weight: 700; font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.32; color: var(--text-dim); letter-spacing: -0.012em; }
-    .hero-epigraph cite { display: block; margin-top: 0.5rem; font-style: normal; font-family: var(--body); font-size: 11px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
+    .hero-coord { position: relative; z-index: 1; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--rule-light); font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
+    .hero-epigraph { margin-top: 1.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 4px 0 4px 24px; font-family: var(--disp); font-weight: 700; font-size: clamp(1.1rem, 1.8vw, 1.5rem); line-height: 1.32; color: var(--text-dim); letter-spacing: -0.012em; }
+    .hero-epigraph cite { display: block; margin-top: 0.4rem; font-style: normal; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
 
     .section { padding: 0; max-width: var(--max-w); margin: 0 auto; }
     .section-body { padding: 3rem var(--pad-x) 5rem; }
-    .section-label { font-family: var(--body); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--amber); margin-bottom: 0.5rem; }
-    .section-num { font-family: var(--disp); font-size: clamp(2.2rem, 5vw, 3.6rem); color: var(--text); margin-bottom: 1.5rem; }
-    .section h3 { font-family: var(--disp); font-size: clamp(1.3rem, 2.5vw, 1.7rem); color: var(--text); margin-bottom: 1rem; line-height: 1.3; }
-    .section p { max-width: 68ch; margin-bottom: 1.2rem; }
+    .section-label { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
+    .section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(1.55rem, 2.4vw, 2rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
+    .section h3 { font-family: var(--disp); font-weight: 700; font-size: 1.28rem; color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
+    .section p { max-width: 64ch; margin-bottom: 1.2rem; }
 
     /* Section hero — cover image for each section */
     .section-hero { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; width: 100vw; margin-left: calc(-50vw + 50%); padding-top: 4rem; }
@@ -212,6 +207,14 @@
     .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
     .toc-section-link:hover { color: var(--text); }
     .toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
+.toc-section-link.has-children { cursor: pointer; }
+.toc-section-link.has-children::after { content: '▾'; margin-left: 0.4rem; font-size: 0.65rem; transition: transform 0.2s; }
+.toc-section-link.has-children.expanded::after { transform: rotate(-90deg); }
+.toc-sub-links { display: none; padding-left: 0.8rem; }
+.toc-sub-links.expanded { display: block; }
+.toc-sub-link { display: block; font-family: var(--body); font-size: 0.7rem; color: var(--muted); text-decoration: none; padding: 0.3rem 0 0.3rem 0.7rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.35; }
+.toc-sub-link:hover { color: var(--text); }
+.toc-sub-link.active { color: var(--amber); border-left-color: var(--amber); font-weight: 600; }
     .toc-content { min-width: 0; }
     .toc-subsection { margin-bottom: 3rem; padding-top: 0.5rem; scroll-margin-top: 5rem; }
 
@@ -333,7 +336,12 @@
   <div class="split split-toc no-sidebar">
     <nav class="toc-section">
       <a href="#a-period" class="toc-section-link active">Periodización</a>
-      <a href="#a-mercado" class="toc-section-link">Mercado global</a>
+      <a href="#a-mercado" class="toc-section-link has-children" data-toggle-sub="a-mercado-subs">Mercado global</a>
+      <div class="toc-sub-links" id="a-mercado-subs">
+        <a href="#" class="toc-sub-link" data-iframe-tab="nacional">Arg. (1948 vs 1959)</a>
+        <a href="#" class="toc-sub-link" data-iframe-tab="tendencia">Tendencia</a>
+        <a href="#" class="toc-sub-link" data-iframe-tab="cronologia">Cronología</a>
+      </div>
       <a href="#a-disputa" class="toc-section-link">Disputa social</a>
       <a href="#a-politicas" class="toc-section-link">Políticas sociales</a>
     </nav>
@@ -1427,7 +1435,6 @@
         <p style="margin-top:0.3rem; font-size:0.85rem;">De 65.000 obreros de la industria, <strong style="color:var(--accent);">solo trabajaban 15.000</strong></p>
         <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">13 de 21 f&aacute;bricas cerradas por La Forestal</p>
       </div>
-      </div>
 
       <div class="sidebar-card">
         <div class="sidebar-card-label">Actores en la reconversion</div>
@@ -1929,6 +1936,46 @@
     targets.forEach(t => observer.observe(t));
   }
   setupSectionToc('sA'); setupSectionToc('sB'); setupSectionToc('sC'); setupSectionToc('sD'); setupSectionToc('sE');
+
+  // TOC sub-links: toggle expand + iframe tab switching
+  document.querySelectorAll('.toc-section-link.has-children').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const subId = this.dataset.toggleSub;
+      if (!subId) return;
+      const subNav = document.getElementById(subId);
+      if (!subNav) return;
+      this.classList.toggle('expanded');
+      subNav.classList.toggle('expanded');
+    });
+  });
+
+  document.querySelectorAll('.toc-sub-link[data-iframe-tab]').forEach(sub => {
+    sub.addEventListener('click', function(e) {
+      e.preventDefault();
+      const tabName = this.dataset.iframeTab;
+      // Scroll to the mercado section
+      const mercadoSection = document.getElementById('a-mercado');
+      if (mercadoSection) mercadoSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // Switch iframe tab
+      const iframe = document.querySelector('#a-mercado iframe');
+      if (iframe && iframe.contentWindow) {
+        iframe.contentWindow.postMessage({ action: 'switchTab', tab: tabName }, '*');
+      }
+      // Highlight active sub-link
+      document.querySelectorAll('#a-mercado-subs .toc-sub-link').forEach(s => s.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // Listen for iframe messages to keep sub-link highlight in sync
+  window.addEventListener('message', function(e) {
+    if (e.data && e.data.action === 'tabSwitched') {
+      document.querySelectorAll('#a-mercado-subs .toc-sub-link').forEach(s => {
+        s.classList.toggle('active', s.dataset.iframeTab === e.data.tab);
+      });
+    }
+  });
 
   // Policy timeline filter/search
   function setupPolFilter(timelineId) {
