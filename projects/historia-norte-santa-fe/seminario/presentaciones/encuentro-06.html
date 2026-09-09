@@ -28,6 +28,7 @@
       --sans: 'Archivo', -apple-system, sans-serif;
       --max-w: 1100px;
       --pad-x: clamp(1.5rem, 4vw, 3rem);
+      --nav-h: 5rem;
     }
 
     @media (prefers-color-scheme: light) {
@@ -71,8 +72,8 @@
     }
     ::selection { background: var(--accent); color: #fff; }
 
-    /* Scroll container — section-by-section navigation (JS-controlled, no CSS snap) */
-    #scroller { height: 100vh; overflow-y: auto; scroll-behavior: smooth; }
+    /* Scroll container — CSS proximity snap for section-by-section navigation */
+    #scroller { height: 100vh; overflow-y: auto; scroll-behavior: smooth; scroll-snap-type: y proximity; }
     #scroller::-webkit-scrollbar { width: 6px; }
     #scroller::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
     #scroller::-webkit-scrollbar-track { background: transparent; }
@@ -142,8 +143,11 @@
     .hero-epigraph cite { display: block; margin-top: 0.4rem; font-style: normal; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
 
     .section { padding: 0; min-height: 100vh; }
+    .hero, .section { scroll-snap-align: start; }
+    .hero { scroll-snap-stop: always; }
+    .section.snap-nav-offset { scroll-margin-top: var(--nav-h); }
     #sC-timeline { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--pad-x); }
-    #biblio { max-width: var(--max-w); margin: 0 auto; padding: 3rem var(--pad-x) 5rem; }
+    #biblio { margin: 0 auto; }
     .section-body { padding: 3rem var(--pad-x) 5rem; max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
     .section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(1.55rem, 2.4vw, 2rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
@@ -151,8 +155,8 @@
     .section p { max-width: 64ch; margin-bottom: 1.2rem; }
 
     /* Section hero — cover image for each section */
-    .section-hero { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; padding-top: 5rem; }
-    .section-hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+    .section-hero { position: relative; min-height: 50vh; display: flex; align-items: flex-end; padding-top: var(--nav-h); }
+    .section-hero-bg { position: absolute; top: calc(-1 * var(--nav-h)); left: 0; right: 0; bottom: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
     .section-hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     @media (prefers-color-scheme: light) { .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
     :root[data-theme="light"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
@@ -160,8 +164,8 @@
     .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
     .section-hero .section-num { margin-bottom: 1rem; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
     /* Section cover — full-viewport image (outside grid, like section-hero) */
-    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; padding-top: 5rem; margin-bottom: 0; }
-    .section-cover-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; padding-top: var(--nav-h); margin-bottom: 0; }
+    .section-cover-bg { position: absolute; top: calc(-1 * var(--nav-h)); left: 0; right: 0; bottom: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
     .section-cover-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     @media (prefers-color-scheme: light) { .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
     :root[data-theme="light"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
@@ -660,16 +664,6 @@
         </p>
 
 
-        <blockquote class="pull">
-          <p>El "bosque perdido" no fue consecuencia de la ignorancia sino del calculo: la empresa sabia que la mimosa africana, cultivada en plantaciones, era el reemplazo planificado. No necesitaba conservar lo que iba a abandonar.</p>
-          <cite>Tesis a partir de Ross (2017) y Zarrilli (2018)</cite>
-        </blockquote>
-
-        <div class="sidebar-card-inline">
-          <div class="sidebar-card-label">Pregunta</div>
-          <p>&#191;La legislacion forestal fue una herramienta para frenar la depredacion o un argumento que La Forestal uso para justificar su salida?</p>
-        </div>
-
         <h4 style="font-family:var(--disp); font-size:1.1rem; margin-top:2rem; margin-bottom:0.6rem; color:var(--text);">Las siete tesis de Zarrilli sobre el bosque perdido</h4>
 
         <div class="thesis-carousel" id="zarrilliCarousel">
@@ -754,6 +748,7 @@
     <div class="section-hero-bg" style="background-image:url('imperialismo-africa.png')" aria-hidden="true"></div>
     <div class="section-hero-inner">
       <h2 class="section-num">Política imperial: la salida sin consecuencias</h2>
+      <p class="section-intro">Acevedo califica a La Forestal como &ldquo;capital colonialista&rdquo;: extrae sin reinvertir, devasta y se retira. Borrella lo ratifica: es imperialismo agroexportador que resiste la industrialización por lógica colonial. El informe sentencia que la empresa jamás reintegró un ápice de sus ganancias, ejecutando una política de tierra arrasada. La Comisión exige un giro de 90°: que ese capital se convierta en factor de liberación, o que el pueblo se arme de un poder equivalente.</p>
     </div>
   </div>
   <div class="section-body">
@@ -1004,16 +999,15 @@
   </div><!-- /split-toc -->
 </section>
 
-<!-- ---- BREAK: Secuencia de cierres ---- -->
-<div class="break">
-  <div class="break-inner">
-    <div class="timeline-year" style="font-size:clamp(2rem,5vw,3.5rem);">La secuencia del retiro</div>
-    <div class="timeline-event" style="max-width:70ch;">La Forestal no huyo: se retiro planificadamente, fabrica por fabrica, dejando a su paso pueblos sin economia, sin infraestructura y sin futuro. Cada cierre seguia el mismo patron: notificacion, despido, desalojo, desmantelamiento.</div>
-  </div>
-</div>
-
 <!-- Timeline strip -->
-<section class="section" id="sC-timeline">
+<section class="section snap-nav-offset" id="sC-timeline">
+  <div class="section-cover" style="min-height:50vh;">
+    <div class="section-cover-bg" style="background-image:none; background:var(--surface);" aria-hidden="true"></div>
+    <div class="section-cover-inner">
+      <h2 class="section-num" style="font-size:clamp(2rem,5vw,3.5rem);">La secuencia del retiro</h2>
+      <p class="section-intro" style="max-width:70ch; color:var(--text-dim); font-size:1.05rem; line-height:1.5;">La Forestal no huyó: se retiró planificadamente, fábrica por fábrica, dejando a su paso pueblos sin economía, sin infraestructura y sin futuro. Cada cierre seguía el mismo patrón: notificación, despido, desalojo, desmantelamiento.</p>
+    </div>
+  </div>
   <div class="timeline-strip">
     <div class="timeline-item closed">
       <div class="ty">Nov 1949</div>
@@ -1830,11 +1824,15 @@
 </section>
 
 <!-- ============ BIBLIOGRAFIA ============ -->
-<section class="section" id="biblio">
-  <div class="section-label">Bibliografia</div>
-  <h2 class="section-num" style="margin-bottom:2rem;">Lecturas y fuentes</h2>
-
-  <div>
+<section class="section snap-nav-offset" id="biblio">
+  <div class="section-cover" style="min-height:40vh;">
+    <div class="section-cover-bg" style="background:var(--ground);" aria-hidden="true"></div>
+    <div class="section-cover-inner">
+      <div class="section-label">Bibliografia</div>
+      <h2 class="section-num">Lecturas y fuentes</h2>
+    </div>
+  </div>
+  <div style="max-width:var(--max-w); margin:0 auto; padding:0 var(--pad-x) 5rem;">
 
       <h3>Inicio del Fin</h3>
       <ul class="biblio">
@@ -1894,7 +1892,8 @@
         <p style="margin-top:0.3rem;">Sanchez, L. (2025). <em>Rafael Yacuzzi. Un sacerdote por la liberacion</em>. Anamembui.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
 </div><!-- /scroller -->
 
@@ -1904,85 +1903,47 @@
 
   // Prevent browser from restoring #scroller scroll position on refresh
   if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  // Clear hash so browser doesn't auto-scroll to a fragment on refresh
+  if (location.hash) { history.replaceState(null, '', location.pathname + location.search); }
   scroller.scrollTop = 0;
-
-  // ---- Section snap blocking ----
-  // Prevent wheel/touch/keyboard from scrolling past the current section
-  const snapTargets = scroller.querySelectorAll('.hero, .section');
-
-  function getCurrentSection() {
-    const scrollTop = scroller.scrollTop;
-    let current = snapTargets[0];
-    for (const s of snapTargets) {
-      if (s.offsetTop - 5 <= scrollTop) current = s;
-      else break;
-    }
-    return current;
-  }
-
-  function isAtSectionEnd(section) {
-    // At end if the bottom of the visible area reaches the bottom of the section
-    return scroller.scrollTop + scroller.clientHeight >= section.offsetTop + section.offsetHeight - 2;
-  }
-
-  function isAtSectionStart(section) {
-    return scroller.scrollTop <= section.offsetTop + 2;
-  }
-
-  // Wheel blocking
-  scroller.addEventListener('wheel', e => {
-    const cur = getCurrentSection();
-    if (e.deltaY > 0 && isAtSectionEnd(cur)) { e.preventDefault(); return; }
-    if (e.deltaY < 0 && isAtSectionStart(cur)) { e.preventDefault(); return; }
-  }, { passive: false });
-
-  // Touch blocking
-  let touchStartY = 0;
-  scroller.addEventListener('touchstart', e => { touchStartY = e.touches[0].clientY; }, { passive: true });
-  scroller.addEventListener('touchmove', e => {
-    const cur = getCurrentSection();
-    const diff = touchStartY - e.touches[0].clientY;
-    if (diff > 5 && isAtSectionEnd(cur)) { e.preventDefault(); return; }
-    if (diff < -5 && isAtSectionStart(cur)) { e.preventDefault(); return; }
-  }, { passive: false });
-
-  // Keyboard blocking
-  document.addEventListener('keydown', e => {
-    const cur = getCurrentSection();
-    if (['Space', 'PageDown', 'ArrowDown'].includes(e.code) && isAtSectionEnd(cur)) e.preventDefault();
-    if (['PageUp', 'ArrowUp'].includes(e.code) && isAtSectionStart(cur)) e.preventDefault();
-  });
 
   // ---- Nav link intercept → scroll within scroller ----
   const NAV_OFFSET = document.getElementById('nav').offsetHeight + 8; // nav height + small gap
 
-  function scrollToTarget(href) {
-    const id = href.replace('#', '');
+  function scrollToSection(id) {
     const target = document.getElementById(id);
     if (!target) return;
-    const top = target.offsetTop - scroller.offsetTop - NAV_OFFSET;
-    scroller.scrollTo({ top, behavior: 'smooth' });
+    scroller.scrollTo({ top: target.offsetTop, behavior: 'smooth' });
+  }
+
+  function scrollToSubsection(id) {
+    const target = document.getElementById(id);
+    if (!target) return;
+    // Temporarily disable snap so the browser doesn't snap back to the section top
+    scroller.style.scrollSnapType = 'none';
+    scroller.scrollTo({ top: target.offsetTop - NAV_OFFSET, behavior: 'smooth' });
+    // Re-enable snap after the scroll animation completes
+    clearTimeout(scroller._snapRestoreTimer);
+    scroller._snapRestoreTimer = setTimeout(() => {
+      scroller.style.scrollSnapType = '';
+    }, 600);
   }
 
   // Main nav links
   document.querySelectorAll('.nav-links a, .nav-brand').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
-      scrollToTarget(a.getAttribute('href'));
+      scrollToSection(a.getAttribute('href').replace('#', ''));
     });
   });
 
-  // TOC sub-links within sections
+  // TOC section links within sections
   document.querySelectorAll('.toc-section-link').forEach(link => {
     link.addEventListener('click', function(e) {
       const href = this.getAttribute('href');
       if (!href || !href.startsWith('#')) return;
       e.preventDefault();
-      const target = document.getElementById(href.slice(1));
-      if (target) {
-        const top = target.offsetTop - scroller.offsetTop - NAV_OFFSET;
-        scroller.scrollTo({ top, behavior: 'smooth' });
-      }
+      scrollToSubsection(href.slice(1));
       // Toggle expand if has children
       const subId = this.dataset.toggleSub;
       if (subId) {
@@ -1996,8 +1957,26 @@
   document.querySelectorAll('.toc-float a').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
-      scrollToTarget(a.getAttribute('href'));
+      scrollToSubsection(a.getAttribute('href').replace('#', ''));
     });
+  });
+
+  // TOC sub-links within sections
+  document.querySelectorAll('.toc-sub-link').forEach(link => {
+    link.addEventListener('click', e => {
+      const href = link.getAttribute('href');
+      if (!href || !href.startsWith('#')) return;
+      e.preventDefault();
+      scrollToSubsection(href.slice(1));
+    });
+  });
+
+  // Keyboard Home/End → jump to first/last section
+  const sectionIds = ['hero', 'sA', 'sB', 'sC', 'sC-timeline', 'sD', 'sE', 'biblio'];
+  document.addEventListener('keydown', e => {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.code === 'Home') { e.preventDefault(); scrollToSection(sectionIds[0]); }
+    if (e.code === 'End') { e.preventDefault(); scrollToSection(sectionIds[sectionIds.length - 1]); }
   });
 
   // ---- Progress bar ----
