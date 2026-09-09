@@ -196,7 +196,7 @@
     .footer a { color: var(--text-dim); text-decoration: none; }
     .footer a:hover { color: var(--accent); }
 
-    .tag { display: inline-block; font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+    .tag { display: inline-block; font-family: var(--body); font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
     .tag.amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
 
     /* Section TOC (left sidebar) */
@@ -272,10 +272,43 @@
     @media (prefers-reduced-motion: reduce) { .fade-in { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
     a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
     @media (max-width: 600px) { .hero { padding: 4rem 1.2rem 3rem; } .section { padding: 3rem 1.2rem; } .hero-meta { flex-direction: column; gap: 1rem; } .nav-links { display: none; } }
+    /* Map viewer — scroll + zoom */
+    .map-viewer { position: relative; margin-top: 1.5rem; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--surface); }
+    .map-viewer-toolbar { display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.8rem; border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: 0.72rem; color: var(--muted); }
+    .map-viewer-toolbar .map-label { flex: 1; }
+    .map-viewer-toolbar .map-label strong { color: var(--text-dim); }
+    .map-viewer-toolbar button { background: none; border: 1px solid var(--rule); border-radius: 4px; color: var(--text-dim); cursor: pointer; padding: 0.2rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--sans); }
+    .map-viewer-toolbar button:hover { color: var(--accent); border-color: var(--accent); }
+    .map-scroll { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+    .map-scroll::-webkit-scrollbar { height: 4px; }
+    .map-scroll::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 2px; }
+    .map-item { flex: 0 0 100%; scroll-snap-align: start; position: relative; overflow: hidden; cursor: grab; min-height: 60vh; display: flex; align-items: center; justify-content: center; }
+    .map-item:active { cursor: grabbing; }
+    .map-item img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.15s ease; transform-origin: center center; pointer-events: none; }
+    .map-item.zoomed img { transform: var(--map-zoom); }
+    .map-dots { display: flex; justify-content: center; gap: 0.4rem; padding: 0.5rem; }
+    .map-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); cursor: pointer; transition: background 0.2s, transform 0.2s; border: none; }
+    .map-dot.active { background: var(--accent); transform: scale(1.4); }
+    .map-caption { padding: 0 0.8rem 0.5rem; font-family: var(--body); font-size: 0.75rem; color: var(--muted); }
+    /* Lightbox overlay for full zoom */
+    .map-lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,0.92); align-items: center; justify-content: center; cursor: grab; }
+    .map-lightbox.open { display: flex; }
+    .map-lightbox img { max-width: none; max-height: none; transform-origin: 0 0; pointer-events: none; }
+    .map-lightbox-close { position: absolute; top: 1rem; right: 1rem; background: rgba(255,255,255,0.15); border: none; border-radius: 6px; color: #fff; font-size: 1.4rem; cursor: pointer; padding: 0.3rem 0.6rem; z-index: 1; }
+    .map-lightbox-close:hover { background: rgba(255,255,255,0.25); }
+    .map-lightbox-hint { position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); font-family: var(--sans); font-size: 0.72rem; color: rgba(255,255,255,0.5); pointer-events: none; }
+
   </style>
 </head>
 
 <body>
+
+<!-- MAP LIGHTBOX -->
+<div class="map-lightbox" id="mapLightbox">
+  <button class="map-lightbox-close" id="mapLightboxClose">&times;</button>
+  <img id="mapLightboxImg" src="" alt="">
+  <div class="map-lightbox-hint">Scroll para zoom &middot; Arrastr&aacute; para mover &middot; Esc para cerrar</div>
+</div>
 
 <!-- GRAIN OVERLAY -->
 <div class="grain-overlay" aria-hidden="true">
@@ -365,23 +398,62 @@
       El norte de Santa Fe abrio su periodo moderno con la integracion simultanea al territorio nacional y al mercado global, como proveedor de rollizos de quebracho primero y de extracto de quebracho despues. La Masacre de San Antonio de Obligado (1887) marca el punto de inflexion: la avanzada militar del Estado abre el territorio a la colonizacion y a la explotacion forestal. Mientras el Chaco paso del ciclo del tanino al del algodon de manera temprana, el norte santafesino mantuvo la industria del extracto como actividad predominante hasta mediados del siglo XX. Luego de lo cual la ganaderia ocupo un rol mas prota gonico, en un escenario de rapida desestructuracion y lenta reconfiguracion hacia un esquema de &laquo;pampeanizacion&raquo; (Bender).
     </p>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:1.5rem;">
-      <img src="mapa-1885-victorica.png" alt="Mapa de Santa Fe, 1885 — Campaña de Victorica" style="width:100%; border-radius:6px;">
-      <img src="mapa-1901.jpg" alt="Mapa del Norte de Santa Fe, 1901" style="width:100%; border-radius:6px;">
+    <div class="map-viewer" id="mapViewer1">
+      <div class="map-scroll">
+        <div class="map-item" data-zoom="1" data-map="mapa-1885-victorica.png">
+          <img src="mapa-1885-victorica.png" alt="Mapa de Santa Fe, 1885 — Campaña de Victorica">
+        </div>
+        <div class="map-item" data-zoom="1" data-map="mapa-1901.jpg">
+          <img src="mapa-1901.jpg" alt="Mapa del Norte de Santa Fe, 1901">
+        </div>
+      </div>
+      <div class="map-dots" id="mapDots1">
+        <button class="map-dot active" data-index="0" aria-label="Mapa 1885"></button>
+        <button class="map-dot" data-index="1" aria-label="Mapa 1901"></button>
+      </div>
+      <div class="map-caption">Santa Fe a fines del siglo XIX, campa&ntilde;a de Victorica (1885) &mdash; Norte de Santa Fe (1901). Arrastr&aacute; para desplazar, hac&eacute; clic para ampliar.</div>
     </div>
-    <p style="margin-top:0.3rem; font-family:var(--body); font-size:0.75rem; color:var(--muted);">Izq.: Santa Fe a fines del siglo XIX, campa&ntilde;a de Victorica (1885). Der.: Norte de Santa Fe, 1901.</p>
   </div>
 
   <!-- 2: Mercado global -->
   <div class="toc-subsection" id="a-mercado">
     <h3>Mercado global del tanino</h3>
-    <p style="margin-bottom:1rem;">
-      El mercado mundial de taninos vegetales movia unas 400.000 toneladas anuales. Tres grupos competian: el quebracho, la mimosa y el castano. Hacia 1936&ndash;38, el quebracho dominaba con el 61,7%; la mimosa apenas el 10,4%. Para 1958, el quebracho habia caido al 42,2% y la mimosa subia al 36,3%. The Forestal controlaba simultaneamente el 55,2% del quebracho argentino y la mayoria de la mimosa africana. Los competidores de la mimosa y el castano controlaban el 78,7% de la industria quebrachera argentina: usaban el quebracho como trampolin para introducir la mimosa.
-    </p>
-    <div style="position:relative; width:100%; height:75vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden;">
+
+    <!-- Global -->
+    <div id="a-mercado-global">
+      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Mercado Global</h4>
+      <p>
+        El mercado mundial de taninos vegetales era inelástico: consumía unas <strong>400.000 toneladas anuales</strong>. Hacia 1936&ndash;38, el quebracho dominaba con el <strong>61,7%</strong> del mercado; la mimosa africana apenas alcanzaba el <strong>10,4%</strong>. Para 1958, el quebracho había caído al <strong>42,2%</strong> y la mimosa subía al <strong>36,3%</strong>: desplazamiento estratégico impulsado por el cultivo planificado de <em>Acacia mearnsii</em> en Sudáfrica, Kenia y Rodesia.
+      </p>
+    </div>
+
+    <!-- Nacional -->
+    <div id="a-mercado-nacional" style="display:none;">
+      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Argentina &mdash; Decreto 23.451 (1948) vs. Decreto 4536 (1959)</h4>
+      <p>
+        La industria taninera argentina tenía una capacidad instalada de <strong>~356.000 toneladas anuales</strong> (1.489 ton/día) distribuidas en 21 fábricas. El Decreto 23.451 de 1948 asignaba cuotas aparentemente dispersas, pero el Decreto 4536 de 1959 reveló la concentración real: el <strong>Grupo Mimosa / Protan (La Forestal)</strong> controlaba el <strong>57,6%</strong>; el <strong>Grupo Castaño</strong> (Progil, Dubosc, Ledoga) el <strong>21,1%</strong>. En conjunto, el <strong>78,7%</strong> de la producción quedaba supeditado a intereses corporativos internacionales.
+      </p>
+    </div>
+
+    <!-- Tendencia -->
+    <div id="a-mercado-tendencia" style="display:none;">
+      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Tendencia exportadora (1895&ndash;1970)</h4>
+      <p>
+        Las exportaciones argentinas de extracto de quebracho recorrieron una curva dramática: de <strong>~1.000 toneladas anuales</strong> en 1895 al <strong>pico histórico de 252.000 toneladas en 1934</strong>, durante el 3° Pool. El rebote de postguerra alcanzó <strong>232.000 toneladas en 1946</strong>, pero a partir de 1948 la combinación del IAPI y la ofensiva de la mimosa hundió las exportaciones hasta <strong>~115.000 toneladas en 1970</strong>, con cierre masivo de plantas.
+      </p>
+    </div>
+
+    <!-- Cronologia -->
+    <div id="a-mercado-cronologia" style="display:none;">
+      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Cronología (1914&ndash;1955)</h4>
+      <p>
+        Cuarenta y un años de carteles, guerras y transformaciones. Se sucedieron <strong>3 acuerdos de cartelización</strong> (Pools de 1919, 1927 y 1935), <strong>3 impactos geopolíticos</strong> (Primera Guerra, Segunda Guerra, Guerra de Corea) y la <strong>ofensiva de la mimosa</strong> entre 1950 y 1962, que provocó el crecimiento de la producción africana y el cierre de fábricas argentinas.
+      </p>
+    </div>
+
+    <div style="position:relative; width:100%; height:75vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
       <iframe src="estadistica-tanino-1948.html" style="width:100%; height:100%; border:none;" title="Estadistica de produccion y mercado de tanino"></iframe>
     </div>
-    <p style="margin-top:0.5rem; font-family:var(--body); font-size:0.78rem; color:var(--muted);">Visualizador interactivo: mercado global, fabricas argentinas por grupo (decreto 1948 vs 1959), tendencia historica 1895&ndash;1970, cronologia.</p>
   </div>
 
   <!-- 3: Disputa social -->
@@ -1940,6 +2012,16 @@
   setupSectionToc('sA'); setupSectionToc('sB'); setupSectionToc('sC'); setupSectionToc('sD'); setupSectionToc('sE');
 
   // TOC sub-links: toggle expand + iframe tab switching
+  const mercadoTextBlocks = ['a-mercado-global', 'a-mercado-nacional', 'a-mercado-tendencia', 'a-mercado-cronologia'];
+  const mercadoTabMap = { global: 'a-mercado-global', nacional: 'a-mercado-nacional', tendencia: 'a-mercado-tendencia', cronologia: 'a-mercado-cronologia' };
+
+  function showMercadoText(tab) {
+    mercadoTextBlocks.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = id === mercadoTabMap[tab] ? '' : 'none';
+    });
+  }
+
   document.querySelectorAll('.toc-section-link.has-children').forEach(link => {
     link.addEventListener('click', function(e) {
       e.preventDefault();
@@ -1955,11 +2037,12 @@
         const target = document.querySelector(targetId);
         if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
-      // Switch iframe to default (global) tab
+      // Switch iframe to default (global) tab + show its text
       const iframe = document.querySelector(targetId + ' iframe');
       if (iframe && iframe.contentWindow) {
         iframe.contentWindow.postMessage({ action: 'switchTab', tab: 'global' }, '*');
       }
+      showMercadoText('global');
       // Clear sub-link active highlight
       document.querySelectorAll('#' + subId + ' .toc-sub-link').forEach(s => s.classList.remove('active'));
     });
@@ -1972,23 +2055,27 @@
       // Scroll to the mercado section
       const mercadoSection = document.getElementById('a-mercado');
       if (mercadoSection) mercadoSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      // Switch iframe tab
+      // Switch iframe tab + show corresponding text
       const iframe = document.querySelector('#a-mercado iframe');
       if (iframe && iframe.contentWindow) {
         iframe.contentWindow.postMessage({ action: 'switchTab', tab: tabName }, '*');
       }
+      showMercadoText(tabName);
       // Highlight active sub-link
       document.querySelectorAll('#a-mercado-subs .toc-sub-link').forEach(s => s.classList.remove('active'));
       this.classList.add('active');
     });
   });
 
-  // Listen for iframe messages to keep sub-link highlight in sync
+  // Listen for iframe messages to keep sub-link highlight + text blocks in sync
   window.addEventListener('message', function(e) {
     if (e.data && e.data.action === 'tabSwitched') {
       document.querySelectorAll('#a-mercado-subs .toc-sub-link').forEach(s => {
         s.classList.toggle('active', s.dataset.iframeTab === e.data.tab);
       });
+      showMercadoText(e.data.tab);
+    }
+  });
     }
   });
 
@@ -2028,6 +2115,90 @@
   }
   setupPolFilter('polTimeline');
   setupPolFilter('sDPolTimeline');
+
+  // Map viewer: scroll between maps + click to zoom lightbox
+  document.querySelectorAll('.map-viewer').forEach(viewer => {
+    const scroll = viewer.querySelector('.map-scroll');
+    const items = viewer.querySelectorAll('.map-item');
+    const dots = viewer.querySelectorAll('.map-dot');
+
+    // Sync dots with scroll position
+    function updateDots() {
+      const idx = Math.round(scroll.scrollLeft / scroll.clientWidth);
+      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    }
+    scroll.addEventListener('scroll', updateDots, { passive: true });
+
+    // Dot click → scroll to map
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        const idx = parseInt(dot.dataset.index);
+        scroll.scrollTo({ left: idx * scroll.clientWidth, behavior: 'smooth' });
+      });
+    });
+
+    // Click map item → open lightbox
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        const lb = document.getElementById('mapLightbox');
+        const img = document.getElementById('mapLightboxImg');
+        img.src = item.dataset.map;
+        lb.dataset.scale = '1';
+        lb.dataset.tx = '0';
+        lb.dataset.ty = '0';
+        img.style.transform = 'translate(0px,0px) scale(1)';
+        lb.classList.add('open');
+      });
+    });
+  });
+
+  // Lightbox: pan + zoom
+  (function() {
+    const lb = document.getElementById('mapLightbox');
+    const img = document.getElementById('mapLightboxImg');
+    const close = document.getElementById('mapLightboxClose');
+    let scale = 1, tx = 0, ty = 0, dragging = false, startX, startY, startTx, startTy;
+
+    function apply() { img.style.transform = `translate(${tx}px,${ty}px) scale(${scale})`; }
+
+    lb.addEventListener('wheel', e => {
+      e.preventDefault();
+      const delta = e.deltaY > 0 ? 0.8 : 1.25;
+      scale = Math.max(0.5, Math.min(scale * delta, 20));
+      apply();
+    }, { passive: false });
+
+    lb.addEventListener('mousedown', e => {
+      if (e.target === close) return;
+      dragging = true; startX = e.clientX; startY = e.clientY; startTx = tx; startTy = ty;
+    });
+    window.addEventListener('mousemove', e => {
+      if (!dragging) return;
+      tx = startTx + (e.clientX - startX);
+      ty = startTy + (e.clientY - startY);
+      apply();
+    });
+    window.addEventListener('mouseup', () => { dragging = false; });
+
+    // Touch support
+    lb.addEventListener('touchstart', e => {
+      if (e.touches.length === 1) {
+        dragging = true; startX = e.touches[0].clientX; startY = e.touches[0].clientY; startTx = tx; startTy = ty;
+      }
+    }, { passive: true });
+    lb.addEventListener('touchmove', e => {
+      if (!dragging || e.touches.length !== 1) return;
+      tx = startTx + (e.touches[0].clientX - startX);
+      ty = startTy + (e.touches[0].clientY - startY);
+      apply();
+    }, { passive: true });
+    lb.addEventListener('touchend', () => { dragging = false; });
+
+    function closeLb() { lb.classList.remove('open'); scale = 1; tx = 0; ty = 0; }
+    close.addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) closeLb(); });
+  })();
 </script>
 
 </body>
