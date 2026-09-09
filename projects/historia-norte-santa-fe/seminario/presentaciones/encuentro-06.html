@@ -77,16 +77,16 @@
     @media (prefers-color-scheme: light) { .nav { background: rgba(245,240,232,0.92); } }
     :root[data-theme="light"] .nav { background: rgba(245,240,232,0.92); }
 
-    .nav-inner { max-width: var(--max-w); margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
+    .nav-inner { max-width: var(--max-w); margin: 0 auto; padding: 0.6rem 1rem; display: flex; justify-content: space-between; align-items: center; }
     .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
     .nav-mark { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 1.5px solid var(--text-dim); font-family: var(--sans); font-weight: 800; font-size: 0.82rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; }
     .nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
     .nav-t1 { font-family: var(--sans); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; line-height: 1; color: var(--text); }
     .nav-t2 { font-size: 0.65rem; letter-spacing: 0.06em; color: var(--text-dim); line-height: 1; }
-    .nav-links { display: flex; align-items: center; gap: 1.5rem; }
-    .nav-links a { font-family: var(--sans); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: 0.8rem; }
+    .nav-links a { font-family: var(--sans); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
     .nav-links a:hover, .nav-links a.active { color: var(--accent); }
-    .nav-right { display: flex; align-items: center; gap: 1rem; flex-shrink: 0; }
+    .nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
     .theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--sans); flex-shrink: 0; }
     .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
 
@@ -279,11 +279,11 @@
     <a href="#hero" class="nav-brand"><span class="nav-mark">HnSF</span><span class="nav-label"><span class="nav-t1">Seminario de Historia</span><span class="nav-t2">del Norte de Santa Fe</span></span></a>
     <div class="nav-right">
       <div class="nav-links">
-        <a href="#sA">A - Inicio del Fin</a>
-        <a href="#sB">B - Politica forestal</a>
-        <a href="#sC">C - Politica imperial</a>
-        <a href="#sD">D - Crisis y reconversion</a>
-        <a href="#sE">E - Exodos sociales</a>
+        <a href="#sA">Inicio del Fin</a>
+        <a href="#sB">Pol&iacute;tica forestal</a>
+        <a href="#sC">Pol&iacute;tica imperial</a>
+        <a href="#sD">Crisis y reconversi&oacute;n</a>
+        <a href="#sE">&Eacute;xodos sociales</a>
       </div>
       <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Cambiar tema">&#9728;</button>
     </div>
