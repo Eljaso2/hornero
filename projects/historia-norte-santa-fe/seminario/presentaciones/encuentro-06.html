@@ -156,14 +156,14 @@
     :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
     .section-hero .section-num { margin-bottom: 1rem; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
-    /* Section cover — full-bleed image within grid */
-    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: visible; margin-bottom: 2.5rem; }
-    .section-cover-bg { position: absolute; top: 0; bottom: 0; left: calc(-180px - 2.5rem); right: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+    /* Section cover — full-viewport image */
+    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: visible; margin-bottom: 2.5rem; margin-left: calc(-180px - 2.5rem); width: calc(100% + 180px + 2.5rem); }
+    .section-cover-bg { position: absolute; top: 0; bottom: 0; left: calc(-50vw + 50%); width: 100vw; background-size: cover; background-position: center; background-repeat: no-repeat; }
     .section-cover-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     @media (prefers-color-scheme: light) { .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
     :root[data-theme="light"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
     :root[data-theme="dark"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
-    .section-cover-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; width: 100%; }
+    .section-cover-inner { position: relative; z-index: 1; padding: 2rem 1.5rem 3rem; padding-left: calc(180px + 2.5rem + 1.5rem); width: 100%; }
     .section-cover .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
     .section-intro { font-size: 1.3rem; line-height: 1.7; color: var(--text-dim); max-width: 62ch; margin-top: 1.5rem; }
 
@@ -217,7 +217,7 @@
 
     /* Section TOC (left sidebar) */
     .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; }
-    @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } .section-cover { margin-bottom: 2rem; min-height: 60vh; } .section-cover-bg { left: 0; } }
+    @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } .section-cover { margin-left: 0; width: 100%; margin-bottom: 2rem; min-height: 60vh; } .section-cover-bg { left: 0; width: 100%; } .section-cover-inner { padding-left: 1.5rem; } }
     .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; }
     .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
     .toc-section-link:hover { color: var(--text); }
@@ -1933,6 +1933,10 @@
 <!-- ============ FOOTER ============ -->
 <script>
   const scroller = document.getElementById('scroller');
+
+  // Prevent browser from restoring #scroller scroll position on refresh
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  scroller.scrollTop = 0;
 
   // ---- Section snap blocking ----
   // Prevent wheel/touch/keyboard from scrolling past the current section
