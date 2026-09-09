@@ -188,11 +188,11 @@
     .timeline-item.closed .ty { color: var(--muted); }
     .timeline-item .td { font-family: var(--body); font-size: 0.78rem; color: var(--text-dim); margin-top: 0.25rem; line-height: 1.4; }
 
-    .biblio { font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); line-height: 1.6; }
+    .biblio { font-family: var(--body); font-size: .99rem; color: var(--text-dim); line-height: 1.7; }
     .biblio li { margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative; list-style: none; }
     .biblio li::before { content: ''; position: absolute; left: 0; top: 0.55rem; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
 
-    .footer { border-top: 1px solid var(--rule); padding: 3rem var(--pad-x); max-width: var(--max-w); margin: 0 auto; font-family: var(--body); font-size: 0.75rem; color: var(--muted); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .footer { border-top: 1px solid var(--rule); padding: 3rem var(--pad-x); max-width: var(--max-w); margin: 0 auto; font-family: var(--body); font-size: 11px; letter-spacing: 0.12em; color: var(--muted); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
     .footer a { color: var(--text-dim); text-decoration: none; }
     .footer a:hover { color: var(--accent); }
 
@@ -1955,6 +1955,13 @@
         const target = document.querySelector(targetId);
         if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
+      // Switch iframe to default (global) tab
+      const iframe = document.querySelector(targetId + ' iframe');
+      if (iframe && iframe.contentWindow) {
+        iframe.contentWindow.postMessage({ action: 'switchTab', tab: 'global' }, '*');
+      }
+      // Clear sub-link active highlight
+      document.querySelectorAll('#' + subId + ' .toc-sub-link').forEach(s => s.classList.remove('active'));
     });
   });
 
