@@ -78,8 +78,11 @@
     :root[data-theme="light"] .nav { background: rgba(245,240,232,0.92); }
 
     .nav-inner { max-width: var(--max-w); margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
-    .nav-brand { font-family: var(--serif); font-size: 0.9rem; color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.6rem; }
+    .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
     .nav-mark { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 1.5px solid var(--text-dim); font-family: var(--sans); font-weight: 800; font-size: 0.82rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; }
+    .nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
+    .nav-t1 { font-family: var(--sans); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; line-height: 1; color: var(--text); }
+    .nav-t2 { font-size: 0.65rem; letter-spacing: 0.06em; color: var(--text-dim); line-height: 1; }
     .nav-links { display: flex; align-items: center; gap: 1.5rem; }
     .nav-links a { font-family: var(--sans); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
     .nav-links a:hover, .nav-links a.active { color: var(--accent); }
@@ -270,7 +273,7 @@
 <!-- NAV -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <a href="#hero" class="nav-brand"><span class="nav-mark">HnSF</span> Historia del Norte de Santa Fe</a>
+    <a href="#hero" class="nav-brand"><span class="nav-mark">HnSF</span><span class="nav-label"><span class="nav-t1">Seminario de Historia</span><span class="nav-t2">del Norte de Santa Fe</span></span></a>
     <div class="nav-right">
       <div class="nav-links">
         <a href="#sA">A - Inicio del Fin</a>
@@ -310,7 +313,7 @@
     </blockquote>
   </div>
   <div class="hero-coord">
-    <div><strong>Coordinaci&oacute;n</strong>&nbsp; Jasinski &middot; L. S&aacute;nchez &middot; Di Croce &middot; G. S&aacute;nchez &middot; R&iacute;os Sol&iacute;s</div>
+    A. Jasinski &middot; L. S&aacute;nchez &middot; G. S&aacute;nchez
   </div>
 </header>
 
