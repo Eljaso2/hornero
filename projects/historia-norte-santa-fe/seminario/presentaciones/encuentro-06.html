@@ -141,7 +141,7 @@
     .hero-epigraph { margin-top: 1.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 4px 0 4px 24px; font-family: var(--body); font-weight: 400; font-style: italic; font-size: clamp(0.88rem, 1.1vw, 1.05rem); line-height: 1.6; color: var(--text-dim); }
     .hero-epigraph cite { display: block; margin-top: 0.4rem; font-style: normal; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
 
-    .section { padding: 0; max-width: var(--max-w); margin: 0 auto; }
+    .section { padding: 0; max-width: var(--max-w); margin: 0 auto; scroll-snap-align: start; min-height: 100vh; }
     .section-body { padding: 3rem var(--pad-x) 5rem; }
     .section-label { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
     .section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(1.55rem, 2.4vw, 2rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
@@ -1973,35 +1973,143 @@
 </footer>
 
 <script>
-  // Progress bar
+  const scroller = document.getElementById('scroller');
+
+  // ---- Section snap blocking ----
+  // Prevent wheel/touch/keyboard from scrolling past the current section
+  const snapTargets = scroller.querySelectorAll('.hero, .section');
+
+  function getCurrentSection() {
+    const scrollTop = scroller.scrollTop;
+    let current = snapTargets[0];
+    for (const s of snapTargets) {
+      if (s.offsetTop - 4 <= scrollTop) current = s;
+      else break;
+    }
+    return current;
+  }
+
+  function isAtSectionEnd(section) {
+    const viewBottom = scroller.scrollTop + scroller.clientHeight;
+    const sectionBottom = section.offsetTop + section.offsetHeight;
+    return viewBottom >= sectionBottom - 2;
+  }
+
+  function isAtSectionStart(section) {
+    return scroller.scrollTop <= section.offsetTop + 2;
+  }
+
+  // Wheel blocking
+  scroller.addEventListener('wheel', e => {
+    const cur = getCurrentSection();
+    const goingDown = e.deltaY > 0;
+    const goingUp = e.deltaY < 0;
+    if (goingDown && isAtSectionEnd(cur)) { e.preventDefault(); return; }
+    if (goingUp && isAtSectionStart(cur)) { e.preventDefault(); return; }
+  }, { passive: false });
+
+  // Touch blocking
+  let touchStartY = 0;
+  scroller.addEventListener('touchstart', e => { touchStartY = e.touches[0].clientY; }, { passive: true });
+  scroller.addEventListener('touchmove', e => {
+    const cur = getCurrentSection();
+    const diff = touchStartY - e.touches[0].clientY;
+    const goingDown = diff > 5;
+    const goingUp = diff < -5;
+    if (goingDown && isAtSectionEnd(cur)) { e.preventDefault(); return; }
+    if (goingUp && isAtSectionStart(cur)) { e.preventDefault(); return; }
+  }, { passive: false });
+
+  // Keyboard blocking
+  scroller.addEventListener('keydown', e => {
+    // Not needed since scroller doesn't naturally receive keydown
+  });
+  document.addEventListener('keydown', e => {
+    if (['Space', 'PageDown', 'ArrowDown'].includes(e.code) && isAtSectionEnd(getCurrentSection())) {
+      e.preventDefault();
+    }
+    if (['PageUp', 'ArrowUp'].includes(e.code) && isAtSectionStart(getCurrentSection())) {
+      e.preventDefault();
+    }
+  });
+
+  // ---- Nav link intercept → scroll within scroller ----
+  function scrollToTarget(href) {
+    const id = href.replace('#', '');
+    const target = document.getElementById(id);
+    if (!target) return;
+    const top = target.offsetTop - scroller.offsetTop;
+    scroller.scrollTo({ top, behavior: 'smooth' });
+  }
+
+  // Main nav links
+  document.querySelectorAll('.nav-links a, .nav-brand').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      scrollToTarget(a.getAttribute('href'));
+    });
+  });
+
+  // TOC sub-links within sections (scrollIntoView → manual scroll)
+  document.querySelectorAll('.toc-section-link').forEach(link => {
+    link.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (!href || !href.startsWith('#')) return;
+      e.preventDefault();
+      const target = document.getElementById(href.slice(1));
+      if (target) {
+        const top = target.offsetTop - scroller.offsetTop;
+        scroller.scrollTo({ top, behavior: 'smooth' });
+      }
+      // Toggle expand if has children
+      const subId = this.dataset.toggleSub;
+      if (subId) {
+        const subNav = document.getElementById(subId);
+        if (subNav) { this.classList.toggle('expanded'); subNav.classList.toggle('expanded'); }
+      }
+    });
+  });
+
+  // Floating TOC links (if any re-added)
+  document.querySelectorAll('.toc-float a').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      scrollToTarget(a.getAttribute('href'));
+    });
+  });
+
+  // ---- Progress bar ----
   const progress = document.getElementById('progress');
   function updateProgress() {
-    const h = document.documentElement;
-    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    const pct = (scroller.scrollTop / (scroller.scrollHeight - scroller.clientHeight)) * 100;
     progress.style.width = Math.min(pct, 100) + '%';
   }
-  window.addEventListener('scroll', updateProgress, { passive: true });
+  scroller.addEventListener('scroll', updateProgress, { passive: true });
 
-  // Active nav tracking
+  // ---- Active nav tracking ----
   const sections = document.querySelectorAll('.section[id]');
   const navLinks = document.querySelectorAll('.nav-links a');
 
   function updateActive() {
     let current = '';
+    const scrollMid = scroller.scrollTop + scroller.clientHeight * 0.4;
     sections.forEach(s => {
-      const top = s.getBoundingClientRect().top;
-      if (top < window.innerHeight * 0.4) current = s.id;
+      if (s.offsetTop <= scrollMid) current = s.id;
     });
+    // Also check hero
+    const hero = document.getElementById('hero');
+    if (hero && hero.offsetTop <= scrollMid && current === '') current = 'hero';
     navLinks.forEach(a => { a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
   }
-  window.addEventListener('scroll', updateActive, { passive: true });
+  scroller.addEventListener('scroll', updateActive, { passive: true });
 
-  // Nav state: transparent only over hero/section-heroes, solid over content
+  // ---- Nav state: transparent only over hero/section-heroes, solid over content ----
   const nav = document.getElementById('nav');
   function updateNavBg() {
     const mainHero = document.getElementById('hero');
     const sectionHeroes = document.querySelectorAll('.section-hero');
     const navH = nav.offsetHeight;
+    const viewTop = scroller.scrollTop;
     let overHero = false;
     if (mainHero) {
       const r = mainHero.getBoundingClientRect();
@@ -2013,17 +2121,17 @@
     });
     nav.classList.toggle('over-hero', overHero);
   }
-  window.addEventListener('scroll', updateNavBg, { passive: true });
+  scroller.addEventListener('scroll', updateNavBg, { passive: true });
   updateNavBg();
 
-  // Fade-in observer
+  // ---- Fade-in observer ----
   const fadeEls = document.querySelectorAll('.fade-in');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-  }, { threshold: 0.1 });
-  fadeEls.forEach(el => observer.observe(el));
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } });
+  }, { root: scroller, threshold: 0.1 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
 
-  // Theme toggle
+  // ---- Theme toggle ----
   function toggleTheme() {
     const root = document.documentElement;
     const current = root.getAttribute('data-theme');
@@ -2037,28 +2145,26 @@
   }
   if (window.matchMedia('(prefers-color-scheme: light)').matches) { document.getElementById('themeBtn').innerHTML = '&#9790;'; }
 
-  // Section TOC scroll-spy
+  // ---- Section TOC scroll-spy ----
   function setupSectionToc(sectionId) {
     const section = document.getElementById(sectionId);
     if (!section) return;
-    const nav = section.querySelector('.toc-section');
-    if (!nav) return;
-    const links = nav.querySelectorAll('.toc-section-link');
+    const tocNav = section.querySelector('.toc-section');
+    if (!tocNav) return;
+    const links = tocNav.querySelectorAll('.toc-section-link');
     const targets = [...links].map(l => document.getElementById(l.getAttribute('href').slice(1))).filter(Boolean);
-
-    const observer = new IntersectionObserver((entries) => {
+    const obs = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting) {
           links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
         }
       });
-    }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
-
-    targets.forEach(t => observer.observe(t));
+    }, { root: scroller, rootMargin: '-20% 0px -70% 0px', threshold: 0 });
+    targets.forEach(t => obs.observe(t));
   }
   setupSectionToc('sA'); setupSectionToc('sB'); setupSectionToc('sC'); setupSectionToc('sD'); setupSectionToc('sE');
 
-  // Carousel
+  // ---- Carousel ----
   function setupCarousel(id) {
     const el = document.getElementById(id);
     if (!el) return;
@@ -2077,26 +2183,7 @@
   }
   setupCarousel('disputaCarousel');
 
-  // TOC sub-links: toggle expand + scroll
-  document.querySelectorAll('.toc-section-link.has-children').forEach(link => {
-    link.addEventListener('click', function(e) {
-      e.preventDefault();
-      const subId = this.dataset.toggleSub;
-      if (!subId) return;
-      const subNav = document.getElementById(subId);
-      if (!subNav) return;
-      this.classList.toggle('expanded');
-      subNav.classList.toggle('expanded');
-      // Scroll to the section
-      const targetId = this.getAttribute('href');
-      if (targetId) {
-        const target = document.querySelector(targetId);
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
-  });
-
-  // Policy timeline filter/search
+  // ---- Policy timeline filter/search ----
   function setupPolFilter(timelineId) {
     const container = document.getElementById(timelineId);
     if (!container) return;
@@ -2133,28 +2220,25 @@
   setupPolFilter('polTimeline');
   setupPolFilter('sDPolTimeline');
 
-  // Map viewer: scroll between maps + click to zoom lightbox
+  // ---- Map viewer: scroll between maps + click to zoom lightbox ----
   document.querySelectorAll('.map-viewer').forEach(viewer => {
-    const scroll = viewer.querySelector('.map-scroll');
+    const mapScroll = viewer.querySelector('.map-scroll');
     const items = viewer.querySelectorAll('.map-item');
     const dots = viewer.querySelectorAll('.map-dot');
 
-    // Sync dots with scroll position
     function updateDots() {
-      const idx = Math.round(scroll.scrollLeft / scroll.clientWidth);
+      const idx = Math.round(mapScroll.scrollLeft / mapScroll.clientWidth);
       dots.forEach((d, i) => d.classList.toggle('active', i === idx));
     }
-    scroll.addEventListener('scroll', updateDots, { passive: true });
+    mapScroll.addEventListener('scroll', updateDots, { passive: true });
 
-    // Dot click → scroll to map
     dots.forEach(dot => {
       dot.addEventListener('click', () => {
         const idx = parseInt(dot.dataset.index);
-        scroll.scrollTo({ left: idx * scroll.clientWidth, behavior: 'smooth' });
+        mapScroll.scrollTo({ left: idx * mapScroll.clientWidth, behavior: 'smooth' });
       });
     });
 
-    // Click map item → open lightbox
     items.forEach(item => {
       item.addEventListener('click', () => {
         const lb = document.getElementById('mapLightbox');
@@ -2169,7 +2253,7 @@
     });
   });
 
-  // Lightbox: pan + zoom
+  // ---- Lightbox: pan + zoom ----
   (function() {
     const lb = document.getElementById('mapLightbox');
     const img = document.getElementById('mapLightboxImg');
@@ -2197,7 +2281,6 @@
     });
     window.addEventListener('mouseup', () => { dragging = false; });
 
-    // Touch support
     lb.addEventListener('touchstart', e => {
       if (e.touches.length === 1) {
         dragging = true; startX = e.touches[0].clientX; startY = e.touches[0].clientY; startTx = tx; startTy = ty;
