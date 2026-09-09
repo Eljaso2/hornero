@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="hub-page">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,358 +8,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --ground: #16120F;
-      --surface: #221D19;
-      --surface-2: #2D2722;
-      --text: #DDD5C8;
-      --text-dim: #A89B8A;
-      --muted: #6E6256;
-      --accent: #A8412B;
-      --accent-glow: rgba(168, 65, 43, 0.15);
-      --amber: #C48A3A;
-      --amber-dim: rgba(196, 138, 58, 0.12);
-      --rule: #3A332D;
-      --rule-light: rgba(58, 51, 45, 0.5);
-      --disp: 'Archivo Expanded', 'Archivo', sans-serif;
-      --body: 'Archivo', -apple-system, sans-serif;
-      --sans: 'Archivo', -apple-system, sans-serif;
-      --max-w: 1100px;
-      --pad-x: clamp(1.5rem, 4vw, 3rem);
-      --nav-h: 5rem;
-    }
-
-    @media (prefers-color-scheme: light) {
-      :root:not([data-theme="dark"]) {
-        --ground: #F5F0E8;
-        --surface: #EDE6DB;
-        --surface-2: #E3DACE;
-        --text: #2A221A;
-        --text-dim: #6B5E4F;
-        --muted: #9E9080;
-        --accent: #8F3220;
-        --accent-glow: rgba(143, 50, 32, 0.08);
-        --amber: #A06E20;
-        --amber-dim: rgba(160, 110, 32, 0.08);
-        --rule: #D4CABB;
-        --rule-light: rgba(212, 202, 187, 0.6);
-      }
-    }
-    :root[data-theme="dark"] {
-      --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
-      --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
-      --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
-      --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
-      --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
-    }
-    :root[data-theme="light"] {
-      --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
-      --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
-      --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
-      --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
-      --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { height: 100%; overflow: hidden; }
-
-    body {
-      font-family: var(--body); font-size: 1.04rem; line-height: 1.78;
-      color: var(--text); background: var(--ground);
-      -webkit-font-smoothing: antialiased;
-    }
-    ::selection { background: var(--accent); color: #fff; }
-
-    /* Scroll container — CSS proximity snap for section-by-section navigation */
-    #scroller { height: 100vh; overflow-y: auto; scroll-behavior: smooth; scroll-snap-type: y proximity; }
-    #scroller::-webkit-scrollbar { width: 6px; }
-    #scroller::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
-    #scroller::-webkit-scrollbar-track { background: transparent; }
-
-    .progress { position: fixed; top: 0; left: 0; height: 3px; z-index: 100; background: var(--accent); width: 0%; transition: width 0.1s linear; }
-
-    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: rgba(22,18,15,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: background 0.3s ease, backdrop-filter 0.3s ease; }
-    .nav.over-home { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
-    .nav.over-section { background: rgba(22,18,15,0.35); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-    @media (prefers-color-scheme: light) { .nav { background: rgba(245,240,232,0.9); } .nav.over-home { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; } .nav.over-section { background: rgba(22,18,15,0.25); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); } }
-    :root[data-theme="light"] .nav { background: rgba(245,240,232,0.9); } :root[data-theme="light"] .nav.over-home { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; } :root[data-theme="light"] .nav.over-section { background: rgba(22,18,15,0.25); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-    :root[data-theme="dark"] .nav { background: rgba(22,18,15,0.85); } :root[data-theme="dark"] .nav.over-home { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; } :root[data-theme="dark"] .nav.over-section { background: rgba(22,18,15,0.35); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-
-    .nav-inner { margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
-    .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
-    .nav-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1.5px solid var(--text-dim); font-family: var(--disp); font-weight: 800; font-size: 0.7rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; overflow: hidden; }
-    .nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
-    .nav-t1 { font-family: var(--disp); font-weight: 700; font-size: 15px; letter-spacing: 0.01em; line-height: 1; color: var(--text); }
-    .nav-t2 { font-size: 11px; letter-spacing: 0.08em; color: var(--text-dim); line-height: 1; margin-top: 5px; }
-    .nav-links { display: flex; align-items: center; gap: 0; }
-    .nav-links a { font-family: var(--body); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
-    .nav-links a + a::before { content: '|'; margin-right: 1rem; margin-left: 0.5rem; color: var(--rule); }
-    .nav-links a:hover, .nav-links a.active { color: var(--accent); }
-    .nav-links a + a:hover::before, .nav-links a + a.active::before { color: var(--rule); }
-    .nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
-    .theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--body); flex-shrink: 0; }
-    .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
-
-    /* Grain overlay — same technique as colapsoazucarero.org.ar */
-    .grain-overlay { position: fixed; inset: 0; z-index: 999; pointer-events: none; opacity: 0.05; mix-blend-mode: overlay; }
-    .grain-overlay svg { width: 100%; height: 100%; }
-
-    .hero {
-      height: 100vh; display: flex; flex-direction: column; justify-content: flex-end;
-      padding: 5rem var(--pad-x) 1.5rem; position: relative; overflow: hidden;
-    }
-    .hero-bg {
-      position: absolute; inset: 0; z-index: 0;
-      background: url('tapA.png') center center / cover no-repeat;
-      background-attachment: fixed;
-      filter: contrast(1.04);
-    }
-    @media (max-width: 768px) { .hero-bg { background-attachment: scroll; } }
-    .hero-bg::after {
-      content: ''; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(22,18,15,0.55) 0%, rgba(22,18,15,0.1) 30%, rgba(22,18,15,0.5) 60%, var(--ground) 100%);
-    }
-    @media (prefers-color-scheme: light) {
-      .hero-bg::after { background: linear-gradient(180deg, rgba(245,240,232,0.5) 0%, rgba(245,240,232,0.1) 30%, rgba(245,240,232,0.5) 60%, var(--ground) 100%); }
-    }
-    :root[data-theme="light"] .hero-bg::after { background: linear-gradient(180deg, rgba(245,240,232,0.5) 0%, rgba(245,240,232,0.1) 30%, rgba(245,240,232,0.5) 60%, var(--ground) 100%); }
-    :root[data-theme="dark"] .hero-bg::after { background: linear-gradient(180deg, rgba(22,18,15,0.55) 0%, rgba(22,18,15,0.1) 30%, rgba(22,18,15,0.5) 60%, var(--ground) 100%); }
-    .hero-content { position: relative; z-index: 1; }
-    .hero::before { display: none; }
-    .hero-eyebrow { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.42em; font-weight: 700; color: var(--amber); margin-bottom: 1.5rem; display: inline-flex; align-items: center; background: rgba(22,18,15,0.35); backdrop-filter: blur(6px); padding: 0.4rem 1rem; border-radius: 4px; }
-    @media (prefers-color-scheme: light) { .hero-eyebrow { background: rgba(245,240,232,0.4); } }
-    :root[data-theme="light"] .hero-eyebrow { background: rgba(245,240,232,0.4); }
-    :root[data-theme="dark"] .hero-eyebrow { background: rgba(22,18,15,0.35); }
-    .hero-eyebrow span { color: var(--text-dim); }
-    .hero-title { font-family: var(--disp); font-weight: 800; font-size: clamp(2.4rem, 6vw, 5rem); line-height: 0.92; letter-spacing: -0.028em; color: var(--text); max-width: 15ch; text-wrap: balance; }
-    .hero-sub { font-family: var(--disp); font-weight: 600; font-size: clamp(0.98rem, 1.6vw, 1.35rem); color: var(--text-dim); max-width: 62ch; margin-top: 1.2rem; line-height: 1.5; letter-spacing: -0.01em; }
-    .hero-meta { margin-top: 2rem; display: flex; gap: 2rem; flex-wrap: wrap; font-family: var(--body); font-size: 0.78rem; color: var(--muted); }
-    .hero-meta div { display: flex; flex-direction: column; gap: 0.15rem; }
-    .hero-meta strong { color: var(--text-dim); font-size: 0.82rem; }
-    .hero-coord { position: relative; z-index: 1; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--rule-light); font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
-    .hero-epigraph { margin-top: 1.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 4px 0 4px 24px; font-family: var(--body); font-weight: 400; font-style: italic; font-size: clamp(0.88rem, 1.1vw, 1.05rem); line-height: 1.6; color: var(--text-dim); }
-    .hero-epigraph cite { display: block; margin-top: 0.4rem; font-style: normal; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
-
-    .section { padding: 0; min-height: 100vh; }
-    .hero, .section { scroll-snap-align: start; }
-    .hero { scroll-snap-stop: always; }
-    .section.snap-nav-offset { scroll-margin-top: var(--nav-h); }
-    #sC-timeline { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--pad-x); }
-    #biblio { margin: 0 auto; }
-    .section-body { padding: 3rem var(--pad-x) 5rem; max-width: var(--max-w); margin: 0 auto; }
-    .section-label { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
-    .section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(1.55rem, 2.4vw, 2rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
-    .section h3 { font-family: var(--disp); font-weight: 700; font-size: 1.28rem; color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
-    .section p { max-width: 64ch; margin-bottom: 1.2rem; }
-
-    /* Section hero — cover image for each section */
-    .section-hero { position: relative; min-height: 50vh; display: flex; align-items: flex-end; padding-top: var(--nav-h); }
-    .section-hero-bg { position: absolute; top: calc(-1 * var(--nav-h)); left: 0; right: 0; bottom: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
-    .section-hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
-    @media (prefers-color-scheme: light) { .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
-    :root[data-theme="light"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
-    :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
-    .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
-    .section-hero .section-num { margin-bottom: 1rem; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
-    /* Section cover — full-viewport image (outside grid, like section-hero) */
-    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; padding-top: var(--nav-h); margin-bottom: 0; }
-    .section-cover-bg { position: absolute; top: calc(-1 * var(--nav-h)); left: 0; right: 0; bottom: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
-    .section-cover-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
-    @media (prefers-color-scheme: light) { .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
-    :root[data-theme="light"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
-    :root[data-theme="dark"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
-    .section-cover-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; box-sizing: border-box; }
-    .section-cover .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
-    .section-intro { font-size: 1.3rem; line-height: 1.7; color: var(--text-dim); max-width: 62ch; margin-top: 1.5rem; }
-
-    .split { display: grid; gap: 3rem; grid-template-columns: 1fr 340px; align-items: start; }
-    @media (max-width: 768px) { .split { grid-template-columns: 1fr; } }
-    .split-main p { max-width: 62ch; }
-
-    .sidebar-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.4rem; margin-bottom: 1.5rem; }
-    .sidebar-card-label { font-family: var(--body); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
-    .sidebar-card p { font-size: 13px; line-height: 1.62; color: var(--text-dim); }
-    .sidebar-card .stat { font-family: var(--disp); font-size: 2rem; color: var(--accent); line-height: 1; }
-    .sidebar-card .stat-label { font-family: var(--body); font-size: 11px; letter-spacing: 0.08em; color: var(--muted); margin-top: 0.25rem; }
-
-    .pull { border-left: 3px solid var(--accent); padding-left: 1.4rem; margin: 2.5rem 0; max-width: 44ch; }
-    .pull p { font-family: var(--disp); font-weight: 700; font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.32; color: var(--text); letter-spacing: -0.012em; }
-    .pull cite { display: block; margin-top: 0.6rem; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); font-weight: 600; text-transform: uppercase; }
-
-    .data-table-wrap { overflow-x: auto; margin: 1.5rem 0; }
-    .data-table { width: 100%; border-collapse: collapse; font-family: var(--body); font-size: 13px; }
-    .data-table th { text-align: left; padding: 0.6rem 0.8rem; background: var(--surface-2); color: var(--text-dim); font-weight: 600; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; border-bottom: 2px solid var(--rule); }
-    .data-table td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim); }
-    .data-table tr:hover td { color: var(--text); background: var(--surface); }
-    .data-table .accent { color: var(--accent); font-weight: 600; }
-    .data-table .amber { color: var(--amber); font-weight: 600; }
-    .data-table caption { text-align: left; padding: 0 0.8rem 0.5rem; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
-
-    .break { padding: 4rem var(--pad-x); background: var(--surface); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
-    .break-inner { max-width: var(--max-w); margin: 0 auto; }
-    .break .timeline-year { font-family: var(--disp); font-size: clamp(3rem, 8vw, 6rem); color: var(--accent); opacity: 0.2; line-height: 1; }
-    .break .timeline-event { font-family: var(--body); font-size: 1.1rem; color: var(--text); max-width: 50ch; margin-top: 0.8rem; }
-    .break .timeline-source { font-family: var(--body); font-size: 0.7rem; color: var(--muted); margin-top: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
-
-    .timeline-strip { display: flex; gap: 0; overflow-x: auto; padding: 1rem 0; margin: 1.5rem 0; scrollbar-width: thin; }
-    .timeline-item { flex: 0 0 auto; min-width: 160px; padding: 0.8rem 1.2rem; border-left: 2px solid var(--rule); position: relative; }
-    .timeline-item::before { content: ''; position: absolute; left: -5px; top: 1.1rem; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
-    .timeline-item.closed::before { background: var(--muted); }
-    .timeline-item .ty { font-family: var(--body); font-size: 0.68rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
-    .timeline-item.closed .ty { color: var(--muted); }
-    .timeline-item .td { font-family: var(--body); font-size: 0.78rem; color: var(--text-dim); margin-top: 0.25rem; line-height: 1.4; }
-
-    .biblio { font-family: var(--body); font-size: .99rem; color: var(--text-dim); line-height: 1.7; }
-    .biblio li { margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative; list-style: none; }
-    .biblio li::before { content: ''; position: absolute; left: 0; top: 0.55rem; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
-
-    .footer { border-top: 1px solid var(--rule); padding: 3rem var(--pad-x); max-width: var(--max-w); margin: 0 auto; font-family: var(--body); font-size: 11px; letter-spacing: 0.12em; color: var(--muted); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-    .footer a { color: var(--text-dim); text-decoration: none; }
-    .footer a:hover { color: var(--accent); }
-
-    .tag { display: inline-block; font-family: var(--body); font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
-    .tag.amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
-
-    /* Section TOC (left sidebar) */
-    .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; max-width: var(--max-w); margin: 0 auto; }
-    .section > .split-toc { padding: 0 var(--pad-x); }
-    @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } .section-cover { min-height: 60vh; } }
-    .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; }
-    .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; text-shadow: none; }
-    .toc-section-link:hover { color: var(--text); }
-    .toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
-.toc-section-link.has-children { cursor: pointer; }
-.toc-section-link.has-children::after { content: '▾'; margin-left: 0.4rem; font-size: 0.65rem; transition: transform 0.2s; }
-.toc-section-link.has-children.expanded::after { transform: rotate(-90deg); }
-.toc-sub-links { display: none; padding-left: 0.8rem; }
-.toc-sub-links.expanded { display: block; }
-.toc-sub-link { display: block; font-family: var(--body); font-size: 0.7rem; color: var(--muted); text-decoration: none; padding: 0.3rem 0 0.3rem 0.7rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.35; text-shadow: none; }
-.toc-sub-link:hover { color: var(--text); }
-.toc-sub-link.active { color: var(--amber); border-left-color: var(--amber); font-weight: 600; }
-    .toc-content { min-width: 0; }
-    .toc-subsection { margin-bottom: 3rem; padding-top: 0.5rem; scroll-margin-top: 5rem; }
-
-    /* Inline info cards (ex-sidebar) */
-    .sidebar-card-inline { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem; margin: 2rem 0; max-width: 540px; }
-    .sidebar-card-inline .sidebar-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.6rem; }
-    .sidebar-card-inline p { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); }
-    .sidebar-card-inline .stat { font-family: var(--serif); font-size: 2rem; color: var(--accent); line-height: 1; }
-    .sidebar-card-inline .stat-label { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.25rem; }
-
-    /* Carousel */
-    .carousel { position: relative; margin: 1.5rem 0; }
-    .carousel-viewport { overflow: hidden; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); position: relative; }
-    .carousel-track { display: flex; width: 100%; transition: transform 0.4s ease; }
-    .carousel-slide { flex: 0 0 100%; }
-    .carousel-slide img { width: 100%; height: auto; display: block; }
-    .carousel-caption { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
-    .carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2rem; height: 2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; transition: background 0.2s; z-index: 2; }
-    .carousel-btn:hover { background: var(--accent); }
-    .carousel-btn.prev { left: 0.5rem; }
-    .carousel-btn.next { right: 0.5rem; }
-    .carousel-dots { display: flex; gap: 0.4rem; margin-top: 0.3rem; justify-content: center; }
-    .carousel-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); border: none; cursor: pointer; transition: background 0.2s; padding: 0; }
-    .carousel-dot.active { background: var(--accent); }
-
-    /* Thesis carousel */
-    .thesis-carousel { position: relative; margin: 1rem 0 2rem; }
-    .thesis-viewport { overflow: hidden; border-radius: 8px; border: 1px solid var(--rule); background: var(--surface); position: relative; }
-    .thesis-track { display: flex; width: 100%; transition: transform 0.4s ease; }
-    .thesis-card { flex: 0 0 100%; padding: 2.5rem 2rem 2rem; display: flex; flex-direction: column; justify-content: center; min-height: 220px; position: relative; }
-    .thesis-num { position: absolute; top: 1rem; left: 1.2rem; font-family: var(--serif); font-size: 2.8rem; font-weight: 700; color: var(--accent); opacity: 0.18; line-height: 1; }
-    .thesis-card p { font-size: 0.95rem; line-height: 1.65; color: var(--text-dim); max-width: 60ch; }
-    .thesis-card strong { color: var(--text); }
-    .thesis-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2rem; height: 2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; transition: background 0.2s; z-index: 2; backdrop-filter: blur(4px); }
-    .thesis-btn:hover { background: var(--accent); }
-    .thesis-btn.prev { left: 0.5rem; }
-    .thesis-btn.next { right: 0.5rem; }
-    .thesis-dots { display: flex; gap: 0.4rem; margin-top: 0.5rem; justify-content: center; }
-    .thesis-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); border: none; cursor: pointer; transition: background 0.2s, transform 0.2s; padding: 0; }
-    .thesis-dot.active { background: var(--accent); transform: scale(1.4); }
-
-    /* Policy timeline */
-    .pol-ctrl { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 1rem; }
-    .pol-btn { font-family: var(--body); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 3px; border: 1px solid var(--rule); background: transparent; color: var(--text-dim); cursor: pointer; transition: all 0.2s; }
-    .pol-btn:hover { border-color: var(--accent); color: var(--accent); }
-    .pol-btn.active { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
-    .pol-btn.active[data-type="ley"] { background: var(--amber-dim); border-color: var(--amber); color: var(--amber); }
-    .pol-btn.active[data-type="decreto"] { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
-    .pol-btn.active[data-type="resolucion"] { background: rgba(78,154,112,0.12); border-color: #4E9A70; color: #4E9A70; }
-    .pol-btn.active[data-type="medida"] { background: rgba(90,130,180,0.12); border-color: #5A82B4; color: #5A82B4; }
-    .pol-btn.active[data-type="protesta"] { background: rgba(200,120,50,0.12); border-color: #C87832; color: #C87832; }
-    .pol-btn.active[data-type="propuesta"] { background: rgba(100,160,100,0.12); border-color: #64A064; color: #64A064; }
-    .pol-btn.active[data-type="nota"] { background: rgba(140,130,120,0.12); border-color: #8C8278; color: #8C8278; }
-    /* Additional policy type colors */
-    .pol-btn.active[data-type="plan"] { background: rgba(90,130,180,0.12); border-color: #5A82B4; color: #5A82B4; }
-    .pol-btn.active[data-type="expropiacion"] { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
-    .pol-btn.active[data-type="diagnostico"] { background: rgba(200,120,50,0.12); border-color: #C87832; color: #C87832; }
-    .pol-btn.active[data-type="reconversion"] { background: rgba(100,160,100,0.12); border-color: #64A064; color: #64A064; }
-    .pol-btn.active[data-type="prensa"] { background: rgba(78,154,112,0.12); border-color: #4E9A70; color: #4E9A70; }
-    .pol-btn.active[data-type="negociacion"] { background: rgba(123,107,165,0.12); border-color: #7B6BA5; color: #7B6BA5; }
-    .pol-btn.active[data-type="politica"] { background: rgba(168,100,140,0.12); border-color: #A8648C; color: #A8648C; }
-    .pol-search { font-family: var(--body); font-size: 0.82rem; padding: 0.3rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); color: var(--text); margin-left: auto; min-width: 160px; }
-    .pol-search:focus { outline: none; border-color: var(--accent); }
-    .pol-count { font-family: var(--body); font-size: 0.7rem; color: var(--muted); margin-bottom: 0.5rem; }
-    .pol-entry { padding: 0.8rem 0; border-bottom: 1px solid var(--rule-light); }
-    .pol-entry:last-child { border-bottom: none; }
-    .pol-entry-header { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
-    .pol-year { font-family: var(--body); font-size: 11px; font-weight: 700; color: var(--accent); }
-    .pol-entry-body { font-size: .99rem; line-height: 1.62; }
-    .pol-entry-body strong { color: var(--text); }
-    .pol-entry-body p { margin-top: 0.3rem; margin-bottom: 0; color: var(--text-dim); font-size: 13px; max-width: 62ch; }
-    .pol-entry-body .pol-source { font-family: var(--body); font-size: 10.5px; letter-spacing: 0.14em; color: var(--muted); margin-top: 0.3rem; }
-
-    /* Tag type colors */
-    .type-ley { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
-    .type-decreto { background: var(--accent-glow); color: var(--accent); border-color: rgba(168,65,43,0.2); }
-    .type-resolucion { background: rgba(78,154,112,0.12); color: #4E9A70; border-color: rgba(78,154,112,0.2); }
-    .type-medida { background: rgba(90,130,180,0.12); color: #5A82B4; border-color: rgba(90,130,180,0.2); }
-    .type-protesta { background: rgba(200,120,50,0.12); color: #C87832; border-color: rgba(200,120,50,0.2); }
-    .type-propuesta { background: rgba(100,160,100,0.12); color: #64A064; border-color: rgba(100,160,100,0.2); }
-    .type-nota { background: rgba(140,130,120,0.12); color: #8C8278; border-color: rgba(140,130,120,0.2); }
-    .type-plan { background: rgba(90,130,180,0.12); color: #5A82B4; border-color: rgba(90,130,180,0.2); }
-    .type-expropiacion { background: var(--accent-glow); color: var(--accent); border-color: rgba(168,65,43,0.2); }
-    .type-diagnostico { background: rgba(200,120,50,0.12); color: #C87832; border-color: rgba(200,120,50,0.2); }
-    .type-reconversion { background: rgba(100,160,100,0.12); color: #64A064; border-color: rgba(100,160,100,0.2); }
-    .type-prensa { background: rgba(78,154,112,0.12); color: #4E9A70; border-color: rgba(78,154,112,0.2); }
-    .type-negociacion { background: rgba(123,107,165,0.12); color: #7B6BA5; border-color: rgba(123,107,165,0.2); }
-    .type-politica { background: rgba(168,100,140,0.12); color: #A8648C; border-color: rgba(168,100,140,0.2); }
-
-    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
-    .fade-in.visible { opacity: 1; transform: translateY(0); }
-
-    @media (prefers-reduced-motion: reduce) { .fade-in { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-    @media (max-width: 600px) { .hero { padding: 4rem 1.2rem 3rem; } .section > .split-toc { padding: 0 1.2rem; } .hero-meta { flex-direction: column; gap: 1rem; } .nav-links { display: none; } }
-    /* Map viewer — scroll + zoom */
-    .map-viewer { position: relative; margin-top: 1.5rem; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--surface); }
-    .map-viewer-toolbar { display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.8rem; border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: 0.72rem; color: var(--muted); }
-    .map-viewer-toolbar .map-label { flex: 1; }
-    .map-viewer-toolbar .map-label strong { color: var(--text-dim); }
-    .map-viewer-toolbar button { background: none; border: 1px solid var(--rule); border-radius: 4px; color: var(--text-dim); cursor: pointer; padding: 0.2rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--sans); }
-    .map-viewer-toolbar button:hover { color: var(--accent); border-color: var(--accent); }
-    .map-scroll { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
-    .map-scroll::-webkit-scrollbar { height: 4px; }
-    .map-scroll::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 2px; }
-    .map-item { flex: 0 0 100%; scroll-snap-align: start; position: relative; overflow: hidden; cursor: grab; min-height: 60vh; display: flex; align-items: center; justify-content: center; }
-    .map-item:active { cursor: grabbing; }
-    .map-item img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.15s ease; transform-origin: center center; pointer-events: none; }
-    .map-item.zoomed img { transform: var(--map-zoom); }
-    .map-dots { display: flex; justify-content: center; gap: 0.4rem; padding: 0.5rem; }
-    .map-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); cursor: pointer; transition: background 0.2s, transform 0.2s; border: none; }
-    .map-dot.active { background: var(--accent); transform: scale(1.4); }
-    .map-caption { padding: 0 0.8rem 0.5rem; font-family: var(--body); font-size: 0.75rem; color: var(--muted); }
-    /* Lightbox overlay for full zoom */
-    .map-lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,0.92); align-items: center; justify-content: center; cursor: grab; }
-    .map-lightbox.open { display: flex; }
-    .map-lightbox img { max-width: none; max-height: none; transform-origin: 0 0; pointer-events: none; }
-    .map-lightbox-close { position: absolute; top: 1rem; right: 1rem; background: rgba(255,255,255,0.15); border: none; border-radius: 6px; color: #fff; font-size: 1.4rem; cursor: pointer; padding: 0.3rem 0.6rem; z-index: 1; }
-    .map-lightbox-close:hover { background: rgba(255,255,255,0.25); }
-    .map-lightbox-hint { position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); font-family: var(--sans); font-size: 0.72rem; color: rgba(255,255,255,0.5); pointer-events: none; }
-
-  </style>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/inicio-del-fin.css">
+  <link rel="stylesheet" href="css/politica-forestal.css">
+  <link rel="stylesheet" href="css/crisis-reconversion.css">
 </head>
 
 <body>
@@ -400,7 +52,7 @@
 
 <!-- ============ HERO ============ -->
 <header class="hero" id="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-bg" style="background-image:url('tapA.png')" aria-hidden="true"></div>
   <div class="hero-content">
     <div class="hero-eyebrow">
       Seminario Permanente de Historia del Norte de Santa Fe &nbsp;&#183;&nbsp; <span>Encuentro 6</span>
@@ -623,10 +275,22 @@
       <div class="toc-subsection" id="b-marco">
         <h3>Ecología y Poder</h3>
         <p>
-          Corey Ross, en <em>Ecology and Power in the Age of Empire</em> (2017), analiza como el imperialismo europeo transformo los ecosistemas tropicales a traves de la extraccion de recursos, la plantacion de monocultivos y la construccion de infraestructura. Ross muestra que la transformacion ecologica no fue un subproducto del imperio sino una condicion de su posibilidad: el poder imperial dependia de la capacidad de reconfigurar paisajes para la acumulacion de capital. La Forestal es un caso paradigmatico de esta logica: la empresa reconfiguro el paisaje del Chaco santafesino &mdash;de bosque de quebracho a monte depletionado&mdash; para extraer valor, y cuando el paisaje se agoto, simplemente se traslado a otro paisaje &mdash;las plantaciones de mimosa en Africa&mdash; repitiendo el patron.
+          Corey Ross, en <em>Ecology and Power in the Age of Empire</em> (2017), analiza como el imperialismo europeo transformo los ecosistemas tropicales a traves de la extraccion de recursos, la plantacion de monocultivos y la construccion de infraestructura. Ross muestra que la transformacion ecologica no fue un subproducto del imperio sino una condicion de su posibilidad: el poder imperial dependia de la capacidad de reconfigurar paisajes para la acumulacion de capital.
         </p>
         <p>
-          Ross argumenta que la idea de "conservacion" colonial era en realidad una forma de gestion del agotamiento: no se trataba de preservar el ecosistema sino de administrar la tasa de extraccion para maximizar la renta a largo plazo. Pero cuando la empresa tenia una alternativa lista (la mimosa), la conservacion dejaba de ser racional desde el punto de vista del capital. La Forestal no necesitaba conservar el quebracho porque ya tenia la mimosa.
+          Ross plante&oacute; que el imperialismo europeo moderno fue, en esencia, un proyecto socio-ecol&oacute;gico, no simplemente pol&iacute;tico o econ&oacute;mico, de manera que el colonialismo debe ser entendido en funci&oacute;n del reordenamiento de las relaciones entre las sociedades humanas y los ecosistemas que habitaban, partiendo de tres ideas:
+        </p>
+        <p>
+          a) que el imperialismo implic&oacute; el involucramiento (metabolismo) de un &laquo;nuevo&raquo; territorio en el r&eacute;gimen ecol&oacute;gico industrial europeo, como proveedor de materias primas (Ross 14);
+        </p>
+        <p>
+          b) que implic&oacute; una aceleraci&oacute;n extraordinaria de tendencias preexistentes de domesticaci&oacute;n de los paisajes (Ross 12) y
+        </p>
+        <p>
+          c) que el sujeto de dicha pol&iacute;tica no s&oacute;lo fue Gran Breta&ntilde;a, sino que incluy&oacute; a otros imperios europeos.
+        </p>
+        <p>
+          En su trabajo, Ross se concentr&oacute; en la pol&iacute;tica colonialista en algunas regiones de &Aacute;frica y Asia, en las industrias del algod&oacute;n, cacao, caucho, miner&iacute;a del esta&ntilde;o y cobre y petr&oacute;leo, apenas invocando los casos latinoamericanos como valor comparativo transnacional y trans-imperial. Como veremos, el caso de La Forestal puede ser incorporado a esta perspectiva de historia ambiental.
         </p>
       </div>
 
@@ -650,21 +314,10 @@
       <div class="toc-subsection" id="b-bosque">
         <h3>El bosque perdido</h3>
         <p>
-          Adrian Zarrilli, en <em>El bosque perdido. Una historia ambiental del Norte santafesino (1890&#8211;2010)</em> (2018), reconstruye la historia de la destruccion del bosque de quebracho como un proceso de larga duracion. Zarrilli muestra que el agotamiento no fue una consecuencia imprevista sino el resultado de un modelo de extraccion disenado para maximizar la renta sin reinversion en el recurso. El quebracho colorado necesita 80 a 120 anos para alcanzar diametro comercial; la empresa talaba bosques enteros en decadas. La Forestal nunca reforesto significativamente: las plantaciones experimentales de Valentini (1960) y las leyes de reposicion obligatoria de especies llegaron cuando los bosques ya estaban diezmados.
+          Adrian Zarrilli, en <em>El bosque perdido. Una historia ambiental del Norte santafesino (1890&#8211;2010)</em> (2018), reconstruye la historia de la destruccion del bosque de quebracho como un proceso de larga duracion. Zarrilli muestra que el agotamiento no fue una consecuencia imprevista sino el resultado de un modelo de extraccion disenado para maximizar la renta sin reinversion en el recurso.
         </p>
 
-        <div class="sidebar-card-inline">
-          <div class="sidebar-card-label">Ciclo biologico</div>
-          <div class="stat">80&#8211;120</div>
-          <div class="stat-label">Anos para que el quebracho colorado alcance diametro comercial</div>
-        </div>
-
-        <p>
-          Zarrilli plantea una tesis clave: la transicion de la "explotacion" al "aprovechamiento" del bosque &mdash;que la legislacion refleja formalmente&mdash; no cambio la logica extractiva. La Administracion Provincial de Bosques (ley 4514, adhiriendo a la ley nacional 13.273) cambio el concepto en el papel pero no en la practica. Perfumo denuncio en 1963 "la gran leccion que brinda el agotamiento de los quebrachales", pero la leccion no se tradujo en politicas efectivas de reforestacion ni en restricciones reales a la extraccion.
-        </p>
-
-
-        <h4 style="font-family:var(--disp); font-size:1.1rem; margin-top:2rem; margin-bottom:0.6rem; color:var(--text);">Las siete tesis de Zarrilli sobre el bosque perdido</h4>
+        <h4 style="font-family:var(--disp); font-size:1.1rem; margin-top:2rem; margin-bottom:0.6rem; color:var(--text);">Tesis sobre el bosque perdido</h4>
 
         <div class="thesis-carousel" id="zarrilliCarousel">
           <div class="thesis-viewport">
@@ -693,6 +346,7 @@
       </div>
 
       <!-- 3: Cronologia -->
+      <img src="bosque-perdido-zarrilli.png" alt="El bosque perdido — Zarrilli (2018)" style="width:100%; border-radius:6px; margin-bottom:1.5rem;">
       <div class="toc-subsection" id="b-crono">
         <h3>Cronología legislativa, investigaciones y denuncias forestales (1880&ndash;1965)</h3>
 
@@ -827,7 +481,7 @@
 
       <h3>3. Politica de comercializacion del tanino</h3>
       <p>
-        La Forestal instrumento su dominio del mercado a traves de pools y cartels: el pool de 1919, el Convenio de Caballeros de 1926 y el pool de 1935 fueron "caballos de Troya" que permitieron a la mimosa entrar en el mercado del quebracho. La Forestal organizaba los pools como productor de quebracho pero su interes real era abrir espacio para la mimosa. Marzorati lo describe como un "juego": la empresa hacia la corte al quebracho mientras amaba a la mimosa.
+        La Forestal instrumento su dominio del mercado a traves de pools y cartels: el pool de 1919, el Convenio de Caballeros de 1926 y el pool de 1935 fueron «caballos de Troya» que permitieron a la mimosa entrar en el mercado del quebracho. La Forestal organizaba los pools como productor de quebracho pero su interes real era abrir espacio para la mimosa. Marzorati lo describe como un «juego»: la empresa hacia la corte al quebracho mientras amaba a la mimosa.
       </p>
 
       <div class="sidebar-card-inline">
@@ -841,14 +495,14 @@
       </div>
 
       <p>
-        La propaganda fue sistematica. El centro de investigacion de Harpenden (The Forestal's research laboratory) producia informes "cientificos" sobre la superioridad de la mimosa, difundidos a traves de publicaciones especializadas como <em>Leder Tidningen</em>. Humphreys, jefe de los laboratorios, declaro en 1952: "La era del quebracho ha terminado y la era de la mimosa ha comenzado." La operacion de propaganda tenia un objetivo claro: convencer a los curtidores de que el extracto de mimosa era tecnologicamente superior al de quebracho.
+        La propaganda fue sistematica. El centro de investigacion de Harpenden (The Forestal's research laboratory) producia informes «cientificos» sobre la superioridad de la mimosa, difundidos a traves de publicaciones especializadas como <em>Leder Tidningen</em>. Humphreys, jefe de los laboratorios, declaro en 1952: «La era del quebracho ha terminado y la era de la mimosa ha comenzado.» La operacion de propaganda tenia un objetivo claro: convencer a los curtidores de que el extracto de mimosa era tecnologicamente superior al de quebracho.
       </p>
 
       <div class="sidebar-card-inline">
         <div class="sidebar-card-label">Propaganda</div>
-        <p>G. H. Humphreys, jefe de los laboratorios de The Forestal: <em>"La era del quebracho ha terminado y la era de la mimosa ha comenzado."</em></p>
+        <p>G. H. Humphreys, jefe de los laboratorios de The Forestal: <em>«La era del quebracho ha terminado y la era de la mimosa ha comenzado.»</em></p>
         <p style="margin-top:0.3rem; font-family:var(--body); font-size:0.7rem; color:var(--muted);">Leder Tidningen, Suecia, noviembre 1952</p>
-        <p style="margin-top:0.4rem;">Centro de Harpenden: informes "cientificos" sobre superioridad de la mimosa</p>
+        <p style="margin-top:0.4rem;">Centro de Harpenden: informes «cientificos» sobre superioridad de la mimosa</p>
       </div>
 
       <p>
@@ -857,7 +511,7 @@
 
       <h3>4. Deslocalizacion a Africa: los tres fixes</h3>
       <p>
-        Beverly Silver, en <em>Fuerzas de trabajo</em> (2003), identifica tres "fixes" del capital para resolver las crisis de rentabilidad: el <strong>fix espacial</strong> (relocalizacion geografica), el <strong>fix productivo</strong> (cambio de producto) y el <strong>fix tecnologico</strong> (innovacion que reduce costos). Los tres se aplicaron simultaneamente en el caso de La Forestal:
+        Beverly Silver, en <em>Fuerzas de trabajo</em> (2003), identifica tres «fixes» del capital para resolver las crisis de rentabilidad: el <strong>fix espacial</strong> (relocalizacion geografica), el <strong>fix productivo</strong> (cambio de producto) y el <strong>fix tecnologico</strong> (innovacion que reduce costos). Los tres se aplicaron simultaneamente en el caso de La Forestal:
       </p>
       <p>
         <strong>Fix espacial:</strong> relocalizacion de Argentina a Africa. La Forestal huyo del norte santafesino en parte por la fuerza del sindicalismo (comunista primero, peronista despues), pero tambien porque Africa ofrecia mano de obra mas barata y menos regulada.<br>
@@ -865,11 +519,15 @@
         <strong>Fix tecnologico:</strong> de la explotacion de bosques naturales a la plantacion de monocultivos. La plantacion de <em>Acacia mearnsii</em> permitia un ciclo de 10&#8211;12 anos (vs. 80&#8211;120 del quebracho), con rendimiento predecible y controlable.
       </p>
       <p>
-        Cowen muestra que las ganancias de la operacion argentina financiaron la expansion africana: los beneficios del quebracho pagaron las plantaciones de mimosa. Marzorati lo expreso con su metafora del divorcio: "La Forestal se ha divorciado del quebracho y se ha ido con la mimosa, pero con el agravante que continua hacienole maliciosamente la corte al quebracho."
+        Cowen muestra que las ganancias de la operacion argentina financiaron la expansion africana: los beneficios del quebracho pagaron las plantaciones de mimosa. Marzorati lo expreso con su metafora del divorcio:
       </p>
+      <blockquote class="cita">
+        <p>«La Forestal se ha divorciado del quebracho y se ha ido con la mimosa, pero con el agravante que continua hacienole maliciosamente la corte al quebracho.»</p>
+        <cite>Marzorati, 1960</cite>
+      </blockquote>
 
       <blockquote class="pull">
-        <p>Cuando el capital huye de regiones con movimientos obreros fuertes, crea las condiciones para nuevas formas de militancia laboral en los sitios de relocalizacion. La "solucion espacial" no resuelve la contradiccion capital-trabajo: la desplaza.</p>
+        <p>Cuando el capital huye de regiones con movimientos obreros fuertes, crea las condiciones para nuevas formas de militancia laboral en los sitios de relocalizacion. La «solucion espacial» no resuelve la contradiccion capital-trabajo: la desplaza.</p>
         <cite>Beverly Silver, Fuerzas de trabajo, 2003</cite>
       </blockquote>
 
@@ -895,7 +553,7 @@
       </div>
 
       <blockquote class="pull">
-        <p>June Nash estudio como el imperialismo economico estructura las condiciones de vida en los sitios de extraccion. La empresa operaba como un enclave que extraia valor sin reinvertir, y cuando el recurso se agotaba, abandonaba el territorio y a sus habitantes. Dependencia estructural: "el territorio alimenta a la empresa, y la empresa consume al territorio."</p>
+        <p>June Nash estudio como el imperialismo economico estructura las condiciones de vida en los sitios de extraccion. La empresa operaba como un enclave que extraia valor sin reinvertir, y cuando el recurso se agotaba, abandonaba el territorio y a sus habitantes. Dependencia estructural: «el territorio alimenta a la empresa, y la empresa consume al territorio.»</p>
         <cite>Nash, We Eat the Mines and the Mines Eat Us, 1979</cite>
       </blockquote>
 
@@ -904,27 +562,35 @@
       <!-- LA EMPRESA -->
       <div class="toc-subsection" id="c-empresa">
 
-        <h3>"La Forestal, al servicio de la grandeza argentina" (1967)</h3>
+        <h3>«La Forestal, al servicio de la grandeza argentina» (1967)</h3>
         <p>
-          En 1967, cuando ya había cerrado todas sus fábricas en el norte santafesino, La Forestal publicó un documento oficial de relaciones públicas: <em>La Forestal, al servicio de la grandeza argentina</em>. En su directorio figuraba, sugestivamente, <strong>José Alfredo Martínez de Hoz</strong> —el mismo que una década después, como ministro de Economía de la última dictadura, aplicaría políticas de "racionalización" y desindustrialización a escala nacional. El folleto construye una narrativa empresarial que contrasta fuertemente con la historiografía crítica: presenta el fin de sus operaciones industriales en Santa Fe no como un abandono o vaciamiento, sino como un desenlace natural y casi ajeno a su voluntad.
+          En 1967, cuando ya había cerrado todas sus fábricas en el norte santafesino, La Forestal publicó un documento oficial de relaciones públicas: <em>La Forestal, al servicio de la grandeza argentina</em>. En su directorio figuraba, sugestivamente, <strong>José Alfredo Martínez de Hoz</strong> —el mismo que una década después, como ministro de Economía de la última dictadura, aplicaría políticas de «racionalización» y desindustrialización a escala nacional. El folleto construye una narrativa empresarial que contrasta fuertemente con la historiografía crítica: presenta el fin de sus operaciones industriales en Santa Fe no como un abandono o vaciamiento, sino como un desenlace natural y casi ajeno a su voluntad.
         </p>
 
-        <h3>Los cierres: "inevitables" y "la culpa es del recurso"</h3>
+        <h3>Los cierres: «inevitables» y «la culpa es del recurso»</h3>
         <p>
-          En la página 31, bajo el título <em>"Final del ciclo santafecino"</em>, la empresa afirma que los cierres eran "inevitables" y habían sido advertidos "desde mucho tiempo atrás, una vez comprobada la imposibilidad de la reforestación con quebracho colorado". La argumentación invierte la responsabilidad: no fue la empresa la que decidió no reforestar —fue el quebracho el que "no se dejó" reforestar. Decenas de años de extracción sin reposición se transforman, en la narrativa corporativa, en una imposibilidad técnica ajena a la voluntad empresarial.
+          En la página 31, bajo el título <em>«Final del ciclo santafecino»</em>, la empresa afirma que los cierres eran «inevitables» y habían sido advertidos «desde mucho tiempo atrás, una vez comprobada la imposibilidad de la reforestación con quebracho colorado». La argumentación invierte la responsabilidad: no fue la empresa la que decidió no reforestar —fue el quebracho el que «no se dejó» reforestar. Decenas de años de extracción sin reposición se transforman, en la narrativa corporativa, en una imposibilidad técnica ajena a la voluntad empresarial.
+          <blockquote class="cita">
+            <p>Los cierres eran «inevitables» y habían sido advertidos «desde mucho tiempo atrás, una vez comprobada la imposibilidad de la reforestación con quebracho colorado».</p>
+            <cite>La Forestal S.A., <em>La Forestal, al servicio de la grandeza argentina</em>, 1967, p. 31</cite>
+          </blockquote>
         </p>
 
-        <h3>Los hacheros "nómadicos": la minimización del impacto social</h3>
+        <h3>Los hacheros «nómadicos»: la minimización del impacto social</h3>
         <p>
-          En un pasaje sumamente corporativo, el folleto sostiene que la población de los obrajes era "flotante" y "nómade", asegurando que casi todos los hacheros simplemente se trasladaron a otros obrajes del Chaco o a tareas rurales, <strong>"sin resultar particularmente afectada por los cierres"</strong>. Incluso reconoce —para inmediatamente minimizar— que "el potencial humano no fue particularmente afectado, pero, por el contrario, ello ocurrió con la vida colectiva de los pueblos". Es una distinción reveladora: la empresa admite que los pueblos murieron, pero sostiene que las personas no fueron afectadas. Como si los pueblos fueran un fenómeno separado de las personas que los habitaban. Zarrilli, Jasinski, Sánchez y Sánchez, Gori y Walsh demuestran lo contrario: el despoblamiento fue una catástrofe social integral.
+          En un pasaje sumamente corporativo, el folleto sostiene que la población de los obrajes era «flotante» y «nómade», asegurando que casi todos los hacheros simplemente se trasladaron a otros obrajes del Chaco o a tareas rurales, <strong>«sin resultar particularmente afectada por los cierres»</strong>. Incluso reconoce —para inmediatamente minimizar— que «el potencial humano no fue particularmente afectado, pero, por el contrario, ello ocurrió con la vida colectiva de los pueblos». Es una distinción reveladora: la empresa admite que los pueblos murieron, pero sostiene que las personas no fueron afectadas. Como si los pueblos fueran un fenómeno separado de las personas que los habitaban. Zarrilli, Jasinski, Sánchez y Sánchez, Gori y Walsh demuestran lo contrario: el despoblamiento fue una catástrofe social integral.
+          <blockquote class="cita">
+            <p>«El potencial humano no fue particularmente afectado, pero, por el contrario, ello ocurrió con la vida colectiva de los pueblos.»</p>
+            <cite>La Forestal S.A., <em>La Forestal, al servicio de la grandeza argentina</em>, 1967</cite>
+          </blockquote>
         </p>
 
-        <h3>África: la "inevitabilidad" del mercado mundial</h3>
+        <h3>África: la «inevitabilidad» del mercado mundial</h3>
         <p>
-          Respecto a la competencia y el desplazamiento de inversiones a África, el texto evita admitir una "fuga de capitales" propia. Explica que por "razones estratégicas" de la Segunda Guerra Mundial, Argentina y Paraguay fueron radiados de los mercados de Oriente, lo que obligó a Gran Bretaña a volcarse hacia el extracto de <em>mimosa</em> (<em>acacia mollissima</em>) en África, creando allí una demanda sostenida y la expansión de sus plantaciones. Menciona que la industria de la mimosa inició una "racionalización progresiva en 1957 en Kenya y Sud África, que afectó no solamente a las fábricas sino también a las plantaciones", colocándolo como un competidor externo que empujó a la baja el precio mundial del tanino y forzó la reestructuración.
+          Respecto a la competencia y el desplazamiento de inversiones a África, el texto evita admitir una «fuga de capitales» propia. Explica que por «razones estratégicas» de la Segunda Guerra Mundial, Argentina y Paraguay fueron radiados de los mercados de Oriente, lo que obligó a Gran Bretaña a volcarse hacia el extracto de <em>mimosa</em> (<em>acacia mollissima</em>) en África, creando allí una demanda sostenida y la expansión de sus plantaciones. Menciona que la industria de la mimosa inició una «racionalización progresiva en 1957 en Kenya y Sud África, que afectó no solamente a las fábricas sino también a las plantaciones», colocándolo como un competidor externo que empujó a la baja el precio mundial del tanino y forzó la reestructuración.
         </p>
         <p>
-          Pero Cowen demostró que las ganancias acumuladas en Argentina entre 1906 y 1921 financiaron la expansión a Sudáfrica. No fue el mercado mundial el que empujó a La Forestal a África: fue La Forestal la que construyó el mercado de la mimosa con capitales extraídos del quebracho argentino. La "racionalización" de la mimosa en Kenia y Sudáfrica en 1957 —el mismo año del decreto 3.546 de Frondizi que habilitó los cierres en Santa Fe— no fue una coincidencia: fue la sincronización de dos caras de la misma estrategia corporativa.
+          Pero Cowen demostró que las ganancias acumuladas en Argentina entre 1906 y 1921 financiaron la expansión a Sudáfrica. No fue el mercado mundial el que empujó a La Forestal a África: fue La Forestal la que construyó el mercado de la mimosa con capitales extraídos del quebracho argentino. La «racionalización» de la mimosa en Kenia y Sudáfrica en 1957 —el mismo año del decreto 3.546 de Frondizi que habilitó los cierres en Santa Fe— no fue una coincidencia: fue la sincronización de dos caras de la misma estrategia corporativa.
         </p>
 
         <blockquote class="pull">
@@ -934,46 +600,58 @@
 
         <h3>La mecanización: el hacha que no se pudo reemplazar</h3>
         <p>
-          El folleto detalla que la incorporación de tecnología fue muy desigual entre el trabajo en el monte y la fase de procesamiento industrial. En la página 33, la empresa reconoce de forma explícita que, a diferencia del transporte, las tareas de hachada no pudieron tecnificarse: <strong>"no ha sido posible, salvo en algunos aspectos del trasporte, introducir procedimientos mecánicos que reemplacen con eficacia el trabajo manual del operario, que con su hacha filosa derriba el coloso del bosque"</strong>. El reconocimiento es significativo: la industria del quebracho dependía del trabajo manual de miles de hacheros en un siglo de mecanización. Esta dependencia del trabajo manual era, paradójicamente, la condición de posibilidad de la organización sindical que tanto molestaba a la empresa.
+          El folleto detalla que la incorporación de tecnología fue muy desigual entre el trabajo en el monte y la fase de procesamiento industrial. En la página 33, la empresa reconoce de forma explícita que, a diferencia del transporte, las tareas de hachada no pudieron tecnificarse. El reconocimiento es significativo: la industria del quebracho dependía del trabajo manual de miles de hacheros en un siglo de mecanización. Esta dependencia del trabajo manual era, paradójicamente, la condición de posibilidad de la organización sindical que tanto molestaba a la empresa.
         </p>
+        <blockquote class="cita">
+          <p>«No ha sido posible, salvo en algunos aspectos del trasporte, introducir procedimientos mecánicos que reemplacen con eficacia el trabajo manual del operario, que con su hacha filosa derriba el coloso del bosque.»</p>
+          <cite>La Forestal S.A., <em>La Forestal, al servicio de la grandeza argentina</em>, 1967, p. 33</cite>
+        </blockquote>
 
-        <h3>Innovación técnica en el Chaco: la "modernidad" después del abandono</h3>
+        <h3>Innovación técnica en el Chaco: la «modernidad» después del abandono</h3>
         <p>
-          Para demostrar su espíritu moderno, el folleto destaca que al transferir sus operaciones al Chaco se mantuvieron "a la cabeza en las innovaciones técnicas". Resalta la instalación en 1957 —en Puerto Tirol— de la <strong>primera planta de extracto atomizado del país</strong> (elaboración de productos <em>spray-dried</em> y decolorados) con una inversión de 11 millones de pesos, y los desarrollos técnicos de sus laboratorios británicos en Harpenden. La empresa se modernizaba —pero en el Chaco, no en Santa Fe. La tecnología que no se invirtió en los pueblos forestales del norte santafesino se desplegó en las nuevas instalaciones chaqueñas. El mensaje era claro: los cierres no eran un problema de capacidad tecnológica, sino de "inevitabilidad" del recurso.
+          Para demostrar su espíritu moderno, el folleto destaca que al transferir sus operaciones al Chaco se mantuvieron «a la cabeza en las innovaciones técnicas». Resalta la instalación en 1957 —en Puerto Tirol— de la <strong>primera planta de extracto atomizado del país</strong> (elaboración de productos <em>spray-dried</em> y decolorados) con una inversión de 11 millones de pesos, y los desarrollos técnicos de sus laboratorios británicos en Harpenden. La empresa se modernizaba —pero en el Chaco, no en Santa Fe. La tecnología que no se invirtió en los pueblos forestales del norte santafesino se desplegó en las nuevas instalaciones chaqueñas. El mensaje era claro: los cierres no eran un problema de capacidad tecnológica, sino de «inevitabilidad» del recurso.
         </p>
 
         <h3>Ganadería y colonización: la tierra después del quebracho</h3>
         <p>
-          El texto celebra el uso de tecnología moderna en sus actividades complementarias. En ganadería, señalan que se volcaron a modernizar sus estancias con "los más avanzados procedimientos de cría", introduciendo cruzamientos con <strong>ganado Cebú</strong>, verdeos experimentales y "sistemas de ensilaje". En colonización, para su plan piloto en la cuña boscosa santafesina, registran con orgullo que <strong>"se ha importado maquinaria adecuada de los Estados Unidos"</strong> para realizar los pesados trabajos de desmonte —ilustrado gráficamente en la página 15 con la imagen de una imponente topadora nivelando el terreno.
+          El texto celebra el uso de tecnología moderna en sus actividades complementarias. En ganadería, señalan que se volcaron a modernizar sus estancias con «los más avanzados procedimientos de cría», introduciendo cruzamientos con <strong>ganado Cebú</strong>, verdeos experimentales y «sistemas de ensilaje». En colonización, para su plan piloto en la cuña boscosa santafesina, registran con orgullo que <strong>«se ha importado maquinaria adecuada de los Estados Unidos»</strong> para realizar los pesados trabajos de desmonte —ilustrado gráficamente en la página 15 con la imagen de una imponente topadora nivelando el terreno.
         </p>
         <p>
-          La ironía es profunda: la misma empresa que taló el bosque sin reforestar ahora se presentaba como pionera del desmonte mecánico. La topadora que desarraigaba los raigones del quebracho era la imagen de la "modernidad" que reemplazaba al hachero —el mismo hachero que la empresa decía no haber sido "particularmente afectado" por los cierres. La tierra arrasada por la extracción forestal se convertía, en la narrativa corporativa, en tierra productiva por la tecnología importada. La destrucción se vestía de progreso.
+          La ironía es profunda: la misma empresa que taló el bosque sin reforestar ahora se presentaba como pionera del desmonte mecánico. La topadora que desarraigaba los raigones del quebracho era la imagen de la «modernidad» que reemplazaba al hachero —el mismo hachero que la empresa decía no haber sido «particularmente afectado» por los cierres. La tierra arrasada por la extracción forestal se convertía, en la narrativa corporativa, en tierra productiva por la tecnología importada. La destrucción se vestía de progreso.
         </p>
 
         <h3>Los cinco argumentos de La Forestal para el cierre</h3>
         <p>
-          El Tercer tomo reconstruye las argumentaciones que La Forestal esgrimió para justificar el cierre y desmantelamiento de sus fábricas. Bittloch y Sormani sistematizan seis causas que la empresa invocó desde la década de 1940: (1) cambio en las condiciones laborales por la legislación peronista; (2) el tratamiento cambiario de 1947; (3) los aumentos salariales —en la asamblea de accionistas de 1946 se mencionó que los salarios habían alcanzado niveles que la industria no podía soportar—; (4) la creación de reservas y parques nacionales y las leyes de reposición obligatoria de especies; (5) el agotamiento relativo de los recursos —aunque en la asamblea de 1945 se reconocía que existían todavía amplios stocks de quebracho—; y (6) el alejamiento gradual de los bosques explotables de las vías de comunicación, que aumentó los costos. Pero la historiografía crítica —Jasinski, Marzorati, Acevedo— demuestra que la "solución espacial" fue diseñada antes del peronismo. La empresa ya había decidido en Londres trasladar la producción a África. El peronismo aceleró una estrategia preconcebida, pero no fue la causa.
+          El Tercer tomo reconstruye las argumentaciones que La Forestal esgrimió para justificar el cierre y desmantelamiento de sus fábricas. Bittloch y Sormani sistematizan seis causas que la empresa invocó desde la década de 1940: (1) cambio en las condiciones laborales por la legislación peronista; (2) el tratamiento cambiario de 1947; (3) los aumentos salariales —en la asamblea de accionistas de 1946 se mencionó que los salarios habían alcanzado niveles que la industria no podía soportar—; (4) la creación de reservas y parques nacionales y las leyes de reposición obligatoria de especies; (5) el agotamiento relativo de los recursos —aunque en la asamblea de 1945 se reconocía que existían todavía amplios stocks de quebracho—; y (6) el alejamiento gradual de los bosques explotables de las vías de comunicación, que aumentó los costos. Pero la historiografía crítica —Jasinski, Marzorati, Acevedo— demuestra que la «solución espacial» fue diseñada antes del peronismo. La empresa ya había decidido en Londres trasladar la producción a África. El peronismo aceleró una estrategia preconcebida, pero no fue la causa.
         </p>
 
         <h3>1. El IAPI: la suba de precio que paralizó las ventas</h3>
         <p>
-          En febrero de 1948, el presidente del Consejo Económico del Gobierno, Miguel Miranda, resolvió a través del IAPI el aumento de 100 dólares por tonelada: de $160 a $260 FOB Buenos Aires. Marzorati documentó: "La consecuencia de esta descabellada medida tuvo el efecto de paralizar casi completamente las ventas del producto, desviando a nuestros compradores hacia el mimosa y el castaño." En libras, el quebracho valía 65 cuando la mimosa se entregaba a 40. La paralización duró 21 meses. En febrero de 1949 se redujo el precio a $215, en septiembre a $185 y en octubre volvió a $160. El daño fue irreparable: la mimosa pasó del 10,4% al 36,3% del mercado mundial. La Forestal argumentó que el IAPI fue la causa directa de sus cierres. Pero la empresa ya había decidido en Londres su relocalización a África: el IAPI fue la excusa perfecta, no la causa.
+          En febrero de 1948, el presidente del Consejo Económico del Gobierno, Miguel Miranda, resolvió a través del IAPI el aumento de 100 dólares por tonelada: de $160 a $260 FOB Buenos Aires. En libras, el quebracho valía 65 cuando la mimosa se entregaba a 40. La paralización duró 21 meses. En febrero de 1949 se redujo el precio a $215, en septiembre a $185 y en octubre volvió a $160. El daño fue irreparable: la mimosa pasó del 10,4% al 36,3% del mercado mundial. La Forestal argumentó que el IAPI fue la causa directa de sus cierres. Pero la empresa ya había decidido en Londres su relocalización a África: el IAPI fue la excusa perfecta, no la causa.
         </p>
+        <blockquote class="cita">
+          <p>«La consecuencia de esta descabellada medida tuvo el efecto de paralizar casi completamente las ventas del producto, desviando a nuestros compradores hacia el mimosa y el castaño.»</p>
+          <cite>Marzorati, 1960</cite>
+        </blockquote>
 
         <h3>2. El impuesto al tanino (ley 3129, 1948)</h3>
         <p>
-          El diputado peronista José L. Ferreras (General Obligado) propuso elevar el gravamen de $2 a $23 por tonelada de producción. La Bolsa de Comercio de Santa Fe se opuso enérgicamente, argumentando que la industria ya pagaba impuestos en Santa Fe mientras estaba desgravada en Santiago del Estero y el Chaco. La Bolsa advirtió que el aumento provocaría "desocupación" y "éxodo de los establecimientos" y que reemplazaría "la espontaneidad privada" por "el efecto obligatorio de una ley". La Forestal usó este debate como argumento para justificar la inviabilidad de la industria taninera en Argentina.
+          El diputado peronista José L. Ferreras (General Obligado) propuso elevar el gravamen de $2 a $23 por tonelada de producción. La Bolsa de Comercio de Santa Fe se opuso enérgicamente, argumentando que la industria ya pagaba impuestos en Santa Fe mientras estaba desgravada en Santiago del Estero y el Chaco. La Bolsa advirtió que el aumento provocaría «desocupación» y «éxodo de los establecimientos» y que reemplazaría «la espontaneidad privada» por «el efecto obligatorio de una ley». La Forestal usó este debate como argumento para justificar la inviabilidad de la industria taninera en Argentina.
         </p>
 
-        <h3>3. El trabajo a destajo: "la principal causa de la clausura"</h3>
+        <h3>3. El trabajo a destajo: «la principal causa de la clausura»</h3>
         <p>
-          La Forestal propuso restablecer el trabajo a destajo en los obrajes, suspendiendo el sistema de jornales fijos. Argumentó que la eliminación del destajo por convenios con los sindicatos había sido <strong>"la principal causa de la clausura de sus fábricas"</strong>, porque elevó considerablemente el costo de la madera. La Asociación de Productores Forestales apoyó la medida: "en los obrajes no es posible trabajar en otra forma que a destajo". La empresa presentaba como castigo lo que era un derecho: el salario fijo y las condiciones de trabajo dignas no eran una "causa de clausura", sino una conquista obrera que la empresa no quería reconocer.
+          La Forestal propuso restablecer el trabajo a destajo en los obrajes, suspendiendo el sistema de jornales fijos. Argumentó que la eliminación del destajo por convenios con los sindicatos había sido <strong>«la principal causa de la clausura de sus fábricas»</strong>, porque elevó considerablemente el costo de la madera. La Asociación de Productores Forestales apoyó la medida: «en los obrajes no es posible trabajar en otra forma que a destajo». La empresa presentaba como castigo lo que era un derecho: el salario fijo y las condiciones de trabajo dignas no eran una «causa de clausura», sino una conquista obrera que la empresa no quería reconocer.
         </p>
 
-        <h3>4. El agotamiento de la materia prima: "nunca más podrán operar razonablemente"</h3>
+        <h3>4. El agotamiento de la materia prima: «nunca más podrán operar razonablemente»</h3>
         <p>
-          La Forestal argumentó que Villa Guillermina, Tartagal y Colonia Baranda "se encuentran en una situación en lo que respecta al costo de su materia primera, que nunca más podrán volver a operar razonablemente económicas" —carta al ministro de Comercio, 6 de abril de 1953. Pero Marzorati y otros técnicos cuestionaron este argumento: Villa Guillermina tenía vida útil por estudios realizados por técnicos de la propia empresa. Colonia Baranda "de ninguna manera era anti-económica". La empresa decía que no había quebracho, pero sus propios técnicos decían que sí lo había. El agotamiento era rentable para La Forestal —porque justificaba la salida—, pero no era real.
+          La Forestal argumentó que Villa Guillermina, Tartagal y Colonia Baranda se encontraban en una situación que les impedía operar razonablemente —carta al ministro de Comercio, 6 de abril de 1953. Pero Marzorati y otros técnicos cuestionaron este argumento: Villa Guillermina tenía vida útil por estudios realizados por técnicos de la propia empresa. Colonia Baranda «de ninguna manera era anti-económica». La empresa decía que no había quebracho, pero sus propios técnicos decían que sí lo había. El agotamiento era rentable para La Forestal —porque justificaba la salida—, pero no era real.
         </p>
+        <blockquote class="cita">
+          <p>«Se encuentran en una situación en lo que respecta al costo de su materia primera, que nunca más podrán volver a operar razonablemente económicas.»</p>
+          <cite>La Forestal, carta al ministro de Comercio, 6 de abril de 1953</cite>
+        </blockquote>
 
         <h3>5. Los costos de producción: la cuenta que no cerraba</h3>
         <p>
@@ -985,12 +663,12 @@
           <cite>Síntesis a partir del Tercer tomo, Marzorati (1960) y Acevedo (1983)</cite>
         </blockquote>
 
-        <h3>El "retiro voluntario" y la tierra arrasada</h3>
+        <h3>El «retiro voluntario» y la tierra arrasada</h3>
         <p>
-          El 6 de abril de 1953, La Forestal envió una carta al ministro de Comercio solicitando que la Comisión Mixta eliminara de su lista oficial los nombres de Villa Guillermina, Tartagal y Colonia Baranda, cancelando sus cuotas. Se acogía al Art. 23 del Convenio de Racionalización. La Forestal renunciaba a las indemnizaciones: le convenía más perder la cuota que seguir produciendo. El "retiro voluntario" no era una concesión: era una decisión estratégica.
+          El 6 de abril de 1953, La Forestal envió una carta al ministro de Comercio solicitando que la Comisión Mixta eliminara de su lista oficial los nombres de Villa Guillermina, Tartagal y Colonia Baranda, cancelando sus cuotas. Se acogía al Art. 23 del Convenio de Racionalización. La Forestal renunciaba a las indemnizaciones: le convenía más perder la cuota que seguir produciendo. El «retiro voluntario» no era una concesión: era una decisión estratégica.
         </p>
         <p>
-          Las máquinas se dispersaron para impedir la reactivación. Marzorati lo calificó como "enterrarlas en un cementerio". La estrategia era clara: si el Estado o los trabajadores lograban la expropiación o la reapertura, encontrarían una carcasa vacía. La tierra arrasada no era solo económica: era una <strong>precaución política</strong> contra la reversión. La Forestal no solo cerraba fábricas: aseguraba que nadie pudiera abrirlas de nuevo.
+          Las máquinas se dispersaron para impedir la reactivación. Marzorati lo calificó como «enterrarlas en un cementerio». La estrategia era clara: si el Estado o los trabajadores lograban la expropiación o la reapertura, encontrarían una carcasa vacía. La tierra arrasada no era solo económica: era una <strong>precaución política</strong> contra la reversión. La Forestal no solo cerraba fábricas: aseguraba que nadie pudiera abrirlas de nuevo.
         </p>
 
       </div><!-- /c-empresa -->
@@ -1101,7 +779,7 @@
         </div>
 
         <p>
-          Pero la reconfiguracion era traumatica. El gobernador Caesar habia diagnosticado en 1949 el modelo de La Forestal como "explotacion cientifica": la empresa suministraba la casa, la comida y el medico con el objetivo de aniquilar cualquier esiritu de iniciativa en el personal. Decadas de paternalismo habian atrofiado la capacidad de autogobierno. Cuando la empresa se fue, los pueblos debieron construir su propio futuro sin recursos, sin infraestructura y sin experiencia de autonomia.
+          Pero la reconfiguracion era traumatica. El gobernador Caesar habia diagnosticado en 1949 el modelo de La Forestal como «explotacion cientifica»: la empresa suministraba la casa, la comida y el medico con el objetivo de aniquilar cualquier esiritu de iniciativa en el personal. Decadas de paternalismo habian atrofiado la capacidad de autogobierno. Cuando la empresa se fue, los pueblos debieron construir su propio futuro sin recursos, sin infraestructura y sin experiencia de autonomia.
         </p>
 
         <h3>Las propuestas de reconversion</h3>
@@ -1128,25 +806,29 @@
 
         <h3>El Estado que habilito la salida</h3>
         <p>
-          El Estado no fue un mero espectador: habilito la salida de La Forestal a traves de la omision, la complicidad y la debilidad institucional. El Plan de Racionalizacion de 1950 fue firmado compulsivamente por los productores independientes. El decreto 4.536 de 1959 (Frondizi) cambio las cuotas de "por fabrica" a "por empresa", beneficiando exclusivamente a La Forestal. La ley provincial de 1954 contra el retiro de instalaciones nunca se reglamento.
+          El Estado no fue un mero espectador: habilito la salida de La Forestal a traves de la omision, la complicidad y la debilidad institucional. El Plan de Racionalizacion de 1950 fue firmado compulsivamente por los productores independientes. El decreto 4.536 de 1959 (Frondizi) cambio las cuotas de «por fabrica» a «por empresa», beneficiando exclusivamente a La Forestal. La ley provincial de 1954 contra el retiro de instalaciones nunca se reglamento.
         </p>
 
         <h4>El mito de la fabrica de Tres Isletas y las misiones de Taylor</h4>
         <p>
-          Desde 1957, las autoridades de The Forestal prometian instalar una importante fabrica moderna de tanino en Tres Isletas (Chaco), con capacidad de produccion equivalente a Villa Ana, La Gallareta y Fontana juntas: 90.000 toneladas. El 28 de octubre de 1957, George P. Taylor &mdash;vicepresidente ejecutivo de The Forestal&mdash; aseguraba a <em>La Razon</em> que la fabrica se iniciaria pronto. En noviembre de 1956, el mismo Taylor habia hablado con el ministro de Comercio e Industria, explicando un programa de "progreso": la empresa se mantendria dentro del tanino de quebracho si era de "reciproco interes". Por el dinero obtenido por la venta de instalaciones y terrenos, se reinvertirian 50 millones de pesos en el Chaco, mientras que un importante saldo quedaria para "una provechosa aplicacion", probablemente en la industria quimica.
+          Desde 1957, las autoridades de The Forestal prometian instalar una importante fabrica moderna de tanino en Tres Isletas (Chaco), con capacidad de produccion equivalente a Villa Ana, La Gallareta y Fontana juntas: 90.000 toneladas. El 28 de octubre de 1957, George P. Taylor &mdash;vicepresidente ejecutivo de The Forestal&mdash; aseguraba a <em>La Razon</em> que la fabrica se iniciaria pronto. En noviembre de 1956, el mismo Taylor habia hablado con el ministro de Comercio e Industria, explicando un programa de «progreso»: la empresa se mantendria dentro del tanino de quebracho si era de «reciproco interes». Por el dinero obtenido por la venta de instalaciones y terrenos, se reinvertirian 50 millones de pesos en el Chaco, mientras que un importante saldo quedaria para «una provechosa aplicacion», probablemente en la industria quimica.
         </p>
         <p>
-          El 4 de octubre de 1957, directivos de la empresa se reunieron con el vicepresidente Rojas. Estaba presente Marzorati representando a Jujuy en la Comision Honoraria del Tanino. Pero las resoluciones ministeriales 1570, 1571 y 1572 &mdash;que restablecian las cuotas por fabrica y creaban el Comite del Tanino&mdash; fueron resistidas por La Forestal, que las considero un "chaleco de fuerza" y amenazo con oponerse judicialmente por inconstitucionales.
+          El 4 de octubre de 1957, directivos de la empresa se reunieron con el vicepresidente Rojas. Estaba presente Marzorati representando a Jujuy en la Comision Honoraria del Tanino. Pero las resoluciones ministeriales 1570, 1571 y 1572 &mdash;que restablecian las cuotas por fabrica y creaban el Comite del Tanino&mdash; fueron resistidas por La Forestal, que las considero un «chaleco de fuerza» y amenazo con oponerse judicialmente por inconstitucionales.
         </p>
         <p>
-          El 11 de diciembre de 1958, Taylor acompanado por el presidente del Directorio en Buenos Aires, Seward, entrevistaron a Frondizi. Le explicaron las "dificultades encontradas para la expansion prometida": requeririan 250 millones de pesos, entre otras cosas para importacion de maquinaria, en el plazo de cinco anos. Presentaron un &laquo;Proyecto de decreto&raquo; bautizado como &laquo;Ordenamiento de la Industria&raquo;, que conto con el apoyo de "casi" todos los industriales de la rama, con excepcion de La Chaquena. La Forestal cedia un 2% de su cuota de exportacion y presentaron el proyecto en la Camara. Marzorati presento notas al secretario de Comercio y de Industrias, ademas de entrevistas con los ministros, oponiendose.
+          El 11 de diciembre de 1958, Taylor acompanado por el presidente del Directorio en Buenos Aires, Seward, entrevistaron a Frondizi. Le explicaron las «dificultades encontradas para la expansion prometida»: requeririan 250 millones de pesos, entre otras cosas para importacion de maquinaria, en el plazo de cinco anos. Presentaron un &laquo;Proyecto de decreto&raquo; bautizado como &laquo;Ordenamiento de la Industria&raquo;, que conto con el apoyo de «casi» todos los industriales de la rama, con excepcion de La Chaquena. La Forestal cedia un 2% de su cuota de exportacion y presentaron el proyecto en la Camara. Marzorati presento notas al secretario de Comercio y de Industrias, ademas de entrevistas con los ministros, oponiendose.
         </p>
         <p>
-          El 10 de marzo de 1959, un director de The Forestal &mdash;Lord Glenconner&mdash;, acompanado por el embajador britanico, se entrevisto nuevamente con Frondizi. <em>La Prensa</em> del dia 11 aseguraba que ratificaban lo prometido en diciembre. Pero el 13 de marzo, <em>La Prensa</em> reprodujo un telegrama recibido de Londres que desmentia la promesa: lo declarado a Frondizi era que &laquo;el plan de expansion ya tiene dos anos y medio y que en realidad solo implica la transferencia de las fabricas de La Forestal de la provincia de Santa Fe a la del Chaco&raquo;, que el dinero necesario &mdash;mas de un millon de libras&mdash; ya se habia obtenido por reinversion de beneficios, y que faltaban cinco anos para la transferencia total. El director en Buenos Aires intento explicar que la informacion londinense era "erronea" y que &laquo;la posicion de la empresa es perfectamente clara ante las autoridades argentinas&raquo;.
+          El 10 de marzo de 1959, un director de The Forestal &mdash;Lord Glenconner&mdash;, acompanado por el embajador britanico, se entrevisto nuevamente con Frondizi. <em>La Prensa</em> del dia 11 aseguraba que ratificaban lo prometido en diciembre. Pero el 13 de marzo, <em>La Prensa</em> reprodujo un telegrama recibido de Londres que desmentia la promesa: lo declarado a Frondizi era que &laquo;el plan de expansion ya tiene dos anos y medio y que en realidad solo implica la transferencia de las fabricas de La Forestal de la provincia de Santa Fe a la del Chaco&raquo;, que el dinero necesario &mdash;mas de un millon de libras&mdash; ya se habia obtenido por reinversion de beneficios, y que faltaban cinco anos para la transferencia total. El director en Buenos Aires intento explicar que la informacion londinense era «erronea» y que &laquo;la posicion de la empresa es perfectamente clara ante las autoridades argentinas&raquo;.
         </p>
         <p>
-          Marzorati lo vio con claridad: &laquo;Para quienes conocemos las cosas bien a fondo, advertimos claramente que el mito de la fabrica de Tres Isletas cada vez va tomando mas y mas el caracter de una simple "cortina de humo" tras la cual se ocultan otras intenciones. Nuestras autoridades deben despertar del letargo y convencerse de que La Forestal se ha divorciado de manera irreconciliable de la industria del extracto de quebracho y prepara sus maletas &mdash;utilizando el socorrido papel de victima para cubrir su retirada&mdash; para cruzar el Atlantico e instalarse definitivamente en las costas sudafricanas&raquo;.
+          Marzorati lo vio con claridad:
         </p>
+        <blockquote class="cita">
+          <p>«Para quienes conocemos las cosas bien a fondo, advertimos claramente que el mito de la fabrica de Tres Isletas cada vez va tomando mas y mas el caracter de una simple ‹cortina de humo› tras la cual se ocultan otras intenciones. Nuestras autoridades deben despertar del letargo y convencerse de que La Forestal se ha divorciado de manera irreconciliable de la industria del extracto de quebracho y prepara sus maletas —utilizando el socorrido papel de victima para cubrir su retirada— para cruzar el Atlantico e instalarse definitivamente en las costas sudafricanas.»</p>
+          <cite>Marzorati, 1960</cite>
+        </blockquote>
         <p>
           No obstante, el 20 de abril de 1959 se sanciono el decreto 4.536/59, que establecio las cuotas por empresa y no por fabrica. Solo favorecia a La Forestal, por ser la unica que poseia mas de una fabrica: le permitia centralizar la produccion de sus diversas plantas en una sola, manteniendo las demas paralizadas, y producir a menor costo. El articulo 4 contemplaba la posibilidad de &laquo;cesiones o transferencias de porcentajes de participacion&raquo;, algo que habia sido suprimido desde 1942 por ser altamente perjudicial para el pais: el fabricante mas poderoso adquiria la cuota del mas debil, que cerraba su fabrica y despeda a todo su personal. La Resolucion 357 del 22 de abril aprobo el programa de La Forestal. Las memorias de The Forestal al 30 de junio se referian al exito del plan de desmantelamiento: &laquo;la primera etapa de la transferencia se halla en curso de ejecucion y calculamos sera completa alrededor de septiembre del ano proximo&raquo;.
         </p>
@@ -1179,7 +861,7 @@
 
           <div class="pol-entry" data-type="diagnostico" data-search="diagnostico the forestal mimosa africa 1937 1938 marzorati inversion extincion reservas">
             <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1937&#8211;38</span></div>
-            <div class="pol-entry-body"><strong>The Forestal decide expandir mimosa en Africa</strong><p>Inversion de 900 mil libras esterlinas en mimosa, que se elevaria a 9,2 millones en 1958. "Enfrentada ya con la extincion de las reservas propias de materia prima (...) debia decidir entre trasladarlas o clausurarlas."</p><div class="pol-source">Marzorati, p. 60</div></div>
+            <div class="pol-entry-body"><strong>The Forestal decide expandir mimosa en Africa</strong><p>Inversion de 900 mil libras esterlinas en mimosa, que se elevaria a 9,2 millones en 1958. «Enfrentada ya con la extincion de las reservas propias de materia prima (...) debia decidir entre trasladarlas o clausurarlas.»</p><div class="pol-source">Marzorati, p. 60</div></div>
           </div>
 
           <div class="pol-entry" data-type="plan" data-search="plan decreto 112840 cuotas exportacion fabricantes 1942 pool racionalizacion">
@@ -1194,7 +876,7 @@
 
           <div class="pol-entry" data-type="prensa" data-search="prensa industria tipo factoria empresas sin caracter permanente loteo tierras 1946">
             <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1946</span></div>
-            <div class="pol-entry-body"><strong>El Litoral: la industria taninera es de tipo factoria</strong><p>"Los pueblos no pueden ser de propiedad particular y las tierras de sus alrededores, aptas para la agricultura deberian ser loteadas a fin de crear otras actividades economicas."</p><div class="pol-source">El Litoral, 11/1/1946</div></div>
+            <div class="pol-entry-body"><strong>El Litoral: la industria taninera es de tipo factoria</strong><p>«Los pueblos no pueden ser de propiedad particular y las tierras de sus alrededores, aptas para la agricultura deberian ser loteadas a fin de crear otras actividades economicas.»</p><div class="pol-source">El Litoral, 11/1/1946</div></div>
           </div>
 
           <div class="pol-entry" data-type="plan" data-search="plan decreto 23451 cupos fabrica indivisible 1948 175 mil 25 mil">
@@ -1204,7 +886,7 @@
 
           <div class="pol-entry" data-type="diagnostico" data-search="diagnostico iapi precio tanino 160 260 dolares paralizacion ventas mimosa 1948">
             <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1948</span></div>
-            <div class="pol-entry-body"><strong>IAPI sube precio: desastre para la colocacion</strong><p>De 160 a 260 dolares FOB. Paralizacion casi completa de ventas. 21 meses de "danos irreparables". Quebracho pasa del 61,7% al 42,2%; mimosa sube del 10,4% al 36,3%.</p><div class="pol-source">Marzorati, p. 52</div></div>
+            <div class="pol-entry-body"><strong>IAPI sube precio: desastre para la colocacion</strong><p>De 160 a 260 dolares FOB. Paralizacion casi completa de ventas. 21 meses de «danos irreparables». Quebracho pasa del 61,7% al 42,2%; mimosa sube del 10,4% al 36,3%.</p><div class="pol-source">Marzorati, p. 52</div></div>
           </div>
 
           <div class="pol-entry" data-type="prensa" data-search="prensa iapi trueque tanino carbon petroleo crisis fabricas cierre 1948">
@@ -1214,7 +896,7 @@
 
           <div class="pol-entry" data-type="expropiacion" data-search="expropiacion editorial litoral latifundio monopolio forestal 1949">
             <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1949</span></div>
-            <div class="pol-entry-body"><strong>El Litoral propone expropiacion de bienes de La Forestal</strong><p>"El problema del norte es el del latifundio y del monopolio forestal. Es la existencia de sistemas de trabajo anacrónicos (...), la suerte de miles de familias."</p><div class="pol-source">El Litoral, 8/3/1949</div></div>
+            <div class="pol-entry-body"><strong>El Litoral propone expropiacion de bienes de La Forestal</strong><p>«El problema del norte es el del latifundio y del monopolio forestal. Es la existencia de sistemas de trabajo anacrónicos (...), la suerte de miles de familias.»</p><div class="pol-source">El Litoral, 8/3/1949</div></div>
           </div>
 
           <div class="pol-entry" data-type="negociacion" data-search="negociacion consejo economico nacional cgt representantes patronales acuerdo obrero 1949 reincorporacion">
@@ -1224,7 +906,7 @@
 
           <div class="pol-entry" data-type="politica" data-search="politica expulsion obreros comunistas soiq villa guillermina abril 1949 asamblea minoria carta abierta">
             <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">Abr 1949</span></div>
-            <div class="pol-entry-body"><strong>Expulsion de obreros comunistas del SOIQ</strong><p>"Asamblea en minoria" expulsa a los fundadores comunistas del sindicato. Carta abierta: "Somos los obreros comunistas, los que con todo ardor, fe y esperanza luchamos en defensa de los derechos del trabajador." Vargas: "Antiguos enemigos, el gobierno ahora peronista y la compania, tienen todo arreglado."</p><div class="pol-source">Tercer tomo, lineas 1355&#8211;1383</div></div>
+            <div class="pol-entry-body"><strong>Expulsion de obreros comunistas del SOIQ</strong><p>«Asamblea en minoria» expulsa a los fundadores comunistas del sindicato. Carta abierta: «Somos los obreros comunistas, los que con todo ardor, fe y esperanza luchamos en defensa de los derechos del trabajador.» Vargas: «Antiguos enemigos, el gobierno ahora peronista y la compania, tienen todo arreglado.»</p><div class="pol-source">Tercer tomo, lineas 1355&#8211;1383</div></div>
           </div>
 
           <div class="pol-entry" data-type="diagnostico" data-search="diagnostico cierre 10 de 21 plantas villa guillermina tartagal baranda liquidacion 1949">
@@ -1234,27 +916,27 @@
 
           <div class="pol-entry" data-type="prensa" data-search="prensa economia vida propia diversificar especies forestales curtiembre cooperativa 1949">
             <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1949</span></div>
-            <div class="pol-entry-body"><strong>El Litoral: crear economia con vida propia</strong><p>"Ya ha llegado el momento de estructurar economicamente esa zona por cuanto la paralizacion del actual movimiento amenaza directamente la existencia hasta su aniquilamiento de un progreso ficticio."</p><div class="pol-source">El Litoral, 3/7 y 14/8/1949</div></div>
+            <div class="pol-entry-body"><strong>El Litoral: crear economia con vida propia</strong><p>«Ya ha llegado el momento de estructurar economicamente esa zona por cuanto la paralizacion del actual movimiento amenaza directamente la existencia hasta su aniquilamiento de un progreso ficticio.»</p><div class="pol-source">El Litoral, 3/7 y 14/8/1949</div></div>
           </div>
 
           <div class="pol-entry" data-type="reconversion" data-search="reconversion colonia piloto plan reiter celulosa papel 1949 caesar ingeniero vergara">
             <div class="pol-entry-header"><span class="tag type-reconversion">Reconversion</span><span class="pol-year">1949</span></div>
-            <div class="pol-entry-body"><strong>Colonia Piloto y Plan Reiter</strong><p>Comision de tecnicos para adquirir 15.000 ha. Colonia piloto (150 ha/familia). Plan Reiter: celulosa y papel en las fabricas de tanino (60% maquinaria aprovechable). Caesar: "La Forestal destruyo todo espiritu de iniciativa."</p><div class="pol-source">El Litoral, 17 y 19/12/1949</div></div>
+            <div class="pol-entry-body"><strong>Colonia Piloto y Plan Reiter</strong><p>Comision de tecnicos para adquirir 15.000 ha. Colonia piloto (150 ha/familia). Plan Reiter: celulosa y papel en las fabricas de tanino (60% maquinaria aprovechable). Caesar: «La Forestal destruyo todo espiritu de iniciativa.»</p><div class="pol-source">El Litoral, 17 y 19/12/1949</div></div>
           </div>
 
           <div class="pol-entry" data-type="expropiacion" data-search="expropiacion decreto 5659 hectareas villa guillermina colonia 17 octubre 1950">
             <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1950</span></div>
-            <div class="pol-entry-body"><strong>Decreto: expropiacion de 5.659 ha</strong><p>"Potreros 3 y 4" al sur de Villa Guillermina. $372.000. Subdivision en parcelas de maximo 150 ha. Colonia Agricola 17 de Octubre (77 familias).</p><div class="pol-source">El Orden, 21/7/1950</div></div>
+            <div class="pol-entry-body"><strong>Decreto: expropiacion de 5.659 ha</strong><p>«Potreros 3 y 4» al sur de Villa Guillermina. $372.000. Subdivision en parcelas de maximo 150 ha. Colonia Agricola 17 de Octubre (77 familias).</p><div class="pol-source">El Orden, 21/7/1950</div></div>
           </div>
 
           <div class="pol-entry" data-type="politica" data-search="politica espionaje estatal policia general obligado informes gremiales 1950 soiq asambleas">
             <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">1949&#8211;50</span></div>
-            <div class="pol-entry-body"><strong>Espionaje estatal contra obreros</strong><p>Jefatura de Policia de General Obligado enviaba semanalmente "Informacion Policial y Gremial" al Ministerio de Gobierno. Informe 26/3/1950 sobre asamblea SOIQ. Jefatura de Vera espiaba reuniones en Tartagal.</p><div class="pol-source">Ministerio del Interior, Expedientes Secretos, Cajas 95 y 98</div></div>
+            <div class="pol-entry-body"><strong>Espionaje estatal contra obreros</strong><p>Jefatura de Policia de General Obligado enviaba semanalmente «Informacion Policial y Gremial» al Ministerio de Gobierno. Informe 26/3/1950 sobre asamblea SOIQ. Jefatura de Vera espiaba reuniones en Tartagal.</p><div class="pol-source">Ministerio del Interior, Expedientes Secretos, Cajas 95 y 98</div></div>
           </div>
 
           <div class="pol-entry" data-type="plan" data-search="plan racionalizacion 1950 500 mil 320 mil fabricas marginales contratos agosto stockpile corea">
             <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1950</span></div>
-            <div class="pol-entry-body"><strong>Plan de Racionalizacion (La Forestal / Gobierno)</strong><p>Reducir capacidad de 500 mil a 320 mil toneladas. 8 fabricas "marginales". Contratos 4/8/1950. Frenado por guerra de Corea (stockpile: 135 mil toneladas).</p><div class="pol-source">Marzorati, pp. 97&#8211;101</div></div>
+            <div class="pol-entry-body"><strong>Plan de Racionalizacion (La Forestal / Gobierno)</strong><p>Reducir capacidad de 500 mil a 320 mil toneladas. 8 fabricas «marginales». Contratos 4/8/1950. Frenado por guerra de Corea (stockpile: 135 mil toneladas).</p><div class="pol-source">Marzorati, pp. 97&#8211;101</div></div>
           </div>
 
           <div class="pol-entry" data-type="politica" data-search="politica memorial obrero peron ingenio azucarero villa guillermina 1952 cooperativa cgt soiq partido peronista">
@@ -1264,7 +946,7 @@
 
           <div class="pol-entry" data-type="diagnostico" data-search="diagnostico marzorati plan mimosa londres 1953 quebracho minded era mimosa separado">
             <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1953</span></div>
-            <div class="pol-entry-body"><strong>Marzorati descubre el plan de expansion del mimosa</strong><p>En asamblea de Londres: "la era del quebracho habia terminado". Director murmura: "This fellow is entirely quebracho minded." Marzorati es separado de la empresa.</p><div class="pol-source">Marzorati, pp. 14&#8211;16</div></div>
+            <div class="pol-entry-body"><strong>Marzorati descubre el plan de expansion del mimosa</strong><p>En asamblea de Londres: «la era del quebracho habia terminado». Director murmura: «This fellow is entirely quebracho minded.» Marzorati es separado de la empresa.</p><div class="pol-source">Marzorati, pp. 14&#8211;16</div></div>
           </div>
 
           <div class="pol-entry" data-type="reconversion" data-search="reconversion cooperativas ingenios azucareros 40 millones sericicola 1953">
@@ -1274,7 +956,7 @@
 
           <div class="pol-entry" data-type="politica" data-search="politica ley provincial prohibe retiro traslado instalaciones 1954 barreiro ghioldi nunca publicada">
             <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">1954</span></div>
-            <div class="pol-entry-body"><strong>Ley provincial: prohibe retiro de instalaciones</strong><p>Prohibe a La Forestal el retiro o traslado sin autorizacion del PE. Aprobada por unanimidad. Dip. Barreiro: "&#191;vamos a permitir que una empresa que burlo las leyes atienda solo a sus ganancias?" Nunca publicada en boletin oficial.</p><div class="pol-source">El Litoral, 27/8 y 10/9/1954</div></div>
+            <div class="pol-entry-body"><strong>Ley provincial: prohibe retiro de instalaciones</strong><p>Prohibe a La Forestal el retiro o traslado sin autorizacion del PE. Aprobada por unanimidad. Dip. Barreiro: «&#191;vamos a permitir que una empresa que burlo las leyes atienda solo a sus ganancias?» Nunca publicada en boletin oficial.</p><div class="pol-source">El Litoral, 27/8 y 10/9/1954</div></div>
           </div>
 
           <div class="pol-entry" data-type="negociacion" data-search="negociacion conferencia paris quebracho mimosa castano 1955 cupo 130 mil toneladas">
@@ -1284,17 +966,17 @@
 
           <div class="pol-entry" data-type="prensa" data-search="prensa explotacion irracional incontrolada despoblacion abandono tierras 1956">
             <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1956</span></div>
-            <div class="pol-entry-body"><strong>El Litoral denuncia explotacion irracional</strong><p>"Los lugares explotados al maximo son abandonados luego, y nadie subdivide ni entrega a la explotacion agricola o ganadera las tierras desmontadas."</p><div class="pol-source">El Litoral, 7/8/1956</div></div>
+            <div class="pol-entry-body"><strong>El Litoral denuncia explotacion irracional</strong><p>«Los lugares explotados al maximo son abandonados luego, y nadie subdivide ni entrega a la explotacion agricola o ganadera las tierras desmontadas.»</p><div class="pol-source">El Litoral, 7/8/1956</div></div>
           </div>
 
           <div class="pol-entry" data-type="negociacion" data-search="negociacion comision especial estudio industria tanino 1956 desplazamiento deliberado mimosa">
             <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">1956</span></div>
-            <div class="pol-entry-body"><strong>Comision Especial para el Estudio de la Industria del Tanino</strong><p>Diagnostico: quebracho desplazado por mimosa como "secuela de una deliberada politica". Recomendaciones: derogar Convenio de Racionalizacion, Instituto Tecnologico, Fondo de Fomento.</p><div class="pol-source">Marzorati, pp. 113&#8211;115</div></div>
+            <div class="pol-entry-body"><strong>Comision Especial para el Estudio de la Industria del Tanino</strong><p>Diagnostico: quebracho desplazado por mimosa como «secuela de una deliberada politica». Recomendaciones: derogar Convenio de Racionalizacion, Instituto Tecnologico, Fondo de Fomento.</p><div class="pol-source">Marzorati, pp. 113&#8211;115</div></div>
           </div>
 
           <div class="pol-entry" data-type="plan" data-search="plan resoluciones 1570 1571 1572 cuotas fabrica comite tanino 1957 chaleco fuerza rojas">
             <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1957</span></div>
-            <div class="pol-entry-body"><strong>Resoluciones 1570/1571/1572</strong><p>Restablece cuotas por fabrica. Crea Comite del Tanino. La Forestal resistio: "chaleco de fuerza".</p><div class="pol-source">Marzorati, pp. 121&#8211;124</div></div>
+            <div class="pol-entry-body"><strong>Resoluciones 1570/1571/1572</strong><p>Restablece cuotas por fabrica. Crea Comite del Tanino. La Forestal resistio: «chaleco de fuerza».</p><div class="pol-source">Marzorati, pp. 121&#8211;124</div></div>
           </div>
 
           <div class="pol-entry" data-type="diagnostico" data-search="diagnostico fao onu glensinger dadamo plan desarrollo economia forestal 1958">
@@ -1304,22 +986,22 @@
 
           <div class="pol-entry" data-type="expropiacion" data-search="expropiacion weidmann expropiacion frondizi seward no habra 1958">
             <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1958</span></div>
-            <div class="pol-entry-body"><strong>Proyecto Weidmann de expropiacion</strong><p>Cooperativas de productores forestales para explotar fabricas. Frondizi: "no habra expropiaciones". Seward recibido por Frondizi el 9/6.</p><div class="pol-source">Marzorati, pp. 131&#8211;134</div></div>
+            <div class="pol-entry-body"><strong>Proyecto Weidmann de expropiacion</strong><p>Cooperativas de productores forestales para explotar fabricas. Frondizi: «no habra expropiaciones». Seward recibido por Frondizi el 9/6.</p><div class="pol-source">Marzorati, pp. 131&#8211;134</div></div>
           </div>
 
           <div class="pol-entry" data-type="negociacion" data-search="negociacion frondizi taylor seward proyecto decreto ordenamiento industria 1958 1959 glenconner">
             <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">1958&#8211;59</span></div>
-            <div class="pol-entry-body"><strong>The Forestal entrevista a Frondizi</strong><p>Taylor y Seward presentan "Proyecto de decreto: Ordenamiento de la Industria". Marzorati se opone. La Prensa desmiente desde Londres: "solo implica la transferencia de las fabricas de Santa Fe al Chaco".</p><div class="pol-source">Marzorati, pp. 67&#8211;68</div></div>
+            <div class="pol-entry-body"><strong>The Forestal entrevista a Frondizi</strong><p>Taylor y Seward presentan «Proyecto de decreto: Ordenamiento de la Industria». Marzorati se opone. La Prensa desmiente desde Londres: «solo implica la transferencia de las fabricas de Santa Fe al Chaco».</p><div class="pol-source">Marzorati, pp. 67&#8211;68</div></div>
           </div>
 
           <div class="pol-entry" data-type="plan" data-search="plan decreto 4536 3546 cuotas empresa frondizi 1959 villa ana tres isletas cortina humo">
             <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1959</span></div>
-            <div class="pol-entry-body"><strong>Decreto 4.536 &#8212; Cuotas por empresa (no por fabrica)</strong><p>Solo beneficia a La Forestal. Permite centralizar produccion. Resolucion 357 autoriza traslado de Villa Ana. "El mito de la fabrica de Tres Isletas: una simple cortina de humo."</p><div class="pol-source">Marzorati, pp. 68, 138, 150</div></div>
+            <div class="pol-entry-body"><strong>Decreto 4.536 &#8212; Cuotas por empresa (no por fabrica)</strong><p>Solo beneficia a La Forestal. Permite centralizar produccion. Resolucion 357 autoriza traslado de Villa Ana. «El mito de la fabrica de Tres Isletas: una simple cortina de humo.»</p><div class="pol-source">Marzorati, pp. 68, 138, 150</div></div>
           </div>
 
           <div class="pol-entry" data-type="plan" data-search="plan decreto 2156 1960 eliminacion retenciones impuestos libre empresa">
             <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1960</span></div>
-            <div class="pol-entry-body"><strong>Decreto 2.156 &#8212; Eliminacion de retenciones e impuestos</strong><p>Libera del 20% de retencion de cambio y del 8% del impuesto a las ventas. Marzorati: "todas las armas que necesita la Libre Empresa".</p><div class="pol-source">Marzorati, p. 226</div></div>
+            <div class="pol-entry-body"><strong>Decreto 2.156 &#8212; Eliminacion de retenciones e impuestos</strong><p>Libera del 20% de retencion de cambio y del 8% del impuesto a las ventas. Marzorati: «todas las armas que necesita la Libre Empresa».</p><div class="pol-source">Marzorati, p. 226</div></div>
           </div>
 
           <div class="pol-entry" data-type="reconversion" data-search="reconversion la gallareta taller vagones cooperativa 1962 seward colonizacion">
@@ -1334,12 +1016,12 @@
 
           <div class="pol-entry" data-type="diagnostico" data-search="diagnostico cierre la gallareta 1963 illia ultima fabrica">
             <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1963</span></div>
-            <div class="pol-entry-body"><strong>Cierre definitivo de La Gallareta</strong><p>Ultima fabrica del norte santafesino. Dos dias antes de que asumiera Illia. "No por previsto deja de tener significado y trascendencia."</p><div class="pol-source">El Litoral, octubre 1963</div></div>
+            <div class="pol-entry-body"><strong>Cierre definitivo de La Gallareta</strong><p>Ultima fabrica del norte santafesino. Dos dias antes de que asumiera Illia. «No por previsto deja de tener significado y trascendencia.»</p><div class="pol-source">El Litoral, octubre 1963</div></div>
           </div>
 
           <div class="pol-entry" data-type="prensa" data-search="prensa rivas cortina humo criadero gusanos seda tierra vias telefonos 1963">
             <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1963</span></div>
-            <div class="pol-entry-body"><strong>Rivas: "cortina de humo"</strong><p>Critica propuestas anteriores (taller de vagones, criadero de gusanos de seda) como cortina de humo. "La industria forestal que paso por los bosques nortehenos no sera otra cosa que un triste recuerdo."</p><div class="pol-source">El Litoral, 24/3/1963</div></div>
+            <div class="pol-entry-body"><strong>Rivas: «cortina de humo»</strong><p>Critica propuestas anteriores (taller de vagones, criadero de gusanos de seda) como cortina de humo. «La industria forestal que paso por los bosques nortehenos no sera otra cosa que un triste recuerdo.»</p><div class="pol-source">El Litoral, 24/3/1963</div></div>
           </div>
 
           <div class="pol-entry" data-type="diagnostico" data-search="diagnostico comision investigadora informe octubre 1964 acevedo fuste desperdicio 80 madera gestion minera reforestable punto 10 reforestacion cortes">
@@ -1354,7 +1036,7 @@
 
           <div class="pol-entry" data-type="reconversion" data-search="reconversion taller vagones la gallareta 1964 70 millones 150 obreros belgrano">
             <div class="pol-entry-header"><span class="tag type-reconversion">Reconversion</span><span class="pol-year">1964</span></div>
-            <div class="pol-entry-body"><strong>Apertura del taller de vagones de La Gallareta</strong><p>Inversion de 70 millones de pesos. Contrato con Ferrocarril General Belgrano (250 millones). 150 obreros. 30 vagones mensuales. "El objetivo primordial no es economico sino social."</p><div class="pol-source">El Litoral, 12/3/1964</div></div>
+            <div class="pol-entry-body"><strong>Apertura del taller de vagones de La Gallareta</strong><p>Inversion de 70 millones de pesos. Contrato con Ferrocarril General Belgrano (250 millones). 150 obreros. 30 vagones mensuales. «El objetivo primordial no es economico sino social.»</p><div class="pol-source">El Litoral, 12/3/1964</div></div>
           </div>
 
           <div class="pol-entry" data-type="negociacion" data-search="negociacion comision investigadora acevedo 1963 debate parlamentario capital colonialista tierra arrasada">
@@ -1384,7 +1066,7 @@
 
           <div class="pol-entry" data-type="expropiacion" data-search="expropiacion estado provincial la gallareta saica 1973 sylvestre begnis">
             <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1973</span></div>
-            <div class="pol-entry-body"><strong>Estado provincial adquiere La Gallareta SAICA</strong><p>Decreto 1885/73. "Dificil situacion social y economica." Funcion del Estado: "participar activamente en la formulacion de nuevas bases" para rehabilitacion y consolidacion.</p><div class="pol-source">El Litoral, 22/11/1973</div></div>
+            <div class="pol-entry-body"><strong>Estado provincial adquiere La Gallareta SAICA</strong><p>Decreto 1885/73. «Dificil situacion social y economica.» Funcion del Estado: «participar activamente en la formulacion de nuevas bases» para rehabilitacion y consolidacion.</p><div class="pol-source">El Litoral, 22/11/1973</div></div>
           </div>
         </div>
       </div>
@@ -1399,7 +1081,7 @@
         <ul style="list-style:none; padding-left:0; margin-top:1rem;">
           <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
             <strong>Abril 1949 &mdash; Expulsion de obreros comunistas del SOIQ Villa Guillermina</strong><br>
-            &laquo;Asamblea en minoria&raquo; expulsa a los obreros comunistas &mdash;fundadores del sindicato&mdash; del SOIQ Villa Guillermina. La carta abierta de los expulsados: &laquo;Somos los obreros comunistas, los que con todo ardor, fe y esperanza luchamos en defensa de los derechos del trabajador en las horas mas dificiles.&raquo; Vargas: &laquo;Antiguos enemigos, el gobierno ahora peronista y la compania, tienen todo "arreglado". Los trabajadores son desoidos.&raquo; <em>Fuente: Tercer tomo, lineas 1355&ndash;1383.</em>
+            &laquo;Asamblea en minoria&raquo; expulsa a los obreros comunistas &mdash;fundadores del sindicato&mdash; del SOIQ Villa Guillermina. La carta abierta de los expulsados: &laquo;Somos los obreros comunistas, los que con todo ardor, fe y esperanza luchamos en defensa de los derechos del trabajador en las horas mas dificiles.&raquo; Vargas: &laquo;Antiguos enemigos, el gobierno ahora peronista y la compania, tienen todo «arreglado». Los trabajadores son desoidos.&raquo; <em>Fuente: Tercer tomo, lineas 1355&ndash;1383.</em>
           </li>
           <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
             <strong>1949&ndash;1950 &mdash; Espionaje estatal contra los obreros</strong><br>
@@ -1621,7 +1303,7 @@
 
       <div class="sidebar-card">
         <div class="sidebar-card-label">Ocampazo: abril 1969</div>
-        <p><strong>5/4:</strong> Presidencia: "no se desmantelaran"</p>
+        <p><strong>5/4:</strong> Presidencia: «no se desmantelaran»</p>
         <p style="margin-top:0.25rem;"><strong>19/4:</strong> Obreros ocupan talleres. Ollas populares</p>
         <p style="margin-top:0.25rem;"><strong>20/4:</strong> Desalojo voluntario. Policia y guardia rural</p>
         <p style="margin-top:0.25rem;"><strong>22/4:</strong> MFC repudia cierre</p>
@@ -1652,7 +1334,7 @@
 
       <h3>El cambio de eje: de la industria a la tierra</h3>
       <blockquote class="pull">
-        <p>La estructura feudal creada por el imperio del tanino, actualizada por sus herederos, se reproduce hasta en los intentos oficiales de "reforma agraria". Ciento diez mil hectáreas compradas a La Forestal por el gobierno de Santa Fe se han repartido entre ciento seis adjudicatarios. La idea —por fin— era asentar al hachero nómada en un pedazo de tierra propia. Una investigación realizada por este enviado demostró que sólo dieciséis, entre los beneficiarios, eran exclusivamente hacheros. El 75 por ciento de las mejores tierras se entregó a "gente de afuera", principalmente, grandes compañías; otro diez por ciento, a pobladores con recursos, hacendados, almaceneros, contratistas.</p>
+        <p>La estructura feudal creada por el imperio del tanino, actualizada por sus herederos, se reproduce hasta en los intentos oficiales de «reforma agraria». Ciento diez mil hectáreas compradas a La Forestal por el gobierno de Santa Fe se han repartido entre ciento seis adjudicatarios. La idea —por fin— era asentar al hachero nómada en un pedazo de tierra propia. Una investigación realizada por este enviado demostró que sólo dieciséis, entre los beneficiarios, eran exclusivamente hacheros. El 75 por ciento de las mejores tierras se entregó a «gente de afuera», principalmente, grandes compañías; otro diez por ciento, a pobladores con recursos, hacendados, almaceneros, contratistas.</p>
         <cite>Rodolfo Walsh, mayo de 1969</cite>
       </blockquote>
       <p>
@@ -1695,25 +1377,29 @@
           Mientras La Forestal completaba su retirada del norte santafesino —el cierre de La Gallareta en 1963 fue el último acto—, a 600 kilómetros al noroeste se gestaba una catástrofe de proporciones análogas. La agro-industria azucarera era la principal actividad económica de Tucumán. En 1965, una cosecha exitosa produjo aproximadamente 1.211.000 toneladas a nivel nacional y en 1966 existía un excedente de 405.000 toneladas sin vender. La provincia entraba en una nueva crisis de superproducción que se manifestó en graves conflictos sociales.
         </p>
         <p>
-          Fue sobre este contexto previo que operó la política de "racionalización" y "modernización" de la dictadura. El 21 de agosto de 1966, Néstor Salimei, ministro de Economía de Juan Carlos Onganía, pronunció un discurso en el que prometió transformaciones transcendentales para Tucumán. El ministro afirmaba que el gobierno tenía planificado inyectar una fuerte partida del presupuesto nacional para generar "<em>auténticas fuentes de trabajo, que permitan una vida digna y estable a los trabajadores tucumanos</em>." La promesa era la cortina de humo: lo que vino fue el cierre masivo.
+          Fue sobre este contexto previo que operó la política de «racionalización» y «modernización» de la dictadura. El 21 de agosto de 1966, Néstor Salimei, ministro de Economía de Juan Carlos Onganía, pronunció un discurso en el que prometió transformaciones transcendentales para Tucumán. El ministro afirmaba que el gobierno tenía planificado inyectar una fuerte partida del presupuesto nacional. La promesa era la cortina de humo: lo que vino fue el cierre masivo.
         </p>
+        <blockquote class="cita">
+          <p>«Auténticas fuentes de trabajo, que permitan una vida digna y estable a los trabajadores tucumanos.»</p>
+          <cite>Néstor Salimei, ministro de Economía, 21 de agosto de 1966</cite>
+        </blockquote>
 
-        <h3>11 ingenios cerrados: la "racionalización" dictatorial</h3>
+        <h3>11 ingenios cerrados: la «racionalización» dictatorial</h3>
         <p>
-          Ya a fines de 1965, bajo el gobierno de Illia, el Decreto N° 9.526 de noviembre había dispuesto la inmovilización de 300.000 toneladas de azúcar en poder de la Secretaría de Comercio de la Nación. Mediante las resoluciones N° 162 y 25, de mayo de 1966, se limitaba un 30% la producción de azúcar mediante la reducción de los cañaverales. Pero la "Revolución Argentina" dejó sin efecto este decreto. En su lugar, el Decreto-Ley 16.926 dispuso la intervención de los ingenios Bella Vista, Esperanza, La Florida, Lastenia, La Trinidad, Nueva Baviera y Santa Ana. Al finalizar la dictadura quedarían 16 de los 27 ingenios existentes en 1966: <strong>11 ingenios cerrados</strong>.
+          Ya a fines de 1965, bajo el gobierno de Illia, el Decreto N° 9.526 de noviembre había dispuesto la inmovilización de 300.000 toneladas de azúcar en poder de la Secretaría de Comercio de la Nación. Mediante las resoluciones N° 162 y 25, de mayo de 1966, se limitaba un 30% la producción de azúcar mediante la reducción de los cañaverales. Pero la «Revolución Argentina» dejó sin efecto este decreto. En su lugar, el Decreto-Ley 16.926 dispuso la intervención de los ingenios Bella Vista, Esperanza, La Florida, Lastenia, La Trinidad, Nueva Baviera y Santa Ana. Al finalizar la dictadura quedarían 16 de los 27 ingenios existentes en 1966: <strong>11 ingenios cerrados</strong>.
         </p>
         <p>
-          Paralelamente, el Decreto N° 216/66 redujo el adelanto a pagar por caña a los pequeños productores de menos de 20 hectáreas. Un total de 9.500 cañeros con menos de 3 hectáreas fueron excluidos del mercado de la caña, mientras el 73% de la producción quedó en manos de las explotaciones mayores a 25 hectáreas. La política de "modernización" y "racionalización" económica benefició principalmente a los grupos concentrados azucareros.
+          Paralelamente, el Decreto N° 216/66 redujo el adelanto a pagar por caña a los pequeños productores de menos de 20 hectáreas. Un total de 9.500 cañeros con menos de 3 hectáreas fueron excluidos del mercado de la caña, mientras el 73% de la producción quedó en manos de las explotaciones mayores a 25 hectáreas. La política de «modernización» y «racionalización» económica benefició principalmente a los grupos concentrados azucareros.
         </p>
 
         <h3>El Operativo Tucumán: la cortina de humo</h3>
         <p>
-          Para atenuar el impacto social, la dictadura lanzó el "Operativo Tucumán" de radicación de empresas, echando una cortina de humo sobre el cierre de los ingenios. La lógica era la misma del Plan de Racionalización de La Forestal en Santa Fe: la empresa (o el Estado) que causaba la crisis se presentaba como parte de la solución. Pero las nuevas empresas no compensaron las fuentes de trabajo perdidas. A pesar de la disminución de la producción azucarera causada por el cierre de los 11 ingenios, ésta siguió siendo la actividad económica más importante de la provincia.
+          Para atenuar el impacto social, la dictadura lanzó el «Operativo Tucumán» de radicación de empresas, echando una cortina de humo sobre el cierre de los ingenios. La lógica era la misma del Plan de Racionalización de La Forestal en Santa Fe: la empresa (o el Estado) que causaba la crisis se presentaba como parte de la solución. Pero las nuevas empresas no compensaron las fuentes de trabajo perdidas. A pesar de la disminución de la producción azucarera causada por el cierre de los 11 ingenios, ésta siguió siendo la actividad económica más importante de la provincia.
         </p>
 
         <div class="data-table-wrap">
           <table class="data-table">
-            <caption>Ingenios azucareros de Tucumán — Cierres durante la "Revolución Argentina"</caption>
+            <caption>Ingenios azucareros de Tucumán — Cierres durante la «Revolución Argentina»</caption>
             <thead><tr><th>Ingenio</th><th>Decreto-Ley 16.926</th><th>Estado final</th></tr></thead>
             <tbody>
               <tr><td>Bella Vista</td><td class="accent">Intervenido</td><td class="accent">Cerrado</td></tr>
@@ -1755,12 +1441,12 @@
           Este cambio en la estructura productiva fue el trasfondo de las luchas obreras y populares en Tucumán durante todo ese período. La Federación Obrera Tucumana de la Industria Azucarera (FOTIA), los sindicatos de base y distintos nucleamientos que surgieron en ese momento —como la Comisión de Ingenios Cerrados— se opusieron a las medidas. Propusieron en cambio la <strong>nacionalización de los ingenios con control de sus trabajadores y la diversificación de los productos de la agro-industria</strong>. Incluso lograron algunos triunfos parciales como la Compañía Nacional Azucarera S.A. (CONASA), organismo estatal que integraba cinco ingenios tucumanos y en los que el sector obrero tenía representación en el directorio.
         </p>
         <p>
-          Sin embargo, existió en pugna otro camino, como el propuesto por la FOTIA, que exigía la reapertura de las fuentes de trabajo y proponía la diversificación de la agro-industria, la nacionalización de la misma y la participación obrera. La política de "modernización" y "racionalización" económica benefició entonces principalmente a los grupos concentrados azucareros. Como ha ocurrido en otros casos en la historia del capitalismo, estos procesos se realizaron en detrimento del bienestar de la clase obrera y demás sectores populares.
+          Sin embargo, existió en pugna otro camino, como el propuesto por la FOTIA, que exigía la reapertura de las fuentes de trabajo y proponía la diversificación de la agro-industria, la nacionalización de la misma y la participación obrera. La política de «modernización» y «racionalización» económica benefició entonces principalmente a los grupos concentrados azucareros. Como ha ocurrido en otros casos en la historia del capitalismo, estos procesos se realizaron en detrimento del bienestar de la clase obrera y demás sectores populares.
         </p>
 
         <h3>El imperialismo como estructura: el mismo patrón, dos escalas</h3>
         <p>
-          Si miramos los cierres de ingenios tucumanos a través de la lente del imperialismo que hemos construido en la sección Política forestal, el paralelo con La Forestal emerge con una claridad contundente. En ambos casos, el discurso de la "modernización" y la "racionalización" operó como máscara de un proceso de concentración monopolista y despojo. En ambos casos, la promesa de nuevas fuentes de trabajo fue la cortina de humo que ocultó el despoblamiento. Y en ambos casos, el Estado —provincial o nacional— fue cómplice o impotente.
+          Si miramos los cierres de ingenios tucumanos a través de la lente del imperialismo que hemos construido en la sección Política forestal, el paralelo con La Forestal emerge con una claridad contundente. En ambos casos, el discurso de la «modernización» y la «racionalización» operó como máscara de un proceso de concentración monopolista y despojo. En ambos casos, la promesa de nuevas fuentes de trabajo fue la cortina de humo que ocultó el despoblamiento. Y en ambos casos, el Estado —provincial o nacional— fue cómplice o impotente.
         </p>
 
         <div class="data-table-wrap">
@@ -1769,8 +1455,8 @@
             <thead><tr><th>Dimensión</th><th>Santa Fe · La Forestal</th><th>Tucumán · Ingenios</th></tr></thead>
             <tbody>
               <tr><td><strong>Agente del cierre</strong></td><td>Empresa imperial británica (decisión en Londres)</td><td>Estado dictatorial (decreto-ley)</td></tr>
-              <tr><td><strong>Discurso</strong></td><td>"Plan de Racionalización" (1950)</td><td>"Racionalización" y "modernización" (1966)</td></tr>
-              <tr><td><strong>Cortina de humo</strong></td><td>"Retiro voluntario", reconversión a ingenio</td><td>"Operativo Tucumán", radicación de empresas</td></tr>
+              <tr><td><strong>Discurso</strong></td><td>«Plan de Racionalización» (1950)</td><td>«Racionalización» y «modernización» (1966)</td></tr>
+              <tr><td><strong>Cortina de humo</strong></td><td>«Retiro voluntario», reconversión a ingenio</td><td>«Operativo Tucumán», radicación de empresas</td></tr>
               <tr><td><strong>Resultado real</strong></td><td class="accent">Concentración + despoblamiento</td><td class="accent">Concentración monopolista + despoblamiento</td></tr>
               <tr><td><strong>Pequeños productores</strong></td><td>Cañeros excluidos, tierra a colonos</td><td class="accent">9.500 cañeros excluidos, 73% a grandes</td></tr>
               <tr><td><strong>Éxodo</strong></td><td>Pueblos forestales vaciados (72% obreros)</td><td class="accent">200.000+ emigrantes, 1/4 de la provincia</td></tr>
@@ -1783,25 +1469,25 @@
         </div>
 
         <p>
-          La diferencia central entre ambos casos es el agente: en Santa Fe, el cierre fue decidido por un capital imperial británico con sede en Londres; en Tucumán, fue decidido por un Estado dictatorial que actuó en beneficio de los grupos concentrados azucareros locales. Pero la lógica es la misma: la "modernización" como instrumento de concentración de capital y desposesión de la clase trabajadora. La categoría de imperialismo se revela aquí no solo como descriptor de un agente externo, sino como <strong>estructura de poder</strong>: el imperialismo opera también cuando las burguesías locales internalizan la lógica del capital concentrado y la ejecutan contra su propia clase trabajadora. Los grupos azucareros concentrados de Tucumán funcionaron como <strong>capital dependiente</strong>: beneficiarios de una estructura imperial que premia la concentración y castiga la dispersión productiva.
+          La diferencia central entre ambos casos es el agente: en Santa Fe, el cierre fue decidido por un capital imperial británico con sede en Londres; en Tucumán, fue decidido por un Estado dictatorial que actuó en beneficio de los grupos concentrados azucareros locales. Pero la lógica es la misma: la «modernización» como instrumento de concentración de capital y desposesión de la clase trabajadora. La categoría de imperialismo se revela aquí no solo como descriptor de un agente externo, sino como <strong>estructura de poder</strong>: el imperialismo opera también cuando las burguesías locales internalizan la lógica del capital concentrado y la ejecutan contra su propia clase trabajadora. Los grupos azucareros concentrados de Tucumán funcionaron como <strong>capital dependiente</strong>: beneficiarios de una estructura imperial que premia la concentración y castiga la dispersión productiva.
         </p>
 
         <h3>Los fixes del capital en Tucumán</h3>
         <p>
-          Beverly Silver nos dio una herramienta conceptual para leer ambos casos: los "fixes" del capital. En Santa Fe, La Forestal combinó un fix espacial (relocalización a África), un fix productivo (mimosa sustituye quebracho) y un fix tecnológico (plantaciones vs. bosque natural). En Tucumán, los fixes fueron diferentes pero obedecieron a la misma lógica:
+          Beverly Silver nos dio una herramienta conceptual para leer ambos casos: los «fixes» del capital. En Santa Fe, La Forestal combinó un fix espacial (relocalización a África), un fix productivo (mimosa sustituye quebracho) y un fix tecnológico (plantaciones vs. bosque natural). En Tucumán, los fixes fueron diferentes pero obedecieron a la misma lógica:
         </p>
         <p>
           <strong>Fix productivo:</strong> la reducción de la superficie cañera —del 75,5% al 61,4% del total sembrado— y la exclusión de 9.500 pequeños cañeros representaron una reconfiguración productiva que concentró la producción en menos manos. No se diversificó: se concentró. La FOTIA propuso diversificación real; la dictadura ejecutó concentración disfrazada de diversificación.
         </p>
         <p>
-          <strong>Fix espacial:</strong> el Operativo Tucumán intentó relocalizar la actividad económica hacia nuevas industrias, pero fracasó. El verdadero fix espacial fue el éxodo: la población se desplazó hacia otras provincias y hacia San Miguel de Tucumán. Como en Santa Fe, la "solución espacial" fue la expulsión del territorio.
+          <strong>Fix espacial:</strong> el Operativo Tucumán intentó relocalizar la actividad económica hacia nuevas industrias, pero fracasó. El verdadero fix espacial fue el éxodo: la población se desplazó hacia otras provincias y hacia San Miguel de Tucumán. Como en Santa Fe, la «solución espacial» fue la expulsión del territorio.
         </p>
         <p>
-          <strong>Fix tecnológico:</strong> la mecanización de la cosecha y las innovaciones tecnológicas que la FOTIA ya había diagnosticado como causa de la caída gradual del empleo. La "modernización" tecnológica no creó nuevos puestos: los destruyó. Como los obrajes mecanizados del norte santafesino, la caña mecanizada necesitaba menos brazos y más máquinas.
+          <strong>Fix tecnológico:</strong> la mecanización de la cosecha y las innovaciones tecnológicas que la FOTIA ya había diagnosticado como causa de la caída gradual del empleo. La «modernización» tecnológica no creó nuevos puestos: los destruyó. Como los obrajes mecanizados del norte santafesino, la caña mecanizada necesitaba menos brazos y más máquinas.
         </p>
 
         <blockquote class="pull">
-          <p>La "modernización" no fue modernización: fue concentración. No fue racionalización: fue despojo. La diferencia con La Forestal es que en Tucumán el Estado hizo el trabajo que en Santa Fe hizo la empresa.</p>
+          <p>La «modernización» no fue modernización: fue concentración. No fue racionalización: fue despojo. La diferencia con La Forestal es que en Tucumán el Estado hizo el trabajo que en Santa Fe hizo la empresa.</p>
           <cite>Síntesis a partir de Silver (2003), Cowen (1990) y Nassif (2015)</cite>
         </blockquote>
 
@@ -1836,7 +1522,7 @@
 
       <h3>Inicio del Fin</h3>
       <ul class="biblio">
-        <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Cap. 17: "Los sindicatos peronistas"; Cap. 16: "Fin del tanino o del quebracho".</li>
+        <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Cap. 17: «Los sindicatos peronistas»; Cap. 16: «Fin del tanino o del quebracho».</li>
         <li>Vargas, J. B. (1977). <em>Sudor y sangre de quebracho</em>.</li>
         <li>Marzorati, R. (1960). <em>La industria del extracto de quebracho en la Argentina</em>. Impacto Grafico (seleccion).</li>
       </ul>
@@ -1862,16 +1548,16 @@
         <li>Sanchez, L. &amp; Sanchez, G. (2019). Cierre de fabricas de tanino y exodo. En Brac (Comp.), <em>Pueblos forestales del norte santafesino</em>. CFI, pp. 132-144.</li>
         <li>Acevedo, A. (1983). <em>Investigacion a La Forestal</em>. Centro Editor de America Latina.</li>
         <li>Marzorati, R. (1960). <em>La industria del extracto de quebracho en la Argentina</em>. Impacto Grafico (seleccion).</li>
-        <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Quinta Parte: "El mito de la fabrica y las misiones de George P. Taylor".</li>
+        <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Quinta Parte: «El mito de la fabrica y las misiones de George P. Taylor».</li>
       </ul>
 
       <h3 style="margin-top:2rem;">Éxodos sociales</h3>
       <ul class="biblio">
         <li>Rinaldi, V. (2021). <em>Tejiendo historias. El colectivo de mujeres tejedoras de Fortin Olmos (1963&#8211;1975)</em>. Tesis UBA.</li>
         <li>Sanchez, L. (2025). <em>Rafael Yacuzzi. Un sacerdote por la liberacion</em>. Anamembui.</li>
-        <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Cap. 18: "Abandono y soledad"; "La ocupacion de la fabrica".</li>
+        <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Cap. 18: «Abandono y soledad»; «La ocupacion de la fabrica».</li>
         <li><em>El Litoral</em>, ediciones febrero&#8211;abril 1969 (Guillermina, Ocampazo, Movimiento Familiar Cristiano).</li>
-        <li>Nassif, S. (2015). Ni trabajo ni diversificación agro-industrial. El impacto del cierre de los ingenios tucumanos durante la dictadura de la "Revolución Argentina" (1966-1973). <em>Revista Interdisciplinaria de Estudios Agrarios</em>, 43, 93–124.</li>
+        <li>Nassif, S. (2015). Ni trabajo ni diversificación agro-industrial. El impacto del cierre de los ingenios tucumanos durante la dictadura de la «Revolución Argentina» (1966-1973). <em>Revista Interdisciplinaria de Estudios Agrarios</em>, 43, 93–124.</li>
       </ul>
     
     
@@ -1881,7 +1567,7 @@
         <p style="margin-top:0.3rem;">Vargas, J. B. (1977). <em>Sudor y sangre de quebracho</em>.</p>
         <p style="margin-top:0.3rem;">Walsh, R. (2007). Las ciudades fantasmas. En <em>El violento oficio de escribir</em>. Ediciones de La Flor.</p>
         <p style="margin-top:0.3rem;">Soriano, O. (1974). Los esclavos del quebracho. <em>La Opinion</em>, 19 de mayo.</p>
-        <p style="margin-top:0.3rem;"><em>Cristianismo y Revolucion</em>, julio de 1968: "Los hacheros".</p>
+        <p style="margin-top:0.3rem;"><em>Cristianismo y Revolucion</em>, julio de 1968: «Los hacheros».</p>
       </div>
       <div class="sidebar-card-inline">
         <div class="sidebar-card-label">Complementaria</div>
@@ -1898,330 +1584,10 @@
 </div><!-- /scroller -->
 
 <!-- ============ FOOTER ============ -->
-<script>
-  const scroller = document.getElementById('scroller');
-
-  // Prevent browser from restoring #scroller scroll position on refresh
-  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
-  // Clear hash so browser doesn't auto-scroll to a fragment on refresh
-  if (location.hash) { history.replaceState(null, '', location.pathname + location.search); }
-  scroller.scrollTop = 0;
-
-  // ---- Nav link intercept → scroll within scroller ----
-  const NAV_OFFSET = document.getElementById('nav').offsetHeight + 8; // nav height + small gap
-
-  function scrollToSection(id) {
-    const target = document.getElementById(id);
-    if (!target) return;
-    scroller.scrollTo({ top: target.offsetTop, behavior: 'smooth' });
-  }
-
-  function scrollToSubsection(id) {
-    const target = document.getElementById(id);
-    if (!target) return;
-    // Temporarily disable snap so the browser doesn't snap back to the section top
-    scroller.style.scrollSnapType = 'none';
-    scroller.scrollTo({ top: target.offsetTop - NAV_OFFSET, behavior: 'smooth' });
-    // Re-enable snap after the scroll animation completes
-    clearTimeout(scroller._snapRestoreTimer);
-    scroller._snapRestoreTimer = setTimeout(() => {
-      scroller.style.scrollSnapType = '';
-    }, 600);
-  }
-
-  // Main nav links
-  document.querySelectorAll('.nav-links a, .nav-brand').forEach(a => {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      scrollToSection(a.getAttribute('href').replace('#', ''));
-    });
-  });
-
-  // TOC section links within sections
-  document.querySelectorAll('.toc-section-link').forEach(link => {
-    link.addEventListener('click', function(e) {
-      const href = this.getAttribute('href');
-      if (!href || !href.startsWith('#')) return;
-      e.preventDefault();
-      scrollToSubsection(href.slice(1));
-      // Toggle expand if has children
-      const subId = this.dataset.toggleSub;
-      if (subId) {
-        const subNav = document.getElementById(subId);
-        if (subNav) { this.classList.toggle('expanded'); subNav.classList.toggle('expanded'); }
-      }
-    });
-  });
-
-  // Floating TOC links (if any re-added)
-  document.querySelectorAll('.toc-float a').forEach(a => {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      scrollToSubsection(a.getAttribute('href').replace('#', ''));
-    });
-  });
-
-  // TOC sub-links within sections
-  document.querySelectorAll('.toc-sub-link').forEach(link => {
-    link.addEventListener('click', e => {
-      const href = link.getAttribute('href');
-      if (!href || !href.startsWith('#')) return;
-      e.preventDefault();
-      scrollToSubsection(href.slice(1));
-    });
-  });
-
-  // Keyboard Home/End → jump to first/last section
-  const sectionIds = ['hero', 'sA', 'sB', 'sC', 'sC-timeline', 'sD', 'sE', 'biblio'];
-  document.addEventListener('keydown', e => {
-    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
-    if (e.code === 'Home') { e.preventDefault(); scrollToSection(sectionIds[0]); }
-    if (e.code === 'End') { e.preventDefault(); scrollToSection(sectionIds[sectionIds.length - 1]); }
-  });
-
-  // ---- Progress bar ----
-  const progress = document.getElementById('progress');
-  function updateProgress() {
-    const pct = (scroller.scrollTop / (scroller.scrollHeight - scroller.clientHeight)) * 100;
-    progress.style.width = Math.min(pct, 100) + '%';
-  }
-  scroller.addEventListener('scroll', updateProgress, { passive: true });
-
-  // ---- Active nav tracking ----
-  const sections = document.querySelectorAll('.section[id]');
-  const navLinks = document.querySelectorAll('.nav-links a');
-
-  function updateActive() {
-    let current = '';
-    const scrollMid = scroller.scrollTop + scroller.clientHeight * 0.4;
-    sections.forEach(s => {
-      if (s.offsetTop <= scrollMid) current = s.id;
-    });
-    // Also check hero
-    const hero = document.getElementById('hero');
-    if (hero && hero.offsetTop <= scrollMid && current === '') current = 'hero';
-    navLinks.forEach(a => { a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
-  }
-  scroller.addEventListener('scroll', updateActive, { passive: true });
-
-  // ---- Nav state: transparent over hero/section-covers, solid over content ----
-  const nav = document.getElementById('nav');
-  function updateNavBg() {
-    const mainHero = document.getElementById('hero');
-    const sectionCovers = document.querySelectorAll('.section-cover, .section-hero');
-    const navH = nav.offsetHeight;
-    const viewTop = scroller.scrollTop;
-    let overHome = false;
-    let overSection = false;
-    if (mainHero) {
-      const r = mainHero.getBoundingClientRect();
-      if (r.top < navH && r.bottom > 0) overHome = true;
-    }
-    sectionCovers.forEach(sc => {
-      const r = sc.getBoundingClientRect();
-      if (r.top < navH && r.bottom > 0) overSection = true;
-    });
-    nav.classList.toggle('over-home', overHome);
-    nav.classList.toggle('over-section', overSection && !overHome);
-  }
-  scroller.addEventListener('scroll', updateNavBg, { passive: true });
-  updateNavBg();
-
-  // ---- Fade-in observer ----
-  const fadeEls = document.querySelectorAll('.fade-in');
-  const fadeObserver = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } });
-  }, { root: scroller, threshold: 0.1 });
-  fadeEls.forEach(el => fadeObserver.observe(el));
-
-  // ---- Theme toggle ----
-  function toggleTheme() {
-    const root = document.documentElement;
-    const current = root.getAttribute('data-theme');
-    const btn = document.getElementById('themeBtn');
-    if (current === 'dark') { root.removeAttribute('data-theme'); btn.innerHTML = '&#9728;'; }
-    else if (current === 'light') { root.setAttribute('data-theme', 'dark'); btn.innerHTML = '&#9790;'; }
-    else {
-      if (window.matchMedia('(prefers-color-scheme: dark)').matches) { root.setAttribute('data-theme', 'light'); btn.innerHTML = '&#9728;'; }
-      else { root.setAttribute('data-theme', 'dark'); btn.innerHTML = '&#9790;'; }
-    }
-  }
-  if (window.matchMedia('(prefers-color-scheme: light)').matches) { document.getElementById('themeBtn').innerHTML = '&#9790;'; }
-
-  // ---- Section TOC scroll-spy ----
-  function setupSectionToc(sectionId) {
-    const section = document.getElementById(sectionId);
-    if (!section) return;
-    const tocNav = section.querySelector('.toc-section');
-    if (!tocNav) return;
-    const links = tocNav.querySelectorAll('.toc-section-link');
-    const targets = [...links].map(l => document.getElementById(l.getAttribute('href').slice(1))).filter(Boolean);
-    const obs = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          section.querySelectorAll('.toc-section-link[href="#' + e.target.id + '"]').forEach(l => l.classList.add('active'));
-          section.querySelectorAll('.toc-section-link:not([href="#' + e.target.id + '"])').forEach(l => l.classList.remove('active'));
-        }
-      });
-    }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
-    targets.forEach(t => obs.observe(t));
-  }
-  setupSectionToc('sA'); setupSectionToc('sB'); setupSectionToc('sC'); setupSectionToc('sD'); setupSectionToc('sE');
-
-  // ---- Carousel ----
-  function setupCarousel(id) {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const track = el.querySelector('.carousel-track');
-    const slides = el.querySelectorAll('.carousel-slide');
-    const dots = el.querySelectorAll('.carousel-dot');
-    let current = 0;
-    function goTo(n) {
-      current = ((n % slides.length) + slides.length) % slides.length;
-      track.style.transform = 'translateX(-' + (current * 100) + '%)';
-      dots.forEach((d, i) => d.classList.toggle('active', i === current));
-    }
-    el.querySelector('.carousel-btn.prev').addEventListener('click', () => goTo(current - 1));
-    el.querySelector('.carousel-btn.next').addEventListener('click', () => goTo(current + 1));
-    dots.forEach(d => d.addEventListener('click', () => goTo(parseInt(d.dataset.slide))));
-  }
-  setupCarousel('disputaCarousel');
-
-  // ---- Thesis carousel (Zarrilli) ----
-  (function() {
-    const el = document.getElementById('zarrilliCarousel');
-    if (!el) return;
-    const track = el.querySelector('.thesis-track');
-    const slides = el.querySelectorAll('.thesis-card');
-    const dots = el.querySelectorAll('.thesis-dot');
-    let current = 0;
-    function goTo(n) {
-      current = ((n % slides.length) + slides.length) % slides.length;
-      track.style.transform = 'translateX(-' + (current * 100) + '%)';
-      dots.forEach((d, i) => d.classList.toggle('active', i === current));
-    }
-    el.querySelector('.thesis-btn.prev').addEventListener('click', () => goTo(current - 1));
-    el.querySelector('.thesis-btn.next').addEventListener('click', () => goTo(current + 1));
-    dots.forEach(d => d.addEventListener('click', () => goTo(parseInt(d.dataset.slide))));
-  })();
-
-  // ---- Policy timeline filter/search ----
-  function setupPolFilter(timelineId) {
-    const container = document.getElementById(timelineId);
-    if (!container) return;
-    const entries = container.querySelectorAll('.pol-entry');
-    const btns = container.querySelectorAll('.pol-btn');
-    const search = container.querySelector('.pol-search');
-    const count = container.querySelector('.pol-count');
-    let activeType = 'all';
-
-    function update() {
-      let visible = 0;
-      const q = search ? search.value.toLowerCase().trim() : '';
-      entries.forEach(entry => {
-        const matchType = activeType === 'all' || entry.dataset.type === activeType;
-        const matchSearch = !q || (entry.dataset.search && entry.dataset.search.toLowerCase().includes(q));
-        entry.style.display = matchType && matchSearch ? '' : 'none';
-        if (matchType && matchSearch) visible++;
-      });
-      if (count) count.textContent = visible + ' / ' + entries.length;
-    }
-
-    btns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        btns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeType = btn.dataset.type;
-        update();
-      });
-    });
-
-    if (search) search.addEventListener('input', update);
-    update();
-  }
-  setupPolFilter('polTimeline');
-  setupPolFilter('sDPolTimeline');
-
-  // ---- Map viewer: scroll between maps + click to zoom lightbox ----
-  document.querySelectorAll('.map-viewer').forEach(viewer => {
-    const mapScroll = viewer.querySelector('.map-scroll');
-    const items = viewer.querySelectorAll('.map-item');
-    const dots = viewer.querySelectorAll('.map-dot');
-
-    function updateDots() {
-      const idx = Math.round(mapScroll.scrollLeft / mapScroll.clientWidth);
-      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
-    }
-    mapScroll.addEventListener('scroll', updateDots, { passive: true });
-
-    dots.forEach(dot => {
-      dot.addEventListener('click', () => {
-        const idx = parseInt(dot.dataset.index);
-        mapScroll.scrollTo({ left: idx * mapScroll.clientWidth, behavior: 'smooth' });
-      });
-    });
-
-    items.forEach(item => {
-      item.addEventListener('click', () => {
-        const lb = document.getElementById('mapLightbox');
-        const img = document.getElementById('mapLightboxImg');
-        img.src = item.dataset.map;
-        lb.dataset.scale = '1';
-        lb.dataset.tx = '0';
-        lb.dataset.ty = '0';
-        img.style.transform = 'translate(0px,0px) scale(1)';
-        lb.classList.add('open');
-      });
-    });
-  });
-
-  // ---- Lightbox: pan + zoom ----
-  (function() {
-    const lb = document.getElementById('mapLightbox');
-    const img = document.getElementById('mapLightboxImg');
-    const close = document.getElementById('mapLightboxClose');
-    let scale = 1, tx = 0, ty = 0, dragging = false, startX, startY, startTx, startTy;
-
-    function apply() { img.style.transform = `translate(${tx}px,${ty}px) scale(${scale})`; }
-
-    lb.addEventListener('wheel', e => {
-      e.preventDefault();
-      const delta = e.deltaY > 0 ? 0.8 : 1.25;
-      scale = Math.max(0.5, Math.min(scale * delta, 20));
-      apply();
-    }, { passive: false });
-
-    lb.addEventListener('mousedown', e => {
-      if (e.target === close) return;
-      dragging = true; startX = e.clientX; startY = e.clientY; startTx = tx; startTy = ty;
-    });
-    window.addEventListener('mousemove', e => {
-      if (!dragging) return;
-      tx = startTx + (e.clientX - startX);
-      ty = startTy + (e.clientY - startY);
-      apply();
-    });
-    window.addEventListener('mouseup', () => { dragging = false; });
-
-    lb.addEventListener('touchstart', e => {
-      if (e.touches.length === 1) {
-        dragging = true; startX = e.touches[0].clientX; startY = e.touches[0].clientY; startTx = tx; startTy = ty;
-      }
-    }, { passive: true });
-    lb.addEventListener('touchmove', e => {
-      if (!dragging || e.touches.length !== 1) return;
-      tx = startTx + (e.touches[0].clientX - startX);
-      ty = startTy + (e.touches[0].clientY - startY);
-      apply();
-    }, { passive: true });
-    lb.addEventListener('touchend', () => { dragging = false; });
-
-    function closeLb() { lb.classList.remove('open'); scale = 1; tx = 0; ty = 0; }
-    close.addEventListener('click', closeLb);
-    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) closeLb(); });
-  })();
-</script>
+  <script src="js/shared.js"></script>
+  <script src="js/inicio-del-fin.js"></script>
+  <script src="js/politica-forestal.js"></script>
+  <script src="js/crisis-reconversion.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,47 @@
+/* Policy timeline — crisis-reconversion.html only */
+
+.pol-ctrl { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 1rem; }
+.pol-btn { font-family: var(--body); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 3px; border: 1px solid var(--rule); background: transparent; color: var(--text-dim); cursor: pointer; transition: all 0.2s; }
+.pol-btn:hover { border-color: var(--accent); color: var(--accent); }
+.pol-btn.active { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
+.pol-btn.active[data-type="ley"] { background: var(--amber-dim); border-color: var(--amber); color: var(--amber); }
+.pol-btn.active[data-type="decreto"] { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
+.pol-btn.active[data-type="resolucion"] { background: rgba(78,154,112,0.12); border-color: #4E9A70; color: #4E9A70; }
+.pol-btn.active[data-type="medida"] { background: rgba(90,130,180,0.12); border-color: #5A82B4; color: #5A82B4; }
+.pol-btn.active[data-type="protesta"] { background: rgba(200,120,50,0.12); border-color: #C87832; color: #C87832; }
+.pol-btn.active[data-type="propuesta"] { background: rgba(100,160,100,0.12); border-color: #64A064; color: #64A064; }
+.pol-btn.active[data-type="nota"] { background: rgba(140,130,120,0.12); border-color: #8C8278; color: #8C8278; }
+.pol-btn.active[data-type="plan"] { background: rgba(90,130,180,0.12); border-color: #5A82B4; color: #5A82B4; }
+.pol-btn.active[data-type="expropiacion"] { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
+.pol-btn.active[data-type="diagnostico"] { background: rgba(200,120,50,0.12); border-color: #C87832; color: #C87832; }
+.pol-btn.active[data-type="reconversion"] { background: rgba(100,160,100,0.12); border-color: #64A064; color: #64A064; }
+.pol-btn.active[data-type="prensa"] { background: rgba(78,154,112,0.12); border-color: #4E9A70; color: #4E9A70; }
+.pol-btn.active[data-type="negociacion"] { background: rgba(123,107,165,0.12); border-color: #7B6BA5; color: #7B6BA5; }
+.pol-btn.active[data-type="politica"] { background: rgba(168,100,140,0.12); border-color: #A8648C; color: #A8648C; }
+.pol-search { font-family: var(--body); font-size: 0.82rem; padding: 0.3rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); color: var(--text); margin-left: auto; min-width: 160px; }
+.pol-search:focus { outline: none; border-color: var(--accent); }
+.pol-count { font-family: var(--body); font-size: 0.7rem; color: var(--muted); margin-bottom: 0.5rem; }
+.pol-entry { padding: 0.8rem 0; border-bottom: 1px solid var(--rule-light); }
+.pol-entry:last-child { border-bottom: none; }
+.pol-entry-header { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
+.pol-year { font-family: var(--body); font-size: 11px; font-weight: 700; color: var(--accent); }
+.pol-entry-body { font-size: .99rem; line-height: 1.62; }
+.pol-entry-body strong { color: var(--text); }
+.pol-entry-body p { margin-top: 0.3rem; margin-bottom: 0; color: var(--text-dim); font-size: 13px; max-width: 62ch; }
+.pol-entry-body .pol-source { font-family: var(--body); font-size: 10.5px; letter-spacing: 0.14em; color: var(--muted); margin-top: 0.3rem; }
+
+/* Tag type colors */
+.type-ley { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
+.type-decreto { background: var(--accent-glow); color: var(--accent); border-color: rgba(168,65,43,0.2); }
+.type-resolucion { background: rgba(78,154,112,0.12); color: #4E9A70; border-color: rgba(78,154,112,0.2); }
+.type-medida { background: rgba(90,130,180,0.12); color: #5A82B4; border-color: rgba(90,130,180,0.2); }
+.type-protesta { background: rgba(200,120,50,0.12); color: #C87832; border-color: rgba(200,120,50,0.2); }
+.type-propuesta { background: rgba(100,160,100,0.12); color: #64A064; border-color: rgba(100,160,100,0.2); }
+.type-nota { background: rgba(140,130,120,0.12); color: #8C8278; border-color: rgba(140,130,120,0.2); }
+.type-plan { background: rgba(90,130,180,0.12); color: #5A82B4; border-color: rgba(90,130,180,0.2); }
+.type-expropiacion { background: var(--accent-glow); color: var(--accent); border-color: rgba(168,65,43,0.2); }
+.type-diagnostico { background: rgba(200,120,50,0.12); color: #C87832; border-color: rgba(200,120,50,0.2); }
+.type-reconversion { background: rgba(100,160,100,0.12); color: #64A064; border-color: rgba(100,160,100,0.2); }
+.type-prensa { background: rgba(78,154,112,0.12); color: #4E9A70; border-color: rgba(78,154,112,0.2); }
+.type-negociacion { background: rgba(123,107,165,0.12); color: #7B6BA5; border-color: rgba(123,107,165,0.2); }
+.type-politica { background: rgba(168,100,140,0.12); color: #A8648C; border-color: rgba(168,100,140,0.2); }
