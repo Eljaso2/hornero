@@ -220,7 +220,7 @@
 
     /* Carousel */
     .carousel { position: relative; margin: 1.5rem 0; max-width: 520px; }
-    .carousel-track { display: flex; overflow: hidden; border-radius: 6px; border: 1px solid var(--rule); }
+    .carousel-track { display: flex; overflow: hidden; border-radius: 6px; border: 1px solid var(--rule); transition: transform 0.4s ease; }
     .carousel-slide { min-width: 100%; transition: transform 0.4s ease; }
     .carousel-slide img { width: 100%; display: block; }
     .carousel-caption { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
@@ -437,7 +437,7 @@
         El mercado mundial de taninos vegetales era inelástico: consumía unas <strong>400.000 toneladas anuales</strong>. Hacia 1936&ndash;38, el quebracho dominaba con el <strong>61,7%</strong> del mercado; la mimosa africana apenas alcanzaba el <strong>10,4%</strong>. Para 1958, el quebracho había caído al <strong>42,2%</strong> y la mimosa subía al <strong>36,3%</strong>: desplazamiento estratégico impulsado por el cultivo planificado de <em>Acacia mearnsii</em> en Sudáfrica, Kenia y Rodesia. The Forestal controlaba simultáneamente más de la mitad del quebracho argentino y la mayor parte de la mimosa africana: usaba el quebracho como trampolín para introducir la mimosa.
       </p>
       <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
-        <iframe src="estadistica-tanino-1948.html?tab=global" style="width:100%; height:100%; border:none;" title="Evolución de cuotas del mercado mundial por especie"></iframe>
+        <iframe src="estadistica-tanino-global.html" style="width:100%; height:100%; border:none;" title="Evolución de cuotas del mercado mundial por especie"></iframe>
       </div>
     </div>
 
@@ -447,7 +447,7 @@
         La industria taninera argentina tenía una capacidad instalada de <strong>~356.000 toneladas anuales</strong> (1.489 ton/día) distribuidas en 21 fábricas. El Decreto 23.451 de 1948 asignaba cuotas aparentemente dispersas entre ellas, pero el Decreto 4536 de 1959 reveló la concentración real: el <strong>Grupo Mimosa / Protan (La Forestal)</strong> controlaba el <strong>57,6%</strong>; el <strong>Grupo Castaño</strong> (Progil, Dubosc, Ledoga) el <strong>21,1%</strong>. En conjunto, el <strong>78,7%</strong> de la producción quedaba supeditado a intereses corporativos internacionales que manejaban las alternativas de la mimosa y el castaño.
       </p>
       <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
-        <iframe src="estadistica-tanino-1948.html?tab=nacional" style="width:100%; height:100%; border:none;" title="Fábricas y grupos de control (1948 vs 1959)"></iframe>
+        <iframe src="estadistica-tanino-nacional.html" style="width:100%; height:100%; border:none;" title="Fábricas y grupos de control (1948 vs 1959)"></iframe>
       </div>
     </div>
 
@@ -457,7 +457,7 @@
         Las exportaciones argentinas de extracto de quebracho recorrieron una curva dramática: de <strong>~1.000 toneladas anuales</strong> en 1895 al <strong>pico histórico de 252.000 toneladas en 1934</strong>, durante el 3° Pool taninero. El rebote de postguerra alcanzó <strong>232.000 toneladas en 1946</strong>, pero a partir de 1948 la combinación del impuesto del IAPI y la ofensiva de la mimosa hundió las exportaciones hasta <strong>~115.000 toneladas en 1970</strong>, con cierre masivo de plantas y desestructuración productiva en toda la región.
       </p>
       <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
-        <iframe src="estadistica-tanino-1948.html?tab=tendencia" style="width:100%; height:100%; border:none;" title="Tendencia exportadora 1895-1970"></iframe>
+        <iframe src="estadistica-tanino-tendencia.html" style="width:100%; height:100%; border:none;" title="Tendencia exportadora 1895-1970"></iframe>
       </div>
     </div>
 
@@ -467,7 +467,7 @@
         Cuarenta y un años de carteles, guerras y transformaciones. Se sucedieron <strong>3 acuerdos de cartelización</strong> (Pools de 1919, 1927 y 1935), <strong>3 impactos geopolíticos</strong> (Primera Guerra, Segunda Guerra, Guerra de Corea) y la <strong>ofensiva de la mimosa</strong> entre 1950 y 1962, que provocó el crecimiento de la producción africana y el cierre de fábricas argentinas. La cronología permite recorrer los eventos clave que marcaron el destino de la industria taninera.
       </p>
       <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
-        <iframe src="estadistica-tanino-1948.html?tab=cronologia" style="width:100%; height:100%; border:none;" title="Cronología 1914-1955"></iframe>
+        <iframe src="estadistica-tanino-cronologia.html" style="width:100%; height:100%; border:none;" title="Cronología 1914-1955"></iframe>
       </div>
     </div>
   </div>
@@ -514,6 +514,7 @@
       <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--amber);">
         <strong>1944 &mdash; Primeros convenios colectivos</strong><br>
         Los convenios colectivos de trabajo reemplazaron el paternalismo empresario. El trabajo a destajo fue reemplazado por jornales fijos mediante convenio con las entidades gremiales. La Forestal argumentaria despues que los jornales fijos &laquo;habian fracasado completamente&raquo; y encarecieron la produccion. <em>Fuente: Tercer tomo, linea 1611; El Litoral.</em>
+        <img src="convenio-colectivo-1944.png" alt="Convenio colectivo 1944" style="width:100%; border-radius:6px; margin-top:0.8rem;">
       </li>
       <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--amber);">
         <strong>Diciembre 1946 &mdash; Cia. Argentina de Quebracho (Formosa): defensa del decreto 33.302</strong><br>
@@ -522,6 +523,7 @@
       <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--amber);">
         <strong>Junio 1947 &mdash; Visita del gobernador Waldino Suarez a la zona norte</strong><br>
         En Tacuareni: recibido por el sindicato del azucar (Saturnino Rojas) y caneros. Proyecto de compra estatal del Ingenio Tacuareni: &laquo;al parecer hay un proyecto del ejecutivo de adquirir el ingenio. Los caneros manifestaron su apoyo a la iniciativa de compra por parte del Estado.&raquo; En Villa Guillermina: banquete de La Forestal, hablo el gerente Leopoldo Galibert; almuerzo popular con 1.500 comensales. Visito el Ingenio Arno en Villa Ocampo. En Tartagal un boyscout lo bautizo &laquo;Gobernador de los obreros&raquo;. <em>Fuente: El Litoral 26&ndash;27/6/1947; El Orden 27&ndash;28/6/1947; Tercer tomo, lineas 1141&ndash;1171.</em>
+        <img src="waldino-suarez-1947.png" alt="Visita del gobernador Waldino Suárez, 1947" style="width:100%; border-radius:6px; margin-top:0.8rem;">
       </li>
       <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--amber);">
         <strong>1947&ndash;1948 &mdash; Espionaje estatal contra los obreros</strong><br>
@@ -2035,6 +2037,24 @@
     targets.forEach(t => observer.observe(t));
   }
   setupSectionToc('sA'); setupSectionToc('sB'); setupSectionToc('sC'); setupSectionToc('sD'); setupSectionToc('sE');
+
+  // Carousel
+  function setupCarousel(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const slides = el.querySelectorAll('.carousel-slide');
+    const dots = el.querySelectorAll('.carousel-dot');
+    let current = 0;
+    function goTo(n) {
+      current = ((n % slides.length) + slides.length) % slides.length;
+      slides.forEach(s => s.style.transform = 'translateX(-' + (current * 100) + '%)');
+      dots.forEach((d, i) => d.classList.toggle('active', i === current));
+    }
+    el.querySelector('.carousel-btn.prev').addEventListener('click', () => goTo(current - 1));
+    el.querySelector('.carousel-btn.next').addEventListener('click', () => goTo(current + 1));
+    dots.forEach(d => d.addEventListener('click', () => goTo(parseInt(d.dataset.slide))));
+  }
+  setupCarousel('disputaCarousel');
 
   // TOC sub-links: toggle expand + scroll
   document.querySelectorAll('.toc-section-link.has-children').forEach(link => {
