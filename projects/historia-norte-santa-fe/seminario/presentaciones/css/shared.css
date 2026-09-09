@@ -276,6 +276,8 @@ body {
 .sidebar-card-inline p { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); }
 .sidebar-card-inline .stat { font-family: var(--serif); font-size: 2rem; color: var(--accent); line-height: 1; }
 .sidebar-card-inline .stat-label { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.25rem; }
+.sidebar-card-inline blockquote.pull { max-width: none; margin-left: auto; margin-right: auto; }
+.sidebar-card-inline blockquote.pull p { font-size: clamp(1.1rem, 2vw, 1.35rem); }
 
 /* Badge styles */
 .badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 3px; border: 1px solid transparent; }
