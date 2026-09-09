@@ -73,11 +73,11 @@
 
     .progress { position: fixed; top: 0; left: 0; height: 3px; z-index: 100; background: var(--accent); width: 0%; transition: width 0.1s linear; }
 
-    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: transparent; transition: transform 0.3s ease; }
-    .nav.scrolled { background: rgba(22,18,15,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-    @media (prefers-color-scheme: light) { .nav.scrolled { background: rgba(245,240,232,0.9); } }
-    :root[data-theme="light"] .nav.scrolled { background: rgba(245,240,232,0.9); }
-    :root[data-theme="dark"] .nav.scrolled { background: rgba(22,18,15,0.85); }
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: rgba(22,18,15,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: background 0.3s ease, backdrop-filter 0.3s ease; }
+    .nav.over-hero { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+    @media (prefers-color-scheme: light) { .nav { background: rgba(245,240,232,0.9); } .nav.over-hero { background: transparent; } }
+    :root[data-theme="light"] .nav { background: rgba(245,240,232,0.9); } :root[data-theme="light"] .nav.over-hero { background: transparent; }
+    :root[data-theme="dark"] .nav { background: rgba(22,18,15,0.85); } :root[data-theme="dark"] .nav.over-hero { background: transparent; }
 
     .nav-inner { margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
     .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
@@ -375,8 +375,7 @@
         <a href="#" class="toc-sub-link" data-iframe-tab="tendencia">Tendencia</a>
         <a href="#" class="toc-sub-link" data-iframe-tab="cronologia">Cronología</a>
       </div>
-      <a href="#a-disputa" class="toc-section-link">Disputa social</a>
-      <a href="#a-politicas" class="toc-section-link">Políticas sociales</a>
+      <a href="#a-disputa" class="toc-section-link">De la Forestal Benefactora al Peronismo</a>
     </nav>
     <div class="toc-content">
 
@@ -472,11 +471,8 @@
     <p style="margin-top:0.8rem; padding:1rem; background:var(--surface-2); border-radius:4px; font-family:var(--body); font-size:0.82rem; color:var(--text-dim);">
       <em>Imagenes/documentos a incluir:</em> Foto huelgas 1936 &mdash; Noticia asesinato Rogelio Lamazon &mdash; Convenio Colectivo 1944 &mdash; Documento reservado: acto CGT 1950
     </p>
-  </div>
 
-  <!-- 4: Politicas sociales (pre-1949) -->
-  <div class="toc-subsection" id="a-politicas">
-    <h3>Politicas sociales del peronismo &mdash; antes del cierre (1943&ndash;1948)</h3>
+    <h3>Políticas sociales del peronismo &mdash; antes del cierre (1943&ndash;1948)</h3>
     <p style="margin-bottom:1rem; color:var(--text-dim); font-size:0.92rem;">
       El peronismo llego al norte santafesino como un intento de avanzar sobre el paternalismo empresario con conquistas sociales y convenios colectivos. Estos son los documentos y hechos cronologicos anteriores a la crisis de cierres de 1949. Lo que vino despues &mdash;la cooptacion sindical, las negociaciones bajo amenaza de cierre, la expulsion de los comunistas&mdash; se ve en la sección Crisis y reconversión.
     </p>
@@ -507,7 +503,7 @@
         El presidente del Consejo Economico, Miranda, resolvio aumentar de 160 a 260 dolares FOB. Consecuencia: 21 meses sin ventas, compradores desviados a la mimosa. El tratamiento cambiario agravaba la situacion: 3,5$/US$ cuando valia 8&ndash;10. Marzorati comprendio despues por que La Forestal oponia &laquo;debil reaccion&raquo;: favorecia su plan de expansion de la mimosa. <em>Fuente: Marzorati 1960; Tercer tomo.</em>
       </li>
     </ul>
-  </div>
+  </div><!-- /a-disputa -->
 
     </div><!-- /toc-content -->
   </div><!-- /split-toc -->
@@ -1949,7 +1945,7 @@
   }
   window.addEventListener('scroll', updateActive, { passive: true });
 
-  // Nav scrolled state (transparent over hero/section-heroes, solid elsewhere)
+  // Nav state: transparent only over hero/section-heroes, solid over content
   const nav = document.getElementById('nav');
   function updateNavBg() {
     const mainHero = document.getElementById('hero');
@@ -1964,7 +1960,7 @@
       const r = sh.getBoundingClientRect();
       if (r.top < navH && r.bottom > 0) overHero = true;
     });
-    nav.classList.toggle('scrolled', !overHero);
+    nav.classList.toggle('over-hero', overHero);
   }
   window.addEventListener('scroll', updateNavBg, { passive: true });
   updateNavBg();
