@@ -1026,19 +1026,17 @@
 <section class="section fade-in" id="sD">
   <h2 class="section-num">Crisis y lucha por la reconversion productiva</h2>
 
-  <div class="split">
-    <div class="split-main">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#d-marco" class="toc-section-link active">Marco</a>
+      <a href="#d-crono" class="toc-section-link">Cronología</a>
+      <a href="#d-politica" class="toc-section-link">Política social</a>
+      <a href="#d-acevedo" class="toc-section-link">Informe Comisión 1964</a>
+    </nav>
+    <div class="toc-content">
 
-      <!-- TAB BAR -->
-      <div class="tab-bar" id="sDTabs">
-        <button class="tab-btn active" data-tab="d-marco">Marco</button>
-        <button class="tab-btn" data-tab="d-crono">Cronologia</button>
-        <button class="tab-btn" data-tab="d-politica">Politica social</button>
-        <button class="tab-btn" data-tab="d-acevedo">Informe Comisi&oacute;n 1964</button>
-      </div>
-
-      <!-- TAB 1: Marco -->
-      <div class="tab-panel active" id="d-marco">
+      <!-- Marco -->
+      <div class="toc-subsection" id="d-marco">
         <h3>La consolidacion de nuevos actores</h3>
         <p>
           En el marco de la consolidacion y aparicion de nuevos actores &mdash;las comunas locales, los sindicatos fortalecidos (FATITA), un Estado planificador y dirigista&mdash;, la pregunta central de este eje es: &#191;cuales fueron las alternativas y discusiones en torno a la reconversion productiva de un territorio como el norte santafesino? La salida de La Forestal no solo destruyo la economia regional: abrio un espacio politico para que otros actores propusieran modelos alternativos de desarrollo.
@@ -1092,8 +1090,8 @@
         </p>
       </div>
 
-      <!-- TAB 2: Cronologia -->
-      <div class="tab-panel" id="d-crono">
+      <!-- Cronología -->
+      <div class="toc-subsection" id="d-crono">
         <div id="sDPolTimeline">
           <div class="pol-ctrl">
             <button class="pol-btn active" data-type="all">Todas</button>
@@ -1882,12 +1880,22 @@
   }
   window.addEventListener('scroll', updateActive, { passive: true });
 
-  // Nav scrolled state (transparent over hero, solid after)
+  // Nav scrolled state (transparent over hero/section-heroes, solid elsewhere)
   const nav = document.getElementById('nav');
   function updateNavBg() {
-    const hero = document.getElementById('hero');
-    const heroBottom = hero ? hero.getBoundingClientRect().bottom : 0;
-    nav.classList.toggle('scrolled', heroBottom <= 0);
+    const mainHero = document.getElementById('hero');
+    const sectionHeroes = document.querySelectorAll('.section-hero');
+    const navH = nav.offsetHeight;
+    let overHero = false;
+    if (mainHero) {
+      const r = mainHero.getBoundingClientRect();
+      if (r.top < navH && r.bottom > 0) overHero = true;
+    }
+    sectionHeroes.forEach(sh => {
+      const r = sh.getBoundingClientRect();
+      if (r.top < navH && r.bottom > 0) overHero = true;
+    });
+    nav.classList.toggle('scrolled', !overHero);
   }
   window.addEventListener('scroll', updateNavBg, { passive: true });
   updateNavBg();
