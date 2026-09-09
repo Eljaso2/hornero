@@ -105,9 +105,9 @@
     .grain-overlay svg { width: 100%; height: 100%; }
 
     .hero {
-      min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end;
+      height: 100vh; display: flex; flex-direction: column; justify-content: flex-end;
       padding: 5rem var(--pad-x) 1.5rem; position: relative; overflow: hidden;
-      scroll-snap-align: start;
+      scroll-snap-align: start; scroll-snap-stop: always;
     }
     .hero-bg {
       position: absolute; inset: 0; z-index: 0;
@@ -226,10 +226,11 @@
     .toc-subsection { margin-bottom: 3rem; padding-top: 0.5rem; scroll-margin-top: 5rem; }
 
     /* Carousel */
-    .carousel { position: relative; margin: 1.5rem 0; max-width: 520px; width: 100%; }
-    .carousel-track { display: flex; overflow: hidden; border-radius: 6px; border: 1px solid var(--rule); transition: transform 0.4s ease; width: 100%; }
-    .carousel-slide { min-width: 100%; flex-shrink: 0; aspect-ratio: 16/10; overflow: hidden; background: var(--surface); }
-    .carousel-slide img { width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; }
+    .carousel { position: relative; margin: 1.5rem 0; }
+    .carousel-viewport { overflow: hidden; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); }
+    .carousel-track { display: flex; width: 100%; transition: transform 0.4s ease; }
+    .carousel-slide { flex: 0 0 100%; }
+    .carousel-slide img { width: 100%; height: auto; display: block; }
     .carousel-caption { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
     .carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2rem; height: 2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; transition: background 0.2s; z-index: 2; }
     .carousel-btn:hover { background: var(--accent); }
@@ -489,13 +490,15 @@
     </p>
 
     <div class="carousel" id="disputaCarousel">
-      <div class="carousel-track">
-        <div class="carousel-slide"><img src="huelgas-1936.png" alt="Huelgas en el norte santafesino, 1936"></div>
-        <div class="carousel-slide"><img src="balean-1936.png" alt="Balean a obreros durante las huelgas de 1936"></div>
-        <div class="carousel-slide"><img src="asesinato-lamazon.png" alt="Noticia del asesinato de Rogelio Lamazon, c. 1940"></div>
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="huelgas-1936.png" alt="Huelgas en el norte santafesino, 1936"></div>
+          <div class="carousel-slide"><img src="balean-1936.png" alt="Balean a obreros durante las huelgas de 1936"></div>
+          <div class="carousel-slide"><img src="asesinato-lamazon.png" alt="Noticia del asesinato de Rogelio Lamazon, c. 1940"></div>
+        </div>
+        <button class="carousel-btn prev" aria-label="Anterior">&#8249;</button>
+        <button class="carousel-btn next" aria-label="Siguiente">&#8250;</button>
       </div>
-      <button class="carousel-btn prev" aria-label="Anterior">&#8249;</button>
-      <button class="carousel-btn next" aria-label="Siguiente">&#8250;</button>
       <div class="carousel-dots">
         <button class="carousel-dot active" data-slide="0" aria-label="Imagen 1"></button>
         <button class="carousel-dot" data-slide="1" aria-label="Imagen 2"></button>
@@ -563,7 +566,7 @@
 
   <p>Uno de los factores menos visibilizados pero mas determinantes de la decision de La Forestal de salir del pais fue la politica forestal &mdash;o mas bien, la ausencia de una politica forestal eficaz durante decadas, seguida de una legislacion tardia que la empresa ya no necesitaba cumplir porque estaba en proceso de retirada.</p>
 
-  <div class="split split-toc">
+  <div class="split split-toc no-sidebar">
     <nav class="toc-section">
       <a href="#b-marco" class="toc-section-link active">Ecología y Poder</a>
       <a href="#b-zarrilli" class="toc-section-link">Tesis de Zarrilli</a>
@@ -838,7 +841,7 @@
 <section class="section" id="sC">
   <h2 class="section-num">Política imperial: la salida sin consecuencias</h2>
 
-  <div class="split split-toc">
+  <div class="split split-toc no-sidebar">
     <nav class="toc-section">
       <a href="#c-imperial" class="toc-section-link active">Política imperial</a>
       <a href="#c-empresa" class="toc-section-link">La empresa</a>
@@ -851,6 +854,16 @@
       <p>
         The Forestal Land, Timber and Railways Co. Ltd., constituida en Londres en 1906 con capital britanico, era la casa matriz que controlaba La Forestal Argentina. El Segundo Conde de Selborne presidio la estrategia de relocalizacion. El directorio &mdash;con figuras como Stanley, Kieff, Rueff y Erlanger&mdash; operaba desde la City londinense, tomando decisiones que afectaban a decenas de miles de obreros a 10.000 kilometros de distancia. Hicks documento la evasion fiscal: en 1930, la empresa transfirio ganancias de Argentina a Londres para evitar impuestos, vaciando la subsidiaria argentina.
       </p>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Estructura corporativa</div>
+        <p><strong>The Forestal Land, Timber &amp; Railways Co. Ltd.</strong> (Londres, 1906)</p>
+        <p style="margin-top:0.3rem;"><strong>Presidente:</strong> 2do Conde de Selborne</p>
+        <p style="margin-top:0.2rem;"><strong>Directores:</strong> Stanley, Kieff, Rueff, Erlanger</p>
+        <p style="margin-top:0.3rem;"><strong>Subsidiarias africanas:</strong> SATEC, NTEC, Nairobi Wattle, East African Tanning</p>
+        <p style="margin-top:0.3rem;"><strong>Control:</strong> 57% del quebracho arg. + mayoria de la mimosa africana</p>
+      </div>
+
       <p>
         El Foreign Office respaldo la estrategia desde 1914. Cowen muestra que la relocalizacion no fue una decision empresarial aislada sino una politica imperial: el gobierno britanico facilito la transferencia de operaciones de Argentina a Africa porque respondia a los intereses estrategicos del Commonwealth. The Forestal controlaba el 57% del quebracho argentino y simultaneamente la mayor parte de la mimosa africana: era un monopolio dentro de un duopolio, con los dos pies en mercados complementarios.
       </p>
@@ -862,6 +875,30 @@
       <p>
         La inversion desplazada fue masiva: de 900.000 libras esterlinas en mimosa en 1938 a 9,2 millones en 1958, mientras la inversion en Argentina caia de 6,5 millones a 5 millones. Los competidores de la mimosa controlaban el 78,7% de la industria quebrachera argentina: usaban el quebracho como trampolin para introducir la mimosa.
       </p>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Inversion desplazada</div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.8rem; margin-top:0.5rem;">
+          <div>
+            <div style="font-family:var(--body); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Mimosa (Africa)</div>
+            <div class="stat" style="font-size:1.4rem;">&#163;9,2M</div>
+            <div class="stat-label">1958 (desde &#163;900K en 1938)</div>
+          </div>
+          <div>
+            <div style="font-family:var(--body); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Quebracho (Arg.)</div>
+            <div class="stat" style="font-size:1.4rem; color:var(--amber);">&#163;5M</div>
+            <div class="stat-label">1958 (desde &#163;6,5M en 1938)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Conflicto de interes</div>
+        <p>The Forestal controlaba simultaneamente:</p>
+        <p style="margin-top:0.3rem;"><strong style="color:var(--accent);">55,2%</strong> del quebracho argentino</p>
+        <p style="margin-top:0.2rem;"><strong style="color:var(--amber);">+60%</strong> de la mimosa africana</p>
+        <p style="margin-top:0.4rem;">Los competidores de la mimosa controlaban el <strong>78,7%</strong> de la industria quebrachera argentina.</p>
+      </div>
 
       <div class="data-table-wrap">
         <table class="data-table">
@@ -1143,7 +1180,7 @@
 <section class="section" id="sD">
   <h2 class="section-num">Crisis y lucha por la reconversion productiva</h2>
 
-  <div class="split split-toc">
+  <div class="split split-toc no-sidebar">
     <nav class="toc-section">
       <a href="#d-marco" class="toc-section-link active">Marco</a>
       <a href="#d-crono" class="toc-section-link">Cronología</a>
@@ -1613,6 +1650,22 @@
         El departamento de Vera &mdash;donde se concentraban La Gallareta, Calchaqui y los obrajes&mdash; fue el mas castigado: su poblacion <strong>cayo del 41,8% al 23,1%</strong> del total regional entre 1914 y 1960. Vera se convirtio en centro receptor transitorio del exodo rural, generando villas miserias en sus alrededores como paso previo a la emigracion definitiva hacia los grandes centros urbanos del litoral. Reconquista, en cambio, se beneficio parcialmente: crecio de 12.729 (1947) a 19.000 (1960) gracias a la diversificacion productiva, pero parte del exodo que absorbio &laquo;no pudo insertarse productivamente, generandose nucleos de poblaciones marginales&raquo; (Trumper, 1977).
       </p>
 
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Despoblamiento</div>
+        <div class="stat">-59%</div>
+        <div class="stat-label">Villa Guillermina: de 7.500 a 3.100 hab. (censo 1947&#8594;1960)</div>
+        <p style="margin-top:0.5rem;">Tartagal: -82% &mdash; Vera: -4,6% (depto.)</p>
+        <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">Trumper 1977 (censo); Zarrilli</p>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Secuencia del exodo</div>
+        <p><strong>1949:</strong> Villa Guillermina cierra</p>
+        <p style="margin-top:0.25rem;"><strong>1950-51:</strong> Tartagal y Col. Baranda</p>
+        <p style="margin-top:0.25rem;"><strong>1955:</strong> Villa Ana</p>
+        <p style="margin-top:0.25rem;"><strong>1963:</strong> La Gallareta (ultima)</p>
+      </div>
+
       <div class="data-table-wrap" style="margin-top:1rem;">
         <table class="data-table">
           <caption>Poblacion del norte santafesino por departamento &mdash; Censos nacionales (Trumper, 1977)</caption>
@@ -1670,6 +1723,23 @@
       <p>
         Páginas adentro, el diario informaba que las autoridades del Ferrocarril Belgrano anunciaron el cierre del ramal Intiyaco–Villa Guillermina. Esa línea de 90 km servía a las fábricas y ya no la necesitarían. El cierre del ramal se haría el 16 de mayo por deficitario (<em>El Litoral</em>, 23 de abril). Pero el 25 de abril, el interventor Vázquez anunció la solución: los talleres continuarían con sus actividades «por todo el tiempo que sea necesario para dar un corte definitivo a la cuestión». FFCC Argentinos se pondría en contacto con los empresarios para proponer nuevos contratos del tipo «ajuste alzado» o adjudicaciones por licitación. En los febriles días de gestiones, todo comenzó con una nota del interventor al presidente de FFCC Argentinos; el asunto se zanjó en una reunión con el ministro de Bienestar Social, los titulares de Secretaría de Industria y Comercio Interior, Asistencia y Promoción de la Comunidad, Transportes, funcionarios de FFCCA y directivos del Banco Industrial. Además, una firma de Granadero Baigorria propuso instalar unas 80 máquinas para confección de ropa de trabajo con venta en el mercado local (<em>El Litoral</em>, 25 de abril de 1969).
       </p>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Ocampazo: abril 1969</div>
+        <p><strong>5/4:</strong> Presidencia: "no se desmantelaran"</p>
+        <p style="margin-top:0.25rem;"><strong>19/4:</strong> Obreros ocupan talleres. Ollas populares</p>
+        <p style="margin-top:0.25rem;"><strong>20/4:</strong> Desalojo voluntario. Policia y guardia rural</p>
+        <p style="margin-top:0.25rem;"><strong>22/4:</strong> MFC repudia cierre</p>
+        <p style="margin-top:0.25rem;"><strong>23/4:</strong> Cierre ramal Intiyaco-Guillermina (90 km)</p>
+        <p style="margin-top:0.25rem;"><strong>25/4:</strong> Solucion: nuevos contratos FFCC</p>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Resistencia</div>
+        <p><strong>Ocampazo (1969)</strong> — Primera pueblada del norte santafesino</p>
+        <p style="margin-top:0.3rem;"><strong>Mujeres tejedoras</strong> — Taller cooperativo de Fortin Olmos (1963-1975)</p>
+        <p style="margin-top:0.3rem;"><strong>Padre Yacuzzi</strong> — Curas tercermundistas, cooperativismo</p>
+      </div>
 
       <h3>La toma de La Gallareta SAICA (1972)</h3>
       <p>
@@ -1959,18 +2029,6 @@
 </div><!-- /scroller -->
 
 <!-- ============ FOOTER ============ -->
-<footer class="footer">
-  <div>
-    <strong style="color:var(--text-dim); font-size:0.8rem;">Seminario Permanente de Historia del Norte de Santa Fe (1870-1983)</strong><br>
-    Investigacion, Conceptos, Archivos y Memorias<br>
-    1ra edicion &#183; 2026
-  </div>
-  <div style="text-align:right;">
-    Coordinacion: A. Jasinski &#183; L. Sanchez &#183; C. Di Croce &#183; G. Sanchez &#183; J. Rios Solis<br>
-    <a href="#hero">Volver al inicio &#8593;</a>
-  </div>
-</footer>
-
 <script>
   const scroller = document.getElementById('scroller');
 
