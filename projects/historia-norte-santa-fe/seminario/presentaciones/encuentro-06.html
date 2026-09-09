@@ -73,7 +73,11 @@
 
     .progress { position: fixed; top: 0; left: 0; height: 3px; z-index: 100; background: var(--accent); width: 0%; transition: width 0.1s linear; }
 
-    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: url('tapA.png') center center / cover no-repeat; background-attachment: fixed; transition: transform 0.3s ease; }
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: transparent; transition: transform 0.3s ease; }
+    .nav.scrolled { background: rgba(22,18,15,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+    @media (prefers-color-scheme: light) { .nav.scrolled { background: rgba(245,240,232,0.9); } }
+    :root[data-theme="light"] .nav.scrolled { background: rgba(245,240,232,0.9); }
+    :root[data-theme="dark"] .nav.scrolled { background: rgba(22,18,15,0.85); }
 
     .nav-inner { max-width: var(--max-w); margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
     .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
@@ -320,6 +324,7 @@
 
 <!-- ============ A — PERONISMO Y REACCIÓN ============ -->
 <section class="section fade-in" id="sA">
+  <h2 class="section-num">Inicio del Fin</h2>
 
   <!-- TAB BAR -->
   <div class="tab-bar" id="sATabs" style="margin-bottom:1.5rem;">
@@ -426,7 +431,7 @@
 
 <!-- ============ B — POLÍTICA FORESTAL ============ -->
 <section class="section fade-in" id="sB">
-  <h2 class="section-num">Inicio del Fin</h2>
+  <h2 class="section-num">Política forestal y agotamiento del bosque</h2>
 
   <p>Uno de los factores menos visibilizados pero mas determinantes de la decision de La Forestal de salir del pais fue la politica forestal &mdash;o mas bien, la ausencia de una politica forestal eficaz durante decadas, seguida de una legislacion tardia que la empresa ya no necesitaba cumplir porque estaba en proceso de retirada. La pregunta que guia este eje es: &#191;como interactuaron las politicas estatales sobre el bosque con la estrategia empresarial de La Forestal?</p>
 
@@ -1866,6 +1871,16 @@
     navLinks.forEach(a => { a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
   }
   window.addEventListener('scroll', updateActive, { passive: true });
+
+  // Nav scrolled state (transparent over hero, solid after)
+  const nav = document.getElementById('nav');
+  function updateNavBg() {
+    const hero = document.getElementById('hero');
+    const heroBottom = hero ? hero.getBoundingClientRect().bottom : 0;
+    nav.classList.toggle('scrolled', heroBottom <= 0);
+  }
+  window.addEventListener('scroll', updateNavBg, { passive: true });
+  updateNavBg();
 
   // Fade-in observer
   const fadeEls = document.querySelectorAll('.fade-in');
