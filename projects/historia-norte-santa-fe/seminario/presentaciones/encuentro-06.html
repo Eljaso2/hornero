@@ -118,13 +118,13 @@
     @media (max-width: 768px) { .hero-bg { background-attachment: scroll; } }
     .hero-bg::after {
       content: ''; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(22,18,15,0.55) 0%, rgba(22,18,15,0.1) 30%, rgba(22,18,15,0.5) 60%, rgba(22,18,15,0.96) 100%);
+      background: linear-gradient(180deg, rgba(22,18,15,0.55) 0%, rgba(22,18,15,0.1) 30%, rgba(22,18,15,0.5) 60%, var(--ground) 100%);
     }
     @media (prefers-color-scheme: light) {
-      .hero-bg::after { background: linear-gradient(180deg, rgba(245,240,232,0.5) 0%, rgba(245,240,232,0.1) 30%, rgba(245,240,232,0.5) 60%, rgba(245,240,232,0.96) 100%); }
+      .hero-bg::after { background: linear-gradient(180deg, rgba(245,240,232,0.5) 0%, rgba(245,240,232,0.1) 30%, rgba(245,240,232,0.5) 60%, var(--ground) 100%); }
     }
-    :root[data-theme="light"] .hero-bg::after { background: linear-gradient(180deg, rgba(245,240,232,0.5) 0%, rgba(245,240,232,0.1) 30%, rgba(245,240,232,0.5) 60%, rgba(245,240,232,0.96) 100%); }
-    :root[data-theme="dark"] .hero-bg::after { background: linear-gradient(180deg, rgba(22,18,15,0.55) 0%, rgba(22,18,15,0.1) 30%, rgba(22,18,15,0.5) 60%, rgba(22,18,15,0.96) 100%); }
+    :root[data-theme="light"] .hero-bg::after { background: linear-gradient(180deg, rgba(245,240,232,0.5) 0%, rgba(245,240,232,0.1) 30%, rgba(245,240,232,0.5) 60%, var(--ground) 100%); }
+    :root[data-theme="dark"] .hero-bg::after { background: linear-gradient(180deg, rgba(22,18,15,0.55) 0%, rgba(22,18,15,0.1) 30%, rgba(22,18,15,0.5) 60%, var(--ground) 100%); }
     .hero-content { position: relative; z-index: 1; }
     .hero::before { display: none; }
     .hero-eyebrow { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.42em; font-weight: 700; color: var(--amber); margin-bottom: 1.5rem; display: inline-flex; align-items: center; background: rgba(22,18,15,0.35); backdrop-filter: blur(6px); padding: 0.4rem 1rem; border-radius: 4px; }
@@ -151,10 +151,10 @@
     /* Section hero — cover image for each section */
     .section-hero { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; width: 100vw; margin-left: calc(-50vw + 50%); padding-top: 4rem; }
     .section-hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
-    .section-hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, rgba(22,18,15,0.95) 100%); }
-    @media (prefers-color-scheme: light) { .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, rgba(245,240,232,0.95) 100%); } }
-    :root[data-theme="light"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, rgba(245,240,232,0.95) 100%); }
-    :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, rgba(22,18,15,0.95) 100%); }
+    .section-hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
+    @media (prefers-color-scheme: light) { .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
+    :root[data-theme="light"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
+    :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
     .section-hero .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
 
