@@ -131,7 +131,7 @@
     .hero-meta div { display: flex; flex-direction: column; gap: 0.15rem; }
     .hero-meta strong { color: var(--text-dim); font-size: 0.82rem; }
     .hero-coord { position: relative; z-index: 1; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--rule-light); font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
-    .hero-epigraph { margin-top: 1.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 4px 0 4px 24px; font-family: var(--disp); font-weight: 700; font-size: clamp(1.1rem, 1.8vw, 1.5rem); line-height: 1.32; color: var(--text-dim); letter-spacing: -0.012em; }
+    .hero-epigraph { margin-top: 1.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 4px 0 4px 24px; font-family: var(--body); font-weight: 400; font-style: italic; font-size: clamp(0.88rem, 1.1vw, 1.05rem); line-height: 1.6; color: var(--text-dim); }
     .hero-epigraph cite { display: block; margin-top: 0.4rem; font-style: normal; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
 
     .section { padding: 0; max-width: var(--max-w); margin: 0 auto; }
@@ -2070,8 +2070,6 @@
         s.classList.toggle('active', s.dataset.iframeTab === e.data.tab);
       });
       showMercadoText(e.data.tab);
-    }
-  });
     }
   });
 
