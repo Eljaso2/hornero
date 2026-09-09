@@ -157,14 +157,14 @@
     :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
     .section-hero .section-num { margin-bottom: 1rem; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
-    /* Section cover — full-viewport image */
-    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; margin-bottom: 2.5rem; margin-left: calc(-50vw + 50%); width: 100vw; }
-    .section-cover-bg { position: absolute; top: 0; bottom: 0; left: 0; right: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+    /* Section cover — full-viewport image (outside grid, like section-hero) */
+    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; width: 100vw; margin-left: calc(-50vw + 50%); padding-top: 4rem; margin-bottom: 0; }
+    .section-cover-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
     .section-cover-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     @media (prefers-color-scheme: light) { .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
     :root[data-theme="light"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
     :root[data-theme="dark"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
-    .section-cover-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
+    .section-cover-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; box-sizing: border-box; }
     .section-cover .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
     .section-intro { font-size: 1.3rem; line-height: 1.7; color: var(--text-dim); max-width: 62ch; margin-top: 1.5rem; }
 
@@ -218,9 +218,9 @@
 
     /* Section TOC (left sidebar) */
     .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; }
-    @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } .section-cover { margin-left: 0; width: 100%; margin-bottom: 2rem; min-height: 60vh; } .section-cover-bg { left: 0; right: 0; width: auto; } .section-cover-inner { padding-left: var(--pad-x); } }
-    .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; padding-top: 50vh; }
-    .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
+    @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } .section-cover { margin-left: 0; width: 100%; margin-bottom: 0; min-height: 60vh; } }
+    .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; }
+    .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
     .toc-section-link:hover { color: var(--text); }
     .toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
 .toc-section-link.has-children { cursor: pointer; }
@@ -228,7 +228,7 @@
 .toc-section-link.has-children.expanded::after { transform: rotate(-90deg); }
 .toc-sub-links { display: none; padding-left: 0.8rem; }
 .toc-sub-links.expanded { display: block; }
-.toc-sub-link { display: block; font-family: var(--body); font-size: 0.7rem; color: var(--muted); text-decoration: none; padding: 0.3rem 0 0.3rem 0.7rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.35; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
+.toc-sub-link { display: block; font-family: var(--body); font-size: 0.7rem; color: var(--muted); text-decoration: none; padding: 0.3rem 0 0.3rem 0.7rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.35; }
 .toc-sub-link:hover { color: var(--text); }
 .toc-sub-link.active { color: var(--amber); border-left-color: var(--amber); font-weight: 600; }
     .toc-content { min-width: 0; }
@@ -414,6 +414,16 @@
 
 <!-- ============ A — PERONISMO Y REACCIÓN ============ -->
 <section class="section" id="sA">
+  <div class="section-cover" style="min-height:85vh;">
+    <div class="section-cover-bg" style="background-image:url('carnet.png')" aria-hidden="true"></div>
+    <div class="section-cover-inner">
+      <h2 class="section-num">Inicio del Fin</h2>
+      <p class="section-intro">
+        Se ha insistido en que la razón principal de la salida de La Forestal del país fue el peronismo. La lectura que se ofrece aquí no desmerece la incidencia de una fuerza social que generó incomodidades en la compañía. Pero se afirma que la &laquo;solución espacial&raquo; fue diseñada antes y gana terreno entre 1939 y 1943, cuando se pasa a otra etapa de las luchas sociales.
+      </p>
+    </div>
+  </div>
+
   <div class="split split-toc">
     <nav class="toc-section">
       <a href="#a-period" class="toc-section-link active">Periodización</a>
@@ -426,16 +436,6 @@
       <a href="#a-disputa" class="toc-section-link">De la Forestal Benefactora al Peronismo</a>
     </nav>
     <div class="toc-content">
-
-  <div class="section-cover" style="min-height:85vh;">
-    <div class="section-cover-bg" style="background-image:url('carnet.png')" aria-hidden="true"></div>
-    <div class="section-cover-inner">
-      <h2 class="section-num">Inicio del Fin</h2>
-      <p class="section-intro">
-        Se ha insistido en que la razón principal de la salida de La Forestal del país fue el peronismo. La lectura que se ofrece aquí no desmerece la incidencia de una fuerza social que generó incomodidades en la compañía. Pero se afirma que la &laquo;solución espacial&raquo; fue diseñada antes y gana terreno entre 1939 y 1943, cuando se pasa a otra etapa de las luchas sociales.
-      </p>
-    </div>
-  </div>
 
   <!-- 1: Periodizacion -->
   <div class="toc-subsection" id="a-period">
@@ -581,16 +581,6 @@
 
 <!-- ============ B — POLÍTICA FORESTAL ============ -->
 <section class="section" id="sB">
-  <div class="split split-toc">
-    <nav class="toc-section">
-      <a href="#b-memoria" class="toc-section-link active">Memoria y Negación</a>
-      <a href="#b-marco" class="toc-section-link">Ecología y Poder</a>
-      <a href="#b-deguello" class="toc-section-link">El degüello</a>
-      <a href="#b-bosque" class="toc-section-link">El bosque perdido</a>
-      <a href="#b-crono" class="toc-section-link">Cronología</a>
-    </nav>
-    <div class="toc-content">
-
   <div class="section-cover" style="min-height:85vh;">
     <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
     <div class="section-cover-inner">
@@ -600,6 +590,16 @@
       </p>
     </div>
   </div>
+
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#b-memoria" class="toc-section-link active">Memoria y Negación</a>
+      <a href="#b-marco" class="toc-section-link">Ecología y Poder</a>
+      <a href="#b-deguello" class="toc-section-link">El degüello</a>
+      <a href="#b-bosque" class="toc-section-link">El bosque perdido</a>
+      <a href="#b-crono" class="toc-section-link">Cronología</a>
+    </nav>
+    <div class="toc-content">
 
       <!-- a: Memoria y Negación -->
       <div class="toc-subsection" id="b-memoria">
@@ -1085,6 +1085,14 @@
 
 <!-- ============ D — CRISIS Y RECONVERSIÓN ============ -->
 <section class="section" id="sD">
+  <div class="section-hero" style="min-height:65vh;">
+    <div class="section-hero-bg" style="background-image:url('crisis-gallareta.png')" aria-hidden="true"></div>
+    <div class="section-hero-inner">
+      <h2 class="section-num">Crisis y lucha por la reconversion productiva</h2>
+    </div>
+  </div>
+  <div class="section-body">
+
   <div class="split split-toc">
     <nav class="toc-section">
       <a href="#d-marco" class="toc-section-link active">Marco</a>
@@ -1093,14 +1101,6 @@
       <a href="#d-acevedo" class="toc-section-link">Informe Comisión 1964</a>
     </nav>
     <div class="toc-content">
-
-  <div class="section-cover" style="min-height:85vh;">
-    <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
-    <div class="section-cover-inner">
-      <h2 class="section-num">Crisis y lucha por la reconversion productiva</h2>
-      <p class="section-intro">[Resumen de esta sección]</p>
-    </div>
-  </div>
 
       <!-- Marco -->
       <div class="toc-subsection" id="d-marco">
@@ -1536,13 +1536,6 @@
 
 <!-- ============ E — ÉXODOS SOCIALES ============ -->
 <section class="section" id="sE">
-  <div class="split split-toc">
-    <nav class="toc-section">
-      <a href="#e-santafe" class="toc-section-link active">Santa Fe</a>
-      <a href="#e-tucuman" class="toc-section-link">Mientras, en Tucumán</a>
-    </nav>
-    <div class="toc-content">
-
   <div class="section-cover" style="min-height:85vh;">
     <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
     <div class="section-cover-inner">
@@ -1550,6 +1543,13 @@
       <p class="section-intro">[Resumen de esta sección]</p>
     </div>
   </div>
+
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#e-santafe" class="toc-section-link active">Santa Fe</a>
+      <a href="#e-tucuman" class="toc-section-link">Mientras, en Tucumán</a>
+    </nav>
+    <div class="toc-content">
 
       <!-- SANTA FE -->
       <div class="toc-subsection" id="e-santafe">
