@@ -520,16 +520,11 @@
 
 <header class="header">
   <div class="header-inner">
-    <div class="header-title"><span>NsF</span> Estadistica taninera</div>
     <div class="tab-bar no-print">
       <button class="tab-btn active" id="tabBtnGlobal" onclick="switchMainTab('global')"><i class="fa-solid fa-earth-americas"></i> Mercado Global</button>
       <button class="tab-btn" id="tabBtnNacional" onclick="switchMainTab('nacional')"><i class="fa-solid fa-flag"></i> Arg. (1948 vs 1959)</button>
       <button class="tab-btn" id="tabBtnTendencia" onclick="switchMainTab('tendencia')"><i class="fa-solid fa-chart-line"></i> Tendencia</button>
       <button class="tab-btn" id="tabBtnCronologia" onclick="switchMainTab('cronologia')"><i class="fa-solid fa-timeline"></i> Cronologia</button>
-    </div>
-    <div class="tool-btns no-print">
-      <button class="tool-btn" id="btnExportCSV"><i class="fa-solid fa-file-csv"></i> CSV</button>
-      <button class="tool-btn" onclick="window.print()"><i class="fa-solid fa-print"></i></button>
     </div>
   </div>
 </header>
@@ -538,34 +533,6 @@
 
   <!-- ============ GLOBAL VIEW ============ -->
   <div id="viewGlobal" class="view active space-y">
-
-    <!-- Metric Cards -->
-    <section class="metric-grid">
-      <div class="metric-card">
-        <div class="metric-card-header">
-          <span class="metric-card-label dim">Mercado Mundial Inelastico</span>
-          <i class="fa-solid fa-globe metric-card-icon dim"></i>
-        </div>
-        <div class="metric-value">~400.000 <span class="unit">Ton/ano</span></div>
-        <div class="metric-sub">Consumo global total de taninos vegetales</div>
-      </div>
-      <div class="metric-card accent-border">
-        <div class="metric-card-header">
-          <span class="metric-card-label accent">Liderazgo Historico Quebracho (1936-38)</span>
-          <i class="fa-solid fa-tree metric-card-icon accent"></i>
-        </div>
-        <div class="metric-value">61,7% <span class="unit" style="color:var(--accent);">&rarr; 42,2% (1958)</span></div>
-        <div class="metric-sub">Dominado por Argentina y Paraguay</div>
-      </div>
-      <div class="metric-card amber-border">
-        <div class="metric-card-header">
-          <span class="metric-card-label amber">Crecimiento de la Mimosa (Africa)</span>
-          <i class="fa-solid fa-seedling metric-card-icon amber"></i>
-        </div>
-        <div class="metric-value">10,4% <span class="unit" style="color:var(--amber);">&rarr; 36,3% (1958)</span></div>
-        <div class="metric-sub">Desplazamiento estrategico por cultivo africano</div>
-      </div>
-    </section>
 
     <!-- Bar + Pie -->
     <section class="chart-section">
@@ -683,42 +650,6 @@
 
   <!-- ============ NACIONAL VIEW ============ -->
   <div id="viewNacional" class="view space-y">
-
-    <!-- Metric Cards -->
-    <section class="metric-grid">
-      <div class="metric-card">
-        <div class="metric-card-header">
-          <span class="metric-card-label dim">Capacidad Total Anual</span>
-          <i class="fa-solid fa-industry metric-card-icon dim"></i>
-        </div>
-        <div class="metric-value">~356.000 <span class="unit">Ton/ano</span></div>
-        <div class="metric-sub"><strong style="color:var(--text);">1.489 Ton/dia</strong> instaladas en Argentina</div>
-      </div>
-      <div class="metric-card accent-border">
-        <div class="metric-card-header">
-          <span class="metric-card-label accent">Grupo Mimosa / La Forestal (1959)</span>
-          <i class="fa-solid fa-crown metric-card-icon amber"></i>
-        </div>
-        <div class="metric-value">57,6% <span class="unit" style="color:var(--accent);">(Protan)</span></div>
-        <div class="metric-sub">44,2% La Forestal + 13,4% firmas adictas</div>
-      </div>
-      <div class="metric-card purple-border">
-        <div class="metric-card-header">
-          <span class="metric-card-label purple">Grupo Castano / Competencia</span>
-          <i class="fa-solid fa-leaf metric-card-icon purple"></i>
-        </div>
-        <div class="metric-value">21,1% <span class="unit" style="color:var(--purple);">(Francia/Italia)</span></div>
-        <div class="metric-sub">Formosa (Progil), Dubosc, Noetinger (Ledoga)</div>
-      </div>
-      <div class="metric-card amber-border">
-        <div class="metric-card-header">
-          <span class="metric-card-label amber">Control Competencia Global</span>
-          <i class="fa-solid fa-triangle-exclamation metric-card-icon amber"></i>
-        </div>
-        <div class="metric-value">78,7%</div>
-        <div class="metric-sub">Suma de Grupo Mimosa + Grupo Castano</div>
-      </div>
-    </section>
 
     <!-- Sub-tab Switcher -->
     <section class="chart-section no-print" style="padding:0.8rem 1.2rem;">
@@ -891,29 +822,6 @@
   <!-- ============ TENDENCIA VIEW ============ -->
   <div id="viewTendencia" class="view space-y">
 
-    <section class="metric-grid">
-      <div class="metric-card">
-        <div class="metric-card-header"><span class="metric-card-label dim">Inicio de Explotacion (1895)</span><i class="fa-solid fa-seedling metric-card-icon dim"></i></div>
-        <div class="metric-value">~1.000 <span class="unit">Ton/ano</span></div>
-        <div class="metric-sub">Inicio de envios industriales al exterior</div>
-      </div>
-      <div class="metric-card accent-border">
-        <div class="metric-card-header"><span class="metric-card-label accent">Pico Historico Maximo (1934)</span><i class="fa-solid fa-chart-line metric-card-icon accent"></i></div>
-        <div class="metric-value">252.000 <span class="unit">Ton/ano</span></div>
-        <div class="metric-sub">Maximo volumen exportado en el 3 Pool</div>
-      </div>
-      <div class="metric-card amber-border">
-        <div class="metric-card-header"><span class="metric-card-label amber">Rebote de Postguerra (1946)</span><i class="fa-solid fa-arrow-trend-up metric-card-icon amber"></i></div>
-        <div class="metric-value">232.000 <span class="unit">Ton/ano</span></div>
-        <div class="metric-sub">Pico comercial posterior a la 2 Guerra</div>
-      </div>
-      <div class="metric-card rose-border">
-        <div class="metric-card-header"><span class="metric-card-label rose">Declive por Mimosa (1970)</span><i class="fa-solid fa-arrow-trend-down metric-card-icon rose"></i></div>
-        <div class="metric-value">~115.000 <span class="unit">Ton/ano</span></div>
-        <div class="metric-sub">Cierre masivo de plantas en Argentina</div>
-      </div>
-    </section>
-
     <section class="chart-section">
       <div class="chart-section-header">
         <div>
@@ -955,13 +863,6 @@
 
   <!-- ============ CRONOLOGIA VIEW ============ -->
   <div id="viewCronologia" class="view space-y">
-
-    <section class="metric-grid">
-      <div class="metric-card"><div class="metric-card-header"><span class="metric-card-label dim">Periodo Analizado</span><i class="fa-solid fa-calendar-days metric-card-icon blue"></i></div><div class="metric-value">1914 - 1955</div><div class="metric-sub">41 anos de carteles, guerras y transformaciones</div></div>
-      <div class="metric-card amber-border"><div class="metric-card-header"><span class="metric-card-label amber">Acuerdos de Cartelizacion</span><i class="fa-solid fa-handshake metric-card-icon amber"></i></div><div class="metric-value">3 Pools</div><div class="metric-sub">1919 (170k T) &bull; 1927 (366k T) &bull; 1935 (Dominio La Forestal)</div></div>
-      <div class="metric-card rose-border"><div class="metric-card-header"><span class="metric-card-label rose">Impactos Geopoliticos</span><i class="fa-solid fa-shield-halved metric-card-icon rose"></i></div><div class="metric-value">3 Conflictos</div><div class="metric-sub">WWI, WWII y Guerra de Corea</div></div>
-      <div class="metric-card accent-border"><div class="metric-card-header"><span class="metric-card-label accent">Ofensiva Mimosa</span><i class="fa-solid fa-seedling metric-card-icon accent"></i></div><div class="metric-value">1950 - 1962</div><div class="metric-sub">Crecimiento en Africa y cierre de fabricas en Arg.</div></div>
-    </section>
 
     <section class="chart-section">
       <div class="chart-section-header">
@@ -1185,6 +1086,11 @@
     if (tab === 'global' && !globalRealControlPieChartInstance) initGlobalRealControlPie();
     if (tab === 'nacional' && !pieChartInstance) initNacionalPieChart();
     if (tab === 'tendencia' && !exportTrendLineChartInstance) initExportTrendChart();
+
+    // Notify parent window about tab switch
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ action: 'tabSwitched', tab: tab }, '*');
+    }
   }
 
   function switchDecretoSubTab(mode) {
@@ -1703,12 +1609,25 @@
     document.body.appendChild(link); link.click(); document.body.removeChild(link);
   });
 
+  // Listen for tab switch requests from parent
+  window.addEventListener('message', function(e) {
+    if (e.data && e.data.action === 'switchTab' && e.data.tab) {
+      switchMainTab(e.data.tab);
+    }
+  });
+
   /* ── INIT ──────────────────────────────────────────── */
   window.onload = function() {
     initGlobalCharts();
     renderTable();
     renderCronologiaVisual();
     renderCronologiaTable();
+    // Auto-switch to tab from URL param
+    var params = new URLSearchParams(window.location.search);
+    var tab = params.get('tab');
+    if (tab && ['global','nacional','tendencia','cronologia'].includes(tab)) {
+      switchMainTab(tab);
+    }
   };
 </script>
 </body>

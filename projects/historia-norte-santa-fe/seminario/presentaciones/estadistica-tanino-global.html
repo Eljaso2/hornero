@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercado Global de Taninos (1936-1958)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+
+  <style>
+    :root {
+      --ground: #16120F;
+      --surface: #221D19;
+      --surface-2: #2D2722;
+      --text: #DDD5C8;
+      --text-dim: #A89B8A;
+      --muted: #6E6256;
+      --accent: #A8412B;
+      --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A;
+      --amber-dim: rgba(196, 138, 58, 0.12);
+      --purple: #7B6BA5;
+      --purple-dim: rgba(123, 107, 165, 0.12);
+      --blue: #5A82B4;
+      --blue-dim: rgba(90, 130, 180, 0.12);
+      --green: #4E9A70;
+      --green-dim: rgba(78, 154, 112, 0.12);
+      --rose: #B85450;
+      --rose-dim: rgba(184, 84, 80, 0.12);
+      --rule: #3A332D;
+      --rule-light: rgba(58, 51, 45, 0.5);
+      --serif: 'DM Serif Display', Georgia, serif;
+      --body: 'Source Serif 4', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+      --max-w: 1100px;
+      --pad-x: clamp(1rem, 3vw, 2rem);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+        --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+        --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+        --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+        --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+      }
+    }
+    :root[data-theme="dark"] {
+      --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+      --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+      --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+      --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+    }
+    :root[data-theme="light"] {
+      --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+      --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+      --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+      --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+      --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--body); font-size: 1rem; line-height: 1.65;
+      color: var(--text); background: var(--ground);
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    ::selection { background: var(--accent); color: #fff; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: var(--surface); }
+    ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+    /* MAIN */
+    .main {
+      max-width: var(--max-w); margin: 0 auto;
+      padding: 1.5rem var(--pad-x) 2rem;
+    }
+    .space-y > * + * { margin-top: 1.5rem; }
+
+    /* CHART SECTION */
+    .chart-section {
+      background: var(--surface); border: 1px solid var(--rule); border-radius: 8px;
+      padding: 1.4rem; margin-bottom: 0;
+    }
+    .chart-section-header {
+      padding-bottom: 1rem; margin-bottom: 1.2rem; border-bottom: 1px solid var(--rule);
+    }
+    .chart-section-title {
+      font-family: var(--serif); font-size: 1.2rem; color: var(--text); line-height: 1.3;
+    }
+    .chart-section-sub {
+      font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.3rem;
+    }
+    .chart-grid { display: grid; gap: 1.5rem; grid-template-columns: 7fr 5fr; align-items: start; }
+    @media (max-width: 768px) { .chart-grid { grid-template-columns: 1fr; } }
+
+    .chart-box {
+      background: var(--surface-2); border: 1px solid var(--rule); border-radius: 6px;
+      padding: 1rem; position: relative;
+    }
+    .chart-box-title {
+      font-family: var(--sans); font-size: 0.65rem; font-weight: 600;
+      color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em;
+      margin-bottom: 0.5rem; text-align: center;
+    }
+    .chart-box-sub {
+      font-family: var(--sans); font-size: 0.65rem; color: var(--muted);
+      text-align: center; font-style: italic; margin-bottom: 0.6rem;
+    }
+
+    /* MINI TOGGLE BAR */
+    .mini-toggle {
+      display: flex; gap: 0; background: var(--surface-2);
+      border: 1px solid var(--rule); border-radius: 4px; padding: 2px;
+    }
+    .mini-toggle-btn {
+      font-family: var(--sans); font-size: 0.65rem; font-weight: 500;
+      padding: 0.25rem 0.55rem; border-radius: 3px;
+      background: none; border: none; color: var(--muted); cursor: pointer; transition: all 0.2s;
+    }
+    .mini-toggle-btn:hover { color: var(--text); }
+    .mini-toggle-btn.active { color: var(--accent); background: var(--ground); }
+
+    /* DATA TABLE */
+    .data-table-wrap { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--rule); border-radius: 6px; }
+    .data-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.8rem; }
+    .data-table th {
+      text-align: left; padding: 0.55rem 0.7rem; background: var(--surface-2);
+      color: var(--text-dim); font-weight: 600; font-size: 0.65rem;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--rule);
+    }
+    .data-table td {
+      padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim);
+    }
+    .data-table tr:hover td { color: var(--text); background: var(--surface); }
+    .data-table .accent { color: var(--accent); font-weight: 600; }
+    .data-table .amber { color: var(--amber); font-weight: 600; }
+    .data-table .purple { color: var(--purple); font-weight: 600; }
+    .data-table .blue { color: var(--blue); font-weight: 600; }
+    .data-table .mono { font-family: var(--sans); font-variant-numeric: tabular-nums; }
+    .data-table caption {
+      text-align: left; padding: 0 0.7rem 0.4rem;
+      font-family: var(--sans); font-size: 0.65rem; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.06em;
+    }
+    .data-table tfoot td {
+      background: var(--surface-2); font-weight: 700; color: var(--text);
+      border-top: 2px solid var(--rule);
+    }
+
+    /* BADGES */
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      font-family: var(--sans); font-size: 0.6rem; font-weight: 600;
+      padding: 0.15rem 0.45rem; border-radius: 3px;
+      text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .badge-accent { background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+    .badge-amber { background: var(--amber-dim); color: var(--amber); border: 1px solid rgba(196,138,58,0.2); }
+
+    /* CALLOUT / INFO BOX */
+    .callout {
+      border-radius: 8px; padding: 1.2rem; margin-top: 1.5rem;
+    }
+    .callout-amber { background: var(--amber-dim); border: 1px solid rgba(196,138,58,0.25); }
+
+    .callout-header {
+      display: flex; align-items: center; gap: 0.6rem;
+      padding-bottom: 0.7rem; margin-bottom: 0.8rem; border-bottom: 1px solid rgba(196,138,58,0.2);
+    }
+    .callout-icon {
+      width: 32px; height: 32px; border-radius: 6px; display: flex; align-items: center; justify-content: center;
+      font-size: 0.9rem;
+    }
+    .callout-icon.amber { background: var(--amber-dim); border: 1px solid rgba(196,138,58,0.3); color: var(--amber); }
+    .callout-title { font-family: var(--serif); font-size: 1rem; color: var(--text); }
+    .callout-sub { font-family: var(--sans); font-size: 0.65rem; color: var(--text-dim); }
+
+    .info-grid { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .info-card {
+      background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 0.9rem;
+    }
+    .info-card-title {
+      font-family: var(--sans); font-size: 0.7rem; font-weight: 700;
+      margin-bottom: 0.4rem; display: flex; align-items: center; gap: 0.4rem;
+    }
+    .info-card p { font-family: var(--sans); font-size: 0.78rem; color: var(--text-dim); line-height: 1.6; }
+    .info-card p strong { color: var(--text); }
+
+    /* LEGEND CARDS */
+    .legend-stack { display: flex; flex-direction: column; gap: 0.6rem; }
+    .legend-card {
+      padding: 0.7rem; border-radius: 6px;
+    }
+    .legend-card.amber-bg { background: var(--amber-dim); border: 1px solid rgba(196,138,58,0.2); }
+    .legend-card.amber-bg-strong { background: rgba(196,138,58,0.18); border: 1px solid rgba(196,138,58,0.3); }
+    .legend-card.purple-bg { background: var(--purple-dim); border: 1px solid rgba(123,107,165,0.2); }
+    .legend-card.purple-bg-strong { background: rgba(123,107,165,0.18); border: 1px solid rgba(123,107,165,0.3); }
+    .legend-card.green-bg { background: var(--green-dim); border: 1px solid rgba(78,154,112,0.2); }
+
+    .legend-header {
+      display: flex; justify-content: space-between; align-items: center;
+      font-family: var(--sans); font-size: 0.7rem; font-weight: 700;
+    }
+    .legend-dot {
+      display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 0.35rem;
+    }
+    .legend-value {
+      font-variant-numeric: tabular-nums; background: var(--ground);
+      padding: 0.1rem 0.4rem; border-radius: 3px; border: 1px solid var(--rule);
+    }
+    .legend-body {
+      font-family: var(--sans); font-size: 0.7rem; color: var(--text-dim); line-height: 1.5; margin-top: 0.25rem;
+    }
+    .legend-body strong { color: var(--text); }
+
+    /* PIE YEAR CAPTION */
+    .pie-caption {
+      font-family: var(--sans); font-size: 0.65rem; color: var(--text-dim);
+      text-align: center; font-style: italic; margin-top: 0.6rem;
+    }
+    .pie-caption strong { color: var(--text); }
+
+    /* SUMMARY STATS ROW */
+    .summary-stats { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .summary-stat {
+      font-family: var(--sans); font-size: 0.68rem; font-weight: 500;
+      padding: 0.3rem 0.7rem; border-radius: 4px;
+    }
+    .summary-stat.amber-bg { background: var(--amber-dim); border: 1px solid rgba(196,138,58,0.25); color: var(--amber); }
+    .summary-stat.purple-bg { background: var(--purple-dim); border: 1px solid rgba(123,107,165,0.25); color: var(--purple); }
+    .summary-stat .mono { font-variant-numeric: tabular-nums; color: var(--text); font-weight: 700; }
+
+    /* FOOTER */
+    .footer {
+      border-top: 1px solid var(--rule); padding: 1.2rem var(--pad-x);
+      text-align: center; font-family: var(--sans); font-size: 0.7rem; color: var(--muted);
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .chart-section { border-color: #ccc !important; background: #fff !important; }
+    }
+
+    @media (max-width: 600px) {
+      .chart-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="main space-y">
+
+  <!-- Bar + Pie -->
+  <section class="chart-section">
+    <div class="chart-section-header">
+      <div class="chart-section-title">Evolucion de cuotas del mercado mundial por especie (1936-38 vs. 1958)</div>
+      <div class="chart-section-sub">Desplazamiento del Quebracho frente a la expansion de la Mimosa africana</div>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-box" style="height:360px;">
+        <canvas id="globalBarChart"></canvas>
+      </div>
+      <div class="chart-box" style="display:flex;flex-direction:column;justify-content:space-between;height:360px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.5rem;border-bottom:1px solid var(--rule);">
+          <span class="chart-box-title" style="margin:0;">Distribucion Porcentual</span>
+          <div class="mini-toggle no-print">
+            <button class="mini-toggle-btn active" id="btnGlobal1958" onclick="updateGlobalPieYear('1958')">1958</button>
+            <button class="mini-toggle-btn" id="btnGlobal1936" onclick="updateGlobalPieYear('1936')">1936-38</button>
+          </div>
+        </div>
+        <div style="flex:1;position:relative;"><canvas id="globalPieChart"></canvas></div>
+        <p class="pie-caption" id="globalPieCaption">En 1958, el <strong>Quebracho</strong> conservaba nominalmente el 42,2%, pero la <strong>Mimosa</strong> ya alcanzaba el 36,3% del consumo mundial.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Data Table -->
+  <section class="chart-section">
+    <div class="chart-section-header">
+      <div class="chart-section-title">Desarrollo de la industria tanica a nivel global: los tres grupos</div>
+      <div class="chart-section-sub">Mercado inelastico anual de ~400.000 toneladas</div>
+    </div>
+    <div class="data-table-wrap" style="margin:0;">
+      <table class="data-table">
+        <caption>Participacion en el mercado mundial de taninos vegetales</caption>
+        <thead><tr><th>Grupo</th><th>Especie</th><th>Origen</th><th>Empresas</th><th style="text-align:right;">1936-38</th><th style="text-align:right;">1958</th></tr></thead>
+        <tbody>
+          <tr><td class="accent">Quebracho</td><td><em>Schinopsis balansae</em></td><td>Argentina, Paraguay</td><td>La Forestal, La Chaqueña, etc.</td><td style="text-align:right;" class="mono blue">61,7%</td><td style="text-align:right;" class="mono accent">42,2%</td></tr>
+          <tr><td class="amber">Mimosa</td><td><em>Acacia mearnsii</em></td><td>Sudafrica, Kenia, Rodesia</td><td>The Forestal (Natal Tanning, Nairobi Wattle)</td><td style="text-align:right;" class="mono blue">10,4%</td><td style="text-align:right;" class="mono amber">36,3%</td></tr>
+          <tr><td class="purple">Castano</td><td><em>Castanea sativa</em></td><td>Francia, Italia, Corsica</td><td>Progil / Noetinger-Lepetit, Ledoga</td><td style="text-align:right;" class="mono blue">~28,0%</td><td style="text-align:right;" class="mono purple">~21,5%</td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="4">TOTAL CONSUMO MUNDIAL (~400.000 Ton/ano)</td><td style="text-align:right;" class="mono">100,0%</td><td style="text-align:right;" class="mono">100,0%</td></tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+  <!-- Structural Conflict Callout -->
+  <section class="callout callout-amber">
+    <div class="callout-header">
+      <div class="callout-icon amber"><i class="fa-solid fa-diagram-project"></i></div>
+      <div>
+        <div class="callout-title">Conflicto de Interes Estructural y Dominio Cruzado</div>
+        <div class="callout-sub">Control articulado del mercado internacional de taninos vegetales</div>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-card-title accent"><i class="fa-solid fa-crown"></i> Control Dual de La Forestal</div>
+        <p><strong>The Forestal</strong> controlaba el <strong>55,2%</strong> del quebracho argentino (7 fabricas propias, ascendiendo al <strong>59,6%</strong> con Q. Fusionados) y simultaneamente poseia la mayor parte de la produccion de mimosa en Africa (<em>Natal Tanning</em> en Sudafrica, <em>Nairobi Wattle</em> en Kenia).</p>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title purple"><i class="fa-solid fa-handshake-simple"></i> Vinculacion con el Castano</div>
+        <p>Los competidores de La Forestal en el quebracho dominaban el castano europeo: <strong>Progil/Noetinger-Lepetit</strong> (3,9% del quebracho) fiscalizaban el castano frances, e <strong>Igino Dubosc</strong> (4,3%) estaba ligado a la industria castanista.</p>
+      </div>
+      <div class="info-card" style="border-color:rgba(196,138,58,0.3);">
+        <div class="info-card-title amber"><i class="fa-solid fa-triangle-exclamation"></i> 78,7% Bajo Control de Competidores</div>
+        <p>En conjunto, los competidores de la mimosa y el castano <strong>controlaban el 78,7% de la industria quebrachera argentina</strong>, utilizando al quebracho como "trampolin" estrategico para introducir la mimosa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real Control Synthesis -->
+  <section class="chart-section">
+    <div class="chart-section-header">
+      <div>
+        <span class="badge badge-amber" style="margin-bottom:0.4rem;"><i class="fa-solid fa-chart-pie"></i> Sintesis: Invasion del Mercado Mundial (1958)</span>
+        <div class="chart-section-title">Avance del Grupo Mimosa y Castano sobre la Cuota del Quebracho</div>
+        <div class="chart-section-sub">Visualizacion de como los colores de la Mimosa y el Castano se devoran al Quebracho en el mercado mundial (1958)</div>
+      </div>
+      <div class="summary-stats">
+        <span class="summary-stat amber-bg">Control Mimosa Total: <span class="mono">60,6%</span></span>
+        <span class="summary-stat purple-bg">Control Castano Total: <span class="mono">30,4%</span></span>
+      </div>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-box" style="display:flex;flex-direction:column;align-items:center;">
+        <div class="chart-box-title">Distribucion Porcentual Mundial (1958) Reagrupada por Control Real</div>
+        <div class="chart-box-sub">El rojo del Quebracho (42,2%) es consumido internamente por el grupo Mimosa (24,3%) y Castano (8,9%)</div>
+        <div style="width:100%;height:360px;position:relative;"><canvas id="globalRealControlPieChart"></canvas></div>
+      </div>
+      <div class="legend-stack">
+        <div class="legend-card amber-bg">
+          <div class="legend-header"><span><span class="legend-dot" style="background:#C48A3A;"></span> Mimosa Directa (Africa)</span><span class="legend-value amber">36,3%</span></div>
+          <div class="legend-body">Mercado original de <em>Acacia mearnsii</em> en Sudafrica y Africa Oriental.</div>
+        </div>
+        <div class="legend-card amber-bg-strong">
+          <div class="legend-header"><span><span class="legend-dot" style="background:#D4A05A;"></span> Quebracho bajo Control Mimosa (Protan)</span><span class="legend-value amber">24,3%</span></div>
+          <div class="legend-body"><strong style="color:var(--amber);">Ambar "avanza sobre el rojo"</strong>: Representa el 57,6% de la produccion de Quebracho controlada por La Forestal/Protan.</div>
+        </div>
+        <div class="legend-card purple-bg">
+          <div class="legend-header"><span><span class="legend-dot" style="background:#7B6BA5;"></span> Castano Directo (Europa)</span><span class="legend-value purple">21,5%</span></div>
+          <div class="legend-body">Produccion tradicional de <em>Castanea sativa</em> en Francia e Italia.</div>
+        </div>
+        <div class="legend-card purple-bg-strong">
+          <div class="legend-header"><span><span class="legend-dot" style="background:#9B8DC5;"></span> Quebracho bajo Control Castano</span><span class="legend-value purple">8,9%</span></div>
+          <div class="legend-body"><strong style="color:var(--purple);">Violeta "avanza sobre el rojo"</strong>: Representa el 21,1% del Quebracho subordinado a firmas europeas (Progil, Ledoga, Dubosc).</div>
+        </div>
+        <div class="legend-card green-bg">
+          <div class="legend-header"><span><span class="legend-dot" style="background:#4E9A70;"></span> Quebracho Libre / Independiente Real</span><span class="legend-value" style="color:var(--green);">9,0%</span></div>
+          <div class="legend-body">Unico remanente del Quebracho no subordinado a competidores internacionales (La Chaqueña S.A.).</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+</footer>
+
+<script>
+  /* ── DATA ──────────────────────────────────────────── */
+  const globalData = [
+    { group: 'Quebracho', species: 'Schinopsis balansae / lorentzii', origin: 'Argentina, Paraguay', companies: 'La Forestal, La Chaqueña, etc.', share36: 61.7, share58: 42.2, color: '#A8412B' },
+    { group: 'Mimosa', species: 'Acacia mearnsii (wattle)', origin: 'Sudafrica, Kenia, Rodesia', companies: 'The Forestal (Natal Tanning, Nairobi Wattle), East African Tanning', share36: 10.4, share58: 36.3, color: '#C48A3A' },
+    { group: 'Castano', species: 'Castanea sativa', origin: 'Francia, Italia, Corsica', companies: 'Progil / Noetinger-Lepetit, Cia. Francaise, Tannins Rey, Ledoga', share36: 28.0, share58: 21.5, color: '#7B6BA5' }
+  ];
+
+  const globalRealControlData = [
+    { name: "Mimosa Africana (Directa)", pct: 36.3, color: "#C48A3A", detail: "Mercado directo de Mimosa en Africa" },
+    { name: "Quebracho bajo Control Mimosa (Protan)", pct: 24.3, color: "#D4A05A", detail: "Ambar: 57,6% del Quebracho dominado por La Forestal/Protan" },
+    { name: "Castano Europeo (Directo)", pct: 21.5, color: "#7B6BA5", detail: "Mercado directo de Castano en Europa" },
+    { name: "Quebracho bajo Control Castano", pct: 8.9, color: "#9B8DC5", detail: "Violeta: 21,1% del Quebracho dominado por Progil/Ledoga/Dubosc" },
+    { name: "Quebracho Libre / Independiente Real", pct: 9.0, color: "#4E9A70", detail: "Unico remanente verde de Quebracho no subordinado" }
+  ];
+
+  const TOOLTIP_STYLE = {
+    backgroundColor: '#1a1714',
+    borderColor: '#3A332D',
+    borderWidth: 1,
+    titleFont: { weight: 'bold', size: 13, family: "'DM Sans', sans-serif" },
+    bodyFont: { size: 12, family: "'DM Sans', sans-serif" },
+    titleColor: '#DDD5C8',
+    bodyColor: '#A89B8A',
+    padding: 10,
+    cornerRadius: 6
+  };
+
+  /* ── STATE ─────────────────────────────────────────── */
+  let globalBarChartInstance = null;
+  let globalPieChartInstance = null;
+  let globalRealControlPieChartInstance = null;
+  let selectedGlobalPieYear = '1958';
+
+  /* ── CHART INITIALIZATION ──────────────────────────── */
+  function initGlobalCharts() {
+    const canvasBar = document.getElementById('globalBarChart');
+    const canvasPie = document.getElementById('globalPieChart');
+    if (!canvasBar || !canvasPie) return;
+
+    const gridColor = 'rgba(58,51,45,0.5)';
+    const tickColor = '#A89B8A';
+
+    globalBarChartInstance = new Chart(canvasBar.getContext('2d'), {
+      type: 'bar',
+      data: {
+        labels: globalData.map(d => d.group),
+        datasets: [
+          { label: '1936-38 (%)', data: globalData.map(d => d.share36), backgroundColor: '#5A82B4', borderRadius: 4 },
+          { label: '1958 (%)', data: globalData.map(d => d.share58), backgroundColor: '#A8412B', borderRadius: 4 }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { labels: { color: tickColor, font: { size: 12, family: "'DM Sans', sans-serif" } } },
+          datalabels: { color: '#DDD5C8', font: { weight: 'bold', size: 11 }, formatter: v => `${v}%` },
+          tooltip: TOOLTIP_STYLE
+        },
+        scales: {
+          x: { ticks: { color: tickColor, font: { family: "'DM Sans'" } }, grid: { display: false } },
+          y: { ticks: { color: tickColor, font: { family: "'DM Sans'" } }, grid: { color: gridColor }, max: 70 }
+        }
+      }
+    });
+
+    globalPieChartInstance = new Chart(canvasPie.getContext('2d'), {
+      type: 'doughnut',
+      data: {
+        labels: globalData.map(d => d.group),
+        datasets: [{ data: globalData.map(d => d.share58), backgroundColor: globalData.map(d => d.color), borderColor: '#221D19', borderWidth: 3 }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom', labels: { color: tickColor, font: { size: 11, family: "'DM Sans'" } } },
+          datalabels: { color: '#DDD5C8', font: { weight: 'bold', size: 12 }, formatter: v => `${v}%` }
+        }
+      }
+    });
+
+    initGlobalRealControlPie();
+  }
+
+  function updateGlobalPieYear(year) {
+    selectedGlobalPieYear = year;
+    const btn58 = document.getElementById('btnGlobal1958');
+    const btn36 = document.getElementById('btnGlobal1936');
+    const caption = document.getElementById('globalPieCaption');
+
+    if (!globalPieChartInstance) return;
+
+    if (year === '1958') {
+      btn58.classList.add('active'); btn36.classList.remove('active');
+      globalPieChartInstance.data.datasets[0].data = globalData.map(d => d.share58);
+      caption.innerHTML = 'En 1958, el <strong>Quebracho</strong> conservaba nominalmente el 42,2%, pero la <strong>Mimosa</strong> ya alcanzaba el 36,3% del consumo mundial.';
+    } else {
+      btn36.classList.add('active'); btn58.classList.remove('active');
+      globalPieChartInstance.data.datasets[0].data = globalData.map(d => d.share36);
+      caption.innerHTML = 'En 1936-38, el <strong>Quebracho</strong> dominaba ampliamente con el 61,7% del mercado mundial frente al 10,4% de la Mimosa.';
+    }
+    globalPieChartInstance.update();
+  }
+
+  function initGlobalRealControlPie() {
+    const canvas = document.getElementById('globalRealControlPieChart');
+    if (!canvas) return;
+    globalRealControlPieChartInstance = new Chart(canvas.getContext('2d'), {
+      type: 'doughnut',
+      data: {
+        labels: globalRealControlData.map(d => d.name),
+        datasets: [{ data: globalRealControlData.map(d => d.pct), backgroundColor: globalRealControlData.map(d => d.color), borderColor: '#221D19', borderWidth: 3, hoverOffset: 12 }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom', labels: { color: '#A89B8A', font: { size: 10, family: "'DM Sans'" } } },
+          datalabels: { color: '#DDD5C8', font: { weight: 'bold', size: 11 }, formatter: v => `${v}%` },
+          tooltip: TOOLTIP_STYLE
+        }
+      }
+    });
+  }
+
+  /* ── INIT ──────────────────────────────────────────── */
+  window.onload = function() {
+    initGlobalCharts();
+  };
+</script>
+</body>
+</html>

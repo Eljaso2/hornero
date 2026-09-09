@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Argentina - Decreto 23.451 (1948) vs Decreto 4536 (1959)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+
+  <style>
+    :root {
+      --ground: #16120F;
+      --surface: #221D19;
+      --surface-2: #2D2722;
+      --text: #DDD5C8;
+      --text-dim: #A89B8A;
+      --muted: #6E6256;
+      --accent: #A8412B;
+      --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A;
+      --amber-dim: rgba(196, 138, 58, 0.12);
+      --purple: #7B6BA5;
+      --purple-dim: rgba(123, 107, 165, 0.12);
+      --blue: #5A82B4;
+      --blue-dim: rgba(90, 130, 180, 0.12);
+      --green: #4E9A70;
+      --green-dim: rgba(78, 154, 112, 0.12);
+      --rose: #B85450;
+      --rose-dim: rgba(184, 84, 80, 0.12);
+      --rule: #3A332D;
+      --rule-light: rgba(58, 51, 45, 0.5);
+      --serif: 'DM Serif Display', Georgia, serif;
+      --body: 'Source Serif 4', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+      --max-w: 1100px;
+      --pad-x: clamp(1rem, 3vw, 2rem);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+        --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+        --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+        --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+        --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+      }
+    }
+    :root[data-theme="dark"] {
+      --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+      --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+      --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+      --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+    }
+    :root[data-theme="light"] {
+      --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+      --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+      --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+      --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+      --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--body); font-size: 1rem; line-height: 1.65;
+      color: var(--text); background: var(--ground);
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    ::selection { background: var(--accent); color: #fff; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: var(--surface); }
+    ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+    /* MAIN */
+    .main {
+      max-width: var(--max-w); margin: 0 auto;
+      padding: 1.5rem var(--pad-x) 2rem;
+    }
+    .space-y > * + * { margin-top: 1.5rem; }
+
+    /* CHART SECTION */
+    .chart-section {
+      background: var(--surface); border: 1px solid var(--rule); border-radius: 8px;
+      padding: 1.4rem; margin-bottom: 0;
+    }
+    .chart-section-header {
+      padding-bottom: 1rem; margin-bottom: 1.2rem; border-bottom: 1px solid var(--rule);
+    }
+    .chart-section-title {
+      font-family: var(--serif); font-size: 1.2rem; color: var(--text); line-height: 1.3;
+    }
+    .chart-section-sub {
+      font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.3rem;
+    }
+    .chart-grid { display: grid; gap: 1.5rem; grid-template-columns: 7fr 5fr; align-items: start; }
+    .chart-grid-equal { display: grid; gap: 1.5rem; grid-template-columns: 1fr 1fr; align-items: start; }
+    @media (max-width: 768px) { .chart-grid, .chart-grid-equal { grid-template-columns: 1fr; } }
+
+    .chart-box {
+      background: var(--surface-2); border: 1px solid var(--rule); border-radius: 6px;
+      padding: 1rem; position: relative;
+    }
+    .chart-box-title {
+      font-family: var(--sans); font-size: 0.65rem; font-weight: 600;
+      color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em;
+      margin-bottom: 0.5rem; text-align: center;
+    }
+    .chart-box-sub {
+      font-family: var(--sans); font-size: 0.65rem; color: var(--muted);
+      text-align: center; font-style: italic; margin-bottom: 0.6rem;
+    }
+
+    /* MINI TOGGLE BAR */
+    .mini-toggle {
+      display: flex; gap: 0; background: var(--surface-2);
+      border: 1px solid var(--rule); border-radius: 4px; padding: 2px;
+    }
+    .mini-toggle-btn {
+      font-family: var(--sans); font-size: 0.65rem; font-weight: 500;
+      padding: 0.25rem 0.55rem; border-radius: 3px;
+      background: none; border: none; color: var(--muted); cursor: pointer; transition: all 0.2s;
+    }
+    .mini-toggle-btn:hover { color: var(--text); }
+    .mini-toggle-btn.active { color: var(--accent); background: var(--ground); }
+
+    /* CONTROLS ROW */
+    .controls-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .ctrl-btn {
+      font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase;
+      letter-spacing: 0.06em; padding: 0.25rem 0.6rem; border-radius: 3px;
+      border: 1px solid var(--rule); background: transparent;
+      color: var(--text-dim); cursor: pointer; transition: all 0.2s;
+    }
+    .ctrl-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .ctrl-btn.active { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
+    .ctrl-btn.active-amber { background: var(--amber-dim); border-color: var(--amber); color: var(--amber); }
+    .ctrl-btn.active-blue { background: var(--blue-dim); border-color: var(--blue); color: var(--blue); }
+    .ctrl-btn.active-purple { background: var(--purple-dim); border-color: var(--purple); color: var(--purple); }
+    .ctrl-btn.active-rose { background: var(--rose-dim); border-color: var(--rose); color: var(--rose); }
+    .ctrl-btn.active-green { background: var(--green-dim); border-color: var(--green); color: var(--green); }
+
+    .ctrl-search {
+      font-family: var(--sans); font-size: 0.78rem; padding: 0.3rem 0.7rem;
+      border: 1px solid var(--rule); border-radius: 4px;
+      background: var(--surface); color: var(--text); margin-left: auto; min-width: 140px;
+    }
+    .ctrl-search:focus { outline: none; border-color: var(--accent); }
+
+    /* DATA TABLE */
+    .data-table-wrap { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--rule); border-radius: 6px; }
+    .data-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.8rem; }
+    .data-table th {
+      text-align: left; padding: 0.55rem 0.7rem; background: var(--surface-2);
+      color: var(--text-dim); font-weight: 600; font-size: 0.65rem;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--rule);
+    }
+    .data-table td {
+      padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim);
+    }
+    .data-table tr:hover td { color: var(--text); background: var(--surface); }
+    .data-table .accent { color: var(--accent); font-weight: 600; }
+    .data-table .amber { color: var(--amber); font-weight: 600; }
+    .data-table .purple { color: var(--purple); font-weight: 600; }
+    .data-table .blue { color: var(--blue); font-weight: 600; }
+    .data-table .mono { font-family: var(--sans); font-variant-numeric: tabular-nums; }
+    .data-table caption {
+      text-align: left; padding: 0 0.7rem 0.4rem;
+      font-family: var(--sans); font-size: 0.65rem; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.06em;
+    }
+    .data-table tfoot td {
+      background: var(--surface-2); font-weight: 700; color: var(--text);
+      border-top: 2px solid var(--rule);
+    }
+    .table-row-forestal { border-left: 3px solid var(--accent); }
+    .table-row-forestal:hover td { background: var(--accent-glow); }
+
+    /* BADGES */
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      font-family: var(--sans); font-size: 0.6rem; font-weight: 600;
+      padding: 0.15rem 0.45rem; border-radius: 3px;
+      text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .badge-accent { background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+    .badge-amber { background: var(--amber-dim); color: var(--amber); border: 1px solid rgba(196,138,58,0.2); }
+    .badge-purple { background: var(--purple-dim); color: var(--purple); border: 1px solid rgba(123,107,165,0.2); }
+    .badge-blue { background: var(--blue-dim); color: var(--blue); border: 1px solid rgba(90,130,180,0.2); }
+    .badge-rose { background: var(--rose-dim); color: var(--rose); border: 1px solid rgba(184,84,80,0.2); }
+    .badge-green { background: var(--green-dim); color: var(--green); border: 1px solid rgba(78,154,112,0.2); }
+    .badge-dim { background: var(--surface-2); color: var(--muted); border: 1px solid var(--rule); }
+
+    /* DETAIL CARD */
+    .detail-card {
+      background: var(--surface-2); border: 1px solid var(--rule); border-radius: 6px;
+      padding: 0.9rem;
+    }
+    .detail-label {
+      font-family: var(--sans); font-size: 0.6rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 0.3rem;
+    }
+    .detail-name { font-family: var(--serif); font-size: 1rem; color: var(--text); }
+    .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-top: 0.5rem; }
+    .detail-item { font-family: var(--sans); font-size: 0.75rem; color: var(--text-dim); }
+    .detail-item strong { color: var(--text); }
+
+    /* LEGEND CARDS */
+    .legend-stack { display: flex; flex-direction: column; gap: 0.6rem; }
+    .legend-card {
+      padding: 0.7rem; border-radius: 6px;
+    }
+    .legend-card.amber-bg { background: var(--amber-dim); border: 1px solid rgba(196,138,58,0.2); }
+    .legend-card.amber-bg-strong { background: rgba(196,138,58,0.18); border: 1px solid rgba(196,138,58,0.3); }
+    .legend-card.purple-bg { background: var(--purple-dim); border: 1px solid rgba(123,107,165,0.2); }
+    .legend-card.accent-bg { background: var(--accent-glow); border: 1px solid rgba(168,65,43,0.2); }
+    .legend-card.green-bg { background: var(--green-dim); border: 1px solid rgba(78,154,112,0.2); }
+    .legend-card.blue-bg { background: var(--blue-dim); border: 1px solid rgba(90,130,180,0.2); }
+    .legend-card.surface-bg { background: var(--surface-2); border: 1px solid var(--rule); }
+
+    .legend-header {
+      display: flex; justify-content: space-between; align-items: center;
+      font-family: var(--sans); font-size: 0.7rem; font-weight: 700;
+    }
+    .legend-dot {
+      display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 0.35rem;
+    }
+    .legend-value {
+      font-variant-numeric: tabular-nums; background: var(--ground);
+      padding: 0.1rem 0.4rem; border-radius: 3px; border: 1px solid var(--rule);
+    }
+    .legend-body {
+      font-family: var(--sans); font-size: 0.7rem; color: var(--text-dim); line-height: 1.5; margin-top: 0.25rem;
+    }
+    .legend-body strong { color: var(--text); }
+
+    /* COMPARE SECTION */
+    .compare-footer {
+      margin-top: 1rem; padding: 0.9rem; border-radius: 6px;
+      background: var(--amber-dim); border: 1px solid rgba(196,138,58,0.2);
+    }
+    .compare-footer h4 {
+      font-family: var(--sans); font-size: 0.8rem; font-weight: 700;
+      color: var(--amber); margin-bottom: 0.3rem; display: flex; align-items: center; gap: 0.4rem;
+    }
+    .compare-footer p { font-family: var(--sans); font-size: 0.78rem; color: var(--text-dim); line-height: 1.6; }
+    .compare-footer p strong { color: var(--text); }
+
+    /* DIFF BADGES */
+    .diff-up { background: var(--accent-glow); border: 1px solid rgba(168,65,43,0.2); color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.72rem; padding: 0.1rem 0.4rem; border-radius: 3px; display: inline-flex; align-items: center; gap: 0.2rem; }
+    .diff-down { background: var(--rose-dim); border: 1px solid rgba(184,84,80,0.2); color: var(--rose); font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.72rem; padding: 0.1rem 0.4rem; border-radius: 3px; display: inline-flex; align-items: center; gap: 0.2rem; }
+
+    /* GROUP NOTE */
+    .group-note { font-family: var(--sans); font-size: 0.68rem; color: var(--muted); font-style: italic; margin-top: 0.15rem; }
+
+    /* FOOTER */
+    .footer {
+      border-top: 1px solid var(--rule); padding: 1.2rem var(--pad-x);
+      text-align: center; font-family: var(--sans); font-size: 0.7rem; color: var(--muted);
+    }
+
+    /* HIDDEN */
+    .hidden { display: none !important; }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .chart-section { border-color: #ccc !important; background: #fff !important; }
+    }
+
+    @media (max-width: 600px) {
+      .chart-grid, .chart-grid-equal { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="main space-y">
+
+  <!-- Sub-tab Switcher -->
+  <section class="chart-section no-print" style="padding:0.8rem 1.2rem;">
+    <div class="controls-row" style="margin:0;">
+      <button class="ctrl-btn active" id="subTab1948" onclick="switchDecretoSubTab('1948')">Decreto 23.451 (1948)</button>
+      <button class="ctrl-btn" id="subTab1959" onclick="switchDecretoSubTab('1959')">Decreto 4536 (1959)</button>
+      <button class="ctrl-btn" id="subTabCompare" onclick="switchDecretoSubTab('compare')"><i class="fa-solid fa-code-compare" style="color:var(--amber);margin-right:0.2rem;"></i> Contraposicion Visual</button>
+    </div>
+  </section>
+
+  <!-- 1948 View -->
+  <section id="decreto1948View" class="chart-section">
+    <div class="chart-section-header">
+      <div>
+        <div class="chart-section-title">Distribucion Porcentual por Fabrica (Argentina - Decreto 23.451 de 1948)</div>
+        <div class="chart-section-sub"><span style="display:inline-block;width:10px;height:10px;background:var(--accent);border-radius:2px;vertical-align:middle;margin-right:0.3rem;"></span> Fabricas de <strong>La Forestal</strong> agrupadas en rojo y dispuestas en secuencia continua.</div>
+      </div>
+      <div class="controls-row" style="margin:0;flex-wrap:nowrap;">
+        <div class="mini-toggle">
+          <button class="mini-toggle-btn active" id="btnMetricPct" onclick="switchMetric('pct')">% Total</button>
+          <button class="mini-toggle-btn" id="btnMetricDay" onclick="switchMetric('tonDay')">Ton/dia</button>
+          <button class="mini-toggle-btn" id="btnMetricYear" onclick="switchMetric('tonYear')">Ton/ano</button>
+        </div>
+        <button class="ctrl-btn" id="btnToggleShades" onclick="toggleForestalShades()"><i class="fa-solid fa-palette" style="color:var(--amber);"></i> <span id="shadeToggleText">Ver con matices</span></button>
+      </div>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-box" style="min-height:380px;display:flex;justify-content:center;align-items:center;">
+        <canvas id="tanninPieChart"></canvas>
+      </div>
+      <div class="legend-stack">
+        <div class="legend-card surface-bg">
+          <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:0.5rem;margin-bottom:0.5rem;border-bottom:1px solid var(--rule);">
+            <span style="font-family:var(--sans);font-size:0.7rem;font-weight:600;color:var(--text-dim);"><i class="fa-solid fa-layer-group" style="color:var(--accent);margin-right:0.3rem;"></i> Leyenda por Grupos</span>
+          </div>
+          <div class="legend-card accent-bg" style="margin-bottom:0.4rem;">
+            <div class="legend-header"><span><span class="legend-dot" style="background:var(--accent);"></span> Grupo La Forestal (7 fabricas)</span><span class="legend-value accent">~60,0%</span></div>
+            <div class="legend-body">Villa Guillermina, La Gallareta, Villa Ana, Tartagal, Col. Baranda, Fontana, Q. Fusionados</div>
+          </div>
+          <div class="legend-card surface-bg">
+            <div class="legend-header"><span><span class="legend-dot" style="background:var(--amber);"></span> Fabricas Independientes (14)</span><span class="legend-value amber">~40,0%</span></div>
+          </div>
+        </div>
+        <div class="detail-card" id="detailCard">
+          <div class="detail-label">Detalle al pasar el cursor</div>
+          <div class="detail-name" id="detailName">Pasa el cursor por el grafico</div>
+          <div class="detail-grid">
+            <div class="detail-item">Propiedad: <strong id="detailOwner">-</strong></div>
+            <div class="detail-item">Porcentaje: <strong id="detailPct" style="color:var(--accent);">-</strong></div>
+            <div class="detail-item">Capacidad diaria: <strong id="detailDay">-</strong></div>
+            <div class="detail-item">Capacidad anual: <strong id="detailYear">-</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1959 View -->
+  <section id="decreto1959View" class="chart-section hidden">
+    <div class="chart-section-header">
+      <div>
+        <span class="badge badge-amber" style="margin-bottom:0.4rem;"><i class="fa-solid fa-file-signature"></i> Decreto N 4536 (20 de Abril de 1959)</span>
+        <div class="chart-section-title">Estructura del Mercado de Tanino por Grupos de Interes</div>
+        <div class="chart-section-sub">Reclasificacion de la industria quebrachera argentina segun la subordinacion comercial y control accionario internacional</div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-family:var(--sans);font-size:0.65rem;color:var(--muted);">Total Control Competencia</div>
+        <div style="font-family:var(--serif);font-size:1.6rem;color:var(--amber);font-variant-numeric:tabular-nums;">78,7%</div>
+      </div>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-box" style="display:flex;flex-direction:column;align-items:center;">
+        <div class="chart-box-title"><i class="fa-solid fa-chart-pie" style="color:var(--accent);"></i> Grafico de Torta por Grupos (1959)</div>
+        <div style="width:100%;height:320px;position:relative;"><canvas id="pieChart1959"></canvas></div>
+      </div>
+      <div class="legend-stack">
+        <div class="legend-card accent-bg">
+          <div class="legend-header"><span><span class="legend-dot" style="background:var(--accent);"></span> Grupo Mimosa / Protan</span><span class="legend-value accent">57,6%</span></div>
+          <div class="legend-body">La Forestal y Quebrachales (44,2%) + Tanino Z (3,8%), La Jujeña (3,0%), Weisburd (3,6%) y Cotan (3,0%) subordinadas a <strong>"Protan"</strong>.</div>
+        </div>
+        <div class="legend-card purple-bg">
+          <div class="legend-header"><span><span class="legend-dot" style="background:var(--purple);"></span> Grupo Castano</span><span class="legend-value purple">21,1%</span></div>
+          <div class="legend-body">Marca Formosa (9,7% - Progil Francia), Dubosc (5,8% - Tintorieux Havre) y Noetinger-Lepetit (5,6% - Ledoga Italia).</div>
+        </div>
+        <div class="legend-card blue-bg">
+          <div class="legend-header"><span><span class="legend-dot" style="background:var(--blue);"></span> Independientes EE.UU.</span><span class="legend-value blue">12,4%</span></div>
+          <div class="legend-body">Samuhi (1,4% - Tanners Trading), Welbers (4,2%) y Francia Argentina (3,8%). Exportan exclusivamente a EE.UU.</div>
+        </div>
+        <div class="legend-card amber-bg">
+          <div class="legend-header"><span><span class="legend-dot" style="background:var(--amber);"></span> La Chaqueña S.A.</span><span class="legend-value amber">8,9%</span></div>
+          <div class="legend-body">Unica empresa libre que comercializaba directamente y competia de forma abierta en los mercados internacionales.</div>
+        </div>
+      </div>
+    </div>
+    <!-- 1959 Table -->
+    <div class="data-table-wrap" style="margin-top:1.2rem;">
+      <table class="data-table">
+        <thead><tr><th>Grupo de Interes</th><th>Empresas Integrantes</th><th>Mecanismo de Control / Subordinacion</th><th style="text-align:right;">% Decreto 1959</th></tr></thead>
+        <tbody>
+          <tr><td class="accent">Grupo del Mimosa (La Forestal)</td><td>La Forestal y Quebrachales (44,2%), Tanino "Z" (3,8%), La Jujeña (3,0%), Weisburd (3,6%), Cotan (3,0%)</td><td style="font-size:0.75rem;">Comercializacion total controlada por The Forestal a traves de la firma adicta <strong>"Protan"</strong>. Controlan > 2/3 partes de la mimosa en Africa.</td><td style="text-align:right;" class="mono accent">57,6%</td></tr>
+          <tr><td class="purple">Grupo del Castano (Competencia)</td><td>Cia. Arg. de Quebracho "Marca Formosa" (9,7%), Quebrachales Dubosc (5,8%), Noetinger-Lepetit (5,6%)</td><td style="font-size:0.75rem;">Formosa es subsidiaria de <strong>Progil S.A. (Francia)</strong>. Noetinger es controlada por <strong>Ledoga S.A. (Italia)</strong>.</td><td style="text-align:right;" class="mono purple">21,1%</td></tr>
+          <tr><td class="blue">Grupo Independiente (EE.UU.)</td><td>Samuhi S.A. (1,4%), Enrique Welbers S.A.I.C. (4,2%), Francia Argentina S.A. (3,8%)</td><td style="font-size:0.75rem;">Samuhi coloca toda su produccion en <strong>Tanners Trading</strong>. Welbers y Francia Arg. comercializan via misma firma en EE.UU.</td><td style="text-align:right;" class="mono blue">12,4%</td></tr>
+          <tr><td class="amber">Mercado Libre Internacional</td><td>La Chaqueña S.A. (8,9%)</td><td style="font-size:0.75rem;">Unica empresa libre que comercializa directamente y compite abiertamente en los mercados mundiales.</td><td style="text-align:right;" class="mono amber">8,9%</td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="3">TOTAL NACIONAL (DECRETO 4536 DE 1959)</td><td style="text-align:right;" class="mono">100,0%</td></tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+  <!-- Compare View -->
+  <section id="decretoCompareView" class="chart-section hidden">
+    <div class="chart-section-header">
+      <div>
+        <span class="badge badge-accent" style="margin-bottom:0.4rem;"><i class="fa-solid fa-code-compare"></i> Analisis de Contraposicion Historica</span>
+        <div class="chart-section-title">Decreto 23.451 (1948) vs. Decreto 4536 (1959)</div>
+        <div class="chart-section-sub">Comparativa visual directa entre la distribucion por fabrica de 1948 y la reagrupacion por control comercial corporativo de 1959</div>
+      </div>
+    </div>
+    <div class="chart-grid-equal" style="background:var(--surface-2);padding:1rem;border-radius:6px;border:1px solid var(--rule);">
+      <div style="display:flex;flex-direction:column;align-items:center;">
+        <div class="chart-box-title"><i class="fa-solid fa-chart-pie" style="color:var(--accent);"></i> 1948: Distribucion por Fabrica / Propiedad</div>
+        <div style="font-family:var(--sans);font-size:0.62rem;color:var(--muted);text-align:center;margin-bottom:0.4rem;">Decreto 23.451 (La Forestal ~60% agrupada en rojo)</div>
+        <div style="width:100%;height:280px;position:relative;"><canvas id="comparePie1948"></canvas></div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:center;border-left:1px solid var(--rule);padding-left:1rem;">
+        <div class="chart-box-title"><i class="fa-solid fa-chart-pie" style="color:var(--amber);"></i> 1959: Distribucion por Grupos de Control</div>
+        <div style="font-family:var(--sans);font-size:0.62rem;color:var(--muted);text-align:center;margin-bottom:0.4rem;">Decreto 4536 (Protan 57,6% vs Castano 21,1% vs EE.UU. 12,4%)</div>
+        <div style="width:100%;height:280px;position:relative;"><canvas id="comparePie1959"></canvas></div>
+      </div>
+    </div>
+    <div class="data-table-wrap" style="margin-top:1.2rem;">
+      <table class="data-table">
+        <thead><tr><th>Empresa / Fabrica</th><th style="text-align:right;">Cupo 1948</th><th style="text-align:right;">Cupo 1959</th><th style="text-align:center;">Variacion</th><th>Subordinacion y Grupo (1959)</th></tr></thead>
+        <tbody id="compareTableBody"></tbody>
+      </table>
+    </div>
+    <div class="compare-footer">
+      <h4><i class="fa-solid fa-lightbulb"></i> Conclusion del Analisis de Contraposicion:</h4>
+      <p>Mientras que el <strong>Decreto de 1948</strong> asignaba cuotas aparentemente dispersas entre 21 fabricas individuales, el <strong>Decreto de 1959</strong> demostro que la comercializacion estaba fuertemente concentrada: <strong>La Forestal (a traves de "Protan")</strong> controlaba el <strong>57,6%</strong>, y los grupos extranjeros vinculados al <strong>Castano (Progil, Ledoga, Tintorieux)</strong> controlaban el <strong>21,1%</strong>. En conjunto, el <strong>78,7% de la produccion de tanino argentino</strong> quedo supeditado a los intereses corporativos que manejaban las alternativas globales de la mimosa y el castano.</p>
+    </div>
+  </section>
+
+  <!-- 1948 Detailed Table -->
+  <section id="decreto1948TableSection" class="chart-section">
+    <div class="chart-section-header">
+      <div>
+        <div class="chart-section-title">Tabla de Datos Completa (Decreto 23.451, 5 de Agosto de 1948)</div>
+        <div class="chart-section-sub">Distribucion de capacidades asignadas por fabrica en Argentina (21 fabricas en detalle)</div>
+      </div>
+      <div class="controls-row no-print" style="margin:0;">
+        <input type="text" class="ctrl-search" id="tableSearch" placeholder="Buscar fabrica..." onkeyup="filterTable()">
+        <select class="ctrl-search" id="ownerFilter" onchange="filterTable()" style="min-width:120px;">
+          <option value="ALL">Todas las fabricas</option>
+          <option value="LA_FORESTAL">Solo La Forestal</option>
+          <option value="OTROS">Solo Otros / Independientes</option>
+        </select>
+      </div>
+    </div>
+    <div class="data-table-wrap" style="margin:0;">
+      <table class="data-table">
+        <thead><tr><th>Fabrica</th><th>Propiedad</th><th style="text-align:right;">Ton/dia</th><th style="text-align:right;">% del Total</th><th style="text-align:right;">Ton/ano (cap.)</th></tr></thead>
+        <tbody id="dataTableBody"></tbody>
+        <tfoot><tr><td>TOTAL GENERAL</td><td style="color:var(--muted);font-weight:400;">Todas las industrias</td><td style="text-align:right;" class="mono accent">1.489,0</td><td style="text-align:right;" class="mono accent">100,0%</td><td style="text-align:right;" class="mono accent">~356.000</td></tr></tfoot>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  Estadistica de la Industria Tanica Argentina - Decretos 23.451 (1948) y 4536 (1959)
+</footer>
+
+<script>
+  /* ── DATA ──────────────────────────────────────────── */
+  const rawDataNacional = [
+    { name: "Villa Guillermina", owner: "La Forestal", group: "LA_FORESTAL", tonDay: 191.7, pct: 12.9, tonYear: 45840 },
+    { name: "La Gallareta", owner: "La Forestal", group: "LA_FORESTAL", tonDay: 176.4, pct: 11.89, tonYear: 42356 },
+    { name: "Villa Ana", owner: "La Forestal", group: "LA_FORESTAL", tonDay: 137.7, pct: 9.20, tonYear: 33000 },
+    { name: "Tartagal", owner: "La Forestal", group: "LA_FORESTAL", tonDay: 137.5, pct: 9.20, tonYear: 33000 },
+    { name: "Colonia Baranda (Chaco)", owner: "La Forestal", group: "LA_FORESTAL", tonDay: 48.4, pct: 3.20, tonYear: 11600 },
+    { name: "Fontana (Chaco)", owner: "La Forestal", group: "LA_FORESTAL", tonDay: 66.1, pct: 4.40, tonYear: 15800 },
+    { name: "Quebrachales Fusionados (P. Tirol)", owner: "La Forestal", group: "LA_FORESTAL", tonDay: 66.1, pct: 4.40, tonYear: 15800 },
+    { name: "La Formosa", owner: "Cia. Arg. de Quebracho", group: "INDEPENDENT", tonDay: 84.6, pct: 5.70, tonYear: 20300 },
+    { name: "La Chaqueña", owner: "La Chaqueña S.A.", group: "INDEPENDENT", tonDay: 69.9, pct: 4.70, tonYear: 16800 },
+    { name: "Quebrachales Dubosc", owner: "Dubosc (castanista)", group: "INDEPENDENT", tonDay: 65.0, pct: 4.30, tonYear: 15600 },
+    { name: "Noetinger-Lepetit (La Escondida)", owner: "Noetinger-Lepetit (castanista)", group: "INDEPENDENT", tonDay: 58.1, pct: 3.90, tonYear: 13900 },
+    { name: "Samuhi S.A.", owner: "Samuhi S.A.", group: "INDEPENDENT", tonDay: 50.2, pct: 3.30, tonYear: 12000 },
+    { name: "Cia. Tanino Z", owner: "Tanino Z", group: "INDEPENDENT", tonDay: 42.5, pct: 2.80, tonYear: 10200 },
+    { name: "Las Palmas (Chaco)", owner: "Las Palmas", group: "INDEPENDENT", tonDay: 41.3, pct: 2.70, tonYear: 9900 },
+    { name: "S.A. Weisburd", owner: "Weisburd", group: "INDEPENDENT", tonDay: 40.0, pct: 2.70, tonYear: 9600 },
+    { name: "Francia Argentina S.A.", owner: "Francia Argentina", group: "INDEPENDENT", tonDay: 36.6, pct: 2.40, tonYear: 8800 },
+    { name: "Materiales Colorantes", owner: "Materiales Colorantes", group: "INDEPENDENT", tonDay: 29.0, pct: 1.90, tonYear: 7000 },
+    { name: "Enrique Welbers S.A.I.C.", owner: "Welbers", group: "INDEPENDENT", tonDay: 27.5, pct: 1.80, tonYear: 6600 },
+    { name: "La Jujeña S.A.", owner: "La Jujeña S.A.", group: "INDEPENDENT", tonDay: 27.4, pct: 1.80, tonYear: 6500 },
+    { name: "Cia. Taninera Cotan", owner: "Cotan", group: "INDEPENDENT", tonDay: 15.3, pct: 1.00, tonYear: 3700 },
+    { name: "Harteneck", owner: "Harteneck", group: "INDEPENDENT", tonDay: 5.4, pct: 0.30, tonYear: 1300 }
+  ];
+
+  const decretosGroup1959Data = [
+    { name: "Grupo Mimosa / Protan", pct: 57.6, color: "#A8412B", detail: "La Forestal y Quebrachales (44,2%) + Tanino Z (3,8%), La Jujeña (3,0%), Weisburd (3,6%) y Cotan (3,0%)" },
+    { name: "Grupo Castano (Francia/Italia)", pct: 21.1, color: "#7B6BA5", detail: "Marca Formosa/Progil (9,7%), Dubosc/Tintorieux (5,8%), Noetinger-Lepetit/Ledoga (5,6%)" },
+    { name: "Grupo Independiente EE.UU.", pct: 12.4, color: "#5A82B4", detail: "Enrique Welbers (4,2%), Francia Argentina (3,8%), Samuhi S.A. (1,4%) a Tanners Trading" },
+    { name: "Mercado Libre Internacional", pct: 8.9, color: "#C48A3A", detail: "La Chaqueña S.A. (8,9%) - Unica empresa libre que comercializa directamente" }
+  ];
+
+  const decretosCompareData = [
+    { company: "La Forestal y Quebrachales", pct1948: 55.59, pct1959: 44.20, group1959: "Grupo Mimosa / La Forestal", note: "A su vez controlan mas de 2/3 de la industria del extracto de mimosa en Africa" },
+    { company: "Cia. Productora de Tanino 'Z'", pct1948: 2.80, pct1959: 3.80, group1959: "Grupo Mimosa (Protan)", note: "Comercializacion controlada por The Forestal a traves de 'Protan'" },
+    { company: "La Jujeña S.A.", pct1948: 1.80, pct1959: 3.00, group1959: "Grupo Mimosa (Protan)", note: "Comercializacion controlada por The Forestal a traves de 'Protan'" },
+    { company: "S.A. Weisburd", pct1948: 2.70, pct1959: 3.60, group1959: "Grupo Mimosa (Protan)", note: "Comercializacion controlada por The Forestal a traves de 'Protan'" },
+    { company: "Cia. Taninera Cotan", pct1948: 1.00, pct1959: 3.00, group1959: "Grupo Mimosa (Protan)", note: "Adherida en cuanto a politica general al Grupo 'Protan'" },
+    { company: "Marca Formosa (Cia. Arg. Quebracho)", pct1948: 5.70, pct1959: 9.70, group1959: "Grupo Castano (Progil)", note: "Subsidiaria de 'Progil' S.A. (Francia) - Fiscaliza el castano frances" },
+    { company: "Quebrachales Dubosc", pct1948: 4.30, pct1959: 5.80, group1959: "Grupo Castano (Tintorieux)", note: "Propiedad de Cia. Francaise des Extraits Tintorieux de Havre" },
+    { company: "Noetinger-Lepetit (La Escondida)", pct1948: 3.90, pct1959: 5.60, group1959: "Grupo Castano (Ledoga)", note: "Controlada por 'Ledoga' S.A. (Italia) - Posee 2/3 del castano italiano" },
+    { company: "Samuhi S.A.", pct1948: 3.30, pct1959: 1.40, group1959: "Independiente EE.UU.", note: "Toda su produccion colocada en Tanners Trading (EE.UU.)" },
+    { company: "Enrique Welbers S.A.I.C.", pct1948: 1.80, pct1959: 4.20, group1959: "Independiente EE.UU.", note: "Comercializa via firma de plaza que coloca en EE.UU." },
+    { company: "Francia Argentina S.A.", pct1948: 2.40, pct1959: 3.80, group1959: "Independiente EE.UU.", note: "Comercializa via firma de plaza que coloca en EE.UU." },
+    { company: "La Chaqueña S.A.", pct1948: 4.70, pct1959: 8.90, group1959: "Competencia Libre", note: "Unica empresa que comercializa directamente y compite en todos los mercados" }
+  ];
+
+  /* ── CHART COLORS ──────────────────────────────────── */
+  const FORESTAL_BASE_COLOR = '#A8412B';
+  const FORESTAL_GRADIENT_SHADES = ['#8B3622', '#A8412B', '#BF4D35', '#D4593F', '#E06549', '#EC7153', '#F87D5D'];
+  const DISTINCT_COLORS = [
+    '#C48A3A', '#5A82B4', '#7B6BA5', '#A8648C', '#4E9A70', '#C87832', '#6B5E4F',
+    '#5E8B7A', '#9E7B3A', '#8C7BA5', '#B85450', '#6E9A70', '#8A6B3A', '#4A7AA5'
+  ];
+
+  const TOOLTIP_STYLE = {
+    backgroundColor: '#1a1714',
+    borderColor: '#3A332D',
+    borderWidth: 1,
+    titleFont: { weight: 'bold', size: 13, family: "'DM Sans', sans-serif" },
+    bodyFont: { size: 12, family: "'DM Sans', sans-serif" },
+    titleColor: '#DDD5C8',
+    bodyColor: '#A89B8A',
+    padding: 10,
+    cornerRadius: 6
+  };
+
+  /* ── STATE ─────────────────────────────────────────── */
+  let currentMetric = 'pct';
+  let useForestalShades = false;
+  let pieChartInstance = null;
+  let pie1959ChartInstance = null;
+  let compare1948ChartInstance = null;
+  let compare1959ChartInstance = null;
+  let tableData = [...rawDataNacional];
+
+  /* ── SUB-TAB SWITCHING ─────────────────────────────── */
+  function switchDecretoSubTab(mode) {
+    ['decreto1948View', 'decreto1959View', 'decretoCompareView', 'decreto1948TableSection'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    });
+    ['subTab1948', 'subTab1959', 'subTabCompare'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('active');
+    });
+
+    if (mode === '1948') {
+      document.getElementById('decreto1948View').classList.remove('hidden');
+      document.getElementById('decreto1948TableSection').classList.remove('hidden');
+      document.getElementById('subTab1948').classList.add('active');
+    } else if (mode === '1959') {
+      document.getElementById('decreto1959View').classList.remove('hidden');
+      document.getElementById('subTab1959').classList.add('active');
+      if (!pie1959ChartInstance) init1959PieChart();
+    } else if (mode === 'compare') {
+      document.getElementById('decretoCompareView').classList.remove('hidden');
+      document.getElementById('subTabCompare').classList.add('active');
+      renderCompareTable();
+      initCompareDualPieCharts();
+    }
+  }
+
+  /* ── CHART INITIALIZATION ──────────────────────────── */
+  function initNacionalPieChart() {
+    const canvas = document.getElementById('tanninPieChart');
+    if (!canvas) return;
+    pieChartInstance = new Chart(canvas.getContext('2d'), {
+      type: 'pie',
+      data: {
+        labels: rawDataNacional.map(d => d.name),
+        datasets: [{ data: rawDataNacional.map(d => getMetricValue(d)), backgroundColor: getNacionalColors(), borderColor: '#221D19', borderWidth: 2, hoverOffset: 12 }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          datalabels: {
+            color: '#DDD5C8', font: { weight: 'bold', size: 11, family: "'DM Sans'" },
+            formatter: (value, ctx) => {
+              const item = rawDataNacional[ctx.dataIndex];
+              if (item.pct >= 3.5) {
+                if (currentMetric === 'pct') return `${value.toFixed(1)}%`;
+                if (currentMetric === 'tonDay') return `${Math.round(value)}`;
+                return `${(value / 1000).toFixed(0)}k`;
+              }
+              return '';
+            }
+          }
+        },
+        onHover: (event, activeElements) => {
+          if (activeElements && activeElements.length > 0) updateDetailCard(rawDataNacional[activeElements[0].index]);
+        }
+      }
+    });
+  }
+
+  function init1959PieChart() {
+    const canvas = document.getElementById('pieChart1959');
+    if (!canvas) return;
+    pie1959ChartInstance = new Chart(canvas.getContext('2d'), {
+      type: 'pie',
+      data: {
+        labels: decretosGroup1959Data.map(d => d.name),
+        datasets: [{ data: decretosGroup1959Data.map(d => d.pct), backgroundColor: decretosGroup1959Data.map(d => d.color), borderColor: '#221D19', borderWidth: 2, hoverOffset: 10 }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom', labels: { color: '#A89B8A', font: { size: 11, family: "'DM Sans'" } } },
+          datalabels: { color: '#DDD5C8', font: { weight: 'bold', size: 12 }, formatter: v => `${v}%` },
+          tooltip: TOOLTIP_STYLE
+        }
+      }
+    });
+  }
+
+  function initCompareDualPieCharts() {
+    const canvas48 = document.getElementById('comparePie1948');
+    if (canvas48 && !compare1948ChartInstance) {
+      compare1948ChartInstance = new Chart(canvas48.getContext('2d'), {
+        type: 'doughnut',
+        data: {
+          labels: rawDataNacional.map(d => d.name),
+          datasets: [{ data: rawDataNacional.map(d => d.pct), backgroundColor: getNacionalColors(), borderColor: '#221D19', borderWidth: 2 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            datalabels: { color: '#DDD5C8', font: { weight: 'bold', size: 10 }, formatter: v => v >= 5 ? `${v.toFixed(1)}%` : '' }
+          }
+        }
+      });
+    }
+    const canvas59 = document.getElementById('comparePie1959');
+    if (canvas59 && !compare1959ChartInstance) {
+      compare1959ChartInstance = new Chart(canvas59.getContext('2d'), {
+        type: 'doughnut',
+        data: {
+          labels: decretosGroup1959Data.map(d => d.name),
+          datasets: [{ data: decretosGroup1959Data.map(d => d.pct), backgroundColor: decretosGroup1959Data.map(d => d.color), borderColor: '#221D19', borderWidth: 2 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { color: '#A89B8A', font: { size: 10, family: "'DM Sans'" } } },
+            datalabels: { color: '#DDD5C8', font: { weight: 'bold', size: 11 }, formatter: v => `${v}%` }
+          }
+        }
+      });
+    }
+  }
+
+  /* ── HELPERS ───────────────────────────────────────── */
+  function getNacionalColors() {
+    return rawDataNacional.map((item, idx) => {
+      if (item.group === 'LA_FORESTAL') return useForestalShades ? FORESTAL_GRADIENT_SHADES[idx % FORESTAL_GRADIENT_SHADES.length] : FORESTAL_BASE_COLOR;
+      return DISTINCT_COLORS[(idx - 7) % DISTINCT_COLORS.length];
+    });
+  }
+
+  function getMetricValue(item, metric) {
+    metric = metric || currentMetric;
+    if (metric === 'pct') return item.pct;
+    if (metric === 'tonDay') return item.tonDay;
+    if (metric === 'tonYear') return item.tonYear;
+    return item.pct;
+  }
+
+  function updateDetailCard(item) {
+    document.getElementById('detailName').innerText = item.name;
+    document.getElementById('detailOwner').innerText = item.owner;
+    document.getElementById('detailPct').innerText = `${item.pct}%`;
+    document.getElementById('detailDay').innerText = `${item.tonDay} Ton/dia`;
+    document.getElementById('detailYear').innerText = `${item.tonYear.toLocaleString('es-AR')} Ton/ano`;
+  }
+
+  function switchMetric(metric) {
+    currentMetric = metric;
+    ['pct', 'tonDay', 'tonYear'].forEach(m => {
+      const btn = document.getElementById(`btnMetric${m.charAt(0).toUpperCase() + m.slice(1)}`);
+      if (btn) { if (m === metric) btn.classList.add('active'); else btn.classList.remove('active'); }
+    });
+    if (pieChartInstance) {
+      pieChartInstance.data.datasets[0].data = rawDataNacional.map(d => getMetricValue(d, metric));
+      pieChartInstance.update();
+    }
+  }
+
+  function toggleForestalShades() {
+    useForestalShades = !useForestalShades;
+    document.getElementById('shadeToggleText').innerText = useForestalShades ? "Ver en color solido" : "Ver con matices";
+    if (pieChartInstance) {
+      pieChartInstance.data.datasets[0].backgroundColor = getNacionalColors();
+      pieChartInstance.update();
+    }
+  }
+
+  /* ── TABLE RENDERING ───────────────────────────────── */
+  function renderTable(data) {
+    data = data || tableData;
+    const tbody = document.getElementById('dataTableBody');
+    if (!tbody) return;
+    tbody.innerHTML = '';
+    data.forEach(item => {
+      const tr = document.createElement('tr');
+      tr.className = item.group === 'LA_FORESTAL' ? 'table-row-forestal' : '';
+      const ownerBadge = item.group === 'LA_FORESTAL'
+        ? `<span class="badge badge-accent"><i class="fa-solid fa-tree" style="font-size:9px;"></i> La Forestal</span>`
+        : `<span class="badge badge-dim">${item.owner}</span>`;
+      tr.innerHTML = `
+        <td style="font-weight:500;color:var(--text);">${item.name}</td>
+        <td>${ownerBadge}</td>
+        <td style="text-align:right;" class="mono">${item.tonDay.toLocaleString('es-AR', {minimumFractionDigits: 1})}</td>
+        <td style="text-align:right;" class="mono ${item.group === 'LA_FORESTAL' ? 'accent' : ''}">${item.pct.toFixed(item.pct % 1 === 0 ? 0 : 2)}%</td>
+        <td style="text-align:right;" class="mono">${item.tonYear.toLocaleString('es-AR')}</td>
+      `;
+      tr.addEventListener('mouseenter', () => updateDetailCard(item));
+      tbody.appendChild(tr);
+    });
+  }
+
+  function filterTable() {
+    const query = document.getElementById('tableSearch').value.toLowerCase();
+    const ownerFilter = document.getElementById('ownerFilter').value;
+    tableData = rawDataNacional.filter(item => {
+      const matchesQuery = item.name.toLowerCase().includes(query) || item.owner.toLowerCase().includes(query);
+      let matchesOwner = true;
+      if (ownerFilter === 'LA_FORESTAL') matchesOwner = item.group === 'LA_FORESTAL';
+      if (ownerFilter === 'OTROS') matchesOwner = item.group !== 'LA_FORESTAL';
+      return matchesQuery && matchesOwner;
+    });
+    renderTable(tableData);
+  }
+
+  function renderCompareTable() {
+    const tbody = document.getElementById('compareTableBody');
+    if (!tbody) return;
+    tbody.innerHTML = '';
+    decretosCompareData.forEach(item => {
+      const tr = document.createElement('tr');
+      const diff = (item.pct1959 - item.pct1948).toFixed(2);
+      const diffBadge = diff > 0
+        ? `<span class="diff-up"><i class="fa-solid fa-arrow-up" style="font-size:9px;"></i> +${diff}%</span>`
+        : `<span class="diff-down"><i class="fa-solid fa-arrow-down" style="font-size:9px;"></i> ${diff}%</span>`;
+      tr.innerHTML = `
+        <td style="font-weight:700;color:var(--text);">${item.company}</td>
+        <td style="text-align:right;" class="mono">${item.pct1948.toFixed(2)}%</td>
+        <td style="text-align:right;" class="mono amber" style="font-weight:700;">${item.pct1959.toFixed(2)}%</td>
+        <td style="text-align:center;">${diffBadge}</td>
+        <td><span style="font-weight:600;color:var(--text);">${item.group1959}</span><span class="group-note">${item.note}</span></td>
+      `;
+      tbody.appendChild(tr);
+    });
+  }
+
+  /* ── INIT ──────────────────────────────────────────── */
+  window.onload = function() {
+    initNacionalPieChart();
+    renderTable();
+  };
+</script>
+</body>
+</html>

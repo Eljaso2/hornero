@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronologia - Industria Tanica (1914 - 1959)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+
+  <style>
+    :root {
+      --ground: #16120F;
+      --surface: #221D19;
+      --surface-2: #2D2722;
+      --text: #DDD5C8;
+      --text-dim: #A89B8A;
+      --muted: #6E6256;
+      --accent: #A8412B;
+      --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A;
+      --amber-dim: rgba(196, 138, 58, 0.12);
+      --purple: #7B6BA5;
+      --purple-dim: rgba(123, 107, 165, 0.12);
+      --blue: #5A82B4;
+      --blue-dim: rgba(90, 130, 180, 0.12);
+      --green: #4E9A70;
+      --green-dim: rgba(78, 154, 112, 0.12);
+      --rose: #B85450;
+      --rose-dim: rgba(184, 84, 80, 0.12);
+      --rule: #3A332D;
+      --rule-light: rgba(58, 51, 45, 0.5);
+      --serif: 'DM Serif Display', Georgia, serif;
+      --body: 'Source Serif 4', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+      --max-w: 1100px;
+      --pad-x: clamp(1rem, 3vw, 2rem);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+        --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+        --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+        --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+        --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+      }
+    }
+    :root[data-theme="dark"] {
+      --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+      --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+      --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+      --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+    }
+    :root[data-theme="light"] {
+      --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+      --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+      --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+      --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+      --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--body); font-size: 1rem; line-height: 1.65;
+      color: var(--text); background: var(--ground);
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    ::selection { background: var(--accent); color: #fff; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: var(--surface); }
+    ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+    /* MAIN */
+    .main {
+      max-width: var(--max-w); margin: 0 auto;
+      padding: 1.5rem var(--pad-x) 2rem;
+    }
+
+    /* CHART SECTION */
+    .chart-section {
+      background: var(--surface); border: 1px solid var(--rule); border-radius: 8px;
+      padding: 1.4rem; margin-bottom: 0;
+    }
+    .chart-section-header {
+      padding-bottom: 1rem; margin-bottom: 1.2rem; border-bottom: 1px solid var(--rule);
+    }
+    .chart-section-title {
+      font-family: var(--serif); font-size: 1.2rem; color: var(--text); line-height: 1.3;
+    }
+    .chart-section-sub {
+      font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.3rem;
+    }
+
+    /* MINI TOGGLE BAR */
+    .mini-toggle {
+      display: flex; gap: 0; background: var(--surface-2);
+      border: 1px solid var(--rule); border-radius: 4px; padding: 2px;
+    }
+    .mini-toggle-btn {
+      font-family: var(--sans); font-size: 0.65rem; font-weight: 500;
+      padding: 0.25rem 0.55rem; border-radius: 3px;
+      background: none; border: none; color: var(--muted); cursor: pointer; transition: all 0.2s;
+    }
+    .mini-toggle-btn:hover { color: var(--text); }
+    .mini-toggle-btn.active { color: var(--accent); background: var(--ground); }
+
+    /* CONTROLS ROW */
+    .controls-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .ctrl-btn {
+      font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase;
+      letter-spacing: 0.06em; padding: 0.25rem 0.6rem; border-radius: 3px;
+      border: 1px solid var(--rule); background: transparent;
+      color: var(--text-dim); cursor: pointer; transition: all 0.2s;
+    }
+    .ctrl-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .ctrl-btn.active { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
+
+    /* DATA TABLE */
+    .data-table-wrap { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--rule); border-radius: 6px; }
+    .data-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.8rem; }
+    .data-table th {
+      text-align: left; padding: 0.55rem 0.7rem; background: var(--surface-2);
+      color: var(--text-dim); font-weight: 600; font-size: 0.65rem;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--rule);
+    }
+    .data-table td {
+      padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim);
+    }
+    .data-table tr:hover td { color: var(--text); background: var(--surface); }
+    .data-table .accent { color: var(--accent); font-weight: 600; }
+    .data-table .amber { color: var(--amber); font-weight: 600; }
+    .data-table .mono { font-family: var(--sans); font-variant-numeric: tabular-nums; }
+
+    /* BADGES */
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      font-family: var(--sans); font-size: 0.6rem; font-weight: 600;
+      padding: 0.15rem 0.45rem; border-radius: 3px;
+      text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .badge-accent { background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+    .badge-amber { background: var(--amber-dim); color: var(--amber); border: 1px solid rgba(196,138,58,0.2); }
+    .badge-blue { background: var(--blue-dim); color: var(--blue); border: 1px solid rgba(90,130,180,0.2); }
+    .badge-rose { background: var(--rose-dim); color: var(--rose); border: 1px solid rgba(184,84,80,0.2); }
+    .badge-dim { background: var(--surface-2); color: var(--muted); border: 1px solid var(--rule); }
+
+    /* TIMELINE */
+    .timeline-outer { margin-top: 1.2rem; position: relative; }
+    .timeline-nav {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 0.5rem; padding: 0 0.3rem;
+    }
+    .timeline-nav-text { font-family: var(--sans); font-size: 0.65rem; color: var(--muted); display: flex; align-items: center; gap: 0.4rem; }
+    .timeline-nav-btn {
+      padding: 0.4rem; border-radius: 4px; background: var(--surface);
+      border: 1px solid var(--rule); color: var(--text-dim); cursor: pointer; transition: all 0.2s;
+    }
+    .timeline-nav-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    .timeline-track {
+      overflow-x: auto; padding: 1rem 0.8rem 1.2rem; border-radius: 6px;
+      border: 1px solid var(--rule); background: var(--surface-2);
+      scroll-behavior: smooth; position: relative;
+    }
+    .timeline-line {
+      position: absolute; top: 2.4rem; left: 1.5rem; right: 1.5rem;
+      height: 2px; border-radius: 1px; opacity: 0.5;
+      background: linear-gradient(to right, var(--accent), var(--amber), var(--rose), var(--purple));
+    }
+    .timeline-list {
+      display: flex; gap: 1.2rem; min-width: max-content; position: relative; z-index: 1; padding: 0.3rem 0;
+    }
+    .timeline-item {
+      flex: 0 0 auto; width: 280px; display: flex; flex-direction: column; align-items: center;
+    }
+    .timeline-dot-outer {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: var(--surface); border: 2px solid var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3); transition: transform 0.2s, background 0.2s;
+    }
+    .timeline-item:hover .timeline-dot-outer { transform: scale(1.1); background: var(--accent); }
+    .timeline-item:hover .timeline-dot-outer i { color: #fff; }
+    .timeline-dot-outer i { font-size: 7px; color: var(--accent); transition: color 0.2s; }
+
+    .timeline-card-inner {
+      width: 100%; margin-top: 0.8rem; background: var(--surface);
+      border: 1px solid var(--rule); border-radius: 6px; padding: 0.9rem;
+      transition: border-color 0.2s;
+    }
+    .timeline-item:hover .timeline-card-inner { border-color: var(--muted); }
+    .timeline-card-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.4rem;
+      padding-bottom: 0.5rem; margin-bottom: 0.5rem; border-bottom: 1px solid var(--rule-light);
+    }
+    .timeline-year {
+      font-family: var(--sans); font-size: 0.65rem; font-weight: 700;
+      font-variant-numeric: tabular-nums; color: var(--amber);
+      background: var(--amber-dim); padding: 0.1rem 0.4rem; border-radius: 3px;
+      border: 1px solid rgba(196,138,58,0.2);
+    }
+    .timeline-event-title {
+      font-family: var(--sans); font-size: 0.8rem; font-weight: 700;
+      color: var(--text); line-height: 1.3; margin-bottom: 0.3rem;
+    }
+    .timeline-item:hover .timeline-event-title { color: var(--accent); }
+    .timeline-detail { font-family: var(--sans); font-size: 0.72rem; color: var(--text-dim); line-height: 1.55; }
+
+    /* HIDDEN */
+    .hidden { display: none !important; }
+
+    /* FOOTER */
+    .footer {
+      border-top: 1px solid var(--rule); padding: 1.2rem var(--pad-x);
+      text-align: center; font-family: var(--sans); font-size: 0.7rem; color: var(--muted);
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .chart-section { border-color: #ccc !important; background: #fff !important; }
+    }
+
+    @media (max-width: 600px) {
+      .controls-row { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="main">
+
+  <section class="chart-section">
+    <div class="chart-section-header">
+      <div>
+      <div class="controls-row no-print" style="margin:0;flex-wrap:nowrap;">
+        <button class="ctrl-btn active" onclick="filterCronologia('ALL')" id="cBtnALL">Todas</button>
+        <button class="ctrl-btn" onclick="filterCronologia('Guerra/Geopolitica')" id="cBtnGuerra">Guerras</button>
+        <button class="ctrl-btn" onclick="filterCronologia('Pools & Carteles')" id="cBtnPools">Pools</button>
+        <button class="ctrl-btn" onclick="filterCronologia('Regulaciones')" id="cBtnReg">Leyes/Decretos</button>
+        <button class="ctrl-btn" onclick="filterCronologia('Estrategia Global')" id="cBtnEstrategia">Mimosa/Global</button>
+        <div class="mini-toggle" style="margin-left:0.5rem;">
+          <button class="mini-toggle-btn active" id="btnCronologiaViewVisual" onclick="switchCronologiaView('visual')"><i class="fa-solid fa-timeline"></i> Linea</button>
+          <button class="mini-toggle-btn" id="btnCronologiaViewTable" onclick="switchCronologiaView('table')"><i class="fa-solid fa-table"></i> Tabla</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="cronologiaVisualContainer" class="timeline-outer">
+      <div class="timeline-nav">
+        <span class="timeline-nav-text"><i class="fa-solid fa-arrows-left-right" style="color:var(--accent);"></i> Desplazate horizontalmente</span>
+        <div style="display:flex;gap:0.3rem;">
+          <button class="timeline-nav-btn" onclick="scrollTimeline('left')"><i class="fa-solid fa-chevron-left" style="font-size:0.7rem;"></i></button>
+          <button class="timeline-nav-btn" onclick="scrollTimeline('right')"><i class="fa-solid fa-chevron-right" style="font-size:0.7rem;"></i></button>
+        </div>
+      </div>
+      <div class="timeline-track" id="cronologiaHorizontalTrack">
+        <div class="timeline-line"></div>
+        <div class="timeline-list" id="cronologiaTimelineList"></div>
+      </div>
+    </div>
+
+    <div id="cronologiaTableContainer" class="data-table-wrap hidden" style="margin-top:1rem;">
+      <table class="data-table">
+        <thead><tr><th>Ano / Periodo</th><th>Hecho / Evento Clave</th><th>Categoria</th><th>Descripcion e Impacto Historico</th></tr></thead>
+        <tbody id="cronologiaTableBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+</footer>
+
+<script>
+  /* ── DATA ──────────────────────────────────────────── */
+  const cronologiaData = [
+    { year: "1914 - 1918", event: "Primera Guerra Mundial", category: "Guerra/Geopolitica", detail: "Conflicto belico mundial que eleva drasticamente la demanda estrategica de cueros y tanino para calzado de tropa y pertrechos militares." },
+    { year: "1919 - 1922", event: "Primer Pool Tanico", category: "Pools & Carteles", detail: "Acuerdo de cartelizacion entre 10 empresas. Capacidad instalada regulada: 170.000 Toneladas." },
+    { year: "1923 - 1926", event: "Guerra de Precios & Ley Anti-Monopolios", category: "Regulaciones", detail: "Ruptura del primer pool. Intensa competencia de precios y sancion de la Ley de Represion de Monopolios en Argentina (1924)." },
+    { year: "1927 - 1929", event: "Segundo Pool Tanico", category: "Pools & Carteles", detail: "Reorganizacion del cartel reuniendo a 17 empresas con una capacidad instalada de 366.810 Toneladas." },
+    { year: "1930", event: "Centro Experimental del Quebracho", category: "Regulaciones", detail: "Creacion del Centro Experimental para investigacion y control tecnico de extractos." },
+    { year: "1931 - 1932", event: "Segunda Guerra de Precios", category: "Pools & Carteles", detail: "Nueva guerra de precios abierta por la sobrecapacidad productiva e impacto de la Gran Depresion mundial." },
+    { year: "1933", event: "Estrategia de Purga de La Forestal", category: "Estrategia Global", detail: "Resolucion de La Forestal de 'dar una purga' al mercado provocando caida sostenida de precios para quebrantar a competidores." },
+    { year: "1934", event: "Adquisicion de Q. Fusionados", category: "Estrategia Global", detail: "La Forestal adquiere la competidora Quebrachales Fusionados (fabricas en Puerto Tirol y Chaco)." },
+    { year: "1935 - 1939", event: "Tercer Pool Tanico", category: "Pools & Carteles", detail: "Consolidacion del monopolio de La Forestal sobre las cuotas y comercializacion del extracto." },
+    { year: "1940", event: "Desviacion del Mercado a la Mimosa", category: "Estrategia Global", detail: "La Forestal entrega voluntariamente a la mimosa los mercados que antes pertenecian al quebracho argentino." },
+    { year: "1939 - 1945", event: "Segunda Guerra Mundial", category: "Guerra/Geopolitica", detail: "Interrupcion de rutas comerciales navieras y control absoluto de ventas por parte de La Forestal como agente unico." },
+    { year: "1943", event: "Agente Exclusivo de Ventas", category: "Estrategia Global", detail: "La Forestal actua como agente de ventas exclusivo de toda la industria taninera argentina." },
+    { year: "1945 - 1947", event: "Auge de Postguerra", category: "Guerra/Geopolitica", detail: "Pico historico de demanda internacional por reconstruccion europea." },
+    { year: "1948", event: "Decreto 23.451 e Impuesto I.A.P.I.", category: "Regulaciones", detail: "Reglamentacion oficial de cuotas de produccion por fabrica e imposicion del tributo del I.A.P.I." },
+    { year: "1949", event: "Comision Mixta del Quebracho", category: "Regulaciones", detail: "Creacion de la Comision Mixta del Extracto de Quebracho para acordar cupos y precios." },
+    { year: "1950 - 1953", event: "Guerra de Corea", category: "Guerra/Geopolitica", detail: "Compras de panico y reabastecimiento para reservas estrategicas de EE.UU. (stock-pile)." },
+    { year: "1951", event: "Cierre de Fabricas en Argentina", category: "Estrategia Global", detail: "Comienzo del desmantelamiento de plantas de La Forestal en el Chaco Santafesino." },
+    { year: "1950 - 1962", event: "Ofensiva de la Mimosa Africana", category: "Estrategia Global", detail: "Expansion masiva del cultivo de mimosa en Africa (Natal, Kenia). Cierre sistemico de industrias en Argentina." },
+    { year: "1954", event: "Disolucion de la Comision Mixta", category: "Regulaciones", detail: "Fin del control estatal y desregulacion del mercado." },
+    { year: "1959", event: "Decreto N 4536", category: "Regulaciones", detail: "Reclasificacion oficial de cuotas que revela la concentracion real por Protan (57,6%) y Castanistas (21,1%)." }
+  ];
+
+  /* ── STATE ─────────────────────────────────────────── */
+  let currentCronologiaFilter = 'ALL';
+
+  /* ── CRONOLOGIA ────────────────────────────────────── */
+  function filterCronologia(category) {
+    currentCronologiaFilter = category;
+    const btnMap = { 'ALL': 'cBtnALL', 'Guerra/Geopolitica': 'cBtnGuerra', 'Pools & Carteles': 'cBtnPools', 'Regulaciones': 'cBtnReg', 'Estrategia Global': 'cBtnEstrategia' };
+    Object.entries(btnMap).forEach(([cat, btnId]) => {
+      const btn = document.getElementById(btnId);
+      if (btn) { if (cat === category) btn.classList.add('active'); else btn.classList.remove('active'); }
+    });
+    renderCronologiaVisual(category);
+    renderCronologiaTable(category);
+  }
+
+  function switchCronologiaView(view) {
+    const vContainer = document.getElementById('cronologiaVisualContainer');
+    const tContainer = document.getElementById('cronologiaTableContainer');
+    const vBtn = document.getElementById('btnCronologiaViewVisual');
+    const tBtn = document.getElementById('btnCronologiaViewTable');
+    if (view === 'visual') {
+      vContainer.classList.remove('hidden'); tContainer.classList.add('hidden');
+      vBtn.classList.add('active'); tBtn.classList.remove('active');
+    } else {
+      tContainer.classList.remove('hidden'); vContainer.classList.add('hidden');
+      tBtn.classList.add('active'); vBtn.classList.remove('active');
+    }
+  }
+
+  function scrollTimeline(direction) {
+    const container = document.getElementById('cronologiaHorizontalTrack');
+    if (!container) return;
+    container.scrollBy({ left: direction === 'left' ? -340 : 340, behavior: 'smooth' });
+  }
+
+  function renderCronologiaVisual(category) {
+    category = category || currentCronologiaFilter;
+    const list = document.getElementById('cronologiaTimelineList');
+    if (!list) return;
+    list.innerHTML = '';
+    const filtered = cronologiaData.filter(item => category === 'ALL' || item.category === category);
+    const catBadgeMap = {
+      'Guerra/Geopolitica': 'badge-rose',
+      'Pools & Carteles': 'badge-amber',
+      'Regulaciones': 'badge-blue',
+      'Estrategia Global': 'badge-accent'
+    };
+    const catIconMap = {
+      'Guerra/Geopolitica': 'fa-shield-halved',
+      'Pools & Carteles': 'fa-handshake',
+      'Regulaciones': 'fa-scale-balanced',
+      'Estrategia Global': 'fa-globe'
+    };
+    const catLabelMap = {
+      'Guerra/Geopolitica': 'Guerra',
+      'Pools & Carteles': 'Pool',
+      'Regulaciones': 'Ley / Decreto',
+      'Estrategia Global': 'Mimosa / Global'
+    };
+
+    filtered.forEach(item => {
+      const badge = `<span class="badge ${catBadgeMap[item.category] || 'badge-dim'}"><i class="fa-solid ${catIconMap[item.category] || ''}" style="font-size:9px;margin-right:0.15rem;"></i> ${catLabelMap[item.category] || item.category}</span>`;
+      const card = document.createElement('div');
+      card.className = 'timeline-item';
+      card.innerHTML = `
+        <div class="timeline-dot-outer"><i class="fa-solid fa-circle"></i></div>
+        <div class="timeline-card-inner">
+          <div class="timeline-card-header">
+            <span class="timeline-year">${item.year}</span>
+            ${badge}
+          </div>
+          <div class="timeline-event-title">${item.event}</div>
+          <div class="timeline-detail">${item.detail}</div>
+        </div>
+      `;
+      list.appendChild(card);
+    });
+  }
+
+  function renderCronologiaTable(category) {
+    category = category || currentCronologiaFilter;
+    const tbody = document.getElementById('cronologiaTableBody');
+    if (!tbody) return;
+    tbody.innerHTML = '';
+    const filtered = cronologiaData.filter(item => category === 'ALL' || item.category === category);
+    const catBadgeMap = {
+      'Guerra/Geopolitica': 'badge-rose',
+      'Pools & Carteles': 'badge-amber',
+      'Regulaciones': 'badge-blue',
+      'Estrategia Global': 'badge-accent'
+    };
+    const catLabelMap = {
+      'Guerra/Geopolitica': 'Guerra',
+      'Pools & Carteles': 'Pool',
+      'Regulaciones': 'Regulacion',
+      'Estrategia Global': 'Estrategia Global'
+    };
+    filtered.forEach(item => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td class="mono amber" style="font-weight:700;">${item.year}</td>
+        <td style="font-weight:700;color:var(--text);">${item.event}</td>
+        <td><span class="badge ${catBadgeMap[item.category] || 'badge-dim'}">${catLabelMap[item.category] || item.category}</span></td>
+        <td style="font-size:0.78rem;">${item.detail}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+  }
+
+  /* ── INIT ──────────────────────────────────────────── */
+  window.onload = function() {
+    renderCronologiaVisual();
+    renderCronologiaTable();
+  };
+</script>
+</body>
+</html>

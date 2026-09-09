@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exportaciones Argentinas de Extracto de Quebracho (1895 - 1970)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+
+  <style>
+    :root {
+      --ground: #16120F;
+      --surface: #221D19;
+      --surface-2: #2D2722;
+      --text: #DDD5C8;
+      --text-dim: #A89B8A;
+      --muted: #6E6256;
+      --accent: #A8412B;
+      --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A;
+      --amber-dim: rgba(196, 138, 58, 0.12);
+      --purple: #7B6BA5;
+      --purple-dim: rgba(123, 107, 165, 0.12);
+      --blue: #5A82B4;
+      --blue-dim: rgba(90, 130, 180, 0.12);
+      --green: #4E9A70;
+      --green-dim: rgba(78, 154, 112, 0.12);
+      --rose: #B85450;
+      --rose-dim: rgba(184, 84, 80, 0.12);
+      --rule: #3A332D;
+      --rule-light: rgba(58, 51, 45, 0.5);
+      --serif: 'DM Serif Display', Georgia, serif;
+      --body: 'Source Serif 4', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+      --max-w: 1100px;
+      --pad-x: clamp(1rem, 3vw, 2rem);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+        --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+        --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+        --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+        --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+      }
+    }
+    :root[data-theme="dark"] {
+      --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+      --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+      --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+      --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+      --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+    }
+    :root[data-theme="light"] {
+      --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+      --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+      --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+      --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+      --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--body); font-size: 1rem; line-height: 1.65;
+      color: var(--text); background: var(--ground);
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    ::selection { background: var(--accent); color: #fff; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: var(--surface); }
+    ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+    /* MAIN */
+    .main {
+      max-width: var(--max-w); margin: 0 auto;
+      padding: 1.5rem var(--pad-x) 2rem;
+    }
+    .space-y > * + * { margin-top: 1.5rem; }
+
+    /* CHART SECTION */
+    .chart-section {
+      background: var(--surface); border: 1px solid var(--rule); border-radius: 8px;
+      padding: 1.4rem; margin-bottom: 0;
+    }
+    .chart-section-header {
+      padding-bottom: 1rem; margin-bottom: 1.2rem; border-bottom: 1px solid var(--rule);
+    }
+    .chart-section-title {
+      font-family: var(--serif); font-size: 1.2rem; color: var(--text); line-height: 1.3;
+    }
+    .chart-section-sub {
+      font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.3rem;
+    }
+
+    .chart-box {
+      background: var(--surface-2); border: 1px solid var(--rule); border-radius: 6px;
+      padding: 1rem; position: relative;
+    }
+
+    /* DATA TABLE */
+    .data-table-wrap { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--rule); border-radius: 6px; }
+    .data-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.8rem; }
+    .data-table th {
+      text-align: left; padding: 0.55rem 0.7rem; background: var(--surface-2);
+      color: var(--text-dim); font-weight: 600; font-size: 0.65rem;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--rule);
+    }
+    .data-table td {
+      padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim);
+    }
+    .data-table tr:hover td { color: var(--text); background: var(--surface); }
+    .data-table .accent { color: var(--accent); font-weight: 600; }
+    .data-table .amber { color: var(--amber); font-weight: 600; }
+    .data-table .mono { font-family: var(--sans); font-variant-numeric: tabular-nums; }
+
+    /* BADGES */
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      font-family: var(--sans); font-size: 0.6rem; font-weight: 600;
+      padding: 0.15rem 0.45rem; border-radius: 3px;
+      text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .badge-accent { background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+    .badge-amber { background: var(--amber-dim); color: var(--amber); border: 1px solid rgba(196,138,58,0.2); }
+    .badge-rose { background: var(--rose-dim); color: var(--rose); border: 1px solid rgba(184,84,80,0.2); }
+
+    /* PHASE CARDS */
+    .phase-grid { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .phase-card {
+      background: var(--surface-2); border: 1px solid var(--rule); border-radius: 6px; padding: 0.9rem;
+    }
+    .phase-title {
+      font-family: var(--sans); font-size: 0.72rem; font-weight: 700;
+      margin-bottom: 0.3rem; display: flex; align-items: center; gap: 0.4rem;
+    }
+    .phase-body { font-family: var(--sans); font-size: 0.7rem; color: var(--text-dim); line-height: 1.6; }
+
+    /* FOOTER */
+    .footer {
+      border-top: 1px solid var(--rule); padding: 1.2rem var(--pad-x);
+      text-align: center; font-family: var(--sans); font-size: 0.7rem; color: var(--muted);
+    }
+
+    /* HIDDEN */
+    .hidden { display: none !important; }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .chart-section { border-color: #ccc !important; background: #fff !important; }
+    }
+
+    @media (max-width: 600px) {
+      .phase-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="main space-y">
+
+  <section class="chart-section">
+    <div class="chart-section-header">
+      <div>
+        <div class="chart-section-title">Exportaciones Argentinas de Extracto de Quebracho (1895 - 1970)</div>
+        <div class="chart-section-sub">Variacion de volumenes anuales en miles de toneladas y su relacion directa con eventos geopoliticos, pools de precios y sustitucion por mimosa africana</div>
+      </div>
+    </div>
+    <div class="chart-box" style="min-height:400px;"><canvas id="exportTrendLineChart"></canvas></div>
+    <div class="phase-grid" style="margin-top:1.2rem;">
+      <div class="phase-card">
+        <div class="phase-title" style="color:var(--accent);"><i class="fa-solid fa-circle-dot" style="font-size:8px;"></i> 1895-1918: Fase de Despegue</div>
+        <div class="phase-body">Crecimiento exponencial inicial de 1.000 Ton/ano hasta superar las 125.000 Ton/ano impulsado por la Primera Guerra Mundial y la demanda belica de cuero.</div>
+      </div>
+      <div class="phase-card">
+        <div class="phase-title" style="color:var(--amber);"><i class="fa-solid fa-circle-dot" style="font-size:8px;"></i> 1919-1946: Ciclos de Pools y Guerras</div>
+        <div class="phase-body">Fluctuaciones asociadas a los Pools (1 Pool 1919, 2 Pool 1927, 3 Pool 1935). Pico historico en 1934 (252.000 Ton) y rebote tras la Segunda Guerra Mundial.</div>
+      </div>
+      <div class="phase-card" style="border-color:rgba(184,84,80,0.3);">
+        <div class="phase-title" style="color:var(--rose);"><i class="fa-solid fa-circle-dot" style="font-size:8px;"></i> 1948-1970: Regulacion y Contraccion</div>
+        <div class="phase-body">Caida abrupta en 1948 (100.000 Ton) por impuesto I.A.P.I. y Decreto 23.451, leve repunte por Guerra de Corea (1950) y paulatino declive hacia 1970 por la ofensiva de la mimosa.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chart-section">
+    <div class="chart-section-header">
+      <div class="chart-section-title">Serie Historica de Exportaciones Argentinas de Tanino (1895-1970)</div>
+      <div class="chart-section-sub">Valores de exportacion expresados en miles de toneladas e hitos contextuales correspondientes</div>
+    </div>
+    <div class="data-table-wrap" style="margin:0;">
+      <table class="data-table">
+        <thead><tr><th>Ano</th><th style="text-align:right;">Miles de Toneladas</th><th style="text-align:right;">Toneladas Exactas</th><th>Contexto Historico y Fase Comercial</th></tr></thead>
+        <tbody id="exportTrendTableBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  Visualizador Estadistico de la Industria Tanica y Mercado de Taninos (1895 - 1970)
+</footer>
+
+<script>
+  /* ── DATA ──────────────────────────────────────────── */
+  const exportTrendData = [
+    { year: 1895, val: 1, note: "Inicio de exportaciones industriales" },
+    { year: 1898, val: 10, note: "Primeras fabricas en Chaco y Santa Fe" },
+    { year: 1900, val: 15, note: "Fase de expansion incipiente" },
+    { year: 1903, val: 32, note: "Surgimiento de grandes companias" },
+    { year: 1905, val: 38, note: "Consolidacion de La Forestal" },
+    { year: 1908, val: 48, note: "Desarrollo del ferrocarril taninero" },
+    { year: 1910, val: 52, note: "Crecimiento del mercado europeo" },
+    { year: 1912, val: 70, note: "Expansion industrial de plantas" },
+    { year: 1914, val: 80, note: "Inicio de la Primera Guerra Mundial" },
+    { year: 1916, val: 95, note: "Fuerte demanda belica de cuero" },
+    { year: 1918, val: 125, note: "Fin de la WWI - Maximo historico inicial" },
+    { year: 1919, val: 170, note: "Primer Pool Tanico (10 empresas)" },
+    { year: 1921, val: 102, note: "Post-guerra y ruptura del Primer Pool" },
+    { year: 1924, val: 195, note: "Guerra de Precios & Ley Anti-Monopolios" },
+    { year: 1927, val: 230, note: "Segundo Pool Tanico (17 empresas)" },
+    { year: 1929, val: 140, note: "Gran Depresion y Ley de prohibicion de rollizos" },
+    { year: 1930, val: 145, note: "Creacion del Centro Experimental" },
+    { year: 1932, val: 178, note: "Segunda Guerra de Precios" },
+    { year: 1934, val: 252, note: "PICO MAXIMO HISTORICO (~252.000 Ton)" },
+    { year: 1935, val: 210, note: "Tercer Pool Tanico y monopolio de La Forestal" },
+    { year: 1938, val: 205, note: "Dominio global del Quebracho (61,7%)" },
+    { year: 1940, val: 142, note: "Inicio WWII & Desviacion de mercados a la Mimosa" },
+    { year: 1943, val: 130, note: "La Forestal actua como Agente Unico de ventas" },
+    { year: 1946, val: 232, note: "Pico de Postguerra por reconstruccion europea" },
+    { year: 1948, val: 100, note: "Decreto 23.451 de cuotas & Impuesto I.A.P.I." },
+    { year: 1950, val: 220, note: "Guerra de Corea (Compras para reservorio/stock-pile)" },
+    { year: 1952, val: 165, note: "Compras de panico de EE.UU." },
+    { year: 1954, val: 172, note: "Disolucion de la Comision Mixta del Quebracho" },
+    { year: 1956, val: 128, note: "Cierre de fabricas en el Chaco Santafesino" },
+    { year: 1958, val: 142, note: "Ofensiva de la Mimosa africana (36,3% vs 42,2%)" },
+    { year: 1960, val: 122, note: "Sustitucion masiva por extractos sinteticos y mimosa" },
+    { year: 1963, val: 118, note: "Contraccion de la curtiduria tradicional" },
+    { year: 1966, val: 125, note: "Estabilizacion en niveles reducidos" },
+    { year: 1968, val: 110, note: "Desmantelamiento final de infraestructuras" },
+    { year: 1970, val: 115, note: "Nivel de exportacion residual (~115.000 Ton)" }
+  ];
+
+  /* ── CHART CONFIG ──────────────────────────────────── */
+  const TOOLTIP_STYLE = {
+    backgroundColor: '#1a1714',
+    borderColor: '#3A332D',
+    borderWidth: 1,
+    titleFont: { weight: 'bold', size: 13, family: "'DM Sans', sans-serif" },
+    bodyFont: { size: 12, family: "'DM Sans', sans-serif" },
+    titleColor: '#DDD5C8',
+    bodyColor: '#A89B8A',
+    padding: 10,
+    cornerRadius: 6
+  };
+
+  /* ── STATE ─────────────────────────────────────────── */
+  let exportTrendLineChartInstance = null;
+
+  /* ── CHART INITIALIZATION ──────────────────────────── */
+  function initExportTrendChart() {
+    const canvas = document.getElementById('exportTrendLineChart');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    const gradient = ctx.createLinearGradient(0, 0, 0, 380);
+    gradient.addColorStop(0, 'rgba(196, 138, 58, 0.3)');
+    gradient.addColorStop(1, 'rgba(196, 138, 58, 0.0)');
+
+    exportTrendLineChartInstance = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: exportTrendData.map(d => d.year),
+        datasets: [{
+          label: 'Exportaciones de Quebracho (Miles de Toneladas)',
+          data: exportTrendData.map(d => d.val),
+          borderColor: '#C48A3A', borderWidth: 3, backgroundColor: gradient, fill: true, tension: 0.25,
+          pointBackgroundColor: exportTrendData.map(d => [1918, 1927, 1934, 1946, 1948, 1950, 1958, 1970].includes(d.year) ? '#A8412B' : '#C48A3A'),
+          pointBorderColor: '#221D19', pointBorderWidth: 1.5,
+          pointRadius: exportTrendData.map(d => [1918, 1927, 1934, 1946, 1948, 1950, 1958, 1970].includes(d.year) ? 6 : 3),
+          pointHoverRadius: 8
+        }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false }, datalabels: { display: false },
+          tooltip: {
+            ...TOOLTIP_STYLE,
+            callbacks: {
+              title: items => `Ano ${items[0].label}`,
+              label: ctx => { const item = exportTrendData[ctx.dataIndex]; return ` Exportacion: ${item.val}.000 Toneladas`; },
+              afterLabel: ctx => { const item = exportTrendData[ctx.dataIndex]; return ` Contexto: ${item.note}`; }
+            }
+          }
+        },
+        scales: {
+          x: { ticks: { color: '#A89B8A', font: { size: 11, family: "'DM Sans'" } }, grid: { color: 'rgba(58,51,45,0.4)' } },
+          y: { ticks: { color: '#A89B8A', font: { size: 11, family: "'DM Sans'" } }, grid: { color: 'rgba(58,51,45,0.4)' }, min: 0, max: 300, title: { display: true, text: 'Miles de Toneladas', color: '#6E6256', font: { size: 12, family: "'DM Sans'" } } }
+        }
+      }
+    });
+    renderExportTrendTable();
+  }
+
+  /* ── TABLE RENDERING ───────────────────────────────── */
+  function renderExportTrendTable() {
+    const tbody = document.getElementById('exportTrendTableBody');
+    if (!tbody) return;
+    tbody.innerHTML = '';
+    exportTrendData.forEach(item => {
+      const tr = document.createElement('tr');
+      const isPeak = [1918, 1927, 1934, 1946, 1950].includes(item.year);
+      const isDrop = [1921, 1929, 1948, 1970].includes(item.year);
+      let badge = '';
+      if (isPeak) badge = `<span class="badge badge-amber" style="margin-left:0.3rem;">Pico</span>`;
+      if (isDrop) badge = `<span class="badge badge-rose" style="margin-left:0.3rem;">Valle</span>`;
+      tr.innerHTML = `
+        <td class="mono amber" style="font-weight:700;">${item.year}</td>
+        <td style="text-align:right;" class="mono accent" style="font-weight:700;">${item.val}.000</td>
+        <td style="text-align:right;" class="mono">${(item.val * 1000).toLocaleString('es-AR')} T</td>
+        <td>${item.note} ${badge}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+  }
+
+  /* ── INIT ──────────────────────────────────────────── */
+  window.onload = function() {
+    initExportTrendChart();
+  };
+</script>
+</body>
+</html>

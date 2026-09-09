@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es" class="spoke-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crisis y reconversi&oacute;n — El Fin de una Era</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/crisis-reconversion.css">
+</head>
+<body>
+
+<!-- GRAIN OVERLAY -->
+<div class="grain-overlay" aria-hidden="true">
+  <svg><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<!-- NAV (brand→index.html, this page has class="active") -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <span class="nav-mark">HnSF</span>
+      <span class="nav-label">
+        <span class="nav-t1">Seminario de Historia</span>
+        <span class="nav-t2">del Norte de Santa Fe</span>
+      </span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="inicio-del-fin.html">Inicio del Fin</a>
+        <a href="politica-forestal.html">Pol&iacute;tica forestal</a>
+        <a href="politica-imperial.html">Pol&iacute;tica imperial</a>
+        <a href="crisis-reconversion.html" class="active">Crisis y reconversi&oacute;n</a>
+        <a href="exodos-sociales.html">&Eacute;xodos sociales</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Cambiar tema">&#9728;</button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="index.html">Inicio</a> &rsaquo; Crisis y reconversi&oacute;n
+</div>
+
+<!-- SECTION COVER (crisis-gallareta.png, 65vh) -->
+<div class="section-hero" style="min-height:65vh;">
+  <div class="section-hero-bg" style="background-image:url('crisis-gallareta.png')" aria-hidden="true"></div>
+  <div class="section-hero-inner">
+    <h1 class="section-num">Crisis y lucha por la reconversi&oacute;n productiva</h1>
+  </div>
+</div>
+
+<!-- SECTION CONTENT — verbatim from monolith section sD -->
+<section class="section" id="sD">
+  <div class="section-body">
+
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#d-marco" class="toc-section-link active">Marco</a>
+      <a href="#d-crono" class="toc-section-link">Cronolog&iacute;a</a>
+      <a href="#d-politica" class="toc-section-link">Pol&iacute;tica social</a>
+      <a href="#d-acevedo" class="toc-section-link">Informe Comisi&oacute;n 1964</a>
+    </nav>
+    <div class="toc-content">
+
+      <!-- Marco -->
+      <div class="toc-subsection" id="d-marco">
+        <h3>La consolidacion de nuevos actores</h3>
+        <p>
+          En el marco de la consolidacion y aparicion de nuevos actores &mdash;las comunas locales, los sindicatos fortalecidos (FATITA), un Estado planificador y dirigista&mdash;, la pregunta central de este eje es: &#191;cuales fueron las alternativas y discusiones en torno a la reconversion productiva de un territorio como el norte santafesino? La salida de La Forestal no solo destruyo la economia regional: abrio un espacio politico para que otros actores propusieran modelos alternativos de desarrollo.
+        </p>
+        <p>
+          La dimensi&oacute;n de la cat&aacute;strofe no puede comprenderse sin un dato que Marzorati subray&oacute; en 1964, cuando era presidente del Instituto Argentino del Quebracho: un capital for&aacute;neo &mdash;La Forestal&mdash; hab&iacute;a cerrado <strong>13 de las 21 f&aacute;bricas</strong> que funcionaban en el pa&iacute;ss (Chaco, Santa Fe, Formosa y Jujuy), desocupando <strong>50.000 trabajadores</strong>. De los <strong>65.000 obreros de la industria</strong>, <strong>solo trabajaban 15.000</strong>. Dos de cada tres obreros tanineros hab&iacute;an quedado sin trabajo por decisi&oacute;n de una &uacute;nica empresa con sede en Londres.
+        </p>
+
+        <div class="sidebar-card-inline">
+          <div class="sidebar-card-label">Poblacion desplazada</div>
+          <div class="stat">87%</div>
+          <div class="stat-label">De la capacidad cerrada era de La Forestal (124 mil de 142 mil ton.)</div>
+          <p style="margin-top:0.5rem;">Tartagal: -82% &mdash; V. Guillermina: -59% (censo)</p>
+          <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">Trumper 1977; Zarrilli; Tercer tomo</p>
+        </div>
+
+        <div class="sidebar-card-inline">
+          <div class="sidebar-card-label">Marzorati, 1964</div>
+          <div class="stat" style="color:var(--accent);">50.000</div>
+          <div class="stat-label">Obreros desocupados por un capital for&aacute;neo</div>
+          <p style="margin-top:0.3rem; font-size:0.85rem;">De 65.000 obreros de la industria, <strong style="color:var(--accent);">solo trabajaban 15.000</strong></p>
+          <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">13 de 21 f&aacute;bricas cerradas por La Forestal</p>
+        </div>
+
+        <p>
+          Pero la reconfiguracion era traumatica. El gobernador Caesar habia diagnosticado en 1949 el modelo de La Forestal como «explotacion cientifica»: la empresa suministraba la casa, la comida y el medico con el objetivo de aniquilar cualquier esiritu de iniciativa en el personal. Decadas de paternalismo habian atrofiado la capacidad de autogobierno. Cuando la empresa se fue, los pueblos debieron construir su propio futuro sin recursos, sin infraestructura y sin experiencia de autonomia.
+        </p>
+
+        <h3>Las propuestas de reconversion</h3>
+        <p>
+          Las alternativas fueron multiples y contradictorias. Desde el sindicato (SOIQ, FATITA) y la Comision de Fomento se propuso la reapertura de las fabricas, la reconversion a ingenio azucarero y la adjudicacion de tierras. La Cooperativa Sericicola (1953) intento la cria de gusanos de seda. La Colonia 17 de Octubre (1950) expropio 5.659 hectareas. En General Obligado se duplicaron las hectareas sembradas de algodon para 1952.
+        </p>
+        <p>
+          Pero las propuestas chocaban con la realidad: la tierra arrasada habia dispersado la maquinaria, la ley de 1954 contra el exodo industrial nunca se publico en el boletin oficial, y el Estado no tenia la capacidad ni la voluntad de confrontar a una empresa con sede en Londres. La expropiacion se aplico a la tierra, no a las fabricas: la Constitucion de 1949 habia incorporado la funcion social de la propiedad (art. 38), pero el principio no se tradujo en nacionalizacion industrial.
+        </p>
+
+        <div class="sidebar-card-inline">
+          <div class="sidebar-card-label">Actores en la reconversion</div>
+          <p><strong>Comunas locales</strong> &#8212; Primeros gobiernos autonomos</p>
+          <p style="margin-top:0.3rem;"><strong>FATITA</strong> &#8212; Federacion obrera taninera</p>
+          <p style="margin-top:0.3rem;"><strong>Estado planificador</strong> &#8212; Comisiones Paritarias, CNTR</p>
+          <p style="margin-top:0.3rem;"><strong>P. Rafael Yacuzzi</strong> &#8212; Curas tercermundistas</p>
+          <p style="margin-top:0.3rem;"><strong>Cooperativas</strong> &#8212; Sericicola, Colonia 17 de Octubre</p>
+        </div>
+
+        <blockquote class="pull">
+          <p>Siempre cuando se trata de La Forestal, hay una voluntad extrana que trabaja sigilosamente, y entre las sombras, no estuvo estado publico, ni se publico en el boletin oficial, logrando evadirla con autorizaciones comunales.</p>
+          <cite>Anacarsis Acevedo, Investigacion a La Forestal, 1983</cite>
+        </blockquote>
+
+        <h3>El Estado que habilito la salida</h3>
+        <p>
+          El Estado no fue un mero espectador: habilito la salida de La Forestal a traves de la omision, la complicidad y la debilidad institucional. El Plan de Racionalizacion de 1950 fue firmado compulsivamente por los productores independientes. El decreto 4.536 de 1959 (Frondizi) cambio las cuotas de «por fabrica» a «por empresa», beneficiando exclusivamente a La Forestal. La ley provincial de 1954 contra el retiro de instalaciones nunca se reglamento.
+        </p>
+
+        <h4>El mito de la fabrica de Tres Isletas y las misiones de Taylor</h4>
+        <p>
+          Desde 1957, las autoridades de The Forestal prometian instalar una importante fabrica moderna de tanino en Tres Isletas (Chaco), con capacidad de produccion equivalente a Villa Ana, La Gallareta y Fontana juntas: 90.000 toneladas. El 28 de octubre de 1957, George P. Taylor &mdash;vicepresidente ejecutivo de The Forestal&mdash; aseguraba a <em>La Razon</em> que la fabrica se iniciaria pronto. En noviembre de 1956, el mismo Taylor habia hablado con el ministro de Comercio e Industria, explicando un programa de «progreso»: la empresa se mantendria dentro del tanino de quebracho si era de «reciproco interes». Por el dinero obtenido por la venta de instalaciones y terrenos, se reinvertirian 50 millones de pesos en el Chaco, mientras que un importante saldo quedaria para «una provechosa aplicacion», probablemente en la industria quimica.
+        </p>
+        <p>
+          El 4 de octubre de 1957, directivos de la empresa se reunieron con el vicepresidente Rojas. Estaba presente Marzorati representando a Jujuy en la Comision Honoraria del Tanino. Pero las resoluciones ministeriales 1570, 1571 y 1572 &mdash;que restablecian las cuotas por fabrica y creaban el Comite del Tanino&mdash; fueron resistidas por La Forestal, que las considero un «chaleco de fuerza» y amenazo con oponerse judicialmente por inconstitucionales.
+        </p>
+        <p>
+          El 11 de diciembre de 1958, Taylor acompanado por el presidente del Directorio en Buenos Aires, Seward, entrevistaron a Frondizi. Le explicaron las «dificultades encontradas para la expansion prometida»: requeririan 250 millones de pesos, entre otras cosas para importacion de maquinaria, en el plazo de cinco anos. Presentaron un &laquo;Proyecto de decreto&raquo; bautizado como &laquo;Ordenamiento de la Industria&raquo;, que conto con el apoyo de «casi» todos los industriales de la rama, con excepcion de La Chaquena. La Forestal cedia un 2% de su cuota de exportacion y presentaron el proyecto en la Camara. Marzorati presento notas al secretario de Comercio y de Industrias, ademas de entrevistas con los ministros, oponiendose.
+        </p>
+        <p>
+          El 10 de marzo de 1959, un director de The Forestal &mdash;Lord Glenconner&mdash;, acompanado por el embajador britanico, se entrevisto nuevamente con Frondizi. <em>La Prensa</em> del dia 11 aseguraba que ratificaban lo prometido en diciembre. Pero el 13 de marzo, <em>La Prensa</em> reprodujo un telegrama recibido de Londres que desmentia la promesa: lo declarado a Frondizi era que &laquo;el plan de expansion ya tiene dos anos y medio y que en realidad solo implica la transferencia de las fabricas de La Forestal de la provincia de Santa Fe a la del Chaco&raquo;, que el dinero necesario &mdash;mas de un millon de libras&mdash; ya se habia obtenido por reinversion de beneficios, y que faltaban cinco anos para la transferencia total. El director en Buenos Aires intento explicar que la informacion londinense era «erronea» y que &laquo;la posicion de la empresa es perfectamente clara ante las autoridades argentinas&raquo;.
+        </p>
+        <p>
+          Marzorati lo vio con claridad:
+        </p>
+        <blockquote class="cita">
+          <p>&laquo;Para quienes conocemos las cosas bien a fondo, advertimos claramente que el mito de la fabrica de Tres Isletas cada vez va tomando mas y mas el caracter de una simple ‹cortina de humo› tras la cual se ocultan otras intenciones. Nuestras autoridades deben despertar del letargo y convencerse de que La Forestal se ha divorciado de manera irreconciliable de la industria del extracto de quebracho y prepara sus maletas —utilizando el socorrido papel de victima para cubrir su retirada— para cruzar el Atlantico e instalarse definitivamente en las costas sudafricanas.&raquo;</p>
+          <cite>Marzorati, 1960</cite>
+        </blockquote>
+        <p>
+          No obstante, el 20 de abril de 1959 se sanciono el decreto 4.536/59, que establecio las cuotas por empresa y no por fabrica. Solo favorecia a La Forestal, por ser la unica que poseia mas de una fabrica: le permitia centralizar la produccion de sus diversas plantas en una sola, manteniendo las demas paralizadas, y producir a menor costo. El articulo 4 contemplaba la posibilidad de &laquo;cesiones o transferencias de porcentajes de participacion&raquo;, algo que habia sido suprimido desde 1942 por ser altamente perjudicial para el pais: el fabricante mas poderoso adquiria la cuota del mas debil, que cerraba su fabrica y despeda a todo su personal. La Resolucion 357 del 22 de abril aprobo el programa de La Forestal. Las memorias de The Forestal al 30 de junio se referian al exito del plan de desmantelamiento: &laquo;la primera etapa de la transferencia se halla en curso de ejecucion y calculamos sera completa alrededor de septiembre del ano proximo&raquo;.
+        </p>
+        <p>
+          La pregunta comparativa con Tucuman es iluminadora: en Tucuman, el Estado fue el agente del cierre (Ongania cerro 11 de 27 ingenios por decreto); en Santa Fe, fue el agente fallido de la prevencion. &#191;Que es peor: un Estado que cierra las fabricas o un Estado que no puede impedir que la empresa las cierre?
+        </p>
+
+        <div class="sidebar-card-inline">
+          <div class="sidebar-card-label">Espejo Tucuman</div>
+          <p><strong>1966&#8211;68:</strong> Ongania cierra 11 de 27 ingenios por decreto</p>
+          <p style="margin-top:0.3rem;"><strong>Diferencia:</strong> En Tucuman, el Estado fue agente del cierre. En Santa Fe, agente fallido de la prevencion.</p>
+        </div>
+      </div>
+
+      <!-- Cronolog&iacute;a -->
+      <div class="toc-subsection" id="d-crono">
+        <div id="sDPolTimeline">
+          <div class="pol-ctrl">
+            <button class="pol-btn active" data-type="all">Todas</button>
+            <button class="pol-btn" data-type="plan">Plan</button>
+            <button class="pol-btn" data-type="expropiacion">Expropiacion</button>
+            <button class="pol-btn" data-type="diagnostico">Diagnostico</button>
+            <button class="pol-btn" data-type="reconversion">Reconversion</button>
+            <button class="pol-btn" data-type="prensa">Prensa</button>
+            <button class="pol-btn" data-type="negociacion">Negociacion</button>
+            <button class="pol-btn" data-type="politica">Politica</button>
+            <input class="pol-search" type="text" placeholder="Buscar...">
+          </div>
+          <div class="pol-count"></div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico the forestal mimosa africa 1937 1938 marzorati inversion extincion reservas">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1937&#8211;38</span></div>
+            <div class="pol-entry-body"><strong>The Forestal decide expandir mimosa en Africa</strong><p>Inversion de 900 mil libras esterlinas en mimosa, que se elevaria a 9,2 millones en 1958. «Enfrentada ya con la extincion de las reservas propias de materia prima (...) debia decidir entre trasladarlas o clausurarlas.»</p><div class="pol-source">Marzorati, p. 60</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan decreto 112840 cuotas exportacion fabricantes 1942 pool racionalizacion">
+            <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1942</span></div>
+            <div class="pol-entry-body"><strong>Decreto 112.840 &#8212; Cuotas de exportacion</strong><p>Regimen permisivo con cuotas distribuidas entre fabricantes segun capacidad. El pool funciona desde 1942 hasta 1960. Ya no se establecieron nuevas fabricas despues de 1942.</p><div class="pol-source">Zarrilli</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico comision capacidades productivas 530 mil 350 mil 21 fabricas 1944">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1944</span></div>
+            <div class="pol-entry-body"><strong>Comision de capacidades productivas</strong><p>Capacidad total: 530 mil ton/anio (realista: 350 mil). 21 fabricas. La Forestal + Quebrachales Fusionados: casi 60% del cupo.</p><div class="pol-source">Marzorati</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="prensa" data-search="prensa industria tipo factoria empresas sin caracter permanente loteo tierras 1946">
+            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1946</span></div>
+            <div class="pol-entry-body"><strong>El Litoral: la industria taninera es de tipo factoria</strong><p>«Los pueblos no pueden ser de propiedad particular y las tierras de sus alrededores, aptas para la agricultura deberian ser loteadas a fin de crear otras actividades economicas.»</p><div class="pol-source">El Litoral, 11/1/1946</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan decreto 23451 cupos fabrica indivisible 1948 175 mil 25 mil">
+            <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1948</span></div>
+            <div class="pol-entry-body"><strong>Decreto 23.451 &#8212; Cupos por fabrica</strong><p>Cuota indivisible por fabrica. Exportaciones: 175 mil toneladas, consumo interno: 25 mil. 21 fabricas.</p><div class="pol-source">Marzorati</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico iapi precio tanino 160 260 dolares paralizacion ventas mimosa 1948">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1948</span></div>
+            <div class="pol-entry-body"><strong>IAPI sube precio: desastre para la colocacion</strong><p>De 160 a 260 dolares FOB. Paralizacion casi completa de ventas. 21 meses de «danos irreparables». Quebracho pasa del 61,7% al 42,2%; mimosa sube del 10,4% al 36,3%.</p><div class="pol-source">Marzorati, p. 52</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="prensa" data-search="prensa iapi trueque tanino carbon petroleo crisis fabricas cierre 1948">
+            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1948</span></div>
+            <div class="pol-entry-body"><strong>Crisis de cierre y propuestas</strong><p>Ante la amenaza de cierre para el 1/1/1949, se proponen: IAPI compre produccion, trueque de tanino por carbon y petroleo, liberacion de gravamenes, transformacion de plantas y colonizacion de tierras.</p><div class="pol-source">El Litoral, 13&#8211;24/12/1948</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="expropiacion" data-search="expropiacion editorial litoral latifundio monopolio forestal 1949">
+            <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1949</span></div>
+            <div class="pol-entry-body"><strong>El Litoral propone expropiacion de bienes de La Forestal</strong><p>«El problema del norte es el del latifundio y del monopolio forestal. Es la existencia de sistemas de trabajo anacrónicos (...), la suerte de miles de familias.»</p><div class="pol-source">El Litoral, 8/3/1949</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="negociacion" data-search="negociacion consejo economico nacional cgt representantes patronales acuerdo obrero 1949 reincorporacion">
+            <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">1949</span></div>
+            <div class="pol-entry-body"><strong>Consejo Economico Nacional: acuerdo obrero-patronal</strong><p>Solucion en dos etapas: inmediata (reincorporacion de despedidos) y mediata (politica de largo alcance). Industriales aceptan suspender despidos. Estado adquiere produccion por tres meses.</p><div class="pol-source">El Litoral, 22 y 25/3/1949</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="politica" data-search="politica expulsion obreros comunistas soiq villa guillermina abril 1949 asamblea minoria carta abierta">
+            <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">Abr 1949</span></div>
+            <div class="pol-entry-body"><strong>Expulsion de obreros comunistas del SOIQ</strong><p>«Asamblea en minoria» expulsa a los fundadores comunistas del sindicato. Carta abierta: «Somos los obreros comunistas, los que con todo ardor, fe y esperanza luchamos en defensa de los derechos del trabajador.» Vargas: «Antiguos enemigos, el gobierno ahora peronista y la compania, tienen todo arreglado.»</p><div class="pol-source">Tercer tomo, lineas 1355&#8211;1383</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico cierre 10 de 21 plantas villa guillermina tartagal baranda liquidacion 1949">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1949</span></div>
+            <div class="pol-entry-body"><strong>La Forestal anuncia cierre de 10 de 21 plantas</strong><p>Solo 11 seguiran funcionando, dos en Santa Fe (Villa Ana y La Gallareta). Villa Guillermina se clausura definitivamente. Se liquidan haciendas y rematan campos.</p><div class="pol-source">El Litoral, 3/9/1949</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="prensa" data-search="prensa economia vida propia diversificar especies forestales curtiembre cooperativa 1949">
+            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1949</span></div>
+            <div class="pol-entry-body"><strong>El Litoral: crear economia con vida propia</strong><p>«Ya ha llegado el momento de estructurar economicamente esa zona por cuanto la paralizacion del actual movimiento amenaza directamente la existencia hasta su aniquilamiento de un progreso ficticio.»</p><div class="pol-source">El Litoral, 3/7 y 14/8/1949</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="reconversion" data-search="reconversion colonia piloto plan reiter celulosa papel 1949 caesar ingeniero vergara">
+            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversion</span><span class="pol-year">1949</span></div>
+            <div class="pol-entry-body"><strong>Colonia Piloto y Plan Reiter</strong><p>Comision de tecnicos para adquirir 15.000 ha. Colonia piloto (150 ha/familia). Plan Reiter: celulosa y papel en las fabricas de tanino (60% maquinaria aprovechable). Caesar: «La Forestal destruyo todo espiritu de iniciativa.»</p><div class="pol-source">El Litoral, 17 y 19/12/1949</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="expropiacion" data-search="expropiacion decreto 5659 hectareas villa guillermina colonia 17 octubre 1950">
+            <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1950</span></div>
+            <div class="pol-entry-body"><strong>Decreto: expropiacion de 5.659 ha</strong><p>«Potreros 3 y 4» al sur de Villa Guillermina. $372.000. Subdivision en parcelas de maximo 150 ha. Colonia Agricola 17 de Octubre (77 familias).</p><div class="pol-source">El Orden, 21/7/1950</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="politica" data-search="politica espionaje estatal policia general obligado informes gremiales 1950 soiq asambleas">
+            <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">1949&#8211;50</span></div>
+            <div class="pol-entry-body"><strong>Espionaje estatal contra obreros</strong><p>Jefatura de Policia de General Obligado enviaba semanalmente «Informacion Policial y Gremial» al Ministerio de Gobierno. Informe 26/3/1950 sobre asamblea SOIQ. Jefatura de Vera espiaba reuniones en Tartagal.</p><div class="pol-source">Ministerio del Interior, Expedientes Secretos, Cajas 95 y 98</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan racionalizacion 1950 500 mil 320 mil fabricas marginales contratos agosto stockpile corea">
+            <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1950</span></div>
+            <div class="pol-entry-body"><strong>Plan de Racionalizacion (La Forestal / Gobierno)</strong><p>Reducir capacidad de 500 mil a 320 mil toneladas. 8 fabricas «marginales». Contratos 4/8/1950. Frenado por guerra de Corea (stockpile: 135 mil toneladas).</p><div class="pol-source">Marzorati, pp. 97&#8211;101</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="politica" data-search="politica memorial obrero peron ingenio azucarero villa guillermina 1952 cooperativa cgt soiq partido peronista">
+            <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">1952</span></div>
+            <div class="pol-entry-body"><strong>Memorial obrero a Peron: ingenio azucarero</strong><p>Comision de Fomento, SOIQ, Centro de Empleados y Partido Peronista proponen cooperativa sobre base de la CGT. Transformar fabrica en ingenio (1.200 ton/dia). Inversion estatal de 15 millones. La demanda obrera se canaliza a traves de la estructura peronista.</p><div class="pol-source">El Litoral, 20 y 22/1/1952</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico marzorati plan mimosa londres 1953 quebracho minded era mimosa separado">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1953</span></div>
+            <div class="pol-entry-body"><strong>Marzorati descubre el plan de expansion del mimosa</strong><p>En asamblea de Londres: «la era del quebracho habia terminado». Director murmura: «This fellow is entirely quebracho minded.» Marzorati es separado de la empresa.</p><div class="pol-source">Marzorati, pp. 14&#8211;16</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="reconversion" data-search="reconversion cooperativas ingenios azucareros 40 millones sericicola 1953">
+            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversion</span><span class="pol-year">1953</span></div>
+            <div class="pol-entry-body"><strong>Ingenios de cooperativas y Cooperativa Sericicola</strong><p>Asociacion de Cooperativas Argentinas: inversion de 40 millones para dos ingenios. Gobierno estudia cooperativa sericicola (gusanos de seda/moreras).</p><div class="pol-source">El Litoral, 29/3 y 11/8/1953</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="politica" data-search="politica ley provincial prohibe retiro traslado instalaciones 1954 barreiro ghioldi nunca publicada">
+            <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">1954</span></div>
+            <div class="pol-entry-body"><strong>Ley provincial: prohibe retiro de instalaciones</strong><p>Prohibe a La Forestal el retiro o traslado sin autorizacion del PE. Aprobada por unanimidad. Dip. Barreiro: «&#191;vamos a permitir que una empresa que burlo las leyes atienda solo a sus ganancias?» Nunca publicada en boletin oficial.</p><div class="pol-source">El Litoral, 27/8 y 10/9/1954</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="negociacion" data-search="negociacion conferencia paris quebracho mimosa castano 1955 cupo 130 mil toneladas">
+            <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">1955</span></div>
+            <div class="pol-entry-body"><strong>Conferencia de Paris</strong><p>La Forestal reingresa a la Camara. Cupo mundial para Argentina: 130 mil toneladas. 4 delegados del quebracho, 12 de mimosa, 12 de castano.</p><div class="pol-source">Marzorati, pp. 92&#8211;117</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="prensa" data-search="prensa explotacion irracional incontrolada despoblacion abandono tierras 1956">
+            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1956</span></div>
+            <div class="pol-entry-body"><strong>El Litoral denuncia explotacion irracional</strong><p>«Los lugares explotados al maximo son abandonados luego, y nadie subdivide ni entrega a la explotacion agricola o ganadera las tierras desmontadas.»</p><div class="pol-source">El Litoral, 7/8/1956</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="negociacion" data-search="negociacion comision especial estudio industria tanino 1956 desplazamiento deliberado mimosa">
+            <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">1956</span></div>
+            <div class="pol-entry-body"><strong>Comision Especial para el Estudio de la Industria del Tanino</strong><p>Diagnostico: quebracho desplazado por mimosa como «secuela de una deliberada politica». Recomendaciones: derogar Convenio de Racionalizacion, Instituto Tecnologico, Fondo de Fomento.</p><div class="pol-source">Marzorati, pp. 113&#8211;115</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan resoluciones 1570 1571 1572 cuotas fabrica comite tanino 1957 chaleco fuerza rojas">
+            <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1957</span></div>
+            <div class="pol-entry-body"><strong>Resoluciones 1570/1571/1572</strong><p>Restablece cuotas por fabrica. Crea Comite del Tanino. La Forestal resistio: «chaleco de fuerza».</p><div class="pol-source">Marzorati, pp. 121&#8211;124</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico fao onu glensinger dadamo plan desarrollo economia forestal 1958">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1958</span></div>
+            <div class="pol-entry-body"><strong>FAO-ONU: Plan de Desarrollo de la Economia Forestal Argentina</strong><p>125,8 millones de toneladas de madera (150 anos de produccion). Quebracho bajo de 60% a 46% del mercado. Recomienda: investigacion, organizacion de ventas, politica flexible de precios.</p><div class="pol-source">Marzorati, pp. 178&#8211;181</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="expropiacion" data-search="expropiacion weidmann expropiacion frondizi seward no habra 1958">
+            <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1958</span></div>
+            <div class="pol-entry-body"><strong>Proyecto Weidmann de expropiacion</strong><p>Cooperativas de productores forestales para explotar fabricas. Frondizi: «no habra expropiaciones». Seward recibido por Frondizi el 9/6.</p><div class="pol-source">Marzorati, pp. 131&#8211;134</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="negociacion" data-search="negociacion frondizi taylor seward proyecto decreto ordenamiento industria 1958 1959 glenconner">
+            <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">1958&#8211;59</span></div>
+            <div class="pol-entry-body"><strong>The Forestal entrevista a Frondizi</strong><p>Taylor y Seward presentan «Proyecto de decreto: Ordenamiento de la Industria». Marzorati se opone. La Prensa desmiente desde Londres: «solo implica la transferencia de las fabricas de Santa Fe al Chaco».</p><div class="pol-source">Marzorati, pp. 67&#8211;68</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan decreto 4536 3546 cuotas empresa frondizi 1959 villa ana tres isletas cortina humo">
+            <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1959</span></div>
+            <div class="pol-entry-body"><strong>Decreto 4.536 &#8212; Cuotas por empresa (no por fabrica)</strong><p>Solo beneficia a La Forestal. Permite centralizar produccion. Resolucion 357 autoriza traslado de Villa Ana. «El mito de la fabrica de Tres Isletas: una simple cortina de humo.»</p><div class="pol-source">Marzorati, pp. 68, 138, 150</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan decreto 2156 1960 eliminacion retenciones impuestos libre empresa">
+            <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1960</span></div>
+            <div class="pol-entry-body"><strong>Decreto 2.156 &#8212; Eliminacion de retenciones e impuestos</strong><p>Libera del 20% de retencion de cambio y del 8% del impuesto a las ventas. Marzorati: «todas las armas que necesita la Libre Empresa».</p><div class="pol-source">Marzorati, p. 226</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="reconversion" data-search="reconversion la gallareta taller vagones cooperativa 1962 seward colonizacion">
+            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversion</span><span class="pol-year">1962</span></div>
+            <div class="pol-entry-body"><strong>La Gallareta: taller de vagones y cooperativa</strong><p>La Forestal propone: 1) Convertir planta para reparacion de vagones (150 obreros); 2) Cooperativa agricola-ganadera: 617 hectareas a bajo precio.</p><div class="pol-source">El Litoral, 23/10 y 1/11/1962</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan decreto 1676 1963 camara argentino paraguaya productores extracto quebracho venta exterior tanino transferencia quebrachales fusionados">
+            <div class="pol-entry-header"><span class="tag type-plan">Decreto</span><span class="pol-year">Jul 1963</span></div>
+            <div class="pol-entry-body"><strong>Decreto 1.676/63: la C&aacute;mara Argentino-Paraguaya controla la venta exterior</strong><p>El decreto determina que la C&aacute;mara Argentino-Paraguaya de Productores de Extracto de Quebracho controla la venta exterior del tanino. Autoriza a La Forestal a transferir a Quebrachales Fusionados todo su porcentaje de participaci&oacute;n en la exportaci&oacute;n.</p><div class="pol-source">Acevedo, Investigaci&oacute;n a La Forestal, 1983</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico cierre la gallareta 1963 illia ultima fabrica">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1963</span></div>
+            <div class="pol-entry-body"><strong>Cierre definitivo de La Gallareta</strong><p>Ultima fabrica del norte santafesino. Dos dias antes de que asumiera Illia. «No por previsto deja de tener significado y trascendencia.»</p><div class="pol-source">El Litoral, octubre 1963</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="prensa" data-search="prensa rivas cortina humo criadero gusanos seda tierra vias telefonos 1963">
+            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1963</span></div>
+            <div class="pol-entry-body"><strong>Rivas: «cortina de humo»</strong><p>Critica propuestas anteriores (taller de vagones, criadero de gusanos de seda) como cortina de humo. «La industria forestal que paso por los bosques nortehenos no sera otra cosa que un triste recuerdo.»</p><div class="pol-source">El Litoral, 24/3/1963</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico comision investigadora informe octubre 1964 acevedo fuste desperdicio 80 madera gestion minera reforestable punto 10 reforestacion cortes">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">Oct 1964</span></div>
+            <div class="pol-entry-body"><strong>Informe de la Comisi&oacute;n Investigadora: gesti&oacute;n minera y desperdicio del 80%</strong><p>El informe presentado el 15 de octubre documenta que La Forestal explotaba <strong>solo el fuste</strong> de los &aacute;rboles, no el ramaje: un m&eacute;todo m&aacute;s econ&oacute;mico que <strong>desperdiciaba el 80% de la madera</strong>. Califica la explotaci&oacute;n como &laquo;gesti&oacute;n minera&raquo; durante cuarenta a&ntilde;os y denuncia que &laquo;la riqueza desapareci&oacute; casi totalmente, habi&eacute;ndose extinguido en manera definitiva, ya que el &aacute;rbol de quebracho no constituye una planta reforestable&raquo;. Reci&eacute;n en 1958, por un convenio con el Ministerio de Agricultura, se cumpli&oacute; la ley 13.273 con un plan de forestaci&oacute;n en <strong>300 hect&aacute;reas</strong>. Adem&aacute;s, el punto 10&ordm; del convenio de agosto de 1964 <strong>dej&oacute; sin efecto las disposiciones restrictivas en materia de reforestaci&oacute;n y l&iacute;mite de cortes</strong>.</p><div class="pol-source">Acevedo, Investigaci&oacute;n a La Forestal, 1983</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico marzorati presidente instituto argentino quebracho 1964 13 fabricas 21 50000 obreros 65000 15000">
+            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagnostico</span><span class="pol-year">1964</span></div>
+            <div class="pol-entry-body"><strong>Marzorati: 13 de 21 f&aacute;bricas cerradas por un capital for&aacute;neo</strong><p>El presidente del Instituto Argentino del Quebracho plantea que La Forestal &mdash;un capital for&aacute;neo&mdash; cerr&oacute; 13 de las 21 f&aacute;bricas del pa&iacute;s (Chaco, Santa Fe, Formosa, Jujuy), desocupando 50.000 trabajadores. <strong>De los 65.000 obreros de la industria, solo trabajaban 15.000.</strong> Dos de cada tres obreros tanineros quedaron sin trabajo por decisi&oacute;n de una &uacute;nica empresa con sede en Londres.</p><div class="pol-source">Marzorati, 1964</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="reconversion" data-search="reconversion taller vagones la gallareta 1964 70 millones 150 obreros belgrano">
+            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversion</span><span class="pol-year">1964</span></div>
+            <div class="pol-entry-body"><strong>Apertura del taller de vagones de La Gallareta</strong><p>Inversion de 70 millones de pesos. Contrato con Ferrocarril General Belgrano (250 millones). 150 obreros. 30 vagones mensuales. «El objetivo primordial no es economico sino social.»</p><div class="pol-source">El Litoral, 12/3/1964</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="negociacion" data-search="negociacion comision investigadora acevedo 1963 debate parlamentario capital colonialista tierra arrasada">
+            <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">Oct 1963</span></div>
+            <div class="pol-entry-body"><strong>Debate parlamentario: Comisi&oacute;n Investigadora</strong><p>Acevedo (PDP) califica a La Forestal como &laquo;capital colonialista&raquo;, denuncia &laquo;criminales designios de tierra arrasada&raquo; y un &laquo;plan de &eacute;xodo y fuga&raquo;. Frigeri (DC): &laquo;republiqueta&raquo;, lista negra, funcionarios corrompidos. Carnicer (UCRP): ex m&eacute;dico del ramal, dejado cesante por protestar. Getar (UDELPA): el tanino &laquo;emigr&oacute; para engrosar las arcas de la colonia inglesa&raquo;. Los cinco bloques apoyan el proyecto.</p><div class="pol-source">Acevedo, Investigaci&oacute;n a La Forestal, 1983</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="politica" data-search="politica expulsion 1000 hacheros devastacion vias agua potable febrero 1964 acevedo">
+            <div class="pol-entry-header"><span class="tag type-politica">Politica</span><span class="pol-year">Feb 1964</span></div>
+            <div class="pol-entry-body"><strong>Expulsi&oacute;n de 1.000 hacheros y devastaci&oacute;n</strong><p>La Forestal despide contratistas y hacheros pr&aacute;cticamente sin indemnizaci&oacute;n. Desarma v&iacute;as de Colmena, destruye tanques de agua potable, levanta casillas y cierra proveedur&iacute;as. &laquo;Por todos los desv&iacute;os genera la misma situaci&oacute;n de aislamiento total, no quedando m&aacute;s alternativa que emigrar.&raquo;</p><div class="pol-source">Acevedo, Investigaci&oacute;n a La Forestal, 1983</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="negociacion" data-search="negociacion convenio poder ejecutivo la forestal agosto 1964 74000 ha 1100 tierras colonizacion">
+            <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">Ago 1964</span></div>
+            <div class="pol-entry-body"><strong>Convenio Poder Ejecutivo &ndash; La Forestal</strong><p>Venta de 74.000 ha a $1.100/ha y 35.000 ha de estancias a $1.500/ha (50% en bonos). La Forestal coloniza 10.000 ha; no innova sobre 109.200 ha por 2 a&ntilde;os. Punto 10&ordm;: deja sin efecto restricciones de reforestaci&oacute;n y l&iacute;mite de cortes. Gobierno retira proyecto de expropiaci&oacute;n.</p><div class="pol-source">Acevedo, Investigaci&oacute;n a La Forestal, 1983</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="plan" data-search="plan ley 6212 colonizacion cuna boscosa instituto agrario acevedo 1966 ongania">
+            <div class="pol-entry-header"><span class="tag type-plan">Plan</span><span class="pol-year">1966</span></div>
+            <div class="pol-entry-body"><strong>Ley 6212: colonizaci&oacute;n de la cu&ntilde;a boscosa</strong><p>Acevedo defiende la creaci&oacute;n del Instituto Agrario de Santa Fe. La dictadura de Ongan&iacute;a lo suprime y lo reemplaza por un organismo engorroso con &laquo;fuerzas vivas&raquo;, sin presupuesto ni reglamentaci&oacute;n.</p><div class="pol-source">Acevedo, Investigaci&oacute;n a La Forestal, 1983</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="negociacion" data-search="negociacion las gamas 55000 hectareas 8000 precio acevedo 1969 poppa">
+            <div class="pol-entry-header"><span class="tag type-negociacion">Negociacion</span><span class="pol-year">1969</span></div>
+            <div class="pol-entry-body"><strong>Las Gamas: 55.000 ha a $8.000/ha</strong><p>Ministro Poppa anuncia tratativas. Presidente de la Sociedad Rural de Vera confirma el precio. Acevedo objeta: en 1949 esas tierras no se vend&iacute;an a m&aacute;s de $25/ha; favorable hasta $4.200. &laquo;No convertir al Estado en latifundista comprando tierras de La Forestal a precio inflado.&raquo;</p><div class="pol-source">Acevedo, Investigaci&oacute;n a La Forestal, 1983</div></div>
+          </div>
+
+          <div class="pol-entry" data-type="expropiacion" data-search="expropiacion estado provincial la gallareta saica 1973 sylvestre begnis">
+            <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiacion</span><span class="pol-year">1973</span></div>
+            <div class="pol-entry-body"><strong>Estado provincial adquiere La Gallareta SAICA</strong><p>Decreto 1885/73. «Dificil situacion social y economica.» Funcion del Estado: «participar activamente en la formulacion de nuevas bases» para rehabilitacion y consolidacion.</p><div class="pol-source">El Litoral, 22/11/1973</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pol&iacute;tica social post-1949 -->
+      <div class="toc-subsection" id="d-politica">
+        <h3>Politica social y laboral del peronismo &mdash; desde el cierre (1949 en adelante)</h3>
+        <p style="margin-bottom:1rem; color:var(--text-dim); font-size:0.92rem;">
+          A partir de 1949, con los cierres de fabricas, la politica social del peronismo en el norte santafesino dejo de ser un avance sobre el paternalismo empresario para convertirse en un espacio de negociacion bajo amenaza de cierre, cooptacion sindical y represion de la oposicion obrera. Estos son los documentos y hechos del Tercer tomo que registran esa transformacion.
+        </p>
+
+        <ul style="list-style:none; padding-left:0; margin-top:1rem;">
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>Abril 1949 &mdash; Expulsion de obreros comunistas del SOIQ Villa Guillermina</strong><br>
+            &laquo;Asamblea en minoria&raquo; expulsa a los obreros comunistas &mdash;fundadores del sindicato&mdash; del SOIQ Villa Guillermina. La carta abierta de los expulsados: &laquo;Somos los obreros comunistas, los que con todo ardor, fe y esperanza luchamos en defensa de los derechos del trabajador en las horas mas dificiles.&raquo; Vargas: &laquo;Antiguos enemigos, el gobierno ahora peronista y la compania, tienen todo «arreglado». Los trabajadores son desoidos.&raquo; <em>Fuente: Tercer tomo, lineas 1355&ndash;1383.</em>
+          </li>
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>1949&ndash;1950 &mdash; Espionaje estatal contra los obreros</strong><br>
+            La Jefatura de Policia de General Obligado enviaba semanalmente &laquo;Informacion Policial y Gremial&raquo; al Ministerio de Gobierno y Culto. Informe del 26/3/1950 sobre asamblea del SOIQ Villa Guillermina. La Jefatura de Policia del departamento Vera espiaba reuniones sindicales en Tartagal (18/8/1950). <em>Fuente: Ministerio del Interior, Expedientes Secretos, Cajas 95 y 98; Tercer tomo, lineas 1252&ndash;1268.</em>
+          </li>
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>Marzo 1949 &mdash; Consejo Economico Nacional: acuerdo obrero-patronal</strong><br>
+            Solucion en dos etapas: inmediata (reincorporacion de despedidos) y mediata (politica de largo alcance). Industriales aceptan suspender despidos. El Estado adquiere produccion por tres meses. La negociacion se da bajo la amenaza del cierre: La Forestal tiene la iniciativa, los obreros negocian desde la debilidad. <em>Fuente: El Litoral, 22 y 25/3/1949; Tercer tomo.</em>
+          </li>
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>Noviembre 1949 &mdash; Cierre definitivo de Villa Guillermina</strong><br>
+            &laquo;El establecimiento mayor del mundo&raquo; se clausura. De 21 plantas, solo 11 siguen funcionando. Se liquidan haciendas y rematan campos. La Forestal argumenta que los convenios colectivos y los jornales fijos &laquo;habian fracasado completamente&raquo; y encarecieron la produccion. La Asociacion de Productores Forestales respalda: &laquo;La eliminacion del trabajo a destajo habria sido la principal causa de la clausura.&raquo; <em>Fuente: El Litoral, 3/9/1949; Tercer tomo, linea 1611.</em>
+          </li>
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>1950 &mdash; Aumento de salarios y apoyo obrero a Peron</strong><br>
+            El gobierno impone aumentos salariales en un contexto de cierres. Los obreros del tanino apoyan a Peron incluso mientras sus fabricas se cierran: el peronismo ha reemplazado la estructura sindical comunista y concentra la representacion obrera. El apoyo al gobierno se convierte en condicion para conservar lo poco que queda. <em>Fuente: Tercer tomo.</em>
+          </li>
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>1950 &mdash; La Forestal: &laquo;hostilidad de la gerencia&raquo; y espiral de cierres</strong><br>
+            La empresa utiliza los convenios colectivos como argumento para justificar cada cierre. El patr&oacute;n se repite: La Forestal anuncia el cierre, los obreros reclaman al Estado, el Estado negocia con la empresa, la empresa obtiene condiciones favorables y posterga &mdash;parcialmente&mdash; el cierre. El conflicto de Piracuacito (noviembre 1944, previo a la firma del primer convenio) habia mostrado ya la hostilidad gerencial: carta de 54 trabajadores denunciando al encargado Luis Payan por maltratos, recargos de trabajo y &laquo;expresiones prepotentes e insultantes&raquo;. <em>Fuente: Tercer tomo, lineas 1109&ndash;1139, 1611.</em>
+          </li>
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>1952 &mdash; Memorial obrero a Peron: ingenio azucarero para Villa Guillermina</strong><br>
+            Comision de Fomento, SOIQ, Centro de Empleados y Partido Peronista proponen una cooperativa sobre base de la CGT para transformar la fabrica en ingenio azucarero (1.200 ton de cana/dia). Inversion estatal de 15 millones. La propuesta canaliza la demanda obrera a traves de la estructura peronista, no de forma autonoma. <em>Fuente: El Litoral, 20 y 22/1/1952; Tercer tomo.</em>
+          </li>
+          <li style="margin-bottom:1.2rem; padding-left:1.5rem; position:relative; border-left:3px solid var(--accent);">
+            <strong>1954 &mdash; Ley provincial contra el exodo industrial</strong><br>
+            Prohibe a La Forestal el retiro o traslado de instalaciones sin autorizacion del PE. Aprobada por unanimidad. Dip. Barreiro: &laquo;&#191;vamos a permitir que una empresa que burlo las leyes (...) atienda solamente a sus desmedidas ganancias?&raquo; Pero la ley nunca fue publicada en el boletin oficial. <em>Fuente: El Litoral, 27/8 y 10/9/1954; Tercer tomo.</em>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Informe Comisi&oacute;n 1964 (Acevedo) -->
+      <div class="toc-subsection" id="d-acevedo">
+        <h3>La Comisi&oacute;n Investigadora Interc&aacute;mara (1963&ndash;1964)</h3>
+        <p style="color:var(--text-dim); font-size:0.9rem; margin-bottom:1rem;">
+          Fuente: Acevedo, Anacarsis. <em>Investigaci&oacute;n a La Forestal</em>. 1983. Debates de la C&aacute;mara Legislativa de la Provincia de Santa Fe, octubre de 1963; informe del 15/10/1964; textos complementarios de 1966 y notas de 1967&ndash;1969.
+        </p>
+
+        <h4>El debate parlamentario del 25 de octubre de 1963</h4>
+        <p>
+          El proyecto cre&oacute; una comisi&oacute;n especial interc&aacute;mara para investigar las causas de la paralizaci&oacute;n total y definitiva de la f&aacute;brica de La Gallareta, verificar si hubo buen cierre en la relaci&oacute;n laboral con hacheros, contratistas y obreros, y proyectar un plan de desarrollo y reactivaci&oacute;n econ&oacute;mica agr&iacute;cola, ganadera y forestal en los departamentos de Vera y Obligado. El debate gir&oacute; en torno a lo que los diputados llamaron &laquo;la cat&aacute;strofe&raquo; del cierre.
+        </p>
+        <p>
+          <strong>Acevedo</strong> (Partido Dem&oacute;crata Progresista) calific&oacute; al capital de La Forestal como &laquo;un capital colonialista&raquo;, habl&oacute; de &laquo;criminales designios de tierra arrasada&raquo; y describi&oacute; la ejecuci&oacute;n final de un &laquo;plan de &eacute;xodo y fuga&raquo;. Denunci&oacute; que en febrero de 1964 La Forestal despidi&oacute; contratistas y hacheros pr&aacute;cticamente sin pagar indemnizaci&oacute;n ni reconocer antig&uuml;edad, mientras iniciaba la devastaci&oacute;n: desarm&oacute; v&iacute;as, destruy&oacute; el sistema de agua potable, levant&oacute; casillas y cerr&oacute; proveedur&iacute;as. &laquo;Por todos los desv&iacute;os genera la misma situaci&oacute;n de aislamiento total, no quedando m&aacute;s alternativa que emigrar.&raquo;
+        </p>
+        <p>
+          <strong>Frigeri</strong> (Democracia Cristiana) describi&oacute; a La Forestal como una &laquo;republiqueta&raquo; donde se violaban los derechos obreros; habl&oacute; de la lista negra y de funcionarios p&uacute;blicos corrompidos con sobresueldos. <strong>Carnicer</strong> (UCR del Pueblo), que hab&iacute;a sido m&eacute;dico en el ramal de Gallareta a Colmena &mdash;atendiendo entre 100 y 200 personas por obraje&mdash;, fue dejado cesante cuando protest&oacute; frente a un gerente ingl&eacute;s. <strong>Getar</strong> (UDELPA) se&ntilde;al&oacute; que el valioso tanino argentino &laquo;emigr&oacute; del pa&iacute;s para engrosar las arcas de la colonia inglesa&raquo;; habl&oacute; de la f&aacute;brica de briquetas como &laquo;otra cortina de humo&raquo; y rindi&oacute; homenaje a Rogelio Lamaz&oacute;n, &laquo;valiente hombre acribillado por la espalda, a mansalva&raquo;. <strong>Borrella</strong> defini&oacute; a La Forestal como un caso t&iacute;pico de capital colonialista que se resiste a transformarse en empresa industrial moderna &laquo;por el sentido econ&oacute;mico que alimenta sus intereses&raquo;.
+        </p>
+        <p>
+          Los cinco bloques pol&iacute;ticos apoyaron el proyecto. Se aprob&oacute; sobre tablas.
+        </p>
+
+        <h4>La ley de 1954 y su incumplimiento</h4>
+        <p>
+          Acevedo explic&oacute; que el 10 de septiembre de 1954 se hab&iacute;a sancionado una ley que prohib&iacute;a a La Forestal el retiro o traslado de instalaciones sin autorizaci&oacute;n del PE. Pero por una &laquo;voluntad extra&ntilde;a&raquo; no tuvo estado p&uacute;blico: no se public&oacute; en el Bolet&iacute;n Oficial y nunca se puso en ejecuci&oacute;n.
+        </p>
+
+        <h4>El informe del 15 de octubre de 1964</h4>
+        <p>
+          La comisi&oacute;n &mdash;integrada por Acevedo (PDP), Grillery (DC), Pezz (UCRP), Getar (UDELPA) y Turbay (MIR)&mdash; se estableci&oacute; en Jobson y visit&oacute; Gallareta, Tartagal, Villa Ana y Villa Guillermina. Sus conclusiones principales:
+        </p>
+        <ul style="margin-top:0.5rem; margin-bottom:1rem;">
+          <li><strong>El cierre fue injustificado.</strong> La excusa era el agotamiento de reservas forestales, pero en 1963 quedaba materia para varios a&ntilde;os seg&uacute;n excontratistas y los agr&oacute;nomos Dayer y Mart&iacute;. La empresa gan&oacute; 50 millones de d&oacute;lares entre 1947 y 1957, y 750 millones de m$n en los seis a&ntilde;os siguientes.</li>
+          <li><strong>Las indemnizaciones fueron insuficientes.</strong> La Forestal pag&oacute; solo el 75% de la indemnizaci&oacute;n doble. Los hacheros solo pod&iacute;an computar antig&uuml;edad con el &uacute;ltimo contratista. El ahorro total por 700 despedidos de f&aacute;brica y 1.000 hacheros ascendi&oacute; a 365 millones de pesos.</li>
+          <li><strong>El sistema de contratistas fue una trampa.</strong> La C&aacute;mara de Trabajo de Santa Fe ratific&oacute; que el contratista era un simple &laquo;delegado&raquo; de La Forestal, que los contratos eran ciento por ciento favorables a la empresa y que ella regulaba tareas, modo, forma y cantidad de personal.</li>
+          <li><strong>El desperdicio de materia prima fue del 80%.</strong> En sus 203.000 hect&aacute;reas, La Forestal solo explotaba el fuste de los &aacute;rboles, no el ramaje.</li>
+          <li><strong>La vagoner&iacute;a era un paliativo.</strong> Funcionaba con 150 personas en septiembre de 1964, pero buena parte del personal desocupado ya hab&iacute;a emigrado. El contrato era por tres a&ntilde;os con EFEA; capital de 30 a 35 millones. &laquo;La vagoner&iacute;a no es m&aacute;s que un peque&ntilde;o paliativo.&raquo;</li>
+          <li><strong>El convenio con la Intervenci&oacute;n Federal fue da&ntilde;ino.</strong> El punto 7&ordm; &mdash;que autorizaba a La Forestal a levantar sus instalaciones&mdash; fue &laquo;el m&aacute;s da&ntilde;ino&raquo; seg&uacute;n Acevedo. La comuna exim&iacute;a a la empresa de grav&aacute;menes; a cambio recib&iacute;a infraestructura de mucho menor valor.</li>
+        </ul>
+
+        <h4>El convenio del 27 de agosto de 1964</h4>
+        <p>
+          La comisi&oacute;n logr&oacute; un acuerdo de venta entre el Poder Ejecutivo y La Forestal. La provincia comprar&iacute;a 74.000 ha a $1.100/ha y 35.000 ha de estancias a $1.500/ha (50% en bonos). La Forestal se compromet&iacute;a a colonizar 10.000 ha cerca de La Gallareta y a no innovar sobre 109.200 ha por dos a&ntilde;os. El tope de compromiso era 50 millones de m$n. El punto 10&ordm; dejaba sin efecto las disposiciones restrictivas en materia de reforestaci&oacute;n y l&iacute;mite de cortes. El gobierno se compromet&iacute;a a retirar el proyecto de expropiaci&oacute;n.
+        </p>
+
+        <h4>La ida y vuelta con La Forestal</h4>
+        <p>
+          El 8 de abril de 1964, la comisi&oacute;n propuso a Seward un nuevo ciclo de producci&oacute;n: limpieza de 20 a 30.000 ha aptas para agricultura, con altos niveles t&eacute;cnicos y bajos costos, a cargo exclusivo de La Forestal. Seward respondi&oacute; el 16 de abril que lo tendr&iacute;a en cuenta. El 30 de abril se opuso al proyecto de expropiaci&oacute;n, calific&aacute;ndolo de anticonstitucional. En julio, en un encuentro con Kirton, Houssay, Garay, Mart&iacute;nez Etcherol y Lafond, La Forestal ofreci&oacute; colonizar 10.000 ha y vender 110.000 al gobierno &mdash;pero ped&iacute;a $1.500/$2.000 por ha cuando el gobierno ofrec&iacute;a $1.000/$1.500. Se suspendieron las tratativas. Cuatro d&iacute;as antes de terminar su mandato, con Seward presente, se logr&oacute; el acuerdo.
+        </p>
+
+        <h4>Ley 6212 (1966) y la dictadura de Ongan&iacute;a</h4>
+        <p>
+          El 10 de marzo de 1966, Acevedo defendi&oacute; en la C&aacute;mara la Ley 6212 de colonizaci&oacute;n de la cu&ntilde;a boscosa y creaci&oacute;n del Instituto Agrario. Pero la dictadura de Ongan&iacute;a suprimi&oacute; el Instituto Agrario (art. 1&ordm; de la ley) y lo reemplaz&oacute; por un organismo engorroso con participaci&oacute;n de &laquo;fuerzas vivas&raquo;, sin presupuesto ni reglamentaci&oacute;n. Acevedo &mdash;ya sin banca&mdash; escribi&oacute; en 1967: &laquo;Al pueblo del departamento Vera&raquo;.
+        </p>
+        <p>
+          En 1969, una nota del ministro Poppa revel&oacute; que las 55.000 ha de Las Gamas se negociaban a $8.000/ha. Acevedo objet&oacute;: en 1949 esas tierras no se vend&iacute;an a m&aacute;s de $25/ha; &eacute;l consideraba favorable pagar hasta $4.200. No convertir al Estado en latifundista comprando tierras de La Forestal a precio inflado era su posici&oacute;n.
+        </p>
+
+        <blockquote class="pull">
+          <p>Siempre cuando se trata de La Forestal, hay una voluntad extra&ntilde;a que trabaja sigilosamente, y entre las sombras, no tuvo estado p&uacute;blico, ni se public&oacute; en el bolet&iacute;n oficial, logrando evadirla con autorizaciones comunales.</p>
+          <cite>Anacarsis Acevedo, Investigaci&oacute;n a La Forestal, 1983</cite>
+        </blockquote>
+
+        <div class="sidebar-card-inline">
+          <div class="sidebar-card-label">Lecturas</div>
+          <p><strong>Trumper, M.</strong> (1977). <em>Efectos economicos y poblacionales de la explotacion del quebracho colorado</em>. CEUR-ITDT.</p>
+          <p style="margin-top:0.3rem;">Sanchez, L. &amp; Sanchez, G. (2019). Cierre de fabricas y exodo. En Brac, <em>Pueblos forestales</em>. CFI.</p>
+          <p style="margin-top:0.3rem;">Gori, G. (1991). <em>La Forestal, la tragedia del quebracho colorado</em>.</p>
+          <p style="margin-top:0.3rem;"><strong>Acevedo, A.</strong> (1983). <em>Investigaci&oacute;n a La Forestal</em>. Debate parlamentario 1963, informe 1964, Ley 6212, notas 1967&ndash;1969.</p>
+        </div>
+      </div>
+    </div><!-- /toc-content -->
+  </div><!-- /split-toc -->
+  </div><!-- /section-body -->
+</section>
+
+<!-- BIBLIOGRAPHY -->
+<section class="section">
+  <div class="section-body">
+    <h3>Lecturas y fuentes</h3>
+    <ul class="biblio">
+      <li>Gori, G. (1991). <em>La Forestal, la tragedia del quebracho colorado</em> (ed. orig. 1965). Distribuidora Litar.</li>
+      <li>S&aacute;nchez, L. &amp; S&aacute;nchez, G. (2019). Cierre de f&aacute;bricas de tanino y &eacute;xodo. En Brac (Comp.), <em>Pueblos forestales del norte santafesino</em>. CFI, pp. 132-144.</li>
+      <li>Acevedo, A. (1983). <em>Investigaci&oacute;n a La Forestal</em>. Centro Editor de Am&eacute;rica Latina.</li>
+      <li>Marzorati, R. (1960). <em>La industria del extracto de quebracho en la Argentina</em>. Impacto Gr&aacute;fico (selecci&oacute;n).</li>
+      <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Quinta Parte: "El mito de la f&aacute;brica y las misiones de George P. Taylor".</li>
+    </ul>
+  </div>
+</section>
+
+<script src="js/shared.js"></script>
+<script src="js/crisis-reconversion.js"></script>
+</body>
+</html>
