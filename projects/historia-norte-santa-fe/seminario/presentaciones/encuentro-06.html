@@ -23,9 +23,9 @@
       --amber-dim: rgba(196, 138, 58, 0.12);
       --rule: #3A332D;
       --rule-light: rgba(58, 51, 45, 0.5);
-      --serif: 'DM Serif Display', Georgia, serif;
-      --body: 'Source Serif 4', Georgia, serif;
-      --sans: 'DM Sans', system-ui, sans-serif;
+      --disp: 'Archivo Expanded', 'Archivo', sans-serif;
+      --body: 'Archivo', -apple-system, sans-serif;
+      --sans: 'Archivo', -apple-system, sans-serif;
       --max-w: 1100px;
       --pad-x: clamp(1.5rem, 4vw, 3rem);
     }
@@ -65,7 +65,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: var(--body); font-size: 1.05rem; line-height: 1.75;
+      font-family: var(--body); font-size: 1.04rem; line-height: 1.78;
       color: var(--text); background: var(--ground);
       -webkit-font-smoothing: antialiased; overflow-x: hidden;
     }
@@ -81,17 +81,17 @@
 
     .nav-inner { margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
     .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
-    .nav-mark { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 1.5px solid var(--text-dim); font-family: var(--sans); font-weight: 800; font-size: 0.82rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; }
+    .nav-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1.5px solid var(--text-dim); font-family: var(--disp); font-weight: 800; font-size: 0.7rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; overflow: hidden; }
     .nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
-    .nav-t1 { font-family: var(--sans); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; line-height: 1; color: var(--text); }
-    .nav-t2 { font-size: 0.65rem; letter-spacing: 0.06em; color: var(--text-dim); line-height: 1; }
+    .nav-t1 { font-family: var(--disp); font-weight: 700; font-size: 15px; letter-spacing: 0.01em; line-height: 1; color: var(--text); }
+    .nav-t2 { font-size: 11px; letter-spacing: 0.08em; color: var(--text-dim); line-height: 1; margin-top: 5px; }
     .nav-links { display: flex; align-items: center; gap: 0; }
-    .nav-links a { font-family: var(--sans); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0.5rem; transition: color 0.2s; white-space: nowrap; }
+    .nav-links a { font-family: var(--body); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
     .nav-links a + a::before { content: '|'; margin-right: 0.5rem; color: var(--rule); }
     .nav-links a:hover, .nav-links a.active { color: var(--accent); }
     .nav-links a + a:hover::before, .nav-links a + a.active::before { color: var(--rule); }
     .nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
-    .theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--sans); flex-shrink: 0; }
+    .theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--body); flex-shrink: 0; }
     .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
 
     /* Grain overlay — same technique as colapsoazucarero.org.ar */
@@ -125,26 +125,25 @@
     :root[data-theme="dark"] .hero-bg::after { background: linear-gradient(180deg, rgba(22,18,15,0.55) 0%, rgba(22,18,15,0.1) 30%, rgba(22,18,15,0.5) 60%, rgba(22,18,15,0.96) 100%); }
     .hero-content { position: relative; z-index: 1; }
     .hero::before { display: none; }
-    .hero-eyebrow { font-family: var(--sans); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--amber); margin-bottom: 1.5rem; display: inline-flex; align-items: center; background: rgba(22,18,15,0.55); backdrop-filter: blur(6px); padding: 0.4rem 1rem; border-radius: 4px; }
+    .hero-eyebrow { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.42em; font-weight: 700; color: var(--amber); margin-bottom: 1.5rem; display: inline-flex; align-items: center; background: rgba(22,18,15,0.55); backdrop-filter: blur(6px); padding: 0.4rem 1rem; border-radius: 4px; }
     @media (prefers-color-scheme: light) { .hero-eyebrow { background: rgba(245,240,232,0.6); } }
     :root[data-theme="light"] .hero-eyebrow { background: rgba(245,240,232,0.6); }
     :root[data-theme="dark"] .hero-eyebrow { background: rgba(22,18,15,0.55); }
     .hero-eyebrow span { color: var(--text-dim); }
-    .hero-title { font-family: var(--serif); font-size: clamp(2.8rem, 7vw, 5.5rem); line-height: 1.05; color: var(--text); max-width: 800px; text-wrap: balance; }
-    .hero-sub { font-family: var(--body); font-size: clamp(1rem, 2vw, 1.3rem); color: var(--text-dim); max-width: 720px; margin-top: 1.5rem; line-height: 1.45; }
-    .hero-meta { margin-top: 2rem; display: flex; gap: 2rem; flex-wrap: wrap; font-family: var(--sans); font-size: 0.78rem; color: var(--muted); }
+    .hero-title { font-family: var(--disp); font-weight: 800; font-size: clamp(2.7rem, 7.6vw, 6.8rem); line-height: 0.92; letter-spacing: -0.028em; color: var(--text); max-width: 15ch; text-wrap: balance; }
+    .hero-sub { font-family: var(--disp); font-weight: 600; font-size: clamp(1.05rem, 2vw, 1.7rem); color: var(--text-dim); max-width: 40ch; margin-top: 1.5rem; line-height: 1.45; letter-spacing: -0.01em; }
+    .hero-meta { margin-top: 2rem; display: flex; gap: 2rem; flex-wrap: wrap; font-family: var(--body); font-size: 0.78rem; color: var(--muted); }
     .hero-meta div { display: flex; flex-direction: column; gap: 0.15rem; }
     .hero-meta strong { color: var(--text-dim); font-size: 0.82rem; }
-    .hero-coord { position: relative; z-index: 1; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule-light); font-family: var(--sans); font-size: 0.78rem; color: var(--muted); display: flex; gap: 2rem; flex-wrap: wrap; }
-    .hero-coord strong { color: var(--text-dim); font-size: 0.82rem; }
-    .hero-epigraph { margin-top: 2.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding-left: 1.2rem; font-style: italic; color: var(--text-dim); font-size: 0.98rem; line-height: 1.7; }
-    .hero-epigraph cite { display: block; margin-top: 0.5rem; font-style: normal; font-family: var(--sans); font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .hero-coord { position: relative; z-index: 1; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule-light); font-family: var(--body); font-size: 11px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
+    .hero-epigraph { margin-top: 2.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 6px 0 6px 36px; font-family: var(--disp); font-weight: 700; font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.32; color: var(--text-dim); letter-spacing: -0.012em; }
+    .hero-epigraph cite { display: block; margin-top: 0.5rem; font-style: normal; font-family: var(--body); font-size: 11px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
 
     .section { padding: 0; max-width: var(--max-w); margin: 0 auto; }
     .section-body { padding: 3rem var(--pad-x) 5rem; }
-    .section-label { font-family: var(--sans); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--amber); margin-bottom: 0.5rem; }
-    .section-num { font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--text); margin-bottom: 1.5rem; }
-    .section h3 { font-family: var(--serif); font-size: clamp(1.3rem, 2.5vw, 1.7rem); color: var(--text); margin-bottom: 1rem; line-height: 1.3; }
+    .section-label { font-family: var(--body); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--amber); margin-bottom: 0.5rem; }
+    .section-num { font-family: var(--disp); font-size: clamp(2.2rem, 5vw, 3.6rem); color: var(--text); margin-bottom: 1.5rem; }
+    .section h3 { font-family: var(--disp); font-size: clamp(1.3rem, 2.5vw, 1.7rem); color: var(--text); margin-bottom: 1rem; line-height: 1.3; }
     .section p { max-width: 68ch; margin-bottom: 1.2rem; }
 
     /* Section hero — cover image for each section */
@@ -162,47 +161,47 @@
     .split-main p { max-width: 62ch; }
 
     .sidebar-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.4rem; margin-bottom: 1.5rem; }
-    .sidebar-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.6rem; }
+    .sidebar-card-label { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.6rem; }
     .sidebar-card p { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); }
-    .sidebar-card .stat { font-family: var(--serif); font-size: 2rem; color: var(--accent); line-height: 1; }
-    .sidebar-card .stat-label { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.25rem; }
+    .sidebar-card .stat { font-family: var(--disp); font-size: 2rem; color: var(--accent); line-height: 1; }
+    .sidebar-card .stat-label { font-family: var(--body); font-size: 0.72rem; color: var(--muted); margin-top: 0.25rem; }
 
     .pull { border-left: 3px solid var(--accent); padding-left: 1.4rem; margin: 2.5rem 0; max-width: 540px; }
-    .pull p { font-family: var(--serif); font-size: 1.15rem; line-height: 1.55; color: var(--text); font-style: italic; }
-    .pull cite { display: block; margin-top: 0.6rem; font-family: var(--sans); font-size: 0.72rem; color: var(--muted); font-style: normal; text-transform: uppercase; letter-spacing: 0.06em; }
+    .pull p { font-family: var(--disp); font-size: 1.15rem; line-height: 1.55; color: var(--text); font-style: italic; }
+    .pull cite { display: block; margin-top: 0.6rem; font-family: var(--body); font-size: 0.72rem; color: var(--muted); font-style: normal; text-transform: uppercase; letter-spacing: 0.06em; }
 
     .data-table-wrap { overflow-x: auto; margin: 1.5rem 0; }
-    .data-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.82rem; }
+    .data-table { width: 100%; border-collapse: collapse; font-family: var(--body); font-size: 0.82rem; }
     .data-table th { text-align: left; padding: 0.6rem 0.8rem; background: var(--surface-2); color: var(--text-dim); font-weight: 500; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 2px solid var(--rule); }
     .data-table td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim); }
     .data-table tr:hover td { color: var(--text); background: var(--surface); }
     .data-table .accent { color: var(--accent); font-weight: 600; }
     .data-table .amber { color: var(--amber); font-weight: 600; }
-    .data-table caption { text-align: left; padding: 0 0.8rem 0.5rem; font-family: var(--sans); font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .data-table caption { text-align: left; padding: 0 0.8rem 0.5rem; font-family: var(--body); font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 
     .break { width: 100vw; margin-left: calc(-50vw + 50%); padding: 4rem var(--pad-x); background: var(--surface); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
     .break-inner { max-width: var(--max-w); margin: 0 auto; }
-    .break .timeline-year { font-family: var(--serif); font-size: clamp(3rem, 8vw, 6rem); color: var(--accent); opacity: 0.2; line-height: 1; }
+    .break .timeline-year { font-family: var(--disp); font-size: clamp(3rem, 8vw, 6rem); color: var(--accent); opacity: 0.2; line-height: 1; }
     .break .timeline-event { font-family: var(--body); font-size: 1.1rem; color: var(--text); max-width: 50ch; margin-top: 0.8rem; }
-    .break .timeline-source { font-family: var(--sans); font-size: 0.7rem; color: var(--muted); margin-top: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .break .timeline-source { font-family: var(--body); font-size: 0.7rem; color: var(--muted); margin-top: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
 
     .timeline-strip { display: flex; gap: 0; overflow-x: auto; padding: 1rem 0; margin: 1.5rem 0; scrollbar-width: thin; }
     .timeline-item { flex: 0 0 auto; min-width: 160px; padding: 0.8rem 1.2rem; border-left: 2px solid var(--rule); position: relative; }
     .timeline-item::before { content: ''; position: absolute; left: -5px; top: 1.1rem; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
     .timeline-item.closed::before { background: var(--muted); }
-    .timeline-item .ty { font-family: var(--sans); font-size: 0.68rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+    .timeline-item .ty { font-family: var(--body); font-size: 0.68rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
     .timeline-item.closed .ty { color: var(--muted); }
-    .timeline-item .td { font-family: var(--sans); font-size: 0.78rem; color: var(--text-dim); margin-top: 0.25rem; line-height: 1.4; }
+    .timeline-item .td { font-family: var(--body); font-size: 0.78rem; color: var(--text-dim); margin-top: 0.25rem; line-height: 1.4; }
 
-    .biblio { font-family: var(--sans); font-size: 0.82rem; color: var(--text-dim); line-height: 1.6; }
+    .biblio { font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); line-height: 1.6; }
     .biblio li { margin-bottom: 0.5rem; padding-left: 1.5rem; position: relative; list-style: none; }
     .biblio li::before { content: ''; position: absolute; left: 0; top: 0.55rem; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
 
-    .footer { border-top: 1px solid var(--rule); padding: 3rem var(--pad-x); max-width: var(--max-w); margin: 0 auto; font-family: var(--sans); font-size: 0.75rem; color: var(--muted); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .footer { border-top: 1px solid var(--rule); padding: 3rem var(--pad-x); max-width: var(--max-w); margin: 0 auto; font-family: var(--body); font-size: 0.75rem; color: var(--muted); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
     .footer a { color: var(--text-dim); text-decoration: none; }
     .footer a:hover { color: var(--accent); }
 
-    .tag { display: inline-block; font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+    .tag { display: inline-block; font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
     .tag.amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
 
     /* Section TOC (left sidebar) */
@@ -210,7 +209,7 @@
     .split-toc.no-sidebar { grid-template-columns: 180px 1fr; }
     @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } }
     .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; }
-    .toc-section-link { display: block; font-family: var(--sans); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
+    .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
     .toc-section-link:hover { color: var(--text); }
     .toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
     .toc-content { min-width: 0; }
@@ -218,7 +217,7 @@
 
     /* Policy timeline */
     .pol-ctrl { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 1rem; }
-    .pol-btn { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 0.25rem 0.6rem; border-radius: 3px; border: 1px solid var(--rule); background: transparent; color: var(--text-dim); cursor: pointer; transition: all 0.2s; }
+    .pol-btn { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 0.25rem 0.6rem; border-radius: 3px; border: 1px solid var(--rule); background: transparent; color: var(--text-dim); cursor: pointer; transition: all 0.2s; }
     .pol-btn:hover { border-color: var(--accent); color: var(--accent); }
     .pol-btn.active { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
     .pol-btn.active[data-type="ley"] { background: var(--amber-dim); border-color: var(--amber); color: var(--amber); }
@@ -236,17 +235,17 @@
     .pol-btn.active[data-type="prensa"] { background: rgba(78,154,112,0.12); border-color: #4E9A70; color: #4E9A70; }
     .pol-btn.active[data-type="negociacion"] { background: rgba(123,107,165,0.12); border-color: #7B6BA5; color: #7B6BA5; }
     .pol-btn.active[data-type="politica"] { background: rgba(168,100,140,0.12); border-color: #A8648C; color: #A8648C; }
-    .pol-search { font-family: var(--sans); font-size: 0.82rem; padding: 0.3rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); color: var(--text); margin-left: auto; min-width: 160px; }
+    .pol-search { font-family: var(--body); font-size: 0.82rem; padding: 0.3rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); color: var(--text); margin-left: auto; min-width: 160px; }
     .pol-search:focus { outline: none; border-color: var(--accent); }
-    .pol-count { font-family: var(--sans); font-size: 0.7rem; color: var(--muted); margin-bottom: 0.5rem; }
+    .pol-count { font-family: var(--body); font-size: 0.7rem; color: var(--muted); margin-bottom: 0.5rem; }
     .pol-entry { padding: 0.8rem 0; border-bottom: 1px solid var(--rule-light); }
     .pol-entry:last-child { border-bottom: none; }
     .pol-entry-header { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
-    .pol-year { font-family: var(--sans); font-size: 0.72rem; font-weight: 700; color: var(--accent); }
+    .pol-year { font-family: var(--body); font-size: 0.72rem; font-weight: 700; color: var(--accent); }
     .pol-entry-body { font-size: 0.9rem; line-height: 1.6; }
     .pol-entry-body strong { color: var(--text); }
     .pol-entry-body p { margin-top: 0.3rem; margin-bottom: 0; color: var(--text-dim); font-size: 0.85rem; max-width: 62ch; }
-    .pol-entry-body .pol-source { font-family: var(--sans); font-size: 0.68rem; color: var(--muted); margin-top: 0.3rem; }
+    .pol-entry-body .pol-source { font-family: var(--body); font-size: 0.68rem; color: var(--muted); margin-top: 0.3rem; }
 
     /* Tag type colors */
     .type-ley { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
@@ -323,7 +322,7 @@
 
 <!-- ============ A — PERONISMO Y REACCIÓN ============ -->
 <section class="section fade-in" id="sA">
-  <div class="section-hero">
+  <div class="section-hero" style="min-height:65vh;">
     <div class="section-hero-bg" style="background-image:url('carnet.png')" aria-hidden="true"></div>
     <div class="section-hero-inner">
       <h2 class="section-num">Inicio del Fin</h2>
@@ -340,18 +339,25 @@
     </nav>
     <div class="toc-content">
 
+  <!-- Intro text -->
+  <div class="toc-subsection" id="a-intro">
+    <p style="font-size:1.05rem; line-height:1.7; max-width:68ch;">
+      Se ha insistido en que la razón principal de la salida de La Forestal del país fue el peronismo. La lectura que se ofrece aquí no desmerece la incidencia de una fuerza social que generó incomodidades en la compañía. Pero se afirma que la &laquo;solución espacial&raquo; fue diseñada antes y gana terreno entre 1939 y 1943, cuando se pasa a otra etapa de las luchas sociales.
+    </p>
+  </div>
+
   <!-- 1: Periodizacion -->
   <div class="toc-subsection" id="a-period">
     <h3>Periodización histórica</h3>
 
     <img src="tabla-periodizacion.png" alt="Tabla de periodización del Norte de Santa Fe" style="width:100%; border-radius:6px; margin-top:1rem;">
-    <p style="margin-top:0.5rem; font-family:var(--sans); font-size:0.78rem; color:var(--muted);">Basada en I&#241;igo Carrera (2011), Miranda, Bender y Jasinski.</p>
+    <p style="margin-top:0.5rem; font-family:var(--body); font-size:0.78rem; color:var(--muted);">Basada en I&#241;igo Carrera (2011), Miranda, Bender y Jasinski.</p>
 
     <p style="margin-top:1rem;">
       El norte de Santa Fe abrio su periodo moderno con la integracion simultanea al territorio nacional y al mercado global, como proveedor de rollizos de quebracho primero y de extracto de quebracho despues. La Masacre de San Antonio de Obligado (1887) marca el punto de inflexion: la avanzada militar del Estado abre el territorio a la colonizacion y a la explotacion forestal. Mientras el Chaco paso del ciclo del tanino al del algodon de manera temprana, el norte santafesino mantuvo la industria del extracto como actividad predominante hasta mediados del siglo XX. Luego de lo cual la ganaderia ocupo un rol mas prota gonico, en un escenario de rapida desestructuracion y lenta reconfiguracion hacia un esquema de &laquo;pampeanizacion&raquo; (Bender).
     </p>
 
-    <p style="margin-top:0.8rem; padding:1rem; background:var(--surface-2); border-radius:4px; font-family:var(--sans); font-size:0.82rem; color:var(--text-dim);">
+    <p style="margin-top:0.8rem; padding:1rem; background:var(--surface-2); border-radius:4px; font-family:var(--body); font-size:0.82rem; color:var(--text-dim);">
       <em>Mapas a incluir:</em> Mapa 1: Santa Fe a fines del siglo XIX &mdash; Mapa 2: Propiedades territoriales de La Forestal
     </p>
   </div>
@@ -365,7 +371,7 @@
     <div style="position:relative; width:100%; height:75vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden;">
       <iframe src="estadistica-tanino-1948.html" style="width:100%; height:100%; border:none;" title="Estadistica de produccion y mercado de tanino"></iframe>
     </div>
-    <p style="margin-top:0.5rem; font-family:var(--sans); font-size:0.78rem; color:var(--muted);">Visualizador interactivo: mercado global, fabricas argentinas por grupo (decreto 1948 vs 1959), tendencia historica 1895&ndash;1970, cronologia.</p>
+    <p style="margin-top:0.5rem; font-family:var(--body); font-size:0.78rem; color:var(--muted);">Visualizador interactivo: mercado global, fabricas argentinas por grupo (decreto 1948 vs 1959), tendencia historica 1895&ndash;1970, cronologia.</p>
   </div>
 
   <!-- 3: Disputa social -->
@@ -381,7 +387,7 @@
       El impacto del peronismo se articulo en dos ejes. Primero, la <strong>politica social y los convenios colectivos</strong>: el Estatuto del Peon Rural, el decreto 33.302, los convenios colectivos de trabajo reemplazaron el paternalismo empresario por una relacion laboral regulada por el Estado. La Forestal presento estas conquistas como la causa de la crisis: los jornales fijos, el SAC, las vacaciones pagas encarecian la produccion. Pero la &laquo;solucion espacial&raquo; fue disenada antes del peronismo. Segundo, el <strong>control del comercio exterior</strong>: el IAPI aumento 100 dolares por tonelada el precio del quebracho en 1948, paralizando las ventas durante 21 meses. El tratamiento cambiario &mdash;3,5 pesos por dolar cuando valia 8&ndash;10&mdash; encarecio el producto. Marzorati comprendio despues por que La Forestal oponia &laquo;debil reaccion&raquo; al aumento: favorecia directamente su plan de expansion de la mimosa.
     </p>
 
-    <p style="margin-top:0.8rem; padding:1rem; background:var(--surface-2); border-radius:4px; font-family:var(--sans); font-size:0.82rem; color:var(--text-dim);">
+    <p style="margin-top:0.8rem; padding:1rem; background:var(--surface-2); border-radius:4px; font-family:var(--body); font-size:0.82rem; color:var(--text-dim);">
       <em>Imagenes/documentos a incluir:</em> Foto huelgas 1936 &mdash; Noticia asesinato Rogelio Lamazon &mdash; Convenio Colectivo 1944 &mdash; Documento reservado: acto CGT 1950
     </p>
   </div>
@@ -742,7 +748,7 @@
           </tbody>
         </table>
       </div>
-      <p style="font-family:var(--sans); font-size:0.7rem; color:var(--muted); margin-top:-0.8rem;">Fuente: Marzorati, 1960</p>
+      <p style="font-family:var(--body); font-size:0.7rem; color:var(--muted); margin-top:-0.8rem;">Fuente: Marzorati, 1960</p>
 
       <h3>3. Politica de comercializacion del tanino</h3>
       <p>
@@ -891,12 +897,12 @@
         <div class="sidebar-card-label">Inversion desplazada</div>
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.8rem; margin-top:0.5rem;">
           <div>
-            <div style="font-family:var(--sans); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Mimosa (Africa)</div>
+            <div style="font-family:var(--body); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Mimosa (Africa)</div>
             <div class="stat" style="font-size:1.4rem;">&#163;9,2M</div>
             <div class="stat-label">1958 (desde &#163;900K en 1938)</div>
           </div>
           <div>
-            <div style="font-family:var(--sans); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Quebracho (Arg.)</div>
+            <div style="font-family:var(--body); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Quebracho (Arg.)</div>
             <div class="stat" style="font-size:1.4rem; color:var(--amber);">&#163;5M</div>
             <div class="stat-label">1958 (desde &#163;6,5M en 1938)</div>
           </div>
@@ -943,7 +949,7 @@
       <div class="sidebar-card">
         <div class="sidebar-card-label">Propaganda</div>
         <p>G. H. Humphreys, jefe de los laboratorios de The Forestal: <em>"La era del quebracho ha terminado y la era de la mimosa ha comenzado."</em></p>
-        <p style="margin-top:0.3rem; font-family:var(--sans); font-size:0.7rem; color:var(--muted);">Leder Tidningen, Suecia, noviembre 1952</p>
+        <p style="margin-top:0.3rem; font-family:var(--body); font-size:0.7rem; color:var(--muted);">Leder Tidningen, Suecia, noviembre 1952</p>
         <p style="margin-top:0.4rem;">Centro de Harpenden: informes "cientificos" sobre superioridad de la mimosa</p>
       </div>
     </div>
@@ -1493,7 +1499,7 @@
             <tr style="font-weight:700;"><td>Total</td><td>19.160</td><td>70.074</td><td>91.520</td><td>154.801</td><td>&mdash;</td></tr>
           </tbody>
         </table>
-        <p style="margin-top:0.4rem; font-family:var(--sans); font-size:0.72rem; color:var(--muted);">Fuente: Censos Nacionales de Poblacion, en Trumper (1977), Tabla 1, Anexo 3. Vera es el unico departamento que pierde poblacion absoluta entre 1947 y 1960.</p>
+        <p style="margin-top:0.4rem; font-family:var(--body); font-size:0.72rem; color:var(--muted);">Fuente: Censos Nacionales de Poblacion, en Trumper (1977), Tabla 1, Anexo 3. Vera es el unico departamento que pierde poblacion absoluta entre 1947 y 1960.</p>
       </div>
 
       <h3>Abandono y soledad</h3>
@@ -1612,11 +1618,11 @@
               <tr><td>La Trinidad</td><td class="accent">Intervenido</td><td class="accent">Cerrado</td></tr>
               <tr><td>Nueva Baviera</td><td class="accent">Intervenido</td><td class="accent">Cerrado</td></tr>
               <tr><td>Santa Ana</td><td class="accent">Intervenido</td><td class="accent">Cerrado</td></tr>
-              <tr><td colspan="3" style="font-family:var(--sans); font-size:0.72rem; color:var(--muted);">+ 4 ingenios adicionales cerrados durante el período → Total: 11 de 27</td></tr>
+              <tr><td colspan="3" style="font-family:var(--body); font-size:0.72rem; color:var(--muted);">+ 4 ingenios adicionales cerrados durante el período → Total: 11 de 27</td></tr>
             </tbody>
           </table>
         </div>
-        <p style="font-family:var(--sans); font-size:0.7rem; color:var(--muted); margin-top:-0.8rem;">Fuente: Nassif (2015), pp. 93–124</p>
+        <p style="font-family:var(--body); font-size:0.7rem; color:var(--muted); margin-top:-0.8rem;">Fuente: Nassif (2015), pp. 93–124</p>
 
         <h3>La catástrofe laboral</h3>
         <p>
@@ -1696,7 +1702,7 @@
 
       </div><!-- /e-tucuman -->
 
-    </div>
+    </div><!-- /toc-content -->
 
     <div class="sidebar">
       <div class="sidebar-card">
@@ -1903,28 +1909,26 @@
   }
   if (window.matchMedia('(prefers-color-scheme: light)').matches) { document.getElementById('themeBtn').innerHTML = '&#9790;'; }
 
-  // Tab system
-  function setupTabs(containerId) {
-    const container = document.getElementById(containerId);
-    if (!container) return;
-    const btns = container.querySelectorAll('.tab-btn');
-    const parent = container.parentElement;
-    const panels = parent.querySelectorAll('.tab-panel');
-    btns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        btns.forEach(b => b.classList.remove('active'));
-        panels.forEach(p => p.classList.remove('active'));
-        btn.classList.add('active');
-        const target = document.getElementById(btn.dataset.tab);
-        if (target) target.classList.add('active');
+  // Section TOC scroll-spy
+  function setupSectionToc(sectionId) {
+    const section = document.getElementById(sectionId);
+    if (!section) return;
+    const nav = section.querySelector('.toc-section');
+    if (!nav) return;
+    const links = nav.querySelectorAll('.toc-section-link');
+    const targets = [...links].map(l => document.getElementById(l.getAttribute('href').slice(1))).filter(Boolean);
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+        }
       });
-    });
+    }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
+
+    targets.forEach(t => observer.observe(t));
   }
-  setupTabs('sATabs');
-  setupTabs('sBTabs');
-  setupTabs('sCTabs');
-  setupTabs('sDTabs');
-  setupTabs('sETabs');
+  setupSectionToc('sA'); setupSectionToc('sB'); setupSectionToc('sC'); setupSectionToc('sD'); setupSectionToc('sE');
 
   // Policy timeline filter/search
   function setupPolFilter(timelineId) {
