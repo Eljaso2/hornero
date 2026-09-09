@@ -71,8 +71,8 @@
     }
     ::selection { background: var(--accent); color: #fff; }
 
-    /* Scroll container — section-by-section navigation */
-    #scroller { height: 100vh; overflow-y: auto; scroll-snap-type: y mandatory; scroll-padding-top: 4rem; scroll-behavior: smooth; }
+    /* Scroll container — section-by-section navigation (JS-controlled, no CSS snap) */
+    #scroller { height: 100vh; overflow-y: auto; scroll-behavior: smooth; }
     #scroller::-webkit-scrollbar { width: 6px; }
     #scroller::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
     #scroller::-webkit-scrollbar-track { background: transparent; }
@@ -107,7 +107,6 @@
     .hero {
       height: 100vh; display: flex; flex-direction: column; justify-content: flex-end;
       padding: 5rem var(--pad-x) 1.5rem; position: relative; overflow: hidden;
-      scroll-snap-align: start; scroll-snap-stop: always;
     }
     .hero-bg {
       position: absolute; inset: 0; z-index: 0;
@@ -141,7 +140,7 @@
     .hero-epigraph { margin-top: 1.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding: 4px 0 4px 24px; font-family: var(--body); font-weight: 400; font-style: italic; font-size: clamp(0.88rem, 1.1vw, 1.05rem); line-height: 1.6; color: var(--text-dim); }
     .hero-epigraph cite { display: block; margin-top: 0.4rem; font-style: normal; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
 
-    .section { padding: 0; max-width: var(--max-w); margin: 0 auto; scroll-snap-align: start; min-height: 100vh; }
+    .section { padding: 0; max-width: var(--max-w); margin: 0 auto; min-height: 100vh; }
     .section-body { padding: 3rem var(--pad-x) 5rem; }
     .section-label { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
     .section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(1.55rem, 2.4vw, 2rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
@@ -207,7 +206,7 @@
     .tag.amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
 
     /* Section TOC (left sidebar) */
-    .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr 340px; align-items: start; }
+    .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; }
     .split-toc.no-sidebar { grid-template-columns: 180px 1fr; }
     @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } }
     .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; }
@@ -225,9 +224,16 @@
     .toc-content { min-width: 0; }
     .toc-subsection { margin-bottom: 3rem; padding-top: 0.5rem; scroll-margin-top: 5rem; }
 
+    /* Inline info cards (ex-sidebar) */
+    .sidebar-card-inline { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem; margin: 2rem 0; max-width: 540px; }
+    .sidebar-card-inline .sidebar-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.6rem; }
+    .sidebar-card-inline p { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); }
+    .sidebar-card-inline .stat { font-family: var(--serif); font-size: 2rem; color: var(--accent); line-height: 1; }
+    .sidebar-card-inline .stat-label { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); margin-top: 0.25rem; }
+
     /* Carousel */
     .carousel { position: relative; margin: 1.5rem 0; }
-    .carousel-viewport { overflow: hidden; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); }
+    .carousel-viewport { overflow: hidden; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); position: relative; }
     .carousel-track { display: flex; width: 100%; transition: transform 0.4s ease; }
     .carousel-slide { flex: 0 0 100%; }
     .carousel-slide img { width: 100%; height: auto; display: block; }
@@ -576,7 +582,7 @@
 
       <!-- 1: Marco conceptual -->
       <div class="toc-subsection" id="b-marco">
-        <h3>Ross: ecologia y poder en la era del imperio</h3>
+        <h3>Ecología y Poder</h3>
         <p>
           Corey Ross, en <em>Ecology and Power in the Age of Empire</em> (2017), analiza como el imperialismo europeo transformo los ecosistemas tropicales a traves de la extraccion de recursos, la plantacion de monocultivos y la construccion de infraestructura. Ross muestra que la transformacion ecologica no fue un subproducto del imperio sino una condicion de su posibilidad: el poder imperial dependia de la capacidad de reconfigurar paisajes para la acumulacion de capital. La Forestal es un caso paradigmatico de esta logica: la empresa reconfiguro el paisaje del Chaco santafesino &mdash;de bosque de quebracho a monte depletionado&mdash; para extraer valor, y cuando el paisaje se agoto, simplemente se traslado a otro paisaje &mdash;las plantaciones de mimosa en Africa&mdash; repitiendo el patron.
         </p>
@@ -584,13 +590,35 @@
           Ross argumenta que la idea de "conservacion" colonial era en realidad una forma de gestion del agotamiento: no se trataba de preservar el ecosistema sino de administrar la tasa de extraccion para maximizar la renta a largo plazo. Pero cuando la empresa tenia una alternativa lista (la mimosa), la conservacion dejaba de ser racional desde el punto de vista del capital. La Forestal no necesitaba conservar el quebracho porque ya tenia la mimosa.
         </p>
 
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Textos eje</div>
+          <p><strong>Ross, C.</strong> (2017). <em>Ecology and Power in the Age of Empire</em>. Oxford University Press.</p>
+          <p style="margin-top:0.4rem;"><strong>Zarrilli, A.</strong> (2018). El bosque perdido. En Brac (Comp.), <em>El norte forestal</em>. CFI.</p>
+        </div>
+
         <h3>Zarrilli: el bosque perdido</h3>
         <p>
           Adrian Zarrilli, en <em>El bosque perdido. Una historia ambiental del Norte santafesino (1890&#8211;2010)</em> (2018), reconstruye la historia de la destruccion del bosque de quebracho como un proceso de larga duracion. Zarrilli muestra que el agotamiento no fue una consecuencia imprevista sino el resultado de un modelo de extraccion disenado para maximizar la renta sin reinversion en el recurso. El quebracho colorado necesita 80 a 120 anos para alcanzar diametro comercial; la empresa talaba bosques enteros en decadas. La Forestal nunca reforesto significativamente: las plantaciones experimentales de Valentini (1960) y las leyes de reposicion obligatoria de especies llegaron cuando los bosques ya estaban diezmados.
         </p>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Ciclo biologico</div>
+          <div class="stat">80&#8211;120</div>
+          <div class="stat-label">Anos para que el quebracho colorado alcance diametro comercial</div>
+        </div>
+
         <p>
           Zarrilli plantea una tesis clave: la transicion de la "explotacion" al "aprovechamiento" del bosque &mdash;que la legislacion refleja formalmente&mdash; no cambio la logica extractiva. La Administracion Provincial de Bosques (ley 4514, adhiriendo a la ley nacional 13.273) cambio el concepto en el papel pero no en la practica. Perfumo denuncio en 1963 "la gran leccion que brinda el agotamiento de los quebrachales", pero la leccion no se tradujo en politicas efectivas de reforestacion ni en restricciones reales a la extraccion.
         </p>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Legislacion forestal</div>
+          <p><strong>Ley 13.273</strong> (nacional): De "explotacion" a "aprovechamiento"</p>
+          <p style="margin-top:0.3rem;"><strong>Ley 4514</strong> (provincial): Adhesion, APB</p>
+          <p style="margin-top:0.3rem;"><strong>Valentini (1960)</strong>: Reforestacion con quebracho</p>
+          <p style="margin-top:0.3rem;"><strong>Perfumo (1963)</strong>: Denuncia del agotamiento</p>
+          <p style="margin-top:0.3rem;"><strong>Rivas</strong> (1948, 1949, 1952, 1963): Denuncia del deg&uuml;ello y la depredaci&oacute;n</p>
+        </div>
 
         <h3>El deg&uuml;ello: la pr&aacute;ctica que mat&oacute; el bosque desde adentro</h3>
         <p>
@@ -607,6 +635,11 @@
           <p>El "bosque perdido" no fue consecuencia de la ignorancia sino del calculo: la empresa sabia que la mimosa africana, cultivada en plantaciones, era el reemplazo planificado. No necesitaba conservar lo que iba a abandonar.</p>
           <cite>Tesis a partir de Ross (2017) y Zarrilli (2018)</cite>
         </blockquote>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Pregunta</div>
+          <p>&#191;La legislacion forestal fue una herramienta para frenar la depredacion o un argumento que La Forestal uso para justificar su salida?</p>
+        </div>
       </div>
 
       <!-- 2: Tesis de Zarrilli -->
@@ -807,31 +840,6 @@
         </div>
       </div>
     </div>
-
-    <div class="sidebar">
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Ciclo biologico</div>
-        <div class="stat">80&#8211;120</div>
-        <div class="stat-label">Anos para que el quebracho colorado alcance diametro comercial</div>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Textos eje</div>
-        <p><strong>Ross, C.</strong> (2017). <em>Ecology and Power in the Age of Empire</em>. Oxford University Press.</p>
-        <p style="margin-top:0.4rem;"><strong>Zarrilli, A.</strong> (2018). El bosque perdido. En Brac (Comp.), <em>El norte forestal</em>. CFI.</p>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Legislacion forestal</div>
-        <p><strong>Ley 13.273</strong> (nacional): De "explotacion" a "aprovechamiento"</p>
-        <p style="margin-top:0.3rem;"><strong>Ley 4514</strong> (provincial): Adhesion, APB</p>
-        <p style="margin-top:0.3rem;"><strong>Valentini (1960)</strong>: Reforestacion con quebracho</p>
-        <p style="margin-top:0.3rem;"><strong>Perfumo (1963)</strong>: Denuncia del agotamiento</p>
-        <p style="margin-top:0.3rem;"><strong>Rivas</strong> (1948, 1949, 1952, 1963): Denuncia del deg&uuml;ello y la depredaci&oacute;n</p>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Pregunta</div>
-        <p>&#191;La legislacion forestal fue una herramienta para frenar la depredacion o un argumento que La Forestal uso para justificar su salida?</p>
-      </div>
-    </div>
   </div>
 
   </div><!-- /section-body -->
@@ -917,9 +925,28 @@
       <p>
         La Forestal instrumento su dominio del mercado a traves de pools y cartels: el pool de 1919, el Convenio de Caballeros de 1926 y el pool de 1935 fueron "caballos de Troya" que permitieron a la mimosa entrar en el mercado del quebracho. La Forestal organizaba los pools como productor de quebracho pero su interes real era abrir espacio para la mimosa. Marzorati lo describe como un "juego": la empresa hacia la corte al quebracho mientras amaba a la mimosa.
       </p>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Pools y cartels</div>
+        <p><strong>1919:</strong> Primer pool de exportacion</p>
+        <p style="margin-top:0.2rem;"><strong>1926:</strong> Convenio de Caballeros</p>
+        <p style="margin-top:0.2rem;"><strong>1935:</strong> Segundo pool</p>
+        <p style="margin-top:0.2rem;"><strong>1942&#8211;60:</strong> Cuotas oficiales (decreto 112.840)</p>
+        <p style="margin-top:0.2rem;"><strong>1955:</strong> Acuerdo de Paris</p>
+        <p style="margin-top:0.3rem;"><em>Caballo de Troya: cada pool abria espacio para la mimosa</em></p>
+      </div>
+
       <p>
         La propaganda fue sistematica. El centro de investigacion de Harpenden (The Forestal's research laboratory) producia informes "cientificos" sobre la superioridad de la mimosa, difundidos a traves de publicaciones especializadas como <em>Leder Tidningen</em>. Humphreys, jefe de los laboratorios, declaro en 1952: "La era del quebracho ha terminado y la era de la mimosa ha comenzado." La operacion de propaganda tenia un objetivo claro: convencer a los curtidores de que el extracto de mimosa era tecnologicamente superior al de quebracho.
       </p>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Propaganda</div>
+        <p>G. H. Humphreys, jefe de los laboratorios de The Forestal: <em>"La era del quebracho ha terminado y la era de la mimosa ha comenzado."</em></p>
+        <p style="margin-top:0.3rem; font-family:var(--body); font-size:0.7rem; color:var(--muted);">Leder Tidningen, Suecia, noviembre 1952</p>
+        <p style="margin-top:0.4rem;">Centro de Harpenden: informes "cientificos" sobre superioridad de la mimosa</p>
+      </div>
+
       <p>
         El desastre del IAPI (1948) fue funcional a esta estrategia: al subir el precio del tanino argentino de 160 a 260 dolares FOB, el IAPI paralizo las ventas y desvio a los compradores hacia la mimosa. The Forestal lo aprovecho: cada cliente perdido por el quebracho era un cliente ganado por la mimosa.
       </p>
@@ -952,6 +979,16 @@
       <p>
         La declaracion de Londres de 1949 consolido el compromiso: los directores de The Forestal declararon formalmente que la era del quebracho habia terminado. En 1952, la mimosa se convirtio en el principal generador de ganancias del grupo The Forestal. Marzorati, el ultimo gerente leal al quebracho, cerro su informe con una pregunta que sigue resonando: si La Forestal ya tenia la mimosa, &#191;por que seguia controlando el quebracho? La respuesta es que necesitaba debilitar al quebracho para que la mimosa pudiera dominar el mercado sin competencia.
       </p>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Cronologia Africa</div>
+        <p><strong>1919:</strong> SATEC (primera subsidiaria)</p>
+        <p style="margin-top:0.2rem;"><strong>1932:</strong> Autofinanciamiento</p>
+        <p style="margin-top:0.2rem;"><strong>1935:</strong> Ciclo productivo completo</p>
+        <p style="margin-top:0.2rem;"><strong>1938:</strong> 70K ton/anio, 200K ha</p>
+        <p style="margin-top:0.2rem;"><strong>1949:</strong> Declaracion de Londres</p>
+        <p style="margin-top:0.2rem;"><strong>1952:</strong> Principal generador de ganancias</p>
+      </div>
 
       <blockquote class="pull">
         <p>June Nash estudio como el imperialismo economico estructura las condiciones de vida en los sitios de extraccion. La empresa operaba como un enclave que extraia valor sin reinvertir, y cuando el recurso se agotaba, abandonaba el territorio y a sus habitantes. Dependencia estructural: "el territorio alimenta a la empresa, y la empresa consume al territorio."</p>
@@ -1055,67 +1092,6 @@
       </div><!-- /c-empresa -->
 
     </div><!-- /toc-content -->
-    <div class="sidebar">
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Inversion desplazada</div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.8rem; margin-top:0.5rem;">
-          <div>
-            <div style="font-family:var(--body); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Mimosa (Africa)</div>
-            <div class="stat" style="font-size:1.4rem;">&#163;9,2M</div>
-            <div class="stat-label">1958 (desde &#163;900K en 1938)</div>
-          </div>
-          <div>
-            <div style="font-family:var(--body); font-size:0.6rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em;">Quebracho (Arg.)</div>
-            <div class="stat" style="font-size:1.4rem; color:var(--amber);">&#163;5M</div>
-            <div class="stat-label">1958 (desde &#163;6,5M en 1938)</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Estructura corporativa</div>
-        <p><strong>The Forestal Land, Timber &amp; Railways Co. Ltd.</strong> (Londres, 1906)</p>
-        <p style="margin-top:0.3rem;"><strong>Presidente:</strong> 2do Conde de Selborne</p>
-        <p style="margin-top:0.2rem;"><strong>Directores:</strong> Stanley, Kieff, Rueff, Erlanger</p>
-        <p style="margin-top:0.3rem;"><strong>Subsidiarias africanas:</strong> SATEC, NTEC, Nairobi Wattle, East African Tanning</p>
-        <p style="margin-top:0.3rem;"><strong>Control:</strong> 57% del quebracho arg. + mayoria de la mimosa africana</p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Cronologia Africa</div>
-        <p><strong>1919:</strong> SATEC (primera subsidiaria)</p>
-        <p style="margin-top:0.2rem;"><strong>1932:</strong> Autofinanciamiento</p>
-        <p style="margin-top:0.2rem;"><strong>1935:</strong> Ciclo productivo completo</p>
-        <p style="margin-top:0.2rem;"><strong>1938:</strong> 70K ton/anio, 200K ha</p>
-        <p style="margin-top:0.2rem;"><strong>1949:</strong> Declaracion de Londres</p>
-        <p style="margin-top:0.2rem;"><strong>1952:</strong> Principal generador de ganancias</p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Pools y cartels</div>
-        <p><strong>1919:</strong> Primer pool de exportacion</p>
-        <p style="margin-top:0.2rem;"><strong>1926:</strong> Convenio de Caballeros</p>
-        <p style="margin-top:0.2rem;"><strong>1935:</strong> Segundo pool</p>
-        <p style="margin-top:0.2rem;"><strong>1942&#8211;60:</strong> Cuotas oficiales (decreto 112.840)</p>
-        <p style="margin-top:0.2rem;"><strong>1955:</strong> Acuerdo de Paris</p>
-        <p style="margin-top:0.3rem;"><em>Caballo de Troya: cada pool abria espacio para la mimosa</em></p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Conflicto de interes</div>
-        <p>The Forestal controlaba simultaneamente:</p>
-        <p style="margin-top:0.3rem;"><strong style="color:var(--accent);">55,2%</strong> del quebracho argentino</p>
-        <p style="margin-top:0.2rem;"><strong style="color:var(--amber);">+60%</strong> de la mimosa africana</p>
-        <p style="margin-top:0.4rem;">Los competidores de la mimosa controlaban el <strong>78,7%</strong> de la industria quebrachera argentina.</p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Propaganda</div>
-        <p>G. H. Humphreys, jefe de los laboratorios de The Forestal: <em>"La era del quebracho ha terminado y la era de la mimosa ha comenzado."</em></p>
-        <p style="margin-top:0.3rem; font-family:var(--body); font-size:0.7rem; color:var(--muted);">Leder Tidningen, Suecia, noviembre 1952</p>
-        <p style="margin-top:0.4rem;">Centro de Harpenden: informes "cientificos" sobre superioridad de la mimosa</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -1198,6 +1174,23 @@
         <p>
           La dimensi&oacute;n de la cat&aacute;strofe no puede comprenderse sin un dato que Marzorati subray&oacute; en 1964, cuando era presidente del Instituto Argentino del Quebracho: un capital for&aacute;neo &mdash;La Forestal&mdash; hab&iacute;a cerrado <strong>13 de las 21 f&aacute;bricas</strong> que funcionaban en el pa&iacute;ss (Chaco, Santa Fe, Formosa y Jujuy), desocupando <strong>50.000 trabajadores</strong>. De los <strong>65.000 obreros de la industria</strong>, <strong>solo trabajaban 15.000</strong>. Dos de cada tres obreros tanineros hab&iacute;an quedado sin trabajo por decisi&oacute;n de una &uacute;nica empresa con sede en Londres.
         </p>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Poblacion desplazada</div>
+          <div class="stat">87%</div>
+          <div class="stat-label">De la capacidad cerrada era de La Forestal (124 mil de 142 mil ton.)</div>
+          <p style="margin-top:0.5rem;">Tartagal: -82% &mdash; V. Guillermina: -59% (censo)</p>
+          <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">Trumper 1977; Zarrilli; Tercer tomo</p>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Marzorati, 1964</div>
+          <div class="stat" style="color:var(--accent);">50.000</div>
+          <div class="stat-label">Obreros desocupados por un capital for&aacute;neo</div>
+          <p style="margin-top:0.3rem; font-size:0.85rem;">De 65.000 obreros de la industria, <strong style="color:var(--accent);">solo trabajaban 15.000</strong></p>
+          <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">13 de 21 f&aacute;bricas cerradas por La Forestal</p>
+        </div>
+
         <p>
           Pero la reconfiguracion era traumatica. El gobernador Caesar habia diagnosticado en 1949 el modelo de La Forestal como "explotacion cientifica": la empresa suministraba la casa, la comida y el medico con el objetivo de aniquilar cualquier esiritu de iniciativa en el personal. Decadas de paternalismo habian atrofiado la capacidad de autogobierno. Cuando la empresa se fue, los pueblos debieron construir su propio futuro sin recursos, sin infraestructura y sin experiencia de autonomia.
         </p>
@@ -1209,6 +1202,15 @@
         <p>
           Pero las propuestas chocaban con la realidad: la tierra arrasada habia dispersado la maquinaria, la ley de 1954 contra el exodo industrial nunca se publico en el boletin oficial, y el Estado no tenia la capacidad ni la voluntad de confrontar a una empresa con sede en Londres. La expropiacion se aplico a la tierra, no a las fabricas: la Constitucion de 1949 habia incorporado la funcion social de la propiedad (art. 38), pero el principio no se tradujo en nacionalizacion industrial.
         </p>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Actores en la reconversion</div>
+          <p><strong>Comunas locales</strong> &#8212; Primeros gobiernos autonomos</p>
+          <p style="margin-top:0.3rem;"><strong>FATITA</strong> &#8212; Federacion obrera taninera</p>
+          <p style="margin-top:0.3rem;"><strong>Estado planificador</strong> &#8212; Comisiones Paritarias, CNTR</p>
+          <p style="margin-top:0.3rem;"><strong>P. Rafael Yacuzzi</strong> &#8212; Curas tercermundistas</p>
+          <p style="margin-top:0.3rem;"><strong>Cooperativas</strong> &#8212; Sericicola, Colonia 17 de Octubre</p>
+        </div>
 
         <blockquote class="pull">
           <p>Siempre cuando se trata de La Forestal, hay una voluntad extrana que trabaja sigilosamente, y entre las sombras, no estuvo estado publico, ni se publico en el boletin oficial, logrando evadirla con autorizaciones comunales.</p>
@@ -1242,6 +1244,12 @@
         <p>
           La pregunta comparativa con Tucuman es iluminadora: en Tucuman, el Estado fue el agente del cierre (Ongania cerro 11 de 27 ingenios por decreto); en Santa Fe, fue el agente fallido de la prevencion. &#191;Que es peor: un Estado que cierra las fabricas o un Estado que no puede impedir que la empresa las cierre?
         </p>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Espejo Tucuman</div>
+          <p><strong>1966&#8211;68:</strong> Ongania cierra 11 de 27 ingenios por decreto</p>
+          <p style="margin-top:0.3rem;"><strong>Diferencia:</strong> En Tucuman, el Estado fue agente del cierre. En Santa Fe, agente fallido de la prevencion.</p>
+        </div>
       </div>
 
       <!-- Cronología -->
@@ -1571,49 +1579,17 @@
           <p>Siempre cuando se trata de La Forestal, hay una voluntad extra&ntilde;a que trabaja sigilosamente, y entre las sombras, no tuvo estado p&uacute;blico, ni se public&oacute; en el bolet&iacute;n oficial, logrando evadirla con autorizaciones comunales.</p>
           <cite>Anacarsis Acevedo, Investigaci&oacute;n a La Forestal, 1983</cite>
         </blockquote>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-label">Lecturas</div>
+          <p><strong>Trumper, M.</strong> (1977). <em>Efectos economicos y poblacionales de la explotacion del quebracho colorado</em>. CEUR-ITDT.</p>
+          <p style="margin-top:0.3rem;">Sanchez, L. &amp; Sanchez, G. (2019). Cierre de fabricas y exodo. En Brac, <em>Pueblos forestales</em>. CFI.</p>
+          <p style="margin-top:0.3rem;">Gori, G. (1991). <em>La Forestal, la tragedia del quebracho colorado</em>.</p>
+          <p style="margin-top:0.3rem;"><strong>Acevedo, A.</strong> (1983). <em>Investigaci&oacute;n a La Forestal</em>. Debate parlamentario 1963, informe 1964, Ley 6212, notas 1967&ndash;1969.</p>
+        </div>
       </div>
     </div><!-- /toc-content -->
 
-    <div class="sidebar">
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Poblacion desplazada</div>
-        <div class="stat">87%</div>
-        <div class="stat-label">De la capacidad cerrada era de La Forestal (124 mil de 142 mil ton.)</div>
-        <p style="margin-top:0.5rem;">Tartagal: -82% &mdash; V. Guillermina: -59% (censo)</p>
-        <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">Trumper 1977; Zarrilli; Tercer tomo</p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Marzorati, 1964</div>
-        <div class="stat" style="color:var(--accent);">50.000</div>
-        <div class="stat-label">Obreros desocupados por un capital for&aacute;neo</div>
-        <p style="margin-top:0.3rem; font-size:0.85rem;">De 65.000 obreros de la industria, <strong style="color:var(--accent);">solo trabajaban 15.000</strong></p>
-        <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">13 de 21 f&aacute;bricas cerradas por La Forestal</p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Actores en la reconversion</div>
-        <p><strong>Comunas locales</strong> &#8212; Primeros gobiernos autonomos</p>
-        <p style="margin-top:0.3rem;"><strong>FATITA</strong> &#8212; Federacion obrera taninera</p>
-        <p style="margin-top:0.3rem;"><strong>Estado planificador</strong> &#8212; Comisiones Paritarias, CNTR</p>
-        <p style="margin-top:0.3rem;"><strong>P. Rafael Yacuzzi</strong> &#8212; Curas tercermundistas</p>
-        <p style="margin-top:0.3rem;"><strong>Cooperativas</strong> &#8212; Sericicola, Colonia 17 de Octubre</p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Espejo Tucuman</div>
-        <p><strong>1966&#8211;68:</strong> Ongania cierra 11 de 27 ingenios por decreto</p>
-        <p style="margin-top:0.3rem;"><strong>Diferencia:</strong> En Tucuman, el Estado fue agente del cierre. En Santa Fe, agente fallido de la prevencion.</p>
-      </div>
-
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Lecturas</div>
-        <p><strong>Trumper, M.</strong> (1977). <em>Efectos economicos y poblacionales de la explotacion del quebracho colorado</em>. CEUR-ITDT.</p>
-        <p style="margin-top:0.3rem;">Sanchez, L. &amp; Sanchez, G. (2019). Cierre de fabricas y exodo. En Brac, <em>Pueblos forestales</em>. CFI.</p>
-        <p style="margin-top:0.3rem;">Gori, G. (1991). <em>La Forestal, la tragedia del quebracho colorado</em>.</p>
-        <p style="margin-top:0.3rem;"><strong>Acevedo, A.</strong> (1983). <em>Investigaci&oacute;n a La Forestal</em>. Debate parlamentario 1963, informe 1964, Ley 6212, notas 1967&ndash;1969.</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -1621,7 +1597,7 @@
 <section class="section" id="sE">
   <h2 class="section-num">Éxodos sociales: no desocupación, despoblamiento</h2>
 
-  <div class="split split-toc">
+  <div class="split split-toc no-sidebar">
     <nav class="toc-section">
       <a href="#e-santafe" class="toc-section-link active">Santa Fe</a>
       <a href="#e-tucuman" class="toc-section-link">Mientras, en Tucumán</a>
@@ -1770,10 +1746,25 @@
         Este es el territorio que encontrara la dictadura de Ongania: un norte santafesino que ya no es el imperio del quebracho sino un espacio en reconfiguracion, donde la crisis de la industria forestal ha abierto una brecha que los nuevos actores &mdash;las Ligas Agrarias, los curas tercermundistas, las cooperativas&mdash; intentan llenar con proyectos alternativos. Y donde la represion encontrara un territorio socialmente debilitado pero politicamente recombinado.
       </p>
 
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Cambio de eje</div>
+        <p><strong>De:</strong> industria taninera &#183; obreros &#183; fabricas &#183; sindicatos</p>
+        <p style="margin-top:0.4rem;"><strong>A:</strong> tierra &#183; produccion agropecuaria &#183; colonos &#183; Ligas Agrarias</p>
+      </div>
+
       <blockquote class="pull">
         <p>Los hacheros del quebracho no esperaban que les devolvieran el monte. Esperaban que les devolvieran la dignidad que La Forestal les habia quitado.</p>
         <cite>Cristianismo y Revolucion, julio de 1968</cite>
       </blockquote>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Lecturas</div>
+        <p><strong>Trumper, M.</strong> (1977). <em>Efectos economicos y poblacionales de la explotacion del quebracho colorado</em>. CEUR-ITDT.</p>
+        <p style="margin-top:0.3rem;">Gori, G. (1991). <em>La Forestal, la tragedia del quebracho colorado</em> (ed. orig. 1965).</p>
+        <p style="margin-top:0.3rem;">Walsh, R. (2007). Las ciudades fantasmas. En <em>El violento oficio de escribir</em>.</p>
+        <p style="margin-top:0.3rem;">Rinaldi, V. (2021). <em>Tejiendo historias. El colectivo de mujeres tejedoras de Fortin Olmos (1963-1975)</em>.</p>
+        <p style="margin-top:0.3rem;">Sanchez, L. (2025). <em>Rafael Yacuzzi. Un sacerdote por la liberacion</em>. Anamembui.</p>
+      </div>
 
       </div><!-- /e-santafe -->
 
@@ -1897,51 +1888,6 @@
 
       </div><!-- /e-tucuman -->
 
-    </div><!-- /toc-content -->
-
-    <div class="sidebar">
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Despoblamiento</div>
-        <div class="stat">-59%</div>
-        <div class="stat-label">Villa Guillermina: de 7.500 a 3.100 hab. (censo 1947&#8594;1960)</div>
-        <p style="margin-top:0.5rem;">Tartagal: -82% &mdash; Vera: -4,6% (depto.)</p>
-        <p style="margin-top:0.2rem; font-size:0.78em; color:var(--muted);">Trumper 1977 (censo); Zarrilli</p>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Secuencia del exodo</div>
-        <p><strong>1949:</strong> Villa Guillermina cierra</p>
-        <p style="margin-top:0.25rem;"><strong>1950-51:</strong> Tartagal y Col. Baranda</p>
-        <p style="margin-top:0.25rem;"><strong>1955:</strong> Villa Ana</p>
-        <p style="margin-top:0.25rem;"><strong>1963:</strong> La Gallareta (ultima)</p>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Ocampazo: abril 1969</div>
-        <p><strong>5/4:</strong> Presidencia: "no se desmantelaran"</p>
-        <p style="margin-top:0.25rem;"><strong>19/4:</strong> Obreros ocupan talleres. Ollas populares</p>
-        <p style="margin-top:0.25rem;"><strong>20/4:</strong> Desalojo voluntario. Policia y guardia rural</p>
-        <p style="margin-top:0.25rem;"><strong>22/4:</strong> MFC repudia cierre</p>
-        <p style="margin-top:0.25rem;"><strong>23/4:</strong> Cierre ramal Intiyaco-Guillermina (90 km)</p>
-        <p style="margin-top:0.25rem;"><strong>25/4:</strong> Solucion: nuevos contratos FFCC</p>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Resistencia</div>
-        <p><strong>Ocampazo (1969)</strong> — Primera pueblada del norte santafesino</p>
-        <p style="margin-top:0.3rem;"><strong>Mujeres tejedoras</strong> — Taller cooperativo de Fortin Olmos (1963-1975)</p>
-        <p style="margin-top:0.3rem;"><strong>Padre Yacuzzi</strong> — Curas tercermundistas, cooperativismo</p>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Cambio de eje</div>
-        <p><strong>De:</strong> industria taninera &#183; obreros &#183; fabricas &#183; sindicatos</p>
-        <p style="margin-top:0.4rem;"><strong>A:</strong> tierra &#183; produccion agropecuaria &#183; colonos &#183; Ligas Agrarias</p>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Lecturas</div>
-        <p><strong>Trumper, M.</strong> (1977). <em>Efectos economicos y poblacionales de la explotacion del quebracho colorado</em>. CEUR-ITDT.</p>
-        <p style="margin-top:0.3rem;">Gori, G. (1991). <em>La Forestal, la tragedia del quebracho colorado</em> (ed. orig. 1965).</p>
-        <p style="margin-top:0.3rem;">Walsh, R. (2007). Las ciudades fantasmas. En <em>El violento oficio de escribir</em>.</p>
-        <p style="margin-top:0.3rem;">Rinaldi, V. (2021). <em>Tejiendo historias. El colectivo de mujeres tejedoras de Fortin Olmos (1963-1975)</em>.</p>
-        <p style="margin-top:0.3rem;">Sanchez, L. (2025). <em>Rafael Yacuzzi. Un sacerdote por la liberacion</em>. Anamembui.</p>
-      </div>
       <div class="sidebar-card">
         <div class="sidebar-card-label">Proximo encuentro</div>
         <p><strong>Encuentro 7:</strong> Las Ligas Agrarias del Norte Santafesino y la represion dictatorial (1970-1983)</p>
@@ -1953,7 +1899,9 @@
         <p style="margin-top:0.3rem;">Archetti, E. (1988). <em>Ideologia y organizacion de las Ligas Agrarias</em>. CEDES.</p>
         <p style="margin-top:0.3rem;">Borsatti, R. (2017). <em>El control. Espionaje politico y resistencia popular en el norte santafesino</em>.</p>
       </div>
-    </div>
+
+    </div><!-- /toc-content -->
+
   </div>
 </section>
 
@@ -1962,8 +1910,8 @@
   <div class="section-label">Bibliografia</div>
   <h2 class="section-num" style="margin-bottom:2rem;">Lecturas y fuentes</h2>
 
-  <div class="split">
-    <div class="split-main">
+  <div>
+
       <h3>Inicio del Fin</h3>
       <ul class="biblio">
         <li>Jasinski, I. (en prensa). <em>La Forestal y el peronismo</em>, Tercer tomo, Cap. 17: "Los sindicatos peronistas"; Cap. 16: "Fin del tanino o del quebracho".</li>
@@ -2003,10 +1951,9 @@
         <li><em>El Litoral</em>, ediciones febrero&#8211;abril 1969 (Guillermina, Ocampazo, Movimiento Familiar Cristiano).</li>
         <li>Nassif, S. (2015). Ni trabajo ni diversificación agro-industrial. El impacto del cierre de los ingenios tucumanos durante la dictadura de la "Revolución Argentina" (1966-1973). <em>Revista Interdisciplinaria de Estudios Agrarios</em>, 43, 93–124.</li>
       </ul>
-    </div>
-
-    <div class="sidebar">
-      <div class="sidebar-card">
+    
+    
+    <div class="sidebar-card-inline">
         <div class="sidebar-card-label">Fuentes primarias</div>
         <p>La Forestal S.A. (1967). <em>La Forestal, al servicio de la grandeza argentina</em>.</p>
         <p style="margin-top:0.3rem;">Vargas, J. B. (1977). <em>Sudor y sangre de quebracho</em>.</p>
@@ -2014,7 +1961,7 @@
         <p style="margin-top:0.3rem;">Soriano, O. (1974). Los esclavos del quebracho. <em>La Opinion</em>, 19 de mayo.</p>
         <p style="margin-top:0.3rem;"><em>Cristianismo y Revolucion</em>, julio de 1968: "Los hacheros".</p>
       </div>
-      <div class="sidebar-card">
+      <div class="sidebar-card-inline">
         <div class="sidebar-card-label">Complementaria</div>
         <p><strong>Trumper, M. R.</strong> (1977). <em>Efectos economicos y poblacionales de la explotacion del quebracho colorado: el caso de La Forestal en el Chaco santafesino</em>. CEUR-ITDT.</p>
         <p style="margin-top:0.3rem;">Romero, L. A. (1976). El ciclo del tanino en Argentina. <em>Revista Paraguaya de Sociologia</em>.</p>
@@ -2023,6 +1970,7 @@
         <p style="margin-top:0.3rem;">Sanchez, L. (2025). <em>Rafael Yacuzzi. Un sacerdote por la liberacion</em>. Anamembui.</p>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -2040,16 +1988,15 @@
     const scrollTop = scroller.scrollTop;
     let current = snapTargets[0];
     for (const s of snapTargets) {
-      if (s.offsetTop - 4 <= scrollTop) current = s;
+      if (s.offsetTop - 5 <= scrollTop) current = s;
       else break;
     }
     return current;
   }
 
   function isAtSectionEnd(section) {
-    const viewBottom = scroller.scrollTop + scroller.clientHeight;
-    const sectionBottom = section.offsetTop + section.offsetHeight;
-    return viewBottom >= sectionBottom - 2;
+    // At end if the bottom of the visible area reaches the bottom of the section
+    return scroller.scrollTop + scroller.clientHeight >= section.offsetTop + section.offsetHeight - 2;
   }
 
   function isAtSectionStart(section) {
@@ -2059,10 +2006,8 @@
   // Wheel blocking
   scroller.addEventListener('wheel', e => {
     const cur = getCurrentSection();
-    const goingDown = e.deltaY > 0;
-    const goingUp = e.deltaY < 0;
-    if (goingDown && isAtSectionEnd(cur)) { e.preventDefault(); return; }
-    if (goingUp && isAtSectionStart(cur)) { e.preventDefault(); return; }
+    if (e.deltaY > 0 && isAtSectionEnd(cur)) { e.preventDefault(); return; }
+    if (e.deltaY < 0 && isAtSectionStart(cur)) { e.preventDefault(); return; }
   }, { passive: false });
 
   // Touch blocking
@@ -2071,23 +2016,15 @@
   scroller.addEventListener('touchmove', e => {
     const cur = getCurrentSection();
     const diff = touchStartY - e.touches[0].clientY;
-    const goingDown = diff > 5;
-    const goingUp = diff < -5;
-    if (goingDown && isAtSectionEnd(cur)) { e.preventDefault(); return; }
-    if (goingUp && isAtSectionStart(cur)) { e.preventDefault(); return; }
+    if (diff > 5 && isAtSectionEnd(cur)) { e.preventDefault(); return; }
+    if (diff < -5 && isAtSectionStart(cur)) { e.preventDefault(); return; }
   }, { passive: false });
 
   // Keyboard blocking
-  scroller.addEventListener('keydown', e => {
-    // Not needed since scroller doesn't naturally receive keydown
-  });
   document.addEventListener('keydown', e => {
-    if (['Space', 'PageDown', 'ArrowDown'].includes(e.code) && isAtSectionEnd(getCurrentSection())) {
-      e.preventDefault();
-    }
-    if (['PageUp', 'ArrowUp'].includes(e.code) && isAtSectionStart(getCurrentSection())) {
-      e.preventDefault();
-    }
+    const cur = getCurrentSection();
+    if (['Space', 'PageDown', 'ArrowDown'].includes(e.code) && isAtSectionEnd(cur)) e.preventDefault();
+    if (['PageUp', 'ArrowUp'].includes(e.code) && isAtSectionStart(cur)) e.preventDefault();
   });
 
   // ---- Nav link intercept → scroll within scroller ----
