@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="spoke-page">
+<html lang="es" class="hub-page">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,17 +9,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/shared.css">
-  <style>
-    .home-nav { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--pad-x); display: grid; grid-template-columns: 1fr; gap: 1.6rem; }
-    .home-link { display: flex; align-items: flex-start; gap: 1.2rem; padding: 1.4rem 1.6rem; border: 1px solid var(--rule); border-radius: 8px; text-decoration: none; color: var(--text); transition: border-color 0.2s, background 0.2s; }
-    .home-link:hover { border-color: var(--accent); background: var(--surface); }
-    .home-link-num { font-family: var(--disp); font-weight: 800; font-size: 1.8rem; color: var(--accent); opacity: 0.3; line-height: 1; flex-shrink: 0; min-width: 2.5rem; }
-    .home-link-text { display: flex; flex-direction: column; gap: 0.3rem; }
-    .home-link-title { font-family: var(--disp); font-weight: 700; font-size: 1.05rem; color: var(--text); line-height: 1.25; }
-    .home-link-desc { font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); line-height: 1.5; }
-    .home-link-arrow { margin-left: auto; color: var(--muted); font-size: 1.2rem; flex-shrink: 0; align-self: center; transition: color 0.2s, transform 0.2s; }
-    .home-link:hover .home-link-arrow { color: var(--accent); transform: translateX(4px); }
-  </style>
 </head>
 <body>
 
@@ -33,7 +22,7 @@
 <!-- NAV -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-brand">
+    <a href="#hero" class="nav-brand">
       <span class="nav-mark">HnSF</span>
       <span class="nav-label">
         <span class="nav-t1">Seminario de Historia</span>
@@ -53,66 +42,90 @@
   </div>
 </nav>
 
-<!-- HERO — single page, no scroll -->
-<header class="hero" id="hero">
-  <div class="hero-bg" style="background-image:url('tapA.png')" aria-hidden="true"></div>
-  <div class="hero-content" style="max-width:var(--max-w); margin:0 auto; width:100%;">
-    <div class="hero-eyebrow">
-      Seminario Permanente de Historia del Norte de Santa Fe &nbsp;&#183;&nbsp; <span>Encuentro 6</span>
-    </div>
-    <h1 class="hero-title">El Fin de una Era</h1>
-    <p class="hero-sub">
-      Tanto se hab&iacute;a dicho que el talado irracional del bosque iba a precipitar la ruina de la industria del tanino. Y ello ocurri&oacute;. Pero que la crisis terminara con una desestructuraci&oacute;n productiva no era obvio. Eso se ten&iacute;a que discutir. Y eso hicieron los trabajadores y otros actores econ&oacute;micos y productivos de la regi&oacute;n.
-    </p>
+<div id="scroller">
 
-    <!-- NAVIGATION LINKS -->
-    <div class="home-nav" style="margin-top:2.5rem;">
-      <a href="inicio-del-fin.html" class="home-link">
-        <span class="home-link-num">A</span>
-        <span class="home-link-text">
-          <span class="home-link-title">Inicio del Fin</span>
-          <span class="home-link-desc">Se ha insistido en que la raz&oacute;n principal de la salida fue el peronismo. Pero la &laquo;soluci&oacute;n espacial&raquo; fue dise&ntilde;ada antes.</span>
-        </span>
-        <span class="home-link-arrow">&rarr;</span>
-      </a>
-      <a href="politica-forestal.html" class="home-link">
-        <span class="home-link-num">B</span>
-        <span class="home-link-text">
-          <span class="home-link-title">Pol&iacute;tica forestal y agotamiento del bosque</span>
-          <span class="home-link-desc">La ausencia de una pol&iacute;tica forestal eficaz durante d&eacute;cadas, seguida de legislaci&oacute;n tard&iacute;a que la empresa ya no necesitaba cumplir.</span>
-        </span>
-        <span class="home-link-arrow">&rarr;</span>
-      </a>
-      <a href="politica-imperial.html" class="home-link">
-        <span class="home-link-num">C</span>
-        <span class="home-link-text">
-          <span class="home-link-title">Pol&iacute;tica imperial: la salida sin consecuencias</span>
-          <span class="home-link-desc">&ldquo;Capital colonialista&rdquo;: extrae sin reinvertir, devasta y se retira. Imperialismo agroexportador que resiste la industrializaci&oacute;n.</span>
-        </span>
-        <span class="home-link-arrow">&rarr;</span>
-      </a>
-      <a href="crisis-reconversion.html" class="home-link">
-        <span class="home-link-num">D</span>
-        <span class="home-link-text">
-          <span class="home-link-title">Crisis y lucha por la reconversi&oacute;n productiva</span>
-          <span class="home-link-desc">La salida de La Forestal no solo destruy&oacute; la econom&iacute;a regional: abri&oacute; un espacio pol&iacute;tico para modelos alternativos de desarrollo.</span>
-        </span>
-        <span class="home-link-arrow">&rarr;</span>
-      </a>
-      <a href="exodos-sociales.html" class="home-link">
-        <span class="home-link-num">E</span>
-        <span class="home-link-text">
-          <span class="home-link-title">&Eacute;xodos sociales: no desocupaci&oacute;n, despoblamiento</span>
-          <span class="home-link-desc">Los cierres de f&aacute;brica no produjeron desocupaci&oacute;n: produjeron despoblamiento.</span>
-        </span>
-        <span class="home-link-arrow">&rarr;</span>
-      </a>
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="hero">
+    <div class="hero-bg" style="background-image:url('tapA.png')" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        Seminario Permanente de Historia del Norte de Santa Fe &nbsp;&#183;&nbsp; <span>Encuentro 6</span>
+      </div>
+      <h1 class="hero-title">El Fin de una Era</h1>
+      <p class="hero-sub">
+        Tanto se hab&iacute;a dicho que el talado irracional del bosque iba a precipitar la ruina de la industria del tanino. Y ello ocurri&oacute;. Pero que la crisis terminara con una desestructuraci&oacute;n productiva no era obvio. Eso se ten&iacute;a que discutir. Y eso hicieron los trabajadores y otros actores econ&oacute;micos y productivos de la regi&oacute;n.
+      </p>
+      <blockquote class="hero-epigraph">
+        La Forestal se ha divorciado del quebracho y se ha ido con la mimosa, pero con el agravante que continua hacienole maliciosamente la corte al quebracho.
+        <cite>Ricardo Marzorati, La industria del extracto de quebracho en la Argentina, 1960</cite>
+      </blockquote>
     </div>
-  </div>
-  <div class="hero-coord">
-    A. Jasinski &middot; L. S&aacute;nchez &middot; G. S&aacute;nchez
-  </div>
-</header>
+    <div class="hero-coord">
+      A. Jasinski &middot; L. S&aacute;nchez &middot; G. S&aacute;nchez
+    </div>
+  </header>
+
+  <!-- ============ HUB CARD: Inicio del Fin ============ -->
+  <section class="section hub-card">
+    <div class="section-cover" style="min-height:85vh;">
+      <div class="section-cover-bg" style="background-image:url('carnet.png')" aria-hidden="true"></div>
+      <div class="section-cover-inner">
+        <h2 class="section-num">Inicio del Fin</h2>
+        <p class="section-intro">Se ha insistido en que la raz&oacute;n principal de la salida de La Forestal del pa&iacute;s fue el peronismo. La lectura que se ofrece aqu&iacute; no desmerece la incidencia de una fuerza social que gener&oacute; incomodidades en la compa&ntilde;&iacute;a. Pero se afirma que la &laquo;soluci&oacute;n espacial&raquo; fue dise&nt1;ada antes y gana terreno entre 1939 y 1943.</p>
+        <a href="inicio-del-fin.html" class="hub-cta">Ver m&aacute;s &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HUB CARD: Pol&iacute;tica forestal ============ -->
+  <section class="section hub-card">
+    <div class="section-cover" style="min-height:85vh;">
+      <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
+      <div class="section-cover-inner">
+        <h2 class="section-num">Pol&iacute;tica forestal y agotamiento del bosque</h2>
+        <p class="section-intro">Uno de los factores menos visibilizados pero m&aacute;s determinantes de la decisi&oacute;n de La Forestal de salir del pa&iacute;s fue la pol&iacute;tica forestal &mdash;o m&aacute;s bien, la ausencia de una pol&iacute;tica forestal eficaz durante d&eacute;cadas, seguida de una legislaci&oacute;n tard&iacute;a que la empresa ya no necesitaba cumplir.</p>
+        <a href="politica-forestal.html" class="hub-cta">Ver m&aacute;s &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HUB CARD: Pol&iacute;tica imperial ============ -->
+  <section class="section hub-card">
+    <div class="section-cover" style="min-height:65vh;">
+      <div class="section-cover-bg" style="background-image:url('imperialismo-africa.png')" aria-hidden="true"></div>
+      <div class="section-cover-inner">
+        <h2 class="section-num">Pol&iacute;tica imperial: la salida sin consecuencias</h2>
+        <p class="section-intro">Acevedo califica a La Forestal como &ldquo;capital colonialista&rdquo;: extrae sin reinvertir, devasta y se retira. Borrella lo ratifica: es imperialismo agroexportador que resiste la industrializaci&oacute;n por l&oacute;gica colonial.</p>
+        <a href="politica-imperial.html" class="hub-cta">Ver m&aacute;s &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HUB CARD: Crisis y reconversi&oacute;n ============ -->
+  <section class="section hub-card">
+    <div class="section-cover" style="min-height:65vh;">
+      <div class="section-cover-bg" style="background-image:url('crisis-gallareta.png')" aria-hidden="true"></div>
+      <div class="section-cover-inner">
+        <h2 class="section-num">Crisis y lucha por la reconversi&oacute;n productiva</h2>
+        <p class="section-intro">La salida de La Forestal no solo destruy&oacute; la econom&iacute;a regional: abri&oacute; un espacio pol&iacute;tico para que otros actores propusieran modelos alternativos de desarrollo.</p>
+        <a href="crisis-reconversion.html" class="hub-cta">Ver m&aacute;s &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HUB CARD: &Eacute;xodos sociales ============ -->
+  <section class="section hub-card">
+    <div class="section-cover" style="min-height:85vh;">
+      <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
+      <div class="section-cover-inner">
+        <h2 class="section-num">&Eacute;xodos sociales: no desocupaci&oacute;n, despoblamiento</h2>
+        <p class="section-intro">Los cierres de f&aacute;brica de La Forestal no produjeron desocupaci&oacute;n: produjeron despoblamiento.</p>
+        <a href="exodos-sociales.html" class="hub-cta">Ver m&aacute;s &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /scroller -->
 
 <script src="js/shared.js"></script>
 </body>
