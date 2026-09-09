@@ -85,9 +85,11 @@
     .nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
     .nav-t1 { font-family: var(--sans); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.02em; line-height: 1; color: var(--text); }
     .nav-t2 { font-size: 0.65rem; letter-spacing: 0.06em; color: var(--text-dim); line-height: 1; }
-    .nav-links { display: flex; align-items: center; gap: 0.8rem; }
-    .nav-links a { font-family: var(--sans); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; display: inline-block; text-align: center; min-width: 9.5rem; }
+    .nav-links { display: flex; align-items: center; gap: 0; }
+    .nav-links a { font-family: var(--sans); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0.5rem; transition: color 0.2s; white-space: nowrap; }
+    .nav-links a + a::before { content: '|'; margin-right: 0.5rem; color: var(--rule); }
     .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+    .nav-links a + a:hover::before, .nav-links a + a.active::before { color: var(--rule); }
     .nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
     .theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--sans); flex-shrink: 0; }
     .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
