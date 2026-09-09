@@ -156,7 +156,7 @@
     :root[data-theme="light"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, rgba(245,240,232,0.95) 100%); }
     :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, rgba(22,18,15,0.95) 100%); }
     .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
-    .section-hero .section-num { margin-bottom: 0; color: var(--text); }
+    .section-hero .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
 
     .split { display: grid; gap: 3rem; grid-template-columns: 1fr 340px; align-items: start; }
     @media (max-width: 768px) { .split { grid-template-columns: 1fr; } }
@@ -553,16 +553,13 @@
 
 <!-- ============ B — POLÍTICA FORESTAL ============ -->
 <section class="section" id="sB">
-  <h2 class="section-num">Política forestal y agotamiento del bosque</h2>
-
-  <div class="section-cover" style="position:relative; border-radius:8px; overflow:hidden; margin:1.5rem 0; min-height:280px; display:flex; align-items:flex-end;">
-    <img src="quebrachos-bosques-santafesinos.png" alt="Los quebrachos de los bosques santafesinos" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:contrast(1.05);">
-    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(22,18,15,0.2) 0%, rgba(22,18,15,0.7) 60%, rgba(22,18,15,0.95) 100%);"></div>
-    <div style="position:relative; z-index:1; padding:1.5rem 2rem; width:100%;">
-      <p style="font-family:var(--sans); font-size:0.68rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--amber); margin-bottom:0.3rem;">Pol&iacute;tica forestal</p>
-      <p style="font-family:var(--serif); font-size:clamp(1.1rem, 2vw, 1.4rem); color:var(--text); line-height:1.3; max-width:55ch;">&#191;C&oacute;mo interactuaron las pol&iacute;ticas estatales sobre el bosque con la estrategia empresarial de La Forestal?</p>
+  <div class="section-hero" style="min-height:65vh;">
+    <div class="section-hero-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
+    <div class="section-hero-inner">
+      <h2 class="section-num">Política forestal y agotamiento del bosque</h2>
     </div>
   </div>
+  <div class="section-body">
 
   <p>Uno de los factores menos visibilizados pero mas determinantes de la decision de La Forestal de salir del pais fue la politica forestal &mdash;o mas bien, la ausencia de una politica forestal eficaz durante decadas, seguida de una legislacion tardia que la empresa ya no necesitaba cumplir porque estaba en proceso de retirada.</p>
 
@@ -833,6 +830,8 @@
       </div>
     </div>
   </div>
+
+  </div><!-- /section-body -->
 </section>
 
 <!-- ============ C — POLÍTICA IMPERIAL ============ -->
