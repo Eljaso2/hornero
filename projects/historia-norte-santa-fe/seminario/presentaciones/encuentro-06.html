@@ -156,10 +156,15 @@
     :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
     .section-hero .section-num { margin-bottom: 1rem; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
-    .toc-section-hero { display: flex; flex-direction: column; gap: 0; margin-top: 1rem; border-left: none; padding-right: 0; position: static; }
-    .toc-section-hero .toc-section-link { display: inline-block; padding: 0.3rem 0.8rem; margin-right: 0.3rem; margin-bottom: 0.3rem; border-left: none; border-radius: 4px; background: rgba(22,18,15,0.45); backdrop-filter: blur(4px); color: var(--text-dim); font-size: 0.78rem; border: 1px solid rgba(255,255,255,0.08); }
-    .toc-section-hero .toc-section-link:hover { color: var(--text); background: rgba(22,18,15,0.65); }
-    .toc-section-hero .toc-section-link.active { color: var(--accent); border-color: var(--accent); background: rgba(22,18,15,0.6); }
+    /* Section cover — contained hero within grid column */
+    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; border-radius: 8px; margin-bottom: 2.5rem; }
+    .section-cover-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+    .section-cover-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
+    @media (prefers-color-scheme: light) { .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
+    :root[data-theme="light"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
+    :root[data-theme="dark"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
+    .section-cover-inner { position: relative; z-index: 1; padding: 2rem 1.5rem 2.5rem; width: 100%; }
+    .section-cover .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(1.8rem, 3.5vw, 2.8rem); line-height: 1; letter-spacing: -0.02em; }
     .section-intro { font-size: 1.05rem; line-height: 1.7; color: var(--text-dim); max-width: 68ch; margin-top: 1.5rem; }
 
     .split { display: grid; gap: 3rem; grid-template-columns: 1fr 340px; align-items: start; }
@@ -212,8 +217,7 @@
 
     /* Section TOC (left sidebar) */
     .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; }
-    .split-toc.no-sidebar { grid-template-columns: 180px 1fr; }
-    @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } }
+    @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } .section-cover { border-radius: 0; margin-bottom: 2rem; min-height: 40vh; } }
     .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; }
     .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
     .toc-section-link:hover { color: var(--text); }
@@ -409,29 +413,28 @@
 
 <!-- ============ A — PERONISMO Y REACCIÓN ============ -->
 <section class="section" id="sA">
-  <div class="section-hero" style="min-height:65vh;">
-    <div class="section-hero-bg" style="background-image:url('carnet.png')" aria-hidden="true"></div>
-    <div class="section-hero-inner">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#a-period" class="toc-section-link active">Periodización</a>
+      <a href="#a-mercado" class="toc-section-link has-children" data-toggle-sub="a-mercado-subs">Mercado global</a>
+      <div class="toc-sub-links" id="a-mercado-subs">
+        <a href="#a-mercado-nacional" class="toc-sub-link">Fábricas y grupos de control</a>
+        <a href="#a-mercado-tendencia" class="toc-sub-link">Tendencia</a>
+        <a href="#a-mercado-cronologia" class="toc-sub-link">Cronología</a>
+      </div>
+      <a href="#a-disputa" class="toc-section-link">De la Forestal Benefactora al Peronismo</a>
+    </nav>
+    <div class="toc-content">
+
+  <div class="section-cover" style="min-height:55vh;">
+    <div class="section-cover-bg" style="background-image:url('carnet.png')" aria-hidden="true"></div>
+    <div class="section-cover-inner">
       <h2 class="section-num">Inicio del Fin</h2>
-      <nav class="toc-section toc-section-hero">
-        <a href="#a-period" class="toc-section-link active">Periodización</a>
-        <a href="#a-mercado" class="toc-section-link has-children" data-toggle-sub="a-mercado-subs">Mercado global</a>
-        <div class="toc-sub-links" id="a-mercado-subs">
-          <a href="#a-mercado-nacional" class="toc-sub-link">Fábricas y grupos de control</a>
-          <a href="#a-mercado-tendencia" class="toc-sub-link">Tendencia</a>
-          <a href="#a-mercado-cronologia" class="toc-sub-link">Cronología</a>
-        </div>
-        <a href="#a-disputa" class="toc-section-link">De la Forestal Benefactora al Peronismo</a>
-      </nav>
       <p class="section-intro">
         Se ha insistido en que la razón principal de la salida de La Forestal del país fue el peronismo. La lectura que se ofrece aquí no desmerece la incidencia de una fuerza social que generó incomodidades en la compañía. Pero se afirma que la &laquo;solución espacial&raquo; fue diseñada antes y gana terreno entre 1939 y 1943, cuando se pasa a otra etapa de las luchas sociales.
       </p>
     </div>
   </div>
-  <div class="section-body">
-
-  <div class="split split-toc no-sidebar">
-    <div class="toc-content">
 
   <!-- 1: Periodizacion -->
   <div class="toc-subsection" id="a-period">
@@ -573,32 +576,29 @@
 
     </div><!-- /toc-content -->
   </div><!-- /split-toc -->
-
-  </div><!-- /section-body -->
 </section>
 
 <!-- ============ B — POLÍTICA FORESTAL ============ -->
 <section class="section" id="sB">
-  <div class="section-hero" style="min-height:65vh;">
-    <div class="section-hero-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
-    <div class="section-hero-inner">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#b-memoria" class="toc-section-link active">Memoria y Negación</a>
+      <a href="#b-marco" class="toc-section-link">Ecología y Poder</a>
+      <a href="#b-deguello" class="toc-section-link">El degüello</a>
+      <a href="#b-bosque" class="toc-section-link">El bosque perdido</a>
+      <a href="#b-crono" class="toc-section-link">Cronología</a>
+    </nav>
+    <div class="toc-content">
+
+  <div class="section-cover" style="min-height:55vh;">
+    <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
+    <div class="section-cover-inner">
       <h2 class="section-num">Política forestal y agotamiento del bosque</h2>
-      <nav class="toc-section toc-section-hero">
-        <a href="#b-memoria" class="toc-section-link active">Memoria y Negación</a>
-        <a href="#b-marco" class="toc-section-link">Ecología y Poder</a>
-        <a href="#b-deguello" class="toc-section-link">El degüello</a>
-        <a href="#b-crono" class="toc-section-link">Cronología</a>
-        <a href="#b-bosque" class="toc-section-link">El bosque perdido</a>
-      </nav>
       <p class="section-intro">
         Uno de los factores menos visibilizados pero mas determinantes de la decision de La Forestal de salir del pais fue la politica forestal &mdash;o mas bien, la ausencia de una politica forestal eficaz durante decadas, seguida de una legislacion tardia que la empresa ya no necesitaba cumplir porque estaba en proceso de retirada.
       </p>
     </div>
   </div>
-  <div class="section-body">
-
-  <div class="split split-toc no-sidebar">
-    <div class="toc-content">
 
       <!-- a: Memoria y Negación -->
       <div class="toc-subsection" id="b-memoria">
@@ -718,7 +718,6 @@
           </div>
         </div>
       </div>
-            </div>
 
       <!-- 3: Cronologia -->
       <div class="toc-subsection" id="b-crono">
@@ -728,31 +727,27 @@
           <table class="data-table">
             <thead><tr><th style="width:6rem;">Año</th><th style="width:8rem;">Tipo</th><th>Nombre / Denominación</th><th>Detalle e Impacto</th></tr></thead>
             <tbody>
-              <tr><td class="mono amber" style="font-weight:700;">1880</td><td><span class="badge badge-accent">Ley Prov.</span></td><td style="font-weight:600;color:var(--text);">Primera Ley de Regulación Forestal</td><td>Prohibió el corte de madera sin permiso oficial y limitó la tala a la estación invernal.</td></tr>
+              <tr><td class="mono amber" style="font-weight:700;">1880</td><td><span class="badge badge-accent">Ley Nacional</span></td><td style="font-weight:600;color:var(--text);">Primera Ley de Regulación Forestal (Territorio del Chaco)</td><td>Prohibió el corte de madera sin permiso oficial y limitó la tala a la estación invernal. Pocos años más tarde se atribuyeron funciones a los fiscales y se exigió estudios técnicos para conservación y replantíos, para evitar el agotamiento.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1887</td><td><span class="badge badge-dim">Control Fiscal</span></td><td style="font-weight:600;color:var(--text);">Medidas contra la Explotación Clandestina</td><td>Sanciones y embargos judiciales contra la extracción ilegal de madera en el Chaco.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1896</td><td><span class="badge badge-purple">Investigación</span></td><td style="font-weight:600;color:var(--text);">Primera Investigación Parlamentaria Nacional</td><td>Primera indagación oficial del Congreso sobre las condiciones de explotación de los bosques fiscales.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1903</td><td><span class="badge badge-accent">Ley Nacional</span></td><td style="font-weight:600;color:var(--text);">Ley Orgánica de Tierras (Roca)</td><td>Sancionada tras el informe de Bialet Massé; exigió licencias especiales y proyectó reservas forestales.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1904</td><td><span class="badge badge-dim">Informe</span></td><td style="font-weight:600;color:var(--text);"><em>Estado de las Clases Obreras</em> — Bialet Massé</td><td>Denunció la destrucción irresponsable del bosque de quebracho y la falta de explotación sustentable.</td></tr>
+              <tr><td class="mono amber" style="font-weight:700;">1903</td><td><span class="badge badge-accent">Ley Nacional</span></td><td style="font-weight:600;color:var(--text);">Ley Orgánica de Tierras (Roca)</td><td>El gobierno de Julio Roca hizo sancionar la primera ley orgánica de tierras, en la que se reclamó una ley específica de bosques y permisos especiales para la explotación industrial, bajo el concepto de reserva forestal.</td></tr>
+              <tr><td class="mono amber" style="font-weight:700;">1904</td><td><span class="badge badge-dim">Informe</span></td><td style="font-weight:600;color:var(--text);"><em>Estado de las Clases Obreras</em> — Bialet Massé</td><td>Bialet Massé, luego de recorrer la zona del norte y visitar algunos pueblos tanineros, se refirió a «la destrucción del bosque», lamentando que los hombres de negocio y de gobierno, en lugar de considerar una explotación racional y sustentable, se plantearan reemplazar a la larga los territorios del quebracho colorado con la ganadería y la agricultura extensiva.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1906</td><td><span class="badge badge-rose">Decreto</span></td><td style="font-weight:600;color:var(--text);">Decreto de Protección de Montes</td><td>Medidas de emergencia obligatorias para impedir la destrucción de los montes y garantizar la conservación.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1908</td><td><span class="badge badge-accent">Ley</span></td><td style="font-weight:600;color:var(--text);">Ley 4167 — Defensa de la Riqueza Forestal</td><td>Primera legislación específica sobre bosques. Obligación de conservar árboles y fijar zonas de reserva. Aplicación limitada en el Chaco santafesino.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1910</td><td><span class="badge badge-purple">Cálculo</span></td><td style="font-weight:600;color:var(--text);">Estimación de Lütgnes</td><td>Calculó 67,5 millones de toneladas explotables de quebracho colorado en la región.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1912</td><td><span class="badge badge-purple">Informe</span></td><td style="font-weight:600;color:var(--text);">Circular N.º 202 (Depto. Agricultura EE. UU.)</td><td>Estimó reservas de quebracho en 168 millones de toneladas, advirtiendo consumo acelerado de 1 millón de toneladas anuales.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1912</td><td><span class="badge badge-purple">Advertencia</span></td><td style="font-weight:600;color:var(--text);">Informe Ing. Basaldúa (cit. Niklison)</td><td>Advirtió que las fábricas hacían voltear árboles pequeños y predijo que las reservas solo durarían 30 años más sin reforestación.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1914</td><td><span class="badge badge-dim">Nota</span></td><td style="font-weight:600;color:var(--text);">Foreign Office y la relocalización</td><td>El gobierno británico respalda la estrategia de The Forestal. Cowen documenta la facilitación de la transferencia de operaciones de Argentina a África. <em>Fuente: Cowen, 1990</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1915</td><td><span class="badge badge-purple">Comisión</span></td><td style="font-weight:600;color:var(--text);">1.ª Comisión Investigadora Parlamentaria</td><td>Primera comisión legislativa abocada a investigar las actividades y situación impositiva/operativa de la compañía.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1915</td><td><span class="badge badge-blue">Medida</span></td><td style="font-weight:600;color:var(--text);">Niklison: resistencia patronal pese a legislación laboral</td><td>Los capataces eludían el control horario con un reloj escondido. Los obreros debían callar o ser «alcagueleados». <em>Fuente: Niklison</em></td></tr>
+              <tr><td class="mono amber" style="font-weight:700;">1915</td><td><span class="badge badge-blue">Medida</span></td><td style="font-weight:600;color:var(--text);">Niklison: advertencia sobre la extinción del quebracho</td><td>El inspector del Trabajo, José Elías Niklison, observó que ya no se creía, como antes, en la eternidad de los montes y bosques: sólo habría quebrachales para treinta años más, porque las fábricas de tanino hacían voltear «lastimosamente a los árboles pequeños». Reclamaba un «sistema racional» y una política de plantación de quebrachos. <em>Fuente: Niklison</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1917</td><td><span class="badge badge-dim">Debate</span></td><td style="font-weight:600;color:var(--text);">Discusión de Derechos de Exportación de Rollizos</td><td>Los propios fabricantes de tanino admitieron en el Congreso que los bosques de quebracho estaban destinados a desaparecer.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1919</td><td><span class="badge badge-amber">Resolución</span></td><td style="font-weight:600;color:var(--text);">Primer pool de exportación de tanino</td><td>The Forestal organiza un pool para controlar precios. Convenio de Caballeros de 1926 formaliza el cartel. <em>Fuente: Marzorati, 1960</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1920s</td><td><span class="badge badge-dim">Informe</span></td><td style="font-weight:600;color:var(--text);">Estimaciones de <em>The Times</em> (Londres)</td><td>Calculó la longevidad restante de los bosques de La Forestal primero en 20 años y, hacia fines de la década, en solo 15 años.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1921</td><td><span class="badge badge-purple">Comisión</span></td><td style="font-weight:600;color:var(--text);">2.ª Comisión Investigadora / Denuncias de represión</td><td>Investigación tras la represión a las huelgas; Salvadores y <em>Santa Fe</em> denunciaron crímenes de la Gendarmería Volante financiada por la empresa.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1923</td><td><span class="badge badge-purple">Estudio</span></td><td style="font-weight:600;color:var(--text);"><em>Los grandes latifundios en Santa Fe</em> — Gervasoni</td><td>Denunció la devastación (72.000 toneladas anuales de madera en Villa Guillermina) y maniobras para eludir impuestos inmobiliarios.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1924</td><td><span class="badge badge-blue">Reestructuración</span></td><td style="font-weight:600;color:var(--text);">Reforma de la Dir. Gral. de Tierras y Colonias</td><td>Habilitó los primeros estudios técnicos forestales con orientación silvícola para evaluar capacidad económica y repoblación.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1926</td><td><span class="badge badge-amber">Resolución</span></td><td style="font-weight:600;color:var(--text);">Convenio de Caballeros</td><td>Acuerdo entre productores de quebracho y mimosa para repartirse el mercado. Primer caballo de Troya: la mimosa entra por la puerta trasera. <em>Fuente: Marzorati, 1960</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1920s (Fines)</td><td><span class="badge badge-green">Propuesta</span></td><td style="font-weight:600;color:var(--text);">Propuesta de Federalización de las Selvas</td><td>Diputados radicales y productores exigieron la estatización. La Forestal donó 200 ha en Monte Abra para un vivero público como respuesta.</td></tr>
+              <tr><td class="mono amber" style="font-weight:700;">1928</td><td><span class="badge badge-dim">Nota</span></td><td style="font-weight:600;color:var(--text);">Diario <em>Santa Fe</em>: el norte destinado a ser «una comarca muerta»</td><td>Un cronista escribía que «el norte santafesino, rico en selvas y en bosques, está destinado a ser una comarca muerta», planteando que «con otro método más humano, la selva sería siempre selva y la nación la tendría como una de sus más poderosas reservas de riqueza natural.» <em>Fuente: Diario Santa Fe, 1928</em></td></tr>
+              <tr><td class="mono amber" style="font-weight:700;">1928</td><td><span class="badge badge-green">Propuesta</span></td><td style="font-weight:600;color:var(--text);">Solicitud de federalización de las selvas</td><td>Surgió la voz que reclamaba la federalización de las selvas, en consonancia con lo que sucedía con los hidrocarburos, y se reclamaba que aquellas tierras fueran «por siempre tierras de árboles, como pueden serlo por los siglos de los siglos.» <em>Fuente: Ramírez, Amadeo y otros, «Prohibición de la exportación de tanino», 6/11/1928, p. 14</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1930</td><td><span class="badge badge-purple">Cálculo</span></td><td style="font-weight:600;color:var(--text);">Estimación de Vogel (Freiberg)</td><td>Calculó la superficie de bosques de quebracho subsistentes en 44,5 millones de hectáreas.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1930</td><td><span class="badge badge-dim">Nota</span></td><td style="font-weight:600;color:var(--text);">Hicks denuncia evasión fiscal</td><td>Documentó la transferencia de ganancias de La Forestal Argentina a The Forestal en Londres, evadiendo impuestos argentinos. <em>Fuente: Hicks / Cowen</em></td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1931</td><td><span class="badge badge-purple">Comisión</span></td><td style="font-weight:600;color:var(--text);">3.ª Comisión Investigadora Parlamentaria</td><td>Nueva investigación sobre concesiones de tierras, exenciones impositivas y controles de la empresa.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1933</td><td><span class="badge badge-rose">Denuncia</span></td><td style="font-weight:600;color:var(--text);">Pleito por Fraudulencia Fiscal</td><td>La empresa pagó solo 2.000 pesos m/n en lugar de 99.000 pesos oro sellado al transformarse en S.A. <em>Fuente: Diario Santa Fe</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1933</td><td><span class="badge badge-green">Proyecto</span></td><td style="font-weight:600;color:var(--text);">Proyección de Vigilancia en Bosques (Pres. Justo)</td><td>Buscó prohibir el «degüello» de árboles jóvenes (diámetro menor a 30 cm), práctica con la que la empresa aceleraba la tala.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1935</td><td><span class="badge badge-amber">Resolución</span></td><td style="font-weight:600;color:var(--text);">Pool de 1935</td><td>Segundo gran pool de exportación. The Forestal consolida control sobre precios y cuotas. Productores independientes quedan subordinados. <em>Fuente: Marzorati, 1960</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1937</td><td><span class="badge badge-accent">Ley Prov.</span></td><td style="font-weight:600;color:var(--text);"><strong>Ley N.º 2.532 de Protección de los Bosques</strong> (Santa Fe)</td><td>Creó reservas forestales, declaró zonas de utilidad pública, prohibió el talado sin regulación e incentivó fiscalmente la reforestación.</td></tr>
@@ -793,25 +788,25 @@
         </div>
       </div>
 
-  </div><!-- /section-body -->
+    </div><!-- /toc-content -->
+  </div><!-- /split-toc -->
 </section>
 
 <!-- ============ C — POLÍTICA IMPERIAL ============ -->
 <section class="section" id="sC">
-  <div class="section-hero" style="min-height:50vh;">
-    <div class="section-hero-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
-    <div class="section-hero-inner">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#c-imperial" class="toc-section-link active">Política imperial</a>
+      <a href="#c-empresa" class="toc-section-link">La empresa</a>
+    </nav>
+    <div class="toc-content">
+
+  <div class="section-cover" style="min-height:50vh;">
+    <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
+    <div class="section-cover-inner">
       <h2 class="section-num">Política imperial: la salida sin consecuencias</h2>
-      <nav class="toc-section toc-section-hero">
-        <a href="#c-imperial" class="toc-section-link active">Política imperial</a>
-        <a href="#c-empresa" class="toc-section-link">La empresa</a>
-      </nav>
     </div>
   </div>
-  <div class="section-body">
-
-  <div class="split split-toc no-sidebar">
-    <div class="toc-content">
 
       <div class="toc-subsection" id="c-imperial">
 
@@ -1049,9 +1044,7 @@
       </div><!-- /c-empresa -->
 
     </div><!-- /toc-content -->
-  </div>
-
-  </div><!-- /section-body -->
+  </div><!-- /split-toc -->
 </section>
 
 <!-- ---- BREAK: Secuencia de cierres ---- -->
@@ -1113,22 +1106,21 @@
 
 <!-- ============ D — CRISIS Y RECONVERSIÓN ============ -->
 <section class="section" id="sD">
-  <div class="section-hero" style="min-height:50vh;">
-    <div class="section-hero-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
-    <div class="section-hero-inner">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#d-marco" class="toc-section-link active">Marco</a>
+      <a href="#d-crono" class="toc-section-link">Cronología</a>
+      <a href="#d-politica" class="toc-section-link">Política social</a>
+      <a href="#d-acevedo" class="toc-section-link">Informe Comisión 1964</a>
+    </nav>
+    <div class="toc-content">
+
+  <div class="section-cover" style="min-height:50vh;">
+    <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
+    <div class="section-cover-inner">
       <h2 class="section-num">Crisis y lucha por la reconversion productiva</h2>
-      <nav class="toc-section toc-section-hero">
-        <a href="#d-marco" class="toc-section-link active">Marco</a>
-        <a href="#d-crono" class="toc-section-link">Cronología</a>
-        <a href="#d-politica" class="toc-section-link">Política social</a>
-        <a href="#d-acevedo" class="toc-section-link">Informe Comisión 1964</a>
-      </nav>
     </div>
   </div>
-  <div class="section-body">
-
-  <div class="split split-toc no-sidebar">
-    <div class="toc-content">
 
       <!-- Marco -->
       <div class="toc-subsection" id="d-marco">
@@ -1554,28 +1546,24 @@
         </div>
       </div>
     </div><!-- /toc-content -->
-
-  </div>
-
-  </div><!-- /section-body -->
+  </div><!-- /split-toc -->
 </section>
 
 <!-- ============ E — ÉXODOS SOCIALES ============ -->
 <section class="section" id="sE">
-  <div class="section-hero" style="min-height:50vh;">
-    <div class="section-hero-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
-    <div class="section-hero-inner">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#e-santafe" class="toc-section-link active">Santa Fe</a>
+      <a href="#e-tucuman" class="toc-section-link">Mientras, en Tucumán</a>
+    </nav>
+    <div class="toc-content">
+
+  <div class="section-cover" style="min-height:50vh;">
+    <div class="section-cover-bg" style="background-image:url('quebrachos-bosques-santafesinos.png')" aria-hidden="true"></div>
+    <div class="section-cover-inner">
       <h2 class="section-num">Éxodos sociales: no desocupación, despoblamiento</h2>
-      <nav class="toc-section toc-section-hero">
-        <a href="#e-santafe" class="toc-section-link active">Santa Fe</a>
-        <a href="#e-tucuman" class="toc-section-link">Mientras, en Tucumán</a>
-      </nav>
     </div>
   </div>
-  <div class="section-body">
-
-  <div class="split split-toc no-sidebar">
-    <div class="toc-content">
 
       <!-- SANTA FE -->
       <div class="toc-subsection" id="e-santafe">
@@ -1874,10 +1862,7 @@
       </div>
 
     </div><!-- /toc-content -->
-
-  </div>
-
-  </div><!-- /section-body -->
+  </div><!-- /split-toc -->
 </section>
 
 <!-- ============ BIBLIOGRAFIA ============ -->
@@ -2076,7 +2061,7 @@
   const nav = document.getElementById('nav');
   function updateNavBg() {
     const mainHero = document.getElementById('hero');
-    const sectionHeroes = document.querySelectorAll('.section-hero');
+    const sectionCovers = document.querySelectorAll('.section-cover');
     const navH = nav.offsetHeight;
     const viewTop = scroller.scrollTop;
     let overHero = false;
@@ -2084,8 +2069,8 @@
       const r = mainHero.getBoundingClientRect();
       if (r.top < navH && r.bottom > 0) overHero = true;
     }
-    sectionHeroes.forEach(sh => {
-      const r = sh.getBoundingClientRect();
+    sectionCovers.forEach(sc => {
+      const r = sc.getBoundingClientRect();
       if (r.top < navH && r.bottom > 0) overHero = true;
     });
     nav.classList.toggle('over-hero', overHero);
@@ -2118,7 +2103,7 @@
   function setupSectionToc(sectionId) {
     const section = document.getElementById(sectionId);
     if (!section) return;
-    const tocNav = section.querySelector('.toc-section-hero') || section.querySelector('.toc-section');
+    const tocNav = section.querySelector('.toc-section');
     if (!tocNav) return;
     const links = tocNav.querySelectorAll('.toc-section-link');
     const targets = [...links].map(l => document.getElementById(l.getAttribute('href').slice(1))).filter(Boolean);
