@@ -220,7 +220,7 @@
 
     /* Policy timeline */
     .pol-ctrl { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 1rem; }
-    .pol-btn { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 0.25rem 0.6rem; border-radius: 3px; border: 1px solid var(--rule); background: transparent; color: var(--text-dim); cursor: pointer; transition: all 0.2s; }
+    .pol-btn { font-family: var(--body); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 3px; border: 1px solid var(--rule); background: transparent; color: var(--text-dim); cursor: pointer; transition: all 0.2s; }
     .pol-btn:hover { border-color: var(--accent); color: var(--accent); }
     .pol-btn.active { background: var(--accent-glow); border-color: var(--accent); color: var(--accent); }
     .pol-btn.active[data-type="ley"] { background: var(--amber-dim); border-color: var(--amber); color: var(--amber); }
@@ -244,11 +244,11 @@
     .pol-entry { padding: 0.8rem 0; border-bottom: 1px solid var(--rule-light); }
     .pol-entry:last-child { border-bottom: none; }
     .pol-entry-header { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
-    .pol-year { font-family: var(--body); font-size: 0.72rem; font-weight: 700; color: var(--accent); }
-    .pol-entry-body { font-size: 0.9rem; line-height: 1.6; }
+    .pol-year { font-family: var(--body); font-size: 11px; font-weight: 700; color: var(--accent); }
+    .pol-entry-body { font-size: .99rem; line-height: 1.62; }
     .pol-entry-body strong { color: var(--text); }
-    .pol-entry-body p { margin-top: 0.3rem; margin-bottom: 0; color: var(--text-dim); font-size: 0.85rem; max-width: 62ch; }
-    .pol-entry-body .pol-source { font-family: var(--body); font-size: 0.68rem; color: var(--muted); margin-top: 0.3rem; }
+    .pol-entry-body p { margin-top: 0.3rem; margin-bottom: 0; color: var(--text-dim); font-size: 13px; max-width: 62ch; }
+    .pol-entry-body .pol-source { font-family: var(--body); font-size: 10.5px; letter-spacing: 0.14em; color: var(--muted); margin-top: 0.3rem; }
 
     /* Tag type colors */
     .type-ley { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
@@ -371,7 +371,7 @@
       <a href="#a-period" class="toc-section-link active">Periodización</a>
       <a href="#a-mercado" class="toc-section-link has-children" data-toggle-sub="a-mercado-subs">Mercado global</a>
       <div class="toc-sub-links" id="a-mercado-subs">
-        <a href="#" class="toc-sub-link" data-iframe-tab="nacional">Arg. (1948 vs 1959)</a>
+        <a href="#" class="toc-sub-link" data-iframe-tab="nacional">Fábricas y grupos de control</a>
         <a href="#" class="toc-sub-link" data-iframe-tab="tendencia">Tendencia</a>
         <a href="#" class="toc-sub-link" data-iframe-tab="cronologia">Cronología</a>
       </div>
@@ -420,38 +420,42 @@
 
     <!-- Global -->
     <div id="a-mercado-global">
-      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Mercado Global</h4>
       <p>
-        El mercado mundial de taninos vegetales era inelástico: consumía unas <strong>400.000 toneladas anuales</strong>. Hacia 1936&ndash;38, el quebracho dominaba con el <strong>61,7%</strong> del mercado; la mimosa africana apenas alcanzaba el <strong>10,4%</strong>. Para 1958, el quebracho había caído al <strong>42,2%</strong> y la mimosa subía al <strong>36,3%</strong>: desplazamiento estratégico impulsado por el cultivo planificado de <em>Acacia mearnsii</em> en Sudáfrica, Kenia y Rodesia.
+        El mercado mundial de taninos vegetales era inelástico: consumía unas <strong>400.000 toneladas anuales</strong>. Hacia 1936&ndash;38, el quebracho dominaba con el <strong>61,7%</strong> del mercado; la mimosa africana apenas alcanzaba el <strong>10,4%</strong>. Para 1958, el quebracho había caído al <strong>42,2%</strong> y la mimosa subía al <strong>36,3%</strong>: desplazamiento estratégico impulsado por el cultivo planificado de <em>Acacia mearnsii</em> en Sudáfrica, Kenia y Rodesia. The Forestal controlaba simultáneamente más de la mitad del quebracho argentino y la mayor parte de la mimosa africana: usaba el quebracho como trampolín para introducir la mimosa.
       </p>
+      <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
+        <iframe src="estadistica-tanino-1948.html?tab=global" style="width:100%; height:100%; border:none;" title="Evolución de cuotas del mercado mundial por especie"></iframe>
+      </div>
     </div>
 
     <!-- Nacional -->
     <div id="a-mercado-nacional" style="display:none;">
-      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Argentina &mdash; Decreto 23.451 (1948) vs. Decreto 4536 (1959)</h4>
       <p>
-        La industria taninera argentina tenía una capacidad instalada de <strong>~356.000 toneladas anuales</strong> (1.489 ton/día) distribuidas en 21 fábricas. El Decreto 23.451 de 1948 asignaba cuotas aparentemente dispersas, pero el Decreto 4536 de 1959 reveló la concentración real: el <strong>Grupo Mimosa / Protan (La Forestal)</strong> controlaba el <strong>57,6%</strong>; el <strong>Grupo Castaño</strong> (Progil, Dubosc, Ledoga) el <strong>21,1%</strong>. En conjunto, el <strong>78,7%</strong> de la producción quedaba supeditado a intereses corporativos internacionales.
+        La industria taninera argentina tenía una capacidad instalada de <strong>~356.000 toneladas anuales</strong> (1.489 ton/día) distribuidas en 21 fábricas. El Decreto 23.451 de 1948 asignaba cuotas aparentemente dispersas entre ellas, pero el Decreto 4536 de 1959 reveló la concentración real: el <strong>Grupo Mimosa / Protan (La Forestal)</strong> controlaba el <strong>57,6%</strong>; el <strong>Grupo Castaño</strong> (Progil, Dubosc, Ledoga) el <strong>21,1%</strong>. En conjunto, el <strong>78,7%</strong> de la producción quedaba supeditado a intereses corporativos internacionales que manejaban las alternativas de la mimosa y el castaño.
       </p>
+      <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
+        <iframe src="estadistica-tanino-1948.html?tab=nacional" style="width:100%; height:100%; border:none;" title="Fábricas y grupos de control (1948 vs 1959)"></iframe>
+      </div>
     </div>
 
     <!-- Tendencia -->
     <div id="a-mercado-tendencia" style="display:none;">
-      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Tendencia exportadora (1895&ndash;1970)</h4>
       <p>
-        Las exportaciones argentinas de extracto de quebracho recorrieron una curva dramática: de <strong>~1.000 toneladas anuales</strong> en 1895 al <strong>pico histórico de 252.000 toneladas en 1934</strong>, durante el 3° Pool. El rebote de postguerra alcanzó <strong>232.000 toneladas en 1946</strong>, pero a partir de 1948 la combinación del IAPI y la ofensiva de la mimosa hundió las exportaciones hasta <strong>~115.000 toneladas en 1970</strong>, con cierre masivo de plantas.
+        Las exportaciones argentinas de extracto de quebracho recorrieron una curva dramática: de <strong>~1.000 toneladas anuales</strong> en 1895 al <strong>pico histórico de 252.000 toneladas en 1934</strong>, durante el 3° Pool taninero. El rebote de postguerra alcanzó <strong>232.000 toneladas en 1946</strong>, pero a partir de 1948 la combinación del impuesto del IAPI y la ofensiva de la mimosa hundió las exportaciones hasta <strong>~115.000 toneladas en 1970</strong>, con cierre masivo de plantas y desestructuración productiva en toda la región.
       </p>
+      <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
+        <iframe src="estadistica-tanino-1948.html?tab=tendencia" style="width:100%; height:100%; border:none;" title="Tendencia exportadora 1895-1970"></iframe>
+      </div>
     </div>
 
     <!-- Cronologia -->
     <div id="a-mercado-cronologia" style="display:none;">
-      <h4 style="font-family:var(--disp); font-size:1.1rem; margin:1.2rem 0 0.6rem; color:var(--text);">Cronología (1914&ndash;1955)</h4>
       <p>
-        Cuarenta y un años de carteles, guerras y transformaciones. Se sucedieron <strong>3 acuerdos de cartelización</strong> (Pools de 1919, 1927 y 1935), <strong>3 impactos geopolíticos</strong> (Primera Guerra, Segunda Guerra, Guerra de Corea) y la <strong>ofensiva de la mimosa</strong> entre 1950 y 1962, que provocó el crecimiento de la producción africana y el cierre de fábricas argentinas.
+        Cuarenta y un años de carteles, guerras y transformaciones. Se sucedieron <strong>3 acuerdos de cartelización</strong> (Pools de 1919, 1927 y 1935), <strong>3 impactos geopolíticos</strong> (Primera Guerra, Segunda Guerra, Guerra de Corea) y la <strong>ofensiva de la mimosa</strong> entre 1950 y 1962, que provocó el crecimiento de la producción africana y el cierre de fábricas argentinas. La cronología permite recorrer los eventos clave que marcaron el destino de la industria taninera.
       </p>
-    </div>
-
-    <div style="position:relative; width:100%; height:75vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
-      <iframe src="estadistica-tanino-1948.html" style="width:100%; height:100%; border:none;" title="Estadistica de produccion y mercado de tanino"></iframe>
+      <div style="position:relative; width:100%; height:70vh; border:1px solid var(--rule); border-radius:8px; overflow:hidden; margin-top:1rem;">
+        <iframe src="estadistica-tanino-1948.html?tab=cronologia" style="width:100%; height:100%; border:none;" title="Cronología 1914-1955"></iframe>
+      </div>
     </div>
   </div>
 
@@ -461,6 +465,12 @@
     <p>
       Durante la etapa de &laquo;La Forestal benefactora&raquo; (1921&ndash;1943), se formo una fuerza social de oposicion: los sindicatos comunistas &mdash;el SOIQ en Villa Guillermina, Villa Ana y Las Toscas&mdash;, los radicales personalistas, los caudillos obreros como Rogelio Lamazon. Las huelgas de 1936 marcaron un punto alto de la combatividad. Pero la respuesta de La Forestal fue implacable: Lamazon fue asesinado, los sindicatos sufrieron represion, y la empresa recurrio al lockout como arma disciplinadora.
     </p>
+
+    <figure style="margin:1.5rem 0;">
+      <img src="asesinato-lamazon.png" alt="Noticia del asesinato de Rogelio Lamazon, c. 1940" style="width:100%; max-width:500px; border-radius:6px; border:1px solid var(--rule);">
+      <figcaption style="font-family:var(--sans); font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-transform:uppercase; letter-spacing:0.06em;">Asesinato de Rogelio Lamazon, c. 1940</figcaption>
+    </figure>
+
     <p>
       En 1938&ndash;39, The Forestal tomo la decision estrategica de desarrollar la mimosa en Africa y planificar la salida del quebracho. Marzorati lo llamo &laquo;La Aventura del Mimosa&raquo;. La inversion en mimosa paso de 900 mil libras esterlinas en 1938 a 9,2 millones en 1958; la inversion en Argentina cayo de 6,5 millones a 5 millones. La capacidad productiva de mimosa paso de 48.600 toneladas en 1937 a 160.000 en 1958. Esa decision &mdash;la &laquo;fuga de 1939&raquo;&mdash; impacto sobre la fuerza social de oposicion: los obreros que habian construido sus sindicatos en la lucha contra La Forestal se encontraron con que la empresa ya no queria negociar, sino marcharse. La crisis de esa fuerza social abrio un espacio que el peronismo llenaria con su propia estructura sindical.
     </p>
@@ -2007,7 +2017,7 @@
   }
   setupSectionToc('sA'); setupSectionToc('sB'); setupSectionToc('sC'); setupSectionToc('sD'); setupSectionToc('sE');
 
-  // TOC sub-links: toggle expand + iframe tab switching
+  // TOC sub-links: toggle expand + show/hide mercado sub-sections
   const mercadoTextBlocks = ['a-mercado-global', 'a-mercado-nacional', 'a-mercado-tendencia', 'a-mercado-cronologia'];
   const mercadoTabMap = { global: 'a-mercado-global', nacional: 'a-mercado-nacional', tendencia: 'a-mercado-tendencia', cronologia: 'a-mercado-cronologia' };
 
@@ -2033,11 +2043,7 @@
         const target = document.querySelector(targetId);
         if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
-      // Switch iframe to default (global) tab + show its text
-      const iframe = document.querySelector(targetId + ' iframe');
-      if (iframe && iframe.contentWindow) {
-        iframe.contentWindow.postMessage({ action: 'switchTab', tab: 'global' }, '*');
-      }
+      // Show the default (global) text block
       showMercadoText('global');
       // Clear sub-link active highlight
       document.querySelectorAll('#' + subId + ' .toc-sub-link').forEach(s => s.classList.remove('active'));
@@ -2051,11 +2057,7 @@
       // Scroll to the mercado section
       const mercadoSection = document.getElementById('a-mercado');
       if (mercadoSection) mercadoSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      // Switch iframe tab + show corresponding text
-      const iframe = document.querySelector('#a-mercado iframe');
-      if (iframe && iframe.contentWindow) {
-        iframe.contentWindow.postMessage({ action: 'switchTab', tab: tabName }, '*');
-      }
+      // Show corresponding text + iframe block
       showMercadoText(tabName);
       // Highlight active sub-link
       document.querySelectorAll('#a-mercado-subs .toc-sub-link').forEach(s => s.classList.remove('active'));
@@ -2063,7 +2065,7 @@
     });
   });
 
-  // Listen for iframe messages to keep sub-link highlight + text blocks in sync
+  // Sync when user clicks tabs inside the iframe
   window.addEventListener('message', function(e) {
     if (e.data && e.data.action === 'tabSwitched') {
       document.querySelectorAll('#a-mercado-subs .toc-sub-link').forEach(s => {
