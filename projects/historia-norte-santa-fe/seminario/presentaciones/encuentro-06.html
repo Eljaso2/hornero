@@ -138,11 +138,22 @@
     .hero-epigraph { margin-top: 2.5rem; max-width: none; width: 100%; border-left: 3px solid var(--accent); padding-left: 1.2rem; font-style: italic; color: var(--text-dim); font-size: 0.98rem; line-height: 1.7; }
     .hero-epigraph cite { display: block; margin-top: 0.5rem; font-style: normal; font-family: var(--sans); font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 
-    .section { padding: 5rem var(--pad-x); max-width: var(--max-w); margin: 0 auto; }
+    .section { padding: 0; max-width: var(--max-w); margin: 0 auto; }
+    .section-body { padding: 3rem var(--pad-x) 5rem; }
     .section-label { font-family: var(--sans); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--amber); margin-bottom: 0.5rem; }
     .section-num { font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--text); margin-bottom: 1.5rem; }
     .section h3 { font-family: var(--serif); font-size: clamp(1.3rem, 2.5vw, 1.7rem); color: var(--text); margin-bottom: 1rem; line-height: 1.3; }
     .section p { max-width: 68ch; margin-bottom: 1.2rem; }
+
+    /* Section hero — cover image for each section */
+    .section-hero { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; }
+    .section-hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+    .section-hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, rgba(22,18,15,0.95) 100%); }
+    @media (prefers-color-scheme: light) { .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, rgba(245,240,232,0.95) 100%); } }
+    :root[data-theme="light"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, rgba(245,240,232,0.95) 100%); }
+    :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, rgba(22,18,15,0.95) 100%); }
+    .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
+    .section-hero .section-num { margin-bottom: 0; color: var(--text); }
 
     .split { display: grid; gap: 3rem; grid-template-columns: 1fr 340px; align-items: start; }
     @media (max-width: 768px) { .split { grid-template-columns: 1fr; } }
@@ -327,8 +338,13 @@
 
 <!-- ============ A — PERONISMO Y REACCIÓN ============ -->
 <section class="section fade-in" id="sA">
-  <h2 class="section-num">Inicio del Fin</h2>
-  <img src="carnet.png" alt="Carnet obrero La Forestal" style="width:100%; border-radius:6px; margin-bottom:2rem;">
+  <div class="section-hero">
+    <div class="section-hero-bg" style="background-image:url('carnet.png')" aria-hidden="true"></div>
+    <div class="section-hero-inner">
+      <h2 class="section-num">Inicio del Fin</h2>
+    </div>
+  </div>
+  <div class="section-body">
 
   <div class="split split-toc no-sidebar">
     <nav class="toc-section">
@@ -422,6 +438,8 @@
 
     </div><!-- /toc-content -->
   </div><!-- /split-toc -->
+
+  </div><!-- /section-body -->
 </section>
 
 <!-- ============ B — POLÍTICA FORESTAL ============ -->
@@ -703,16 +721,14 @@
 <section class="section" id="sC">
   <h2 class="section-num">Política imperial: la salida sin consecuencias</h2>
 
-  <div class="split">
-    <div class="split-main">
+  <div class="split split-toc">
+    <nav class="toc-section">
+      <a href="#c-imperial" class="toc-section-link active">Política imperial</a>
+      <a href="#c-empresa" class="toc-section-link">La empresa</a>
+    </nav>
+    <div class="toc-content">
 
-      <div class="tab-bar" id="sCTabs" style="margin-top:2rem;">
-        <button class="tab-btn active" data-tab="c-imperial">Política imperial</button>
-        <button class="tab-btn" data-tab="c-empresa">La empresa</button>
-      </div>
-
-      <!-- PANEL 1: POLÍTICA IMPERIAL -->
-      <div class="tab-panel active" id="c-imperial">
+      <div class="toc-subsection" id="c-imperial">
 
       <h3>1. Politica imperial desde Londres</h3>
       <p>
@@ -790,8 +806,8 @@
 
       </div><!-- /c-imperial -->
 
-      <!-- PANEL 2: LA EMPRESA -->
-      <div class="tab-panel" id="c-empresa">
+      <!-- LA EMPRESA -->
+      <div class="toc-subsection" id="c-empresa">
 
         <h3>"La Forestal, al servicio de la grandeza argentina" (1967)</h3>
         <p>
@@ -884,7 +900,8 @@
 
       </div><!-- /c-empresa -->
 
-    </div>
+    </div><!-- /toc-content -->
+    <div class="sidebar">
       <div class="sidebar-card">
         <div class="sidebar-card-label">Inversion desplazada</div>
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.8rem; margin-top:0.5rem;">
