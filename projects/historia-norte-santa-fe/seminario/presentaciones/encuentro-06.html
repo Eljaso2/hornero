@@ -156,16 +156,16 @@
     :root[data-theme="dark"] .section-hero-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     .section-hero-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; max-width: var(--max-w); margin: 0 auto; width: 100%; }
     .section-hero .section-num { margin-bottom: 1rem; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
-    /* Section cover — contained hero within grid column */
-    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: hidden; border-radius: 8px; margin-bottom: 2.5rem; }
-    .section-cover-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+    /* Section cover — full-bleed image within grid */
+    .section-cover { position: relative; min-height: 50vh; display: flex; align-items: flex-end; overflow: visible; margin-bottom: 2.5rem; }
+    .section-cover-bg { position: absolute; top: 0; bottom: 0; left: calc(-180px - 2.5rem); right: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
     .section-cover-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
     @media (prefers-color-scheme: light) { .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); } }
     :root[data-theme="light"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(245,240,232,0.5) 55%, var(--ground) 100%); }
     :root[data-theme="dark"] .section-cover-bg::after { background: linear-gradient(180deg, transparent 0%, transparent 30%, rgba(22,18,15,0.5) 55%, var(--ground) 100%); }
-    .section-cover-inner { position: relative; z-index: 1; padding: 2rem 1.5rem 2.5rem; width: 100%; }
-    .section-cover .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(1.8rem, 3.5vw, 2.8rem); line-height: 1; letter-spacing: -0.02em; }
-    .section-intro { font-size: 1.05rem; line-height: 1.7; color: var(--text-dim); max-width: 68ch; margin-top: 1.5rem; }
+    .section-cover-inner { position: relative; z-index: 1; padding: 2rem var(--pad-x) 3rem; width: 100%; }
+    .section-cover .section-num { margin-bottom: 0; color: var(--text); font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
+    .section-intro { font-size: 1.3rem; line-height: 1.7; color: var(--text-dim); max-width: 62ch; margin-top: 1.5rem; }
 
     .split { display: grid; gap: 3rem; grid-template-columns: 1fr 340px; align-items: start; }
     @media (max-width: 768px) { .split { grid-template-columns: 1fr; } }
@@ -218,8 +218,8 @@
     /* Section TOC (left sidebar) */
     .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; }
     @media (max-width: 1100px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } .section-cover { border-radius: 0; margin-bottom: 2rem; min-height: 40vh; } }
-    .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; }
-    .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
+    .toc-section { position: sticky; top: 5rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; }
+    .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
     .toc-section-link:hover { color: var(--text); }
     .toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
 .toc-section-link.has-children { cursor: pointer; }
@@ -752,8 +752,6 @@
               <tr><td class="mono amber" style="font-weight:700;">1937</td><td><span class="badge badge-accent">Ley Prov.</span></td><td style="font-weight:600;color:var(--text);"><strong>Ley N.&ordm; 2.532 de Protecci&oacute;n de los Bosques</strong> (Santa Fe)</td><td>La legislatura santafesina sancion&oacute; la ley N.&ordm; 2.532, que cre&oacute; zonas de &laquo;utilidad p&uacute;blica&raquo; y &laquo;reservas forestales&raquo;, regul&oacute; y prohibi&oacute; la tala en algunas zonas y foment&oacute; las plantaciones. El art&iacute;culo sexto indicaba que &laquo;la industrializaci&oacute;n de los montes se sujetar&aacute; a la reglamentaci&oacute;n que sobre protecci&oacute;n del &aacute;rbol dictar&aacute; el PE en cumplimiento con esta ley, quedando prohibido el talado de los &aacute;rboles&raquo;. El art&iacute;culo s&eacute;ptimo promov&iacute;a el reimplante, ofreciendo distintos beneficios.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1940</td><td><span class="badge badge-rose">Protesta</span></td><td style="font-weight:600;color:var(--text);">Resoluci&oacute;n del Sindicato Obrero de Villa Guillermina</td><td>Los trabajadores sindicalizados de La Forestal plantearon en asamblea que &laquo;el pueblo est&aacute; obligado a terminar sus d&iacute;as si se sigue consumiendo la madera de forma irracional&raquo; y llamaban al gobierno provincial a interesarse por el norte.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1941–43</td><td><span class="badge badge-accent">Ley / Informe</span></td><td style="font-weight:600;color:var(--text);">Modificaci&oacute;n a la ley de protecci&oacute;n de bosques (Santa Fe)</td><td>Los hermanos Dold&aacute;n presentaron un nuevo proyecto que pretend&iacute;a declarar de utilidad p&uacute;blica la zona forestal para garantizar &laquo;la conservaci&oacute;n del quebracho y el mantenimiento de la industria del tanino&raquo;. Aprobado en 1943, la prensa comentaba: &laquo;En menos de un cuarto de siglo se han talado alrededor de 23.000.000 de hect&aacute;reas y se estima en 6.000 millones de toneladas la cantidad devastada&raquo;, generando sequ&iacute;as, erosi&oacute;n del suelo y cambios de clima.</td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1942</td><td><span class="badge badge-rose">Decreto</span></td><td style="font-weight:600;color:var(--text);">Decreto 112.840 — Cuotas de exportación</td><td>Somete la exportación de tanino a un régimen permisivo con cuotas por fábrica. El pool funciona desde 1942 hasta 1960. <em>Fuente: Zarrilli</em></td></tr>
-              <tr><td class="mono amber" style="font-weight:700;">1944</td><td><span class="badge badge-rose">Decreto</span></td><td style="font-weight:600;color:var(--text);">Decreto 14.106 — Comisión de capacidades productivas</td><td>Capacidad total: 530 mil ton/año (realista: 350 mil). 21 fábricas. La Forestal + Fusionados: casi 60% del cupo. <em>Fuente: Marzorati</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1945</td><td><span class="badge badge-blue">Medida</span></td><td style="font-weight:600;color:var(--text);">I Congreso Argentino de Productores Forestales</td><td>Hito en la organización del sector forestal. <em>Fuente: El Litoral</em></td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1946</td><td><span class="badge badge-purple">Informe</span></td><td style="font-weight:600;color:var(--text);"><em>El quebracho colorado y su extracto tánico</em> — Mezey</td><td>Pronosticó la inminente extinción del quebracho colorado si no se creaba un instituto técnico de investigación y reforestación.</td></tr>
               <tr><td class="mono amber" style="font-weight:700;">1948</td><td><span class="badge badge-accent">Ley / Comisión</span></td><td style="font-weight:600;color:var(--text);"><strong>Ley 13.273</strong> / 4.ª Comisión Investigadora</td><td>Marco nacional de conservación forestal; paralelamente, el Dip. Atala impulsó la 4.ª comisión investigadora contra la empresa.</td></tr>
