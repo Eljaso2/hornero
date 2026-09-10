@@ -45,3 +45,25 @@
 .type-prensa { background: rgba(78,154,112,0.12); color: #4E9A70; border-color: rgba(78,154,112,0.2); }
 .type-negociacion { background: rgba(123,107,165,0.12); color: #7B6BA5; border-color: rgba(123,107,165,0.2); }
 .type-politica { background: rgba(168,100,140,0.12); color: #A8648C; border-color: rgba(168,100,140,0.2); }
+
+/* Document image carousel */
+.doc-carousel { margin: 2rem 0; }
+.doc-carousel-viewport { overflow: hidden; border-radius: 8px; border: 1px solid var(--rule); background: var(--surface); position: relative; }
+.doc-carousel-track { display: flex; transition: transform 0.4s ease; }
+.doc-carousel-slide { flex: 0 0 100%; display: flex; align-items: center; justify-content: center; padding: 0 3.5rem; }
+.doc-carousel-slide img { max-width: 100%; max-height: 80vh; object-fit: contain; }
+
+/* News-text carousel slides */
+.news-slide { align-items: flex-start !important; }
+.news-slide-inner { padding: 1.4rem 3rem; width: 100%; box-sizing: border-box; }
+.news-slide-inner .pol-entry-header { margin-bottom: 0.5rem; }
+.news-slide-inner .pol-entry-body strong { font-size: 1.05rem; }
+.news-slide-inner .pol-entry-body p { font-size: 0.92rem; max-width: none; }
+.news-slide-inner .pol-entry-body .pol-source { font-size: 0.7rem; }
+.doc-carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--rule); background: var(--surface); color: var(--text-dim); font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; z-index: 2; }
+.doc-carousel-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.doc-carousel-btn.prev { left: 0.75rem; }
+.doc-carousel-btn.next { right: 0.75rem; }
+.doc-carousel-dots { display: flex; justify-content: center; gap: 0.4rem; margin-top: 0.6rem; }
+.doc-carousel-dot { width: 8px; height: 8px; border-radius: 50%; border: 1px solid var(--rule); background: transparent; cursor: pointer; padding: 0; transition: all 0.2s; }
+.doc-carousel-dot.active { background: var(--accent); border-color: var(--accent); transform: scale(1.4); }
