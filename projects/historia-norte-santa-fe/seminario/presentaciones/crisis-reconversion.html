@@ -65,6 +65,7 @@
       <a href="#d-cierre" class="toc-section-link">Cierre de Villa Guillermina</a>
       <a href="#d-estrategia" class="toc-section-link">La estrategia de La Forestal</a>
       <a href="#d-villa-ana" class="toc-section-link">Cierre de Villa Ana</a>
+      <a href="#d-propuestas" class="toc-section-link">Propuestas de reconversi&oacute;n</a>
       <a href="#d-gallareta" class="toc-section-link">Cierre de La Gallareta</a>
       <a href="#d-exodo" class="toc-section-link">Éxodo y despoblamiento</a>
       <a href="#d-acevedo" class="toc-section-link">Comisión Investigadora</a>
@@ -112,6 +113,9 @@
               <div class="doc-carousel-slide">
                 <img src="concesiones-salario-01.png" alt="Ficha salarial de obreros tanineros">
               </div>
+              <div class="doc-carousel-slide">
+                <img src="1949-obreros-cierre-vg.png" alt="Obreros de La Forestal durante el cierre de Villa Guillermina, 1949">
+              </div>
             </div>
             <button class="doc-carousel-btn prev" aria-label="Anterior">&#8592;</button>
             <button class="doc-carousel-btn next" aria-label="Siguiente">&#8594;</button>
@@ -119,8 +123,9 @@
           <div class="doc-carousel-dots" id="concesiones-dots">
             <button class="doc-carousel-dot active" data-slide="0"></button>
             <button class="doc-carousel-dot" data-slide="1"></button>
+            <button class="doc-carousel-dot" data-slide="2"></button>
           </div>
-          <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Obreros de Villa Guillermina &mdash; Ficha salarial</p>
+          <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Obreros de Villa Guillermina &mdash; Ficha salarial y cierre de la f&aacute;brica</p>
         </div>
 
         <p>
@@ -140,10 +145,10 @@
           <div class="doc-carousel-viewport">
             <div class="doc-carousel-track" id="espionaje-track">
               <div class="doc-carousel-slide">
-                <img src="08-1951_Min_Int.jpg" alt="Expediente Secreto, Ministerio del Interior, 1951 (p&aacute;g. 1)">
+                <img src="08-1951_Min_Int_copy.jpg" alt="Expediente Secreto, Ministerio del Interior, 1951 (p&aacute;g. 2)">
               </div>
               <div class="doc-carousel-slide">
-                <img src="08-1951_Min_Int_copy.jpg" alt="Expediente Secreto, Ministerio del Interior, 1951 (p&aacute;g. 2)">
+                <img src="08-1951_Min_Int.jpg" alt="Expediente Secreto, Ministerio del Interior, 1951 (p&aacute;g. 1)">
               </div>
               <div class="doc-carousel-slide">
                 <img src="09-20140908_115231.jpg" alt="Informe de inteligencia sobre actividad gremial en el norte santafesino">
@@ -182,109 +187,92 @@
           <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem;">Gast&oacute;n Gori, <em>La Forestal</em> (1991), citando a Ricardo Marzorati, presidente del Instituto Argentino del Quebracho, 1964</p>
         </div>
 
-        <!-- Timeline con filtros -->
+        <!-- Timeline como carrusel de noticias -->
         <div id="sDPolTimeline">
-          <div class="pol-ctrl">
-            <button class="pol-btn active" data-type="all">Todas</button>
-            <button class="pol-btn" data-type="prensa">Prensa</button>
-            <button class="pol-btn" data-type="negociacion">Negociaci&oacute;n</button>
-            <button class="pol-btn" data-type="diagnostico">Diagn&oacute;stico</button>
-            <button class="pol-btn" data-type="reconversion">Reconversi&oacute;n</button>
-            <button class="pol-btn" data-type="expropiacion">Expropiaci&oacute;n</button>
-            <button class="pol-btn" data-type="plan">Plan</button>
-            <button class="pol-btn" data-type="politica">Pol&iacute;tica</button>
-            <input class="pol-search" type="text" placeholder="Buscar...">
-          </div>
-          <div class="pol-count"></div>
 
-          <!-- 1948 -->
-          <div class="pol-entry" data-type="prensa" data-search="prensa cierre probable iapi tanino 6000 obreros diciembre 1948">
-            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">Dic 1948</span></div>
-            <div class="pol-entry-body"><strong>Anuncio de cierre probable</strong><p>Ante la amenaza de cierre para el 1/1/1949, se proponen: IAPI compre producci&oacute;n, trueque de tanino por carb&oacute;n y petr&oacute;leo, liberaci&oacute;n de grav&aacute;menes, transformaci&oacute;n de plantas y colonizaci&oacute;n de tierras. Unos 6.000 obreros afectados.</p><div class="pol-source">El Litoral, 13&ndash;24/12/1948</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="prensa" data-search="prensa latifundio monopolio forestal expropiacion 1949 litoral">
-            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">Mar 1949</span></div>
-            <div class="pol-entry-body"><strong>El Litoral: expropiaci&oacute;n de bienes de La Forestal</strong><p>&laquo;El problema del norte es el del latifundio y del monopolio forestal. Es la existencia de sistemas de trabajo anacr&oacute;nicos (...), la suerte de miles de familias.&raquo;</p><div class="pol-source">El Litoral, 8/3/1949</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="negociacion" data-search="negociacion consejo economico nacional cgt acuerdo obrero patronal reincorporacion 1949">
-            <div class="pol-entry-header"><span class="tag type-negociacion">Negociaci&oacute;n</span><span class="pol-year">Mar 1949</span></div>
-            <div class="pol-entry-body"><strong>Consejo Econ&oacute;mico Nacional: acuerdo obrero-patronal</strong><p>Soluci&oacute;n en dos etapas: inmediata (reincorporaci&oacute;n de despedidos en 30 d&iacute;as) y mediata (pol&iacute;tica de largo alcance). Industriales aceptan suspender despidos. Estado adquiere producci&oacute;n por tres meses. Firman Marzorati y Sclocco por La Forestal; Federico Zapater por los trabajadores.</p><div class="pol-source">El Litoral, 22 y 25/3/1949; El Orden, 26/3/1949</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="diagnostico" data-search="diagnostico cierre 10 de 21 plantas villa guillermina tartagal baranda liquidacion 1949">
-            <div class="pol-entry-header"><span class="tag type-diagnostico">Diagn&oacute;stico</span><span class="pol-year">Sep 1949</span></div>
-            <div class="pol-entry-body"><strong>Cierre definitivo de Villa Guillermina</strong><p>&laquo;El establecimiento mayor del mundo&raquo; se clausura. De 21 plantas, solo 11 siguen funcionando; en Santa Fe quedan Villa Ana y La Gallareta. Se liquidan haciendas y rematan campos. Indemnizaci&oacute;n: 3,5 millones de pesos. Afecta a unos 10.000 habitantes.</p><div class="pol-source">El Litoral, 3/9/1949</div></div>
-          </div>
-
-          <div style="margin:1rem 0 0.5rem; text-align:center;">
-            <img src="1949-obreros-cierre-vg.png" alt="Los obreros de La Forestal ante el cierre de Villa Guillermina, 1949" style="max-width:100%; border-radius:6px; border:1px solid var(--rule);">
-            <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem;">Los obreros de La Forestal ante el cierre de la f&aacute;brica de Villa Guillermina, 1949</p>
-          </div>
-
-          <div class="doc-carousel" id="guillermina-carousel">
+          <div class="doc-carousel" id="vg-news-carousel">
             <div class="doc-carousel-viewport">
-              <div class="doc-carousel-track" id="guillermina-track">
-                <div class="doc-carousel-slide">
-                  <img src="guillermina-01.png" alt="Villa Guillermina: la crisis del cierre (1)">
+              <div class="doc-carousel-track" id="vg-news-track">
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">Dic 1948</span></div>
+                    <div class="pol-entry-body"><strong>Anuncio de cierre probable</strong><p>Ante la amenaza de cierre para el 1/1/1949, se proponen: IAPI compre producci&oacute;n, trueque de tanino por carb&oacute;n y petr&oacute;leo, liberaci&oacute;n de grav&aacute;menes, transformaci&oacute;n de plantas y colonizaci&oacute;n de tierras. Unos 6.000 obreros afectados.</p><div class="pol-source">El Litoral, 13&ndash;24/12/1948</div></div>
+                  </div>
                 </div>
-                <div class="doc-carousel-slide">
-                  <img src="guillermina-02.png" alt="Villa Guillermina: la crisis del cierre (2)">
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">Mar 1949</span></div>
+                    <div class="pol-entry-body"><strong>El Litoral: expropiaci&oacute;n de bienes de La Forestal</strong><p>&laquo;El problema del norte es el del latifundio y del monopolio forestal. Es la existencia de sistemas de trabajo anacr&oacute;nicos (...), la suerte de miles de familias.&raquo;</p><div class="pol-source">El Litoral, 8/3/1949</div></div>
+                  </div>
                 </div>
-                <div class="doc-carousel-slide">
-                  <img src="guillermina-03.png" alt="Villa Guillermina: la crisis del cierre (3)">
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-negociacion">Negociaci&oacute;n</span><span class="pol-year">Mar 1949</span></div>
+                    <div class="pol-entry-body"><strong>Consejo Econ&oacute;mico Nacional: acuerdo obrero-patronal</strong><p>Soluci&oacute;n en dos etapas: inmediata (reincorporaci&oacute;n de despedidos en 30 d&iacute;as) y mediata (pol&iacute;tica de largo alcance). Industriales aceptan suspender despidos. Estado adquiere producci&oacute;n por tres meses. Firman Marzorati y Sclocco por La Forestal; Federico Zapater por los trabajadores.</p><div class="pol-source">El Litoral, 22 y 25/3/1949; El Orden, 26/3/1949</div></div>
+                  </div>
                 </div>
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-diagnostico">Diagn&oacute;stico</span><span class="pol-year">Sep 1949</span></div>
+                    <div class="pol-entry-body"><strong>Cierre definitivo de Villa Guillermina</strong><p>&laquo;El establecimiento mayor del mundo&raquo; se clausura. De 21 plantas, solo 11 siguen funcionando; en Santa Fe quedan Villa Ana y La Gallareta. Se liquidan haciendas y rematan campos. Indemnizaci&oacute;n: 3,5 millones de pesos. Afecta a unos 10.000 habitantes.</p><div class="pol-source">El Litoral, 3/9/1949</div></div>
+                  </div>
+                </div>
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">Ago&ndash;Nov 1949</span></div>
+                    <div class="pol-entry-body"><strong>El Litoral: crear econom&iacute;a con vida propia</strong><p>&laquo;Ya ha llegado el momento de estructurar econ&oacute;micamente esa zona por cuanto la paralizaci&oacute;n del actual movimiento amenaza directamente la existencia hasta su aniquilamiento de un progreso ficticio.&raquo; Dold&aacute;n propone plan de 8 puntos: expropiaci&oacute;n de 10.000 ha, ferrocarriles, destiler&iacute;as, puerto, saneamiento.</p><div class="pol-source">El Litoral, 3/7 y 2/11/1949</div></div>
+                  </div>
+                </div>
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Dic 1949</span></div>
+                    <div class="pol-entry-body"><strong>Caesar y el Plan Reiter</strong><p>El ingeniero Caesar diagnostica que La Forestal aplic&oacute; un m&eacute;todo de &laquo;explotaci&oacute;n cient&iacute;fica&raquo;: suministraba viviendas, alimentaci&oacute;n y salud &laquo;pero destruyendo todo esp&iacute;ritu de iniciativa&raquo;. El t&eacute;cnico Rusp Reiter propone celulosa y papel: se podr&iacute;a aprovechar hasta un 60% de la maquinaria existente, con 250 a 400 obreros por f&aacute;brica.</p><div class="pol-source">El Litoral, 17/12/1949</div></div>
+                  </div>
+                </div>
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiaci&oacute;n</span><span class="pol-year">Jul 1950</span></div>
+                    <div class="pol-entry-body"><strong>Expropiaci&oacute;n de 5.659 ha</strong><p>Decreto declara de utilidad p&uacute;blica los &laquo;Potreros 3 y 4&raquo; al sur de Villa Guillermina. $372.000. Subdivisi&oacute;n en parcelas de m&aacute;ximo 150 ha. Se transforma en la Colonia Agr&iacute;cola 17 de Octubre, con 77 familias.</p><div class="pol-source">El Orden, 21/7/1950</div></div>
+                  </div>
+                </div>
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Ene 1952</span></div>
+                    <div class="pol-entry-body"><strong>Memorial obrero a Per&oacute;n: ingenio azucarero</strong><p>Comisi&oacute;n de Fomento, SOIQ, Centro de Empleados y Partido Peronista proponen cooperativa sobre base de la CGT. Transformar f&aacute;brica en ingenio (1.200 ton/d&iacute;a). Inversi&oacute;n estatal de 15 millones. La demanda obrera se canaliza a trav&eacute;s de la estructura peronista.</p><div class="pol-source">El Litoral, 20 y 22/1/1952</div></div>
+                  </div>
+                </div>
+
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">1953</span></div>
+                    <div class="pol-entry-body"><strong>Cooperativa Seric&iacute;cola</strong><p>Cultivo de gusanos de seda y plantaci&oacute;n de moreras. &laquo;Los primeros resultados de cultivo de capullos de seda no pueden ser m&aacute;s alentadores.&raquo; Villa Guillermina &laquo;que parec&iacute;a sumergida por el cierre de la f&aacute;brica de tanino y que ahora se halla en plena reactivaci&oacute;n con su nueva industria seric&iacute;cola.&raquo;</p><div class="pol-source">El Litoral, 11/8 y 30/12/1953</div></div>
+                  </div>
+                </div>
+
               </div>
               <button class="doc-carousel-btn prev" aria-label="Anterior">&#8592;</button>
               <button class="doc-carousel-btn next" aria-label="Siguiente">&#8594;</button>
             </div>
-            <div class="doc-carousel-dots" id="guillermina-dots">
+            <div class="doc-carousel-dots" id="vg-news-dots">
               <button class="doc-carousel-dot active" data-slide="0"></button>
               <button class="doc-carousel-dot" data-slide="1"></button>
               <button class="doc-carousel-dot" data-slide="2"></button>
+              <button class="doc-carousel-dot" data-slide="3"></button>
+              <button class="doc-carousel-dot" data-slide="4"></button>
+              <button class="doc-carousel-dot" data-slide="5"></button>
+              <button class="doc-carousel-dot" data-slide="6"></button>
+              <button class="doc-carousel-dot" data-slide="7"></button>
+              <button class="doc-carousel-dot" data-slide="8"></button>
             </div>
-            <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Villa Guillermina: la crisis del cierre</p>
-          </div>
-
-          <div class="pol-entry" data-type="prensa" data-search="prensa economia vida propia diversificar curtiembre cooperativa 1949 litoral">
-            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">Ago&ndash;Nov 1949</span></div>
-            <div class="pol-entry-body"><strong>El Litoral: crear econom&iacute;a con vida propia</strong><p>&laquo;Ya ha llegado el momento de estructurar econ&oacute;micamente esa zona por cuanto la paralizaci&oacute;n del actual movimiento amenaza directamente la existencia hasta su aniquilamiento de un progreso ficticio.&raquo; Dold&aacute;n propone plan de 8 puntos: expropiaci&oacute;n de 10.000 ha, ferrocarriles, destiler&iacute;as, puerto, saneamiento.</p><div class="pol-source">El Litoral, 3/7 y 2/11/1949</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="reconversion" data-search="reconversion plan reiter celulosa papel caesar explotacion cientifica espiritu iniciativa 1949">
-            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Dic 1949</span></div>
-            <div class="pol-entry-body"><strong>Caesar y el Plan Reiter</strong><p>El ingeniero Caesar diagnostica que La Forestal aplic&oacute; un m&eacute;todo de &laquo;explotaci&oacute;n cient&iacute;fica&raquo;: suministraba viviendas, alimentaci&oacute;n y salud &laquo;pero destruyendo todo esp&iacute;ritu de iniciativa&raquo;. El t&eacute;cnico Rusp Reiter propone celulosa y papel: se podr&iacute;a aprovechar hasta un 60% de la maquinaria existente, con 250 a 400 obreros por f&aacute;brica.</p><div class="pol-source">El Litoral, 17/12/1949</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="expropiacion" data-search="expropiacion decreto 5659 hectareas potreros 3 4 colonia 17 octubre 1950">
-            <div class="pol-entry-header"><span class="tag type-expropiacion">Expropiaci&oacute;n</span><span class="pol-year">Jul 1950</span></div>
-            <div class="pol-entry-body"><strong>Expropiaci&oacute;n de 5.659 ha</strong><p>Decreto declara de utilidad p&uacute;blica los &laquo;Potreros 3 y 4&raquo; al sur de Villa Guillermina. $372.000. Subdivisi&oacute;n en parcelas de m&aacute;ximo 150 ha. Se transforma en la Colonia Agr&iacute;cola 17 de Octubre, con 77 familias.</p><div class="pol-source">El Orden, 21/7/1950</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="reconversion" data-search="reconversion memorial obrero peron ingenio azucarero villa guillermina 1952 cooperativa cgt soiq">
-            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Ene 1952</span></div>
-            <div class="pol-entry-body"><strong>Memorial obrero a Per&oacute;n: ingenio azucarero</strong><p>Comisi&oacute;n de Fomento, SOIQ, Centro de Empleados y Partido Peronista proponen cooperativa sobre base de la CGT. Transformar f&aacute;brica en ingenio (1.200 ton/d&iacute;a). Inversi&oacute;n estatal de 15 millones. La demanda obrera se canaliza a trav&eacute;s de la estructura peronista.</p><div class="pol-source">El Litoral, 20 y 22/1/1952</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="reconversion" data-search="reconversion cooperativa sericicola gusanos seda moreras 1953 villa guillermina">
-            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">1953</span></div>
-            <div class="pol-entry-body"><strong>Cooperativa Seric&iacute;cola</strong><p>Cultivo de gusanos de seda y plantaci&oacute;n de moreras. &laquo;Los primeros resultados de cultivo de capullos de seda no pueden ser m&aacute;s alentadores.&raquo; Villa Guillermina &laquo;que parec&iacute;a sumergida por el cierre de la f&aacute;brica de tanino y que ahora se halla en plena reactivaci&oacute;n con su nueva industria seric&iacute;cola.&raquo;</p><div class="pol-source">El Litoral, 11/8 y 30/12/1953</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="politica" data-search="politica ley provincial prohibe retiro traslado instalaciones 1954 barreiro boletin oficial">
-            <div class="pol-entry-header"><span class="tag type-politica">Pol&iacute;tica</span><span class="pol-year">Sep 1954</span></div>
-            <div class="pol-entry-body"><strong>Ley provincial: prohibe retiro de instalaciones</strong><p>Prohibe a La Forestal el retiro o traslado sin autorizaci&oacute;n del PE. Aprobada por unanimidad. Dip. Barreiro: &laquo;&iquest;Vamos a permitir que una empresa que burl&oacute; las leyes (...) atienda solamente a sus desmedidas ganancias?&raquo; Nunca publicada en bolet&iacute;n oficial.</p><div class="pol-source">El Litoral, 27/8 y 10/9/1954</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="reconversion" data-search="reconversion taller vagones la gallareta 1962 1964 70 millones 150 obreros belgrano">
-            <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">1962&ndash;64</span></div>
-            <div class="pol-entry-body"><strong>Taller de vagones de La Gallareta</strong><p>La Forestal propone: 1) Convertir planta para reparaci&oacute;n de vagones (150 obreros); 2) Cooperativa agr&iacute;cola-ganadera: 617 hect&aacute;reas a bajo precio. Inversi&oacute;n de 70 millones. Contrato con Ferrocarril General Belgrano por tres a&ntilde;os.</p><div class="pol-source">El Litoral, 23/10/1962 y 12/3/1964</div></div>
-          </div>
-
-          <div class="pol-entry" data-type="prensa" data-search="prensa rivas cortina humo criadero gusanos seda taller vagones 1963">
-            <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">Mar 1963</span></div>
-            <div class="pol-entry-body"><strong>Rivas: &laquo;cortina de humo&raquo;</strong><p>Critica propuestas anteriores (taller de vagones, criadero de gusanos de seda) como cortina de humo. &laquo;La industria forestal que pas&oacute; por los bosques norte&ntilde;os no ser&aacute; otra cosa que un triste recuerdo.&raquo;</p><div class="pol-source">El Litoral, 24/3/1963</div></div>
+            <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Cronolog&iacute;a Villa Guillermina: de la amenaza al cierre y la reconversi&oacute;n</p>
           </div>
 
         </div><!-- /sDPolTimeline -->
@@ -294,14 +282,8 @@
           <cite>Editorial de El Litoral, 8 de marzo de 1949</cite>
         </blockquote>
 
-        <div class="sidebar-card-inline">
-          <div class="sidebar-card-label">Lecturas</div>
-          <p><strong>Trumper, M.</strong> (1977). <em>Efectos econ&oacute;micos y poblacionales de la explotaci&oacute;n del quebracho colorado</em>. CEUR-ITDT.</p>
-          <p style="margin-top:0.3rem;"><strong>Gori, G.</strong> (1991). <em>La Forestal, la tragedia del quebracho colorado</em>.</p>
-          <p style="margin-top:0.3rem;"><strong>Acevedo, A.</strong> (1983). <em>Investigaci&oacute;n a La Forestal</em>.</p>
-        </div>
 
-      </div><!-- /d-cierre -->
+</div><!-- /d-cierre -->
 
 
       <!-- ─────────────────────────────────────────────── -->
@@ -499,6 +481,139 @@
 
 
       <!-- ─────────────────────────────────────────────── -->
+      <!-- 5. PROPUESTAS DE RECONVERSIÓN                 -->
+      <!-- ─────────────────────────────────────────────── -->
+      <div class="toc-subsection" id="d-propuestas">
+        <h3>Las propuestas de reconversi&oacute;n que no fueron</h3>
+
+        <p>
+          Ante la cat&aacute;strofe, los actores locales no se quedaron de brazos cruzados. Productores forestales, obreros, gremios, legisladores, la prensa regional y t&eacute;cnicos presentaron planes concretos de reconversi&oacute;n. Ninguno prosper&oacute;. La &uacute;nica voz que decidi&oacute; qu&eacute; se implementaba era la de La Forestal &mdash;y siempre en sus propios t&eacute;rminos&mdash;.
+        </p>
+
+        <div id="reconversionPropCarousel">
+          <div class="doc-carousel" id="propuestas-carousel">
+            <div class="doc-carousel-viewport">
+              <div class="doc-carousel-track" id="propuestas-track">
+
+                <!-- Slide 1: Memorial APF 1949 -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Mar 1949</span></div>
+                    <div class="pol-entry-body"><strong>Memorial de los productores forestales</strong>
+                      <p>La Asociaci&oacute;n de Productores Forestales de Reconquista (Ernesto Roberts, Celestino Lanteri) presenta un plan integral: cosecha de algod&oacute;n y zafra azucarera como absorci&oacute;n inmediata; aumento del precio de la leña a $23/tn para reactivar obrajes; explotaci&oacute;n de islas fiscales del Paran&aacute; para celulosa; y obras de drenaje sobre 15.000 km&sup2; del norte (1.125.000 ha) seg&uacute;n el plan del ingeniero Volpi.</p>
+                    </div>
+                    <div class="pol-source">El Litoral, marzo&ndash;abril 1949</div>
+                  </div>
+                </div>
+
+                <!-- Slide 2: Plan Doldán completo -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Nov 1949</span></div>
+                    <div class="pol-entry-body"><strong>Plan Dold&aacute;n: ocho puntos para reestructurar el norte</strong>
+                      <p>1) Expropiar 10.000 ha alrededor de cada pueblo. 2) Expropiar ramales f&eacute;rreos para fomento maderero. 3) Poner al servicio p&uacute;blico los puertos de Villa Ocampo, Piracuacito y Piracu&aacute;. 4) Rehabilitar el ramal Piracu&aacute;&ndash;Florencia. 5) Convertir talleres de Tartagal en reparaci&oacute;n ferroviaria. 6) Destiler&iacute;as de alcohol, acetona y alquitr&aacute;n. 7) Gran planta industrial en VG con capitales extranjeros. 8) Saneamiento integral del norte.</p>
+                    </div>
+                    <div class="pol-source">El Litoral, 2/11/1949</div>
+                  </div>
+                </div>
+
+                <!-- Slide 3: El Litoral / El Orden editoriales -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-prensa">Prensa</span><span class="pol-year">1949</span></div>
+                    <div class="pol-entry-body"><strong>La prensa regional propone reconversi&oacute;n industrial</strong>
+                      <p><em>El Orden</em> (4/3/1949): transformar plantas de tanino en desmotadoras de algod&oacute;n e ingenios azucareros. <em>El Litoral</em> (6/10/1949): VG &rarr; ingenio + destiler&iacute;a de alcohol de melaza + f&aacute;brica de papel; Villa Ana &rarr; escuela-f&aacute;brica de curtidur&iacute;a y calzado. <em>El Orden</em> (7/10/1949): expropiaci&oacute;n + colonizaci&oacute;n + industrias forestales + industria del cuero; &laquo;evitar el ejemplo de Santa Felicia&raquo;.</p>
+                    </div>
+                    <div class="pol-source">El Litoral, El Orden, 1949</div>
+                  </div>
+                </div>
+
+                <!-- Slide 4: Plan Reiter -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Dic 1949</span></div>
+                    <div class="pol-entry-body"><strong>Plan Reiter: celulosa y papel</strong>
+                      <p>El t&eacute;cnico Rusp Reiter visit&oacute; las f&aacute;bricas con el gobernador. Informe: m&aacute;quinas de 40 a&ntilde;os, bien conservadas, 60% aprovechables para celulosa y papel. F&aacute;bricas de 20&ndash;50 tn/d&iacute;a con 250&ndash;400 obreros cada una. Materia prima: ca&ntilde;a castilla (500&ndash;1.000 ha por f&aacute;brica). Tiempo de puesta en marcha: 6&ndash;9 meses. Tambi&eacute;n tablas de construcci&oacute;n y materias pl&aacute;sticas.</p>
+                    </div>
+                    <div class="pol-source">El Litoral, 17/12/1949</div>
+                  </div>
+                </div>
+
+                <!-- Slide 5: Vecinos de Tartagal -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Ene 1956</span></div>
+                    <div class="pol-entry-body"><strong>Vecinos de Tartagal: talleres para reparaci&oacute;n ferroviaria</strong>
+                      <p>Una comisi&oacute;n de vecinos &mdash;gremios, instituciones sociales, deportivas, culturales&mdash; estudi&oacute; la reconversi&oacute;n de los talleres de La Forestal. Propuesta: reparaci&oacute;n de locomotoras y vagones de FFCC argentinos, que carec&iacute;an de capacidad suficiente. Adem&aacute;s: fundici&oacute;n para la zona industrial del norte (Villa Ocampo, Las Toscas, Reconquista, Avellaneda) y carpinter&iacute;a de cualquier factura. Entregaron memorial al ministro Prats Cardona.</p>
+                    </div>
+                    <div class="pol-source">El Litoral, 28/1/1956</div>
+                  </div>
+                </div>
+
+                <!-- Slide 6: Junta de Vera 1959 -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-reconversion">Reconversi&oacute;n</span><span class="pol-year">Jul 1959</span></div>
+                    <div class="pol-entry-body"><strong>Junta de Reactivaci&oacute;n de Vera: 20.000 hect&aacute;reas</strong>
+                      <p>La Junta de Reactivaci&oacute;n y Fomento del Departamento de Vera gestion&oacute; ante La Forestal el fraccionamiento de 20.000 hect&aacute;reas alrededor de La Gallareta, aptas para ganader&iacute;a y agricultura: &laquo;significar&iacute;a el arraigo definitivo de poblaci&oacute;n y el encauzamiento de actividades hacia la producci&oacute;n agropecuaria, con lo que se resolver&iacute;a gran parte del problema creado por el cierre de la f&aacute;brica de tanino&raquo;. Tambi&eacute;n pidieron lo mismo para los campos entre Ogilvie e Intiyaco.</p>
+                    </div>
+                    <div class="pol-source">Tercer tomo, La Prensa, julio 1959</div>
+                  </div>
+                </div>
+
+                <!-- Slide 7: Comisión Especial + FAO -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-diagnostico">Diagn&oacute;stico</span><span class="pol-year">1956&ndash;59</span></div>
+                    <div class="pol-entry-body"><strong>Comisi&oacute;n Especial del Tanino y conclusiones de la FAO</strong>
+                      <p>La Comisi&oacute;n Especial (1956) recomend&oacute; derogar el Convenio de Racionalizaci&oacute;n, instalar establecimientos &laquo;trasladables&raquo; y regenerar los bosques. La mesa redonda posterior al Informe FAO (1959) propuso: Fondo de Fomento de la Industria del Extracto de Quebracho; Instituto Tecnol&oacute;gico del Tanino; facilitar traslado y adquisici&oacute;n de f&aacute;bricas que cierran; forestaciones compensatorias; incluir al quebracho en convenios comerciales bilaterales.</p>
+                    </div>
+                    <div class="pol-source">Comisi&oacute;n Especial 1956; FAO/ANB 1959</div>
+                  </div>
+                </div>
+
+                <!-- Slide 8: CAPPEQ y productores independientes -->
+                <div class="doc-carousel-slide news-slide">
+                  <div class="news-slide-inner">
+                    <div class="pol-entry-header"><span class="tag type-negociacion">Negociaci&oacute;n</span><span class="pol-year">1955&ndash;60</span></div>
+                    <div class="pol-entry-body"><strong>Productores independientes contra el monopolio</strong>
+                      <p>La CAPPEQ sugiri&oacute; reducir el precio del quebracho 20&ndash;25 d&oacute;lares/tn para recuperar mercados. Ricardo Gr&uuml;neisen (La Chaque&ntilde;a) present&oacute; un Plan de Expansi&oacute;n para la industria. En enero de 1960, todos los productores &mdash;excepto La Forestal y Quebrachales&mdash; firmaron un memor&aacute;ndum pidiendo rebajas de cargas impositivas. Frondizi liber&oacute; el 20% de retenci&oacute;n de cambio y el 8% del impuesto a las ventas. Marzorati areng&oacute;: &laquo;no nos quedan m&aacute;s que dos caminos: el de dejar que nuestra industria sucumba cobardemente; o salir heroica y valientemente a recuperar lo que nos ha pertenecido&raquo;.</p>
+                    </div>
+                    <div class="pol-source">CAPPEQ, La Chaque&ntilde;a, Marzorati 1955&ndash;1960</div>
+                  </div>
+                </div>
+
+              </div>
+              <button class="doc-carousel-btn prev" aria-label="Anterior">&#8592;</button>
+              <button class="doc-carousel-btn next" aria-label="Siguiente">&#8594;</button>
+            </div>
+            <div class="doc-carousel-dots" id="propuestas-dots">
+              <button class="doc-carousel-dot active" data-slide="0"></button>
+              <button class="doc-carousel-dot" data-slide="1"></button>
+              <button class="doc-carousel-dot" data-slide="2"></button>
+              <button class="doc-carousel-dot" data-slide="3"></button>
+              <button class="doc-carousel-dot" data-slide="4"></button>
+              <button class="doc-carousel-dot" data-slide="5"></button>
+              <button class="doc-carousel-dot" data-slide="6"></button>
+              <button class="doc-carousel-dot" data-slide="7"></button>
+            </div>
+            <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Propuestas de reconversi&oacute;n de actores locales (1949&ndash;1960)</p>
+          </div>
+        </div>
+
+        <blockquote class="pull">
+          <p>Ya ha llegado el momento de estructurar econ&oacute;micamente esa zona por cuanto la paralizaci&oacute;n del actual movimiento amenaza directamente la existencia hasta su aniquilamiento de un progreso ficticio.</p>
+          <cite>Editorial de El Litoral, noviembre de 1949</cite>
+        </blockquote>
+
+        <p style="color:var(--text-dim); font-size:0.92rem; margin-top:1.5rem;">
+          <em>Patr&oacute;n recurrente:</em> cada propuesta de reconversi&oacute;n desde abajo fue neutralizada o insuficientemente respaldada por el Estado. La &uacute;nica voz con capacidad de decisi&oacute;n era la de La Forestal, que solo ofreci&oacute; la vagoner&iacute;a (150 obreros de 900) y venta de tierras. Cuando el Estado actu&oacute;, fue siempre despu&eacute;s del cierre &mdash;nunca antes&mdash;, y siempre en t&eacute;rminos favorables a la empresa.
+        </p>
+
+      </div><!-- /d-propuestas -->
+
+
+      <!-- ─────────────────────────────────────────────── -->
       <!-- 5. LA GALLARETA                               -->
       <!-- ─────────────────────────────────────────────── -->
       <div class="toc-subsection" id="d-gallareta">
@@ -508,15 +623,15 @@
           Cuando en septiembre de 1949 se anunci&oacute; el cierre de diez de las veintiuna plantas tanineras del pa&iacute;s, solo dos f&aacute;bricas sobrevivieron en Santa Fe: Villa Ana y La Gallareta. La Gallareta &mdash;inaugurada en 1906 por los hermanos Harteneck con el bar&oacute;n de Portails&mdash; era la segunda mayor planta de La Forestal en la provincia, con una capacidad de 176,4 toneladas por d&iacute;a y el 11,9% de la participaci&oacute;n total. Su cierre en octubre de 1963 marc&oacute; el fin definitivo de la industria taninera en el norte santafesino.
         </p>
 
-        <div style="margin:1.5rem 0; display:grid; grid-template-columns:1fr 1fr; gap:0.8rem;">
-          <img src="gallareta-obreros-01.png" alt="Obreros de La Forestal frente al establecimiento fabril de La Gallareta" style="max-width:100%; border-radius:6px; border:1px solid var(--rule);">
-          <img src="gallareta-obreros-02.png" alt="Trabajadores del establecimiento de La Gallareta" style="max-width:100%; border-radius:6px; border:1px solid var(--rule);">
-        </div>
-        <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Obreros de La Forestal en La Gallareta</p>
-
         <div class="doc-carousel" id="gallareta-carousel">
           <div class="doc-carousel-viewport">
             <div class="doc-carousel-track" id="gallareta-track">
+              <div class="doc-carousel-slide">
+                <img src="gallareta-obreros-02.png" alt="Trabajadores del establecimiento de La Gallareta">
+              </div>
+              <div class="doc-carousel-slide">
+                <img src="gallareta-obreros-01.png" alt="Obreros de La Forestal frente al establecimiento fabril de La Gallareta" style="max-height:55vh;">
+              </div>
               <div class="doc-carousel-slide">
                 <img src="gallareta-cierre-01.png" alt="Nota de prensa sobre el cierre de La Gallareta (1)">
               </div>
@@ -530,8 +645,10 @@
           <div class="doc-carousel-dots" id="gallareta-dots">
             <button class="doc-carousel-dot active" data-slide="0"></button>
             <button class="doc-carousel-dot" data-slide="1"></button>
+            <button class="doc-carousel-dot" data-slide="2"></button>
+            <button class="doc-carousel-dot" data-slide="3"></button>
           </div>
-          <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Prensa sobre el cierre de La Gallareta</p>
+          <p style="font-size:0.72rem; color:var(--muted); margin-top:0.4rem; text-align:center;">Obreros y prensa sobre La Gallareta</p>
         </div>
 
         <h4>La primera amenaza (1957)</h4>
