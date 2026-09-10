@@ -177,6 +177,22 @@
       </div>
 
       <h3>La toma de La Gallareta SAICA (1972)</h3>
+
+      <div class="img-carousel" id="carousel-gallareta" style="margin:2rem 0;">
+        <div class="img-carousel-track">
+          <img src="gallareta-obreros-01.png" alt="Obreros de La Gallareta (1)" style="min-height:50vh; object-fit:contain; background:var(--surface-2);">
+          <img src="gallareta-obreros-02.png" alt="Obreros de La Gallareta (2)" style="min-height:50vh; object-fit:contain; background:var(--surface-2);">
+          <img src="crisis-gallareta.png" alt="Crisis en La Gallareta" style="min-height:50vh; object-fit:contain; background:var(--surface-2);">
+        </div>
+        <button class="img-carousel-btn prev" aria-label="Anterior">&#8592;</button>
+        <button class="img-carousel-btn next" aria-label="Siguiente">&#8594;</button>
+      </div>
+      <div class="img-carousel-dots" data-carousel="carousel-gallareta">
+        <button class="img-carousel-dot active" data-slide="0"></button>
+        <button class="img-carousel-dot" data-slide="1"></button>
+        <button class="img-carousel-dot" data-slide="2"></button>
+      </div>
+
       <p>
         Tres a&ntilde;os despu&eacute;s del Ocampazo, la historia se repiti&oacute;. La Gallareta SAICA &mdash;f&aacute;brica de acoplados para camiones, &uacute;nica fuente de trabajo en el pueblo&mdash; estaba paralizada por un conflicto laboral. Desde el 21 de abril de 1972, los obreros ocuparon la f&aacute;brica. Los dirigentes sindicales de la UOM-La Gallareta &mdash;Federico Bar&uacute; (secretario general), &Aacute;ngel Marsuzi (secretario adjunto), Armando Monz&oacute;n (actas), Ram&oacute;n Monz&oacute;n Real (tesorero)&mdash;, junto a Agust&iacute;n Roteia, Atilio Valdez y Guillermo Constantino del Centro de Empleados de Comercio, encabezaron la protesta. Exig&iacute;an el pago de la segunda quincena de marzo y la primera de abril.
       </p>
@@ -231,6 +247,22 @@
       <div class="toc-subsection" id="e-tucuman">
 
         <h3>La crisis azucarera y la promesa de la dictadura</h3>
+
+        <div class="img-carousel" id="carousel-tucuman">
+          <div class="img-carousel-track">
+            <img src="tucuman-1.png" alt="Crisis azucarera en Tucum&aacute;n (1)">
+            <img src="tucuman-2.png" alt="Crisis azucarera en Tucum&aacute;n (2)">
+            <img src="tucuman-3.png" alt="Cierre de ingenios en Tucum&aacute;n">
+          </div>
+          <button class="img-carousel-btn prev" aria-label="Anterior">&#8592;</button>
+          <button class="img-carousel-btn next" aria-label="Siguiente">&#8594;</button>
+        </div>
+        <div class="img-carousel-dots" data-carousel="carousel-tucuman">
+          <button class="img-carousel-dot active" data-slide="0"></button>
+          <button class="img-carousel-dot" data-slide="1"></button>
+          <button class="img-carousel-dot" data-slide="2"></button>
+        </div>
+
         <p>
           Mientras La Forestal completaba su retirada del norte santafesino —el cierre de La Gallareta en 1963 fue el último acto—, a 600 kilómetros al noroeste se gestaba una catástrofe de proporciones análogas. La agro-industria azucarera era la principal actividad económica de Tucumán. En 1965, una cosecha exitosa produjo aproximadamente 1.211.000 toneladas a nivel nacional y en 1966 existía un excedente de 405.000 toneladas sin vender. La provincia entraba en una nueva crisis de superproducción que se manifestó en graves conflictos sociales.
         </p>
@@ -367,5 +399,40 @@
 
 <script src="js/shared.js"></script>
 <script>setupSectionToc('sE');</script>
+<script>
+function initImgCarousel(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const track = el.querySelector('.img-carousel-track');
+  const slides = el.querySelectorAll('.img-carousel-track img');
+  const btnPrev = el.querySelector('.img-carousel-btn.prev');
+  const btnNext = el.querySelector('.img-carousel-btn.next');
+  const dotsContainer = document.querySelector('.img-carousel-dots[data-carousel="' + id + '"]');
+  const dots = dotsContainer ? dotsContainer.querySelectorAll('.img-carousel-dot') : [];
+  let current = 0;
+
+  function goTo(n) {
+    current = ((n % slides.length) + slides.length) % slides.length;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dots.forEach((d, i) => d.classList.toggle('active', i === current));
+  }
+
+  if (btnPrev) btnPrev.addEventListener('click', () => goTo(current - 1));
+  if (btnNext) btnNext.addEventListener('click', () => goTo(current + 1));
+  dots.forEach(d => d.addEventListener('click', () => goTo(parseInt(d.dataset.slide))));
+
+  let startX = 0;
+  el.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+  el.addEventListener('touchend', e => {
+    const diff = startX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) goTo(diff > 0 ? current + 1 : current - 1);
+  }, { passive: true });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  initImgCarousel('carousel-gallareta');
+  initImgCarousel('carousel-tucuman');
+});
+</script>
 </body>
 </html>
