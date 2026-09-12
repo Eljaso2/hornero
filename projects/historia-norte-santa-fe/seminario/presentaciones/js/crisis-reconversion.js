@@ -37,6 +37,9 @@ setupDocCarousel('guillermina-carousel');
 setupDocCarousel('propuestas-carousel');
 setupDocCarousel('gallareta-carousel');
 setupDocCarousel('despoblamiento-carousel');
+setupDocCarousel('tucuman-carousel');
+setupDocCarousel('zarrilli-toma-carousel');
+setupDocCarousel('ley1954-carousel');
 
 // ---- Section TOC scroll-spy ----
 setupSectionToc('sD');
