@@ -40,6 +40,7 @@ setupDocCarousel('despoblamiento-carousel');
 setupDocCarousel('tucuman-carousel');
 setupDocCarousel('zarrilli-toma-carousel');
 setupDocCarousel('ley1954-carousel');
+setupDocCarousel('va-acevedo-carousel');
 
 // ---- Section TOC scroll-spy ----
 setupSectionToc('sD');
