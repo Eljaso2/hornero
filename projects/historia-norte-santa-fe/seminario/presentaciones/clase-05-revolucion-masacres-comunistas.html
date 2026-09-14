@@ -604,7 +604,7 @@
       </p>
     </div>
 
-    <!-- TEXTO 2: Córdoba y Villar -->
+    <!-- TEXTO 2: Córdoba y Villar — CON MAPA -->
     <div class="sidebar-card-inline" style="border-left:4px solid var(--amber); margin-top:1.5rem;">
       <div class="sidebar-card-label">Texto 2</div>
       <h4 style="font-family:var(--disp); font-weight:700; font-size:1.1rem; color:var(--text); margin:0.5rem 0 0.4rem;">El rev&eacute;s de la trama. Dos asesinatos caucheros</h4>
@@ -614,11 +614,129 @@
       <div style="margin-top:0.8rem; padding-top:0.8rem; border-top:1px solid var(--rule);">
         <span class="badge badge-accent">Violencia empresarial</span>
         <span class="badge badge-purple" style="margin-left:0.3rem;">Chaco y Amazon&iacute;a</span>
+        <span class="badge badge-rose" style="margin-left:0.3rem;">Pueblos pano-hablantes</span>
         <span class="badge badge-dim" style="margin-left:0.3rem;">Siglo XIX&ndash;XX</span>
       </div>
+
+      <!-- MAPA ALTO ENVIRA -->
+      <div style="margin-top:1.2rem; border:1px solid var(--rule); border-radius:8px; overflow:hidden; background:var(--surface-2);">
+        <div style="padding:0.6rem 1rem; border-bottom:1px solid var(--rule); display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.18em; font-weight:700; color:var(--amber);">Zona del Alto Envira &mdash; Acre (Brasil) / frontera Per&uacute;</span>
+          <span style="font-family:var(--body); font-size:0.6rem; color:var(--muted);">~9&deg;30&prime;S, 72&deg;30&prime;W</span>
+        </div>
+        <svg viewBox="0 0 620 480" xmlns="http://www.w3.org/2000/svg" style="display:block; width:100%; height:auto;">
+          <defs>
+            <radialGradient id="jungle" cx="50%" cy="50%" r="70%">
+              <stop offset="0%" stop-color="#2a3a1a" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#1a2810" stop-opacity="0.15"/>
+            </radialGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+
+          <!-- Fondo -->
+          <rect width="620" height="480" fill="#1e1a15" rx="0"/>
+
+          <!-- Límites: aprox lat -7.5 a -11, lon -74 a -69 -->
+          <!-- Mapa simplificado de la región Alto Envira / Purús -->
+
+          <!-- Territorio brasileño (Acre) -->
+          <path d="M30,30 L590,30 L590,450 L30,450 Z" fill="none" stroke="#3a332d" stroke-width="0.5" stroke-dasharray="4,4"/>
+
+          <!-- Frontera Brasil-Perú (aprox) -->
+          <path d="M60,30 C80,120 50,200 70,280 C90,350 55,420 80,450" fill="none" stroke="var(--amber)" stroke-width="2" stroke-dasharray="8,4" opacity="0.7"/>
+          <text x="25" y="240" font-family="var(--body)" font-size="10" fill="var(--amber)" opacity="0.6" transform="rotate(-90,25,240)">PER&Uacute;</text>
+          <text x="595" y="240" font-family="var(--body)" font-size="10" fill="var(--text-dim)" opacity="0.4" transform="rotate(90,595,240)">BRASIL (Acre)</text>
+
+          <!-- Selva / vegetación de fondo -->
+          <rect x="60" y="30" width="530" height="420" fill="url(#jungle)"/>
+
+          <!-- Río Purús (flujo principal, de SW a NE) -->
+          <path d="M120,420 C160,380 200,340 260,300 C320,260 380,220 440,180 C480,155 520,130 570,90" fill="none" stroke="#4a7a9a" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+          <text x="430" y="165" font-family="var(--body)" font-size="11" fill="#4a7a9a" font-weight="600" opacity="0.7">R&iacute;o Pur&uacute;s</text>
+
+          <!-- Río Tarauacá (afluente del Purús) -->
+          <path d="M350,430 C370,390 390,350 400,310 C410,280 400,250 380,220 C360,200 340,220 300,260" fill="none" stroke="#4a7a9a" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <text x="405" y="350" font-family="var(--body)" font-size="9" fill="#4a7a9a" opacity="0.5">R&iacute;o Tarauac&aacute;</text>
+
+          <!-- Río Envira (afluente del Tarauacá) — ZONA CLAVE -->
+          <path d="M180,380 C200,350 220,320 240,290 C260,260 280,240 300,230 C320,225 310,260 280,290" fill="none" stroke="#5a9aba" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+          <!-- Alto Envira (tramo superior) -->
+          <path d="M130,200 C145,220 160,250 175,280 C185,300 180,330 180,380" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" filter="url(#glow)" opacity="0.9"/>
+          <text x="110" y="185" font-family="var(--disp)" font-size="12" fill="var(--accent)" font-weight="700">Alto Envira</text>
+          <text x="195" y="345" font-family="var(--body)" font-size="9" fill="#5a9aba" opacity="0.6">R&iacute;o Envira</text>
+
+          <!-- TI Kaxinawá do Alto Envira -->
+          <ellipse cx="155" cy="310" rx="55" ry="65" fill="var(--accent)" fill-opacity="0.08" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="5,3" opacity="0.7"/>
+          <text x="98" y="395" font-family="var(--body)" font-size="8.5" fill="var(--accent)" opacity="0.7">TI Kaxinaw&aacute;</text>
+          <text x="98" y="407" font-family="var(--body)" font-size="8.5" fill="var(--accent)" opacity="0.7">Alto Envira</text>
+
+          <!-- TI Kaxinawá do Rio Humaitá -->
+          <ellipse cx="320" cy="180" rx="45" ry="40" fill="var(--amber)" fill-opacity="0.06" stroke="var(--amber)" stroke-width="1" stroke-dasharray="5,3" opacity="0.5"/>
+          <text x="280" y="172" font-family="var(--body)" font-size="8" fill="var(--amber)" opacity="0.5">TI Kaxinaw&aacute;</text>
+          <text x="280" y="183" font-family="var(--body)" font-size="8" fill="var(--amber)" opacity="0.5">Humait&aacute;</text>
+
+          <!-- TI Alto Rio Purús -->
+          <ellipse cx="240" cy="100" rx="70" ry="50" fill="var(--amber)" fill-opacity="0.05" stroke="var(--amber)" stroke-width="1" stroke-dasharray="5,3" opacity="0.4"/>
+          <text x="195" y="95" font-family="var(--body)" font-size="8" fill="var(--amber)" opacity="0.4">TI Alto R&iacute;o Pur&uacute;s</text>
+
+          <!-- Punto: Enclaves caucheros (Asesinatos) -->
+          <circle cx="155" cy="290" r="6" fill="var(--accent)" opacity="0.9" filter="url(#glow)"/>
+          <circle cx="155" cy="290" r="3" fill="#fff" opacity="0.9"/>
+          <text x="168" y="285" font-family="var(--disp)" font-size="10" fill="var(--accent)" font-weight="700">Enclaves caucheros</text>
+          <text x="168" y="298" font-family="var(--body)" font-size="8.5" fill="var(--text-dim)" opacity="0.7">Asesinatos de ind&iacute;genas pano-hablantes</text>
+
+          <!-- Punto: Seringales -->
+          <circle cx="200" cy="350" r="4" fill="var(--amber)" opacity="0.7"/>
+          <text x="210" y="353" font-family="var(--body)" font-size="8" fill="var(--amber)" opacity="0.6">Seringales (habilitaci&oacute;n por deuda)</text>
+
+          <!-- Punto: Feijó (municipio) -->
+          <rect x="395" y="318" width="5" height="5" fill="var(--text-dim)" opacity="0.6" transform="rotate(45,397,320)"/>
+          <text x="408" y="323" font-family="var(--body)" font-size="9" fill="var(--text-dim)" opacity="0.6">Feij&oacute;</text>
+
+          <!-- Punto: Envira (municipio) -->
+          <rect x="460" y="268" width="5" height="5" fill="var(--text-dim)" opacity="0.6" transform="rotate(45,462,270)"/>
+          <text x="473" y="273" font-family="var(--body)" font-size="9" fill="var(--text-dim)" opacity="0.6">Envira</text>
+
+          <!-- Leyenda pueblos pano-hablantes -->
+          <g transform="translate(400,380)">
+            <rect x="0" y="0" width="190" height="70" rx="4" fill="var(--ground)" stroke="var(--rule)" stroke-width="0.5" opacity="0.9"/>
+            <text x="8" y="16" font-family="var(--body)" font-size="8" fill="var(--amber)" font-weight="700" letter-spacing="0.1em">PUEBLOS PANO-HABLANTES</text>
+            <circle cx="14" cy="30" r="3" fill="var(--accent)" opacity="0.8"/>
+            <text x="22" y="33" font-family="var(--body)" font-size="8" fill="var(--text-dim)">Kaxinaw&aacute; / Huni Kuin (cachinahuas)</text>
+            <circle cx="14" cy="44" r="3" fill="var(--amber)" opacity="0.6"/>
+            <text x="22" y="47" font-family="var(--body)" font-size="8" fill="var(--text-dim)">Ashaninka, Yaminawa, Yawanaw&aacute;</text>
+            <circle cx="14" cy="58" r="3" fill="var(--text-dim)" opacity="0.4"/>
+            <text x="22" y="61" font-family="var(--body)" font-size="8" fill="var(--text-dim)">Grupos aislados (&laquo;isolados&raquo;)</text>
+          </g>
+
+          <!-- Norte -->
+          <g transform="translate(570,440)">
+            <line x1="0" y1="10" x2="0" y2="-15" stroke="var(--text-dim)" stroke-width="1" opacity="0.5"/>
+            <polygon points="0,-18 -4,-10 4,-10" fill="var(--text-dim)" opacity="0.5"/>
+            <text x="-4" y="-22" font-family="var(--body)" font-size="9" fill="var(--text-dim)" opacity="0.5">N</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Explicación del mapa -->
       <p style="font-size:0.82rem; line-height:1.6; color:var(--text-dim); margin-top:0.8rem;">
-        Explora dos casos de asesinatos en el contexto de los enclaves caucheros del Chaco y la Amazon&iacute;a. La violencia no fue un exceso accidental sino una herramienta estructural del capitalismo extractivo en las selvas: el terror como mecanismo de disciplinamiento de la mano de obra ind&iacute;gena. El &laquo;rev&eacute;s de la trama&raquo; alude a lo que la narrativa oficial del progreso cauchero oculta: la sangre que sustent&oacute; la acumulaci&oacute;n.
+        El <strong>Alto Envira</strong> es el tramo superior del r&iacute;o Envira, afluente del Tarauac&aacute; que desemboca en el Pur&uacute;s, en el estado de <strong>Acre (Brasil)</strong>, junto a la frontera con Per&uacute;. La <strong>Terra Indígena Kaxinaw&aacute; do Alto Envira</strong> (~167.000 ha) alberga al pueblo Huni Kuin, pano-hablantes que durante la &eacute;poca cauchera fueron esclavizados y sometidos a violencia sistem&aacute;tica por los caucheiros y seringalistas.
       </p>
+
+      <div style="margin-top:0.8rem; padding:0.8rem; background:var(--surface-2); border-radius:6px; border-left:3px solid var(--accent);">
+        <div style="font-family:var(--disp); font-weight:700; font-size:0.85rem; color:var(--accent);">Los cachinahuas (Kaxinaw&aacute; / Huni Kuin)</div>
+        <p style="font-size:0.82rem; line-height:1.6; color:var(--text-dim); margin-top:0.3rem;">
+          Pueblo <strong>pano-hablante</strong> &mdash;lengua de la familia pano, una de las principales de la Amazon&iacute;a occidental&ndash;. <em>Huni Kuin</em> significa &laquo;la gente verdadera&raquo; en hatxã kuin. &laquo;Cachinahua/Kaxinaw&aacute;&raquo; es el ex&oacute;nimo. Durante la &eacute;poca cauchera: esclavitud, desplazamiento forzado, mortandad. La lengua y la cultura como forma de resistencia.
+        </p>
+      </div>
+
+      <div style="margin-top:0.8rem; padding:0.8rem; background:var(--surface-2); border-radius:6px; border-left:3px solid var(--amber);">
+        <div style="font-family:var(--disp); font-weight:700; font-size:0.85rem; color:var(--amber);">&laquo;El rev&eacute;s de la trama&raquo;</div>
+        <p style="font-size:0.82rem; line-height:1.6; color:var(--text-dim); margin-top:0.3rem;">
+          Dos asesinatos en enclaves caucheros. La violencia no fue un exceso accidental sino una herramienta estructural del capitalismo extractivo: el <strong>terror como mecanismo de disciplinamiento</strong> de la mano de obra ind&iacute;gena. El t&iacute;tulo alude a lo que la narrativa del progreso cauchero oculta: la sangre que sustent&oacute; la acumulaci&oacute;n.
+        </p>
+      </div>
+
     </div>
 
     <!-- TEXTO 3: LeGrand — DESARROLLADO -->
