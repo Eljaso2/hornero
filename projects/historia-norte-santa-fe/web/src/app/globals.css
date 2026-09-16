@@ -251,17 +251,75 @@ img { max-width: 100%; height: auto; }
   margin: 0 auto;
 }
 
-/* --- Hero Image --- */
-.hero-image {
+/* --- Hero Destacado (imagen de fondo + volanta + título + bajada) --- */
+.hero-featured {
   width: 100%;
   height: 60vh;
+  min-height: 400px;
   position: relative;
   background-color: #000;
-  background-image: url('/hero.jpg');
   background-size: cover;
   background-position: 50% 35%;
   background-repeat: no-repeat;
   overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-featured-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.25) 50%, rgba(0,0,0,0.1) 100%);
+  z-index: 1;
+}
+.hero-featured-content {
+  position: relative;
+  z-index: 2;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  width: 100%;
+  padding: 3rem var(--pad-x);
+}
+.hero-featured-volanta {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #a08841;
+  margin-bottom: 0.75rem;
+}
+.hero-featured-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #fff;
+  max-width: 18ch;
+  margin-bottom: 1rem;
+}
+.hero-featured-bajada {
+  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+  color: rgba(255,255,255,0.75);
+  max-width: 60ch;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.hero-featured-btn {
+  display: inline-block;
+  background: #a08841;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1.4rem;
+  border: none;
+  border-radius: 0;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.hero-featured-btn:hover {
+  background: #705b28;
+  color: #fff;
 }
 
 /* --- Explore Section (card grid) --- */

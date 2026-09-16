@@ -69,8 +69,19 @@ const sections = [
 export function HomeClient({ counts }: HomeClientProps) {
   return (
     <div>
-      {/* ===== HERO IMAGE (instead of video) ===== */}
-      <div className="hero-image" />
+      {/* ===== HERO DESTACADO ===== */}
+      <div className="hero-featured" style={{ backgroundImage: "url('/hero.jpg')" }}>
+        <div className="hero-featured-overlay" />
+        <div className="hero-featured-content">
+          <span className="hero-featured-volanta">Archivo destacado</span>
+          <h1 className="hero-featured-title">La Forestal y la ocupación del territorio qom</h1>
+          <p className="hero-featured-bajada">
+            Documentos sobre las políticas forestales, los desalojos y la resistencia de las comunidades
+            del norte santafesino durante el siglo XX.
+          </p>
+          <Link href="/catalogo" className="hero-featured-btn">Explorar documento</Link>
+        </div>
+      </div>
 
       {/* ===== EXPLORE SECTION (8 cards: 4 arriba + 4 abajo) ===== */}
       <div className="explore-section">
