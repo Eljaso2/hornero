@@ -129,20 +129,77 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
         {doc.archivos?.length > 0 && (
           <div style={{ marginBottom: '2rem' }}>
             <div style={{ fontFamily: 'var(--body)', fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '0.2em', fontWeight: 700, color: 'var(--amber)', marginBottom: '0.6rem' }}>Archivos digitales</div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(250px, 1fr))', gap: '1rem' }}>
-              {doc.archivos.map((archivo: any, i: number) => (
-                <div key={i} style={{ background: 'var(--surface)', border: '1px solid var(--rule)', borderRadius: 8, overflow: 'hidden' }}>
-                  {archivo.asset?.url && archivo.asset?.metadata?.dimensions && (
+            {doc.archivos.map((archivo: any, i: number) => {
+              const url = archivo.asset?.url
+              if (!url) return null
+              const isImage = archivo.asset?.metadata?.dimensions
+              const isPdf = url.endsWith('.pdf') || archivo.asset?.originalFilename?.endsWith('.pdf')
+
+              if (isImage) {
+                return (
+                  <div key={i} style={{ background: 'var(--surface)', border: '1px solid var(--rule)', borderRadius: 8, overflow: 'hidden', marginBottom: '1rem' }}>
                     <img
-                      src={archivo.asset.url}
+                      src={url}
                       alt={doc.titulo}
-                      style={{ width: '100%', height: 'auto', display: 'block' }}
+                      style={{ width: '100%', height: 'auto', display: 'block', maxHeight: '80vh', objectFit: 'contain' }}
                       loading="lazy"
                     />
-                  )}
+                  </div>
+                )
+              }
+
+              if (isPdf) {
+                return (
+                  <div key={i} style={{ marginBottom: '1.5rem' }}>
+                    {/* PDF viewer */}
+                    <div style={{ background: 'var(--surface)', border: '1px solid var(--rule)', borderRadius: 8, overflow: 'hidden' }}>
+                      <iframe
+                        src={url}
+                        style={{ width: '100%', height: '70vh', border: 'none', display: 'block' }}
+                        title={archivo.asset?.originalFilename || 'PDF'}
+                      />
+                    </div>
+                    {/* Download link */}
+                    <a
+                      href={url}
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
+                        marginTop: '0.6rem', fontSize: '0.82rem', fontWeight: 600,
+                        color: 'var(--accent)', textDecoration: 'none',
+                        fontFamily: 'var(--body)',
+                      }}
+                    >
+                      📥 Descargar {archivo.asset?.originalFilename || 'PDF'}
+                    </a>
+                  </div>
+                )
+              }
+
+              // Other files (doc, zip, etc.) — download link only
+              return (
+                <div key={i} style={{ marginBottom: '0.8rem' }}>
+                  <a
+                    href={url}
+                    download
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
+                      fontSize: '0.88rem', fontWeight: 600,
+                      color: 'var(--accent)', textDecoration: 'none',
+                      background: 'var(--surface)', border: '1px solid var(--rule)',
+                      borderRadius: 8, padding: '0.8rem 1.2rem',
+                      fontFamily: 'var(--body)',
+                    }}
+                  >
+                    📎 {archivo.asset?.originalFilename || 'Descargar archivo'}
+                  </a>
                 </div>
-              ))}
-            </div>
+              )
+            })}
           </div>
         )}
 
