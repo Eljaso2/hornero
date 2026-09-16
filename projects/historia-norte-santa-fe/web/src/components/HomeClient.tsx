@@ -2,9 +2,30 @@
 
 import Link from 'next/link'
 import { icons } from './Icons'
+import { urlFor } from '@/lib/sanity'
+
+interface HeroData {
+  destacadoVolanta?: string
+  destacadoTitulo?: string
+  destacadoBajada?: string
+  destacadoImagen?: {
+    asset?: { _id: string; url: string; metadata?: { dimensions?: { width: number; height: number } } }
+    hotspot?: any
+  }
+  destacadoDocumento?: {
+    _id: string
+    titulo: string
+    slug: { current: string }
+    descripcion?: string
+    archivos?: Array<{
+      asset?: { _id: string; url: string; metadata?: { dimensions?: { width: number; height: number } } }
+    }>
+  }
+}
 
 interface HomeClientProps {
   counts: { documentos: number; narrativas: number; actores: number }
+  hero: HeroData | null
 }
 
 const sections = [
@@ -66,24 +87,64 @@ const sections = [
   },
 ]
 
-export function HomeClient({ counts }: HomeClientProps) {
+/* Resolve hero image URL — custom image takes priority, then document's first archivo */
+function getHeroImageUrl(hero: HeroData): string | null {
+  if (hero.destacadoImagen?.asset?.url) {
+    return urlFor(hero.destacadoImagen).width(1200).height(900).fit('crop').crop('entropy').url()
+  }
+  if (hero.destacadoDocumento?.archivos?.[0]?.asset?.url) {
+    return urlFor(hero.destacadoDocumento.archivos[0]).width(1200).height(900).fit('crop').crop('entropy').url()
+  }
+  return null
+}
+
+export function HomeClient({ counts, hero }: HomeClientProps) {
+  const doc = hero?.destacadoDocumento
+  const heroImageUrl = doc ? getHeroImageUrl(hero) : null
+
   return (
     <div>
       {/* ===== HERO DESTACADO ===== */}
-      <div className="hero-featured">
-        <div className="hero-featured-text">
-          <span className="hero-featured-volanta">Archivo destacado</span>
-          <h1 className="hero-featured-title">La Forestal y la ocupación del territorio qom</h1>
-          <p className="hero-featured-bajada">
-            Documentos sobre las políticas forestales, los desalojos y la resistencia de las comunidades
-            del norte santafesino durante el siglo XX.
-          </p>
-          <Link href="/catalogo" className="hero-featured-btn">Explorá este documento</Link>
+      {doc ? (
+        <div className="hero-featured">
+          <div className="hero-featured-text">
+            <span className="hero-featured-volanta">
+              {hero.destacadoVolanta || 'Archivo destacado'}
+            </span>
+            <h1 className="hero-featured-title">
+              {hero.destacadoTitulo || doc.titulo}
+            </h1>
+            <p className="hero-featured-bajada">
+              {hero.destacadoBajada || doc.descripcion}
+            </p>
+            <Link href={`/documento/${doc.slug.current}`} className="hero-featured-btn">
+              Explorá este documento
+            </Link>
+          </div>
+          {heroImageUrl && (
+            <div className="hero-featured-image">
+              <img src={heroImageUrl} alt={hero.destacadoTitulo || doc.titulo} />
+            </div>
+          )}
         </div>
-        <div className="hero-featured-image">
-          <img src="/hero-featured.jpg" alt="La Forestal" />
+      ) : (
+        /* Fallback: hero estático cuando no hay documento destacado configurado */
+        <div className="hero-featured">
+          <div className="hero-featured-text">
+            <span className="hero-featured-volanta">Archivo | Documento | 1954</span>
+            <h1 className="hero-featured-title">Vialidad arregla un comodato con los pobladores forestales</h1>
+            <p className="hero-featured-bajada">
+              Cierre y crisis de La Forestal, éxodo de pueblos del norte santafesino, conflicto por la
+              distribución de tierras. El cierre de Villa Ana y la intervención estatal para garantizar
+              el arraigo de las comunidades afectadas.
+            </p>
+            <Link href="/catalogo" className="hero-featured-btn">Explorá este documento</Link>
+          </div>
+          <div className="hero-featured-image">
+            <img src="/hero-featured.jpg" alt="La Forestal" />
+          </div>
         </div>
-      </div>
+      )}
 
       {/* ===== EXPLORE SECTION (8 cards: 4 arriba + 4 abajo) ===== */}
       <div className="explore-section">

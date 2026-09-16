@@ -60,3 +60,19 @@ export const COUNTS = `{
   "narrativas": count(*[_type == "narrativa"]),
   "actores": count(*[_type == "actor"])
 }`
+
+export const SITE_SETTINGS = `*[_id == "site-settings"][0] {
+  destacadoVolanta,
+  destacadoTitulo,
+  destacadoBajada,
+  "destacadoImagen": destacadoImagen {
+    asset->{ _id, url, metadata { dimensions } },
+    hotspot
+  },
+  "destacadoDocumento": destacadoDocumento->{
+    _id, titulo, slug, descripcion,
+    "archivos": archivos[0]{
+      asset->{ _id, url, metadata { dimensions } }
+    }
+  }
+}`

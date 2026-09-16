@@ -5,6 +5,19 @@ export const structure = structureTool({
     S.list()
       .title('Archivo')
       .items([
+        // --- Sitio (singleton) ---
+        S.listItem()
+          .title('Sitio')
+          .icon(() => '⚙️')
+          .child(
+            S.document()
+              .schemaType('siteSettings')
+              .documentId('site-settings')
+              .title('Configuración del sitio')
+          ),
+
+        S.divider(),
+
         // --- Core documents ---
         S.documentTypeListItem('documento').title('Documentos'),
         S.documentTypeListItem('narrativa').title('Narrativas'),

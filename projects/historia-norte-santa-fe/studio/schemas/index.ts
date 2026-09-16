@@ -1,6 +1,7 @@
 import documento from './documents/documento'
 import narrativa from './documents/narrativa'
 import actor from './documents/actor'
+import siteSettings from './documents/siteSettings'
 
 import region from './taxonomies/region'
 import localidad from './taxonomies/localidad'
@@ -28,6 +29,7 @@ export const schemaTypes = [
   tema,
   formatoSalida,
   // Core documents (last = top of Studio list)
+  siteSettings,
   actor,
   documento,
   narrativa,
