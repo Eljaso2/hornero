@@ -15,20 +15,20 @@ export function RawDataPanel({ fuenteArchivo, referenciaArchivo, datosOriginales
 
   return (
     <div style={{ marginTop: '2rem' }}>
-      <div style={{ fontFamily: 'var(--body)', fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '0.2em', fontWeight: 700, color: 'var(--muted)', marginBottom: '0.6rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+      <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#6c757d', marginBottom: '0.6rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
         🔒 Archivo de origen
       </div>
-      <div style={{ background: 'var(--surface-2)', border: '1px solid var(--rule)', borderRadius: 8, padding: '1.4rem', opacity: 0.9 }}>
+      <div style={{ background: '#f8f9fa', border: '1px solid #dee2e6', padding: '1.4rem' }}>
         {fuenteArchivo && (
           <div style={{ marginBottom: '0.8rem' }}>
-            <span style={{ fontSize: '0.72rem', color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.1em' }}>Fuente: </span>
-            <span style={{ fontSize: '0.88rem', color: 'var(--text-dim)' }}>{fuenteArchivo}</span>
+            <span style={{ fontSize: '0.72rem', color: '#6c757d', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.1em' }}>Fuente: </span>
+            <span style={{ fontSize: '0.88rem', color: '#495057' }}>{fuenteArchivo}</span>
           </div>
         )}
         {referenciaArchivo && (
           <div style={{ marginBottom: '0.8rem' }}>
-            <span style={{ fontSize: '0.72rem', color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.1em' }}>Referencia: </span>
-            <span style={{ fontSize: '0.88rem', color: 'var(--text-dim)' }}>{referenciaArchivo}</span>
+            <span style={{ fontSize: '0.72rem', color: '#6c757d', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.1em' }}>Referencia: </span>
+            <span style={{ fontSize: '0.88rem', color: '#495057' }}>{referenciaArchivo}</span>
           </div>
         )}
         {datosOriginales && datosOriginales.length > 0 && (
