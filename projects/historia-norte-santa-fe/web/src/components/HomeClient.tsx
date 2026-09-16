@@ -42,25 +42,21 @@ export function HomeClient({ counts }: HomeClientProps) {
     <div>
       {/* ===== VIDEO HERO (Digital Benin exact) ===== */}
       <div className="video-hero">
-        <video autoPlay muted loop playsInline>
-          <source src="/hero.mp4" type="video/mp4" />
-        </video>
-        <div className="video-controls">
-          <button aria-label="Silenciar" onClick={(e) => {
-            const video = document.querySelector('.video-hero video') as HTMLVideoElement
-            if (video) {
-              video.muted = !video.muted
-              e.currentTarget.textContent = video.muted ? '🔇' : '🔊'
-            }
-          }}>🔇</button>
-          <button aria-label="Pausar" onClick={(e) => {
-            const video = document.querySelector('.video-hero video') as HTMLVideoElement
-            if (video) {
-              if (video.paused) { video.play(); e.currentTarget.textContent = '⏸' }
-              else { video.pause(); e.currentTarget.textContent = '▶' }
-            }
-          }}>⏸</button>
-        </div>
+        <iframe
+          src="https://www.youtube.com/embed/mkNnaGz3UpM?autoplay=1&mute=1&loop=1&playlist=mkNnaGz3UpM&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
+          title="Video"
+          allow="autoplay; encrypted-media"
+          allowFullScreen
+          style={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            width: '100%',
+            height: '100%',
+            border: 0,
+            objectFit: 'cover',
+          }}
+        />
       </div>
 
       {/* ===== EXPLORE SECTION (card grid, Digital Benin exact) ===== */}
