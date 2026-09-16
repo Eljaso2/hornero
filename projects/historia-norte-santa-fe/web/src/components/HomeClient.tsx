@@ -9,30 +9,58 @@ interface HomeClientProps {
 const sections = [
   {
     href: '/catalogo',
-    title: 'Catálogo',
+    title: 'Archivo',
     desc: 'Explorá los documentos por región, período, tipo o tema. Filtros cruzados para investigadores.',
     icon: '📋',
     headerClass: 'light-primary',
   },
   {
-    href: '/narrativas',
-    title: 'Narrativas',
-    desc: 'Historias cortas que contextualizan los documentos. La memoria del norte contada.',
-    icon: '📖',
+    href: '/instituciones',
+    title: 'Instituciones',
+    desc: 'Instituciones que alojan material de archivo del norte santafesino.',
+    icon: '🏛️',
     headerClass: 'dark-primary',
+  },
+  {
+    href: '/pueblos',
+    title: 'Pueblos',
+    desc: 'Comunidades y pueblos del norte de Santa Fe: su historia, su territorio, su memoria.',
+    icon: '🏘️',
+    headerClass: 'light-primary',
   },
   {
     href: '/actores',
     title: 'Actores',
     desc: 'Empresas, sindicatos, fuerzas represivas, investigadores. Quiénes son y qué roles cumplieron.',
     icon: '👥',
+    headerClass: 'dark-primary',
+  },
+  {
+    href: '/mapa',
+    title: 'Mapa',
+    desc: 'Explorá el territorio del norte santafesino. Localidades, regiones, sitios de memoria.',
+    icon: '🗺️',
     headerClass: 'light-primary',
   },
   {
-    href: '/seminario',
-    title: 'Presentaciones',
-    desc: 'Las presentaciones interactivas del seminario: mapas, cronologías, visualizaciones.',
-    icon: '🗺️',
+    href: '/historia-oral',
+    title: 'Historia Oral',
+    desc: 'Testimonios y tradiciones orales que transmiten la memoria viva de las comunidades.',
+    icon: '🎙️',
+    headerClass: 'dark-primary',
+  },
+  {
+    href: '/tiempo',
+    title: 'Tiempo',
+    desc: 'Cronología y líneas de tiempo de los procesos históricos del norte santafesino.',
+    icon: '⏳',
+    headerClass: 'light-primary',
+  },
+  {
+    href: '/objetos',
+    title: 'Objetos',
+    desc: 'Objetos materiales que cuentan la historia: herramientas, documentos, fotografías.',
+    icon: '📦',
     headerClass: 'dark-primary',
   },
 ]
@@ -40,19 +68,12 @@ const sections = [
 export function HomeClient({ counts }: HomeClientProps) {
   return (
     <div>
-      {/* ===== VIDEO HERO ===== */}
-      <div className="video-hero">
-        <iframe
-          src="https://www.youtube.com/embed/mkNnaGz3UpM?autoplay=1&mute=1&loop=1&playlist=mkNnaGz3UpM&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
-          title="Video"
-          allow="autoplay; encrypted-media"
-          allowFullScreen
-        />
-      </div>
+      {/* ===== HERO IMAGE (instead of video) ===== */}
+      <div className="hero-image" />
 
-      {/* ===== EXPLORE SECTION (card grid, Digital Benin exact) ===== */}
+      {/* ===== EXPLORE SECTION (8 cards: 4 arriba + 4 abajo) ===== */}
       <div className="explore-section">
-        <h2 className="explore-title">Explorar Historia del Norte</h2>
+        <h2 className="explore-title">Explorar</h2>
         <div className="card-grid">
           {sections.map((section) => (
             <Link key={section.href} href={section.href} style={{ textDecoration: 'none', color: 'inherit' }}>
@@ -77,15 +98,10 @@ export function HomeClient({ counts }: HomeClientProps) {
         </div>
       </div>
 
-      {/* ===== ABOUT SECTION (Digital Benin two-column) ===== */}
+      {/* ===== ABOUT SECTION ===== */}
       <div className="about-section">
         <div className="about-grid">
           <div className="about-image-col">
-            <img
-              src="https://cdn.sanity.io/images/06aqvaal/production/about-norte-santa-fe.jpg"
-              alt="Norte de Santa Fe"
-              style={{ display: 'block' }}
-            />
             <div className="about-caption">
               Archivo documental del Seminario Permanente de Historia del Norte de Santa Fe.
             </div>
@@ -113,25 +129,7 @@ export function HomeClient({ counts }: HomeClientProps) {
         </div>
       </div>
 
-      {/* ===== STATS BAR ===== */}
-      <div style={{ padding: '2rem 0', borderTop: '1px solid #dee2e6', maxWidth: 'var(--max-w)', margin: '0 auto', paddingLeft: 'var(--pad-x)', paddingRight: 'var(--pad-x)' }}>
-        <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap', justifyContent: 'center', fontSize: '1.1rem', color: '#6c757d' }}>
-          <div style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '2rem', fontWeight: 800, color: '#212529' }}>{counts.documentos}</div>
-            <div style={{ fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.15em' }}>Documentos</div>
-          </div>
-          <div style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '2rem', fontWeight: 800, color: '#212529' }}>{counts.narrativas}</div>
-            <div style={{ fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.15em' }}>Narrativas</div>
-          </div>
-          <div style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '2rem', fontWeight: 800, color: '#212529' }}>{counts.actores}</div>
-            <div style={{ fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.15em' }}>Actores</div>
-          </div>
-        </div>
-      </div>
-
-      {/* ===== FOOTER (Digital Benin exact) ===== */}
+      {/* ===== FOOTER ===== */}
       <footer className="footer">
         <div className="footer-inner">
           <div className="footer-grid">
@@ -140,15 +138,17 @@ export function HomeClient({ counts }: HomeClientProps) {
             </div>
             <div className="footer-col">
               <div className="footer-col-title">EXPLORAR</div>
-              <Link href="/catalogo">Catálogo</Link>
-              <Link href="/narrativas">Narrativas</Link>
+              <Link href="/catalogo">Archivo</Link>
+              <Link href="/instituciones">Instituciones</Link>
+              <Link href="/pueblos">Pueblos</Link>
               <Link href="/actores">Actores</Link>
             </div>
             <div className="footer-col">
-              <div className="footer-col-title">SEMINARIO</div>
-              <Link href="/seminario">Presentaciones</Link>
-              <Link href="/claves">Claves Forestal</Link>
-              <Link href="/concesion">Concesión El Amargo</Link>
+              <div className="footer-col-title">EXPLORAR</div>
+              <Link href="/mapa">Mapa</Link>
+              <Link href="/historia-oral">Historia Oral</Link>
+              <Link href="/tiempo">Tiempo</Link>
+              <Link href="/objetos">Objetos</Link>
             </div>
             <div className="footer-col">
               <div className="footer-col-title">INFO</div>
