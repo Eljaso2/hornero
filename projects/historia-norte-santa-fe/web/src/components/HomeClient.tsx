@@ -70,9 +70,8 @@ export function HomeClient({ counts }: HomeClientProps) {
   return (
     <div>
       {/* ===== HERO DESTACADO ===== */}
-      <div className="hero-featured" style={{ backgroundImage: "url('/hero.jpg')" }}>
-        <div className="hero-featured-overlay" />
-        <div className="hero-featured-content">
+      <div className="hero-featured">
+        <div className="hero-featured-text">
           <span className="hero-featured-volanta">Archivo destacado</span>
           <h1 className="hero-featured-title">La Forestal y la ocupación del territorio qom</h1>
           <p className="hero-featured-bajada">
@@ -80,6 +79,9 @@ export function HomeClient({ counts }: HomeClientProps) {
             del norte santafesino durante el siglo XX.
           </p>
           <Link href="/catalogo" className="hero-featured-btn">Explorá este documento</Link>
+        </div>
+        <div className="hero-featured-image">
+          <img src="/hero-featured.jpg" alt="La Forestal" />
         </div>
       </div>
 
