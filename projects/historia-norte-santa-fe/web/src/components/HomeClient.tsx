@@ -42,21 +42,33 @@ export function HomeClient({ counts }: HomeClientProps) {
     <div>
       {/* ===== VIDEO HERO (Digital Benin exact) ===== */}
       <div className="video-hero">
-        <iframe
-          src="https://www.youtube.com/embed/mkNnaGz3UpM?autoplay=1&mute=1&loop=1&playlist=mkNnaGz3UpM&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
-          title="Video"
-          allow="autoplay; encrypted-media"
-          allowFullScreen
-          style={{
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            width: '100%',
-            height: '100%',
-            border: 0,
-            objectFit: 'cover',
-          }}
-        />
+        <div style={{
+          position: 'absolute',
+          top: '50%',
+          left: '50%',
+          width: '100vw',
+          height: '56.25vw', /* 16:9 */
+          minHeight: '100%',
+          minWidth: '177.78vh', /* 16:9 inverse */
+          transform: 'translate(-50%, -50%)',
+          overflow: 'hidden',
+          pointerEvents: 'none',
+        }}>
+          <iframe
+            src="https://www.youtube.com/embed/mkNnaGz3UpM?autoplay=1&mute=1&loop=1&playlist=mkNnaGz3UpM&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
+            title="Video"
+            allow="autoplay; encrypted-media"
+            allowFullScreen
+            style={{
+              position: 'absolute',
+              top: 0,
+              left: 0,
+              width: '100%',
+              height: '100%',
+              border: 0,
+            }}
+          />
+        </div>
       </div>
 
       {/* ===== EXPLORE SECTION (card grid, Digital Benin exact) ===== */}
