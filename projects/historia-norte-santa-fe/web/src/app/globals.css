@@ -164,7 +164,7 @@ img { max-width: 100%; height: auto; }
   justify-content: space-between;
   transition: top 0.5s ease;
 }
-.menu-overlay.menu-hidden { top: -100vh; }
+.menu-overlay.menu-hidden { top: -100vh; visibility: hidden; }
 .menu-items {
   display: flex;
   flex-wrap: wrap;
@@ -251,17 +251,17 @@ img { max-width: 100%; height: auto; }
   margin: 0 auto;
 }
 
-/* --- Hero Image (replaces video) --- */
+/* --- Hero Image --- */
 .hero-image {
   width: 100%;
   height: 60vh;
   position: relative;
-  background: #000;
-  overflow: hidden;
+  background-color: #000;
   background-image: url('/hero.jpg');
   background-size: cover;
   background-position: 50% 35%;
   background-repeat: no-repeat;
+  overflow: hidden;
 }
 
 /* --- Explore Section (card grid) --- */
