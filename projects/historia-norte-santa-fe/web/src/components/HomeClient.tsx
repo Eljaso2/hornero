@@ -79,7 +79,7 @@ export function HomeClient({ counts }: HomeClientProps) {
             Documentos sobre las políticas forestales, los desalojos y la resistencia de las comunidades
             del norte santafesino durante el siglo XX.
           </p>
-          <Link href="/catalogo" className="hero-featured-btn">Explorar documento</Link>
+          <Link href="/catalogo" className="hero-featured-btn">Explorá este documento</Link>
         </div>
       </div>
 
