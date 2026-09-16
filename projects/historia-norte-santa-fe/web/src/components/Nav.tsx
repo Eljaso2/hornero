@@ -92,7 +92,20 @@ export function Nav() {
               aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}
             >
               <span style={{ display: 'block' }}>Menú</span>
-              <span className="menu-icon">{menuOpen ? '✕' : '☰'}</span>
+              <span className="menu-icon" style={{ display: 'flex', flexDirection: 'column', gap: '3px', width: '14px' }}>
+                {menuOpen ? (
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="2">
+                    <line x1="1" y1="1" x2="13" y2="13" />
+                    <line x1="13" y1="1" x2="1" y2="13" />
+                  </svg>
+                ) : (
+                  <>
+                    <span style={{ display: 'block', height: '2px', background: 'currentColor', width: '100%' }} />
+                    <span style={{ display: 'block', height: '2px', background: 'currentColor', width: '100%' }} />
+                    <span style={{ display: 'block', height: '2px', background: 'currentColor', width: '100%' }} />
+                  </>
+                )}
+              </span>
             </button>
           </div>
         </div>

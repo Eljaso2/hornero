@@ -129,19 +129,24 @@ img { max-width: 100%; height: auto; }
 }
 .navbar-menu-btn {
   background: none;
-  border: none;
+  border: 1.5px solid rgba(255,255,255,0.5);
   color: var(--white);
   text-decoration: none;
   display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
+  align-items: center;
+  gap: 0.6rem;
   cursor: pointer;
   font-family: var(--font-sans);
-  font-size: 1rem;
-  padding: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0;
+  transition: background 0.15s, border-color 0.15s;
 }
-.navbar-menu-btn:hover { color: var(--primary-hover); }
-.navbar-menu-btn .menu-icon { font-size: 1.4rem; }
+.navbar-menu-btn:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+.navbar-menu-btn .menu-icon { font-size: 1rem; line-height: 1; }
 
 /* --- Menu overlay (Digital Benin full-screen gold menu) --- */
 .menu-overlay {
