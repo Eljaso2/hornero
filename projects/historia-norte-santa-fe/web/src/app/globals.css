@@ -129,7 +129,7 @@ img { max-width: 100%; height: auto; }
 }
 .navbar-menu-btn {
   background: none;
-  border: 1.5px solid rgba(255,255,255,0.5);
+  border: none;
   color: var(--white);
   text-decoration: none;
   display: flex;
@@ -145,7 +145,7 @@ img { max-width: 100%; height: auto; }
   border-radius: 0;
   transition: background 0.15s, border-color 0.15s;
 }
-.navbar-menu-btn:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+.navbar-menu-btn:hover { color: var(--primary-hover); }
 .navbar-menu-btn .menu-icon { font-size: 1rem; line-height: 1; }
 
 /* --- Menu overlay (Digital Benin full-screen gold menu) --- */
