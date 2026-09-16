@@ -81,10 +81,6 @@ export function Nav() {
               const el = e.target as HTMLImageElement
               el.style.display = 'none'
             }} />
-            <span style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
-              <span style={{ fontSize: '15px', fontWeight: 700, color: '#fff' }}>Historia del Norte</span>
-              <span style={{ fontSize: '11px', color: 'rgba(255,255,255,0.6)', marginTop: '2px' }}>de Santa Fe</span>
-            </span>
           </Link>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
             {sectionTitle && (
