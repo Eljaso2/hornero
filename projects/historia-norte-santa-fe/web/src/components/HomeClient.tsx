@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { icons } from './Icons'
 
 interface HomeClientProps {
   counts: { documentos: number; narrativas: number; actores: number }
@@ -11,56 +12,56 @@ const sections = [
     href: '/catalogo',
     title: 'Archivo',
     desc: 'Explorá los documentos por región, período, tipo o tema. Filtros cruzados para investigadores.',
-    icon: '📋',
+    icon: 'archivo',
     headerClass: 'light-primary',
   },
   {
     href: '/instituciones',
     title: 'Instituciones',
     desc: 'Instituciones que alojan material de archivo del norte santafesino.',
-    icon: '🏛️',
+    icon: 'instituciones',
     headerClass: 'dark-primary',
   },
   {
     href: '/pueblos',
     title: 'Pueblos',
     desc: 'Comunidades y pueblos del norte de Santa Fe: su historia, su territorio, su memoria.',
-    icon: '🏘️',
+    icon: 'pueblos',
     headerClass: 'light-primary',
   },
   {
     href: '/actores',
     title: 'Actores',
     desc: 'Empresas, sindicatos, fuerzas represivas, investigadores. Quiénes son y qué roles cumplieron.',
-    icon: '👥',
+    icon: 'actores',
     headerClass: 'dark-primary',
   },
   {
     href: '/mapa',
     title: 'Mapa',
     desc: 'Explorá el territorio del norte santafesino. Localidades, regiones, sitios de memoria.',
-    icon: '🗺️',
+    icon: 'mapa',
     headerClass: 'light-primary',
   },
   {
     href: '/historia-oral',
     title: 'Historia Oral',
     desc: 'Testimonios y tradiciones orales que transmiten la memoria viva de las comunidades.',
-    icon: '🎙️',
+    icon: 'historia-oral',
     headerClass: 'dark-primary',
   },
   {
     href: '/tiempo',
     title: 'Tiempo',
     desc: 'Cronología y líneas de tiempo de los procesos históricos del norte santafesino.',
-    icon: '⏳',
+    icon: 'tiempo',
     headerClass: 'light-primary',
   },
   {
     href: '/objetos',
     title: 'Objetos',
     desc: 'Objetos materiales que cuentan la historia: herramientas, documentos, fotografías.',
-    icon: '📦',
+    icon: 'objetos',
     headerClass: 'dark-primary',
   },
 ]
@@ -79,7 +80,7 @@ export function HomeClient({ counts }: HomeClientProps) {
             <Link key={section.href} href={section.href} style={{ textDecoration: 'none', color: 'inherit' }}>
               <div className="section-card">
                 <div className={`card-img-header ${section.headerClass}`}>
-                  <div className="icon-placeholder">{section.icon}</div>
+                  <div className="icon-placeholder">{icons[section.icon]}</div>
                 </div>
                 <div className="card-body-inner">
                   <div className="list-item">

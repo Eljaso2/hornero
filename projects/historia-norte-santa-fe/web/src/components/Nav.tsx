@@ -3,54 +3,55 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { icons } from './Icons'
 
 const menuSections = [
   {
     href: '/catalogo',
     title: 'Archivo',
-    icon: '📋',
+    icon: 'archivo',
     desc: 'Explorá los documentos por región, período, tipo o tema. Filtros cruzados para investigadores.',
   },
   {
     href: '/instituciones',
     title: 'Instituciones',
-    icon: '🏛️',
+    icon: 'instituciones',
     desc: 'Instituciones que alojan material de archivo del norte santafesino.',
   },
   {
     href: '/pueblos',
     title: 'Pueblos',
-    icon: '🏘️',
+    icon: 'pueblos',
     desc: 'Comunidades y pueblos del norte de Santa Fe: su historia, su territorio, su memoria.',
   },
   {
     href: '/actores',
     title: 'Actores',
-    icon: '👥',
+    icon: 'actores',
     desc: 'Empresas, sindicatos, fuerzas represivas, investigadores. Quiénes son y qué roles cumplieron.',
   },
   {
     href: '/mapa',
     title: 'Mapa',
-    icon: '🗺️',
+    icon: 'mapa',
     desc: 'Explorá el territorio del norte santafesino. Localidades, regiones, sitios de memoria.',
   },
   {
     href: '/historia-oral',
     title: 'Historia Oral',
-    icon: '🎙️',
+    icon: 'historia-oral',
     desc: 'Testimonios y tradiciones orales que transmiten la memoria viva de las comunidades.',
   },
   {
     href: '/tiempo',
     title: 'Tiempo',
-    icon: '⏳',
+    icon: 'tiempo',
     desc: 'Cronología y líneas de tiempo de los procesos históricos del norte santafesino.',
   },
   {
     href: '/objetos',
     title: 'Objetos',
-    icon: '📦',
+    icon: 'objetos',
     desc: 'Objetos materiales que cuentan la historia: herramientas, documentos, fotografías.',
   },
 ]
@@ -124,7 +125,7 @@ export function Nav() {
         <div className="menu-items">
           {menuSections.map((section) => (
             <Link key={section.href} href={section.href} className="menu-item">
-              <div className="no-img">{section.icon}</div>
+              <div className="no-img">{icons[section.icon]}</div>
               <div>
                 <h4>{section.title}</h4>
                 <p>{section.desc}</p>
