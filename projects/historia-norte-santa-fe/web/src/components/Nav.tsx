@@ -7,15 +7,21 @@ import { usePathname } from 'next/navigation'
 const menuSections = [
   {
     href: '/catalogo',
-    title: 'Catálogo',
+    title: 'Archivo',
     icon: '📋',
     desc: 'Explorá los documentos por región, período, tipo o tema. Filtros cruzados para investigadores.',
   },
   {
-    href: '/narrativas',
-    title: 'Narrativas',
-    icon: '📖',
-    desc: 'Historias cortas que contextualizan los documentos. La memoria del norte contada.',
+    href: '/instituciones',
+    title: 'Instituciones',
+    icon: '🏛️',
+    desc: 'Instituciones que alojan material de archivo del norte santafesino.',
+  },
+  {
+    href: '/pueblos',
+    title: 'Pueblos',
+    icon: '🏘️',
+    desc: 'Comunidades y pueblos del norte de Santa Fe: su historia, su territorio, su memoria.',
   },
   {
     href: '/actores',
@@ -24,28 +30,28 @@ const menuSections = [
     desc: 'Empresas, sindicatos, fuerzas represivas, investigadores. Quiénes son y qué roles cumplieron.',
   },
   {
-    href: '/seminario',
-    title: 'Presentaciones',
+    href: '/mapa',
+    title: 'Mapa',
     icon: '🗺️',
-    desc: 'Las presentaciones interactivas del seminario: mapas, cronologías, visualizaciones.',
+    desc: 'Explorá el territorio del norte santafesino. Localidades, regiones, sitios de memoria.',
   },
   {
-    href: '/claves',
-    title: 'Claves Forestal',
-    icon: '🌲',
-    desc: 'La Forestal e imperialismo británico en el norte de Santa Fe.',
+    href: '/historia-oral',
+    title: 'Historia Oral',
+    icon: '🎙️',
+    desc: 'Testimonios y tradiciones orales que transmiten la memoria viva de las comunidades.',
   },
   {
-    href: '/concesion',
-    title: 'Concesión El Amargo',
-    icon: '🏛️',
-    desc: 'Concesión arqueológica del Sitio El Amargo, Villa Ana.',
+    href: '/tiempo',
+    title: 'Tiempo',
+    icon: '⏳',
+    desc: 'Cronología y líneas de tiempo de los procesos históricos del norte santafesino.',
   },
   {
-    href: '#',
-    title: 'Documentación',
-    icon: '📄',
-    desc: 'Metodología, fuentes y criterios editoriales del archivo.',
+    href: '/objetos',
+    title: 'Objetos',
+    icon: '📦',
+    desc: 'Objetos materiales que cuentan la historia: herramientas, documentos, fotografías.',
   },
 ]
 
@@ -65,22 +71,24 @@ export function Nav() {
   }, [menuOpen])
 
   // Determine section title for navbar
-  const sectionTitle = pathname === '/catalogo' ? 'Catálogo'
-    : pathname === '/narrativas' ? 'Narrativas'
-    : pathname.startsWith('/documento/') ? 'Catálogo'
-    : pathname.startsWith('/narrativa/') ? 'Narrativas'
+  const sectionTitle = pathname === '/catalogo' ? 'Archivo'
+    : pathname === '/instituciones' ? 'Instituciones'
+    : pathname === '/pueblos' ? 'Pueblos'
+    : pathname === '/actores' ? 'Actores'
+    : pathname === '/mapa' ? 'Mapa'
+    : pathname === '/historia-oral' ? 'Historia Oral'
+    : pathname === '/tiempo' ? 'Tiempo'
+    : pathname === '/objetos' ? 'Objetos'
+    : pathname.startsWith('/documento/') ? 'Archivo'
     : ''
 
   return (
     <>
-      {/* Navbar (Digital Benin exact: black, fixed, py-2) */}
+      {/* Navbar */}
       <nav className="navbar">
         <div className="navbar-inner">
           <Link href="/" className="navbar-brand">
-            <img src="/header_logo.svg" alt="Historia del Norte" onError={(e) => {
-              const el = e.target as HTMLImageElement
-              el.style.display = 'none'
-            }} />
+            <img src="/header_logo.svg" alt="HnSF" />
           </Link>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
             {sectionTitle && (
@@ -111,10 +119,10 @@ export function Nav() {
         </div>
       </nav>
 
-      {/* Menu overlay (Digital Benin exact: gold bg, full screen) */}
+      {/* Menu overlay */}
       <div className={`menu-overlay ${menuOpen ? '' : 'menu-hidden'}`}>
         <div className="menu-items">
-          {menuSections.map((section, i) => (
+          {menuSections.map((section) => (
             <Link key={section.href} href={section.href} className="menu-item">
               <div className="no-img">{section.icon}</div>
               <div>
