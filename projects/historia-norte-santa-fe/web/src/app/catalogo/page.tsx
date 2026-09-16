@@ -15,13 +15,27 @@ export default async function CatalogoPage() {
 
   return (
     <div style={{ minHeight: '100vh' }}>
-      <div className="section-body" style={{ paddingTop: '2rem' }}>
-        <div style={{ fontFamily: 'var(--body)', fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '0.2em', fontWeight: 700, color: 'var(--amber)', marginBottom: '0.5rem' }}>
-          Archivo Documental
+      {/* Section cover (Digital Benin style) */}
+      <section style={{
+        minHeight: '60vh', display: 'flex', alignItems: 'flex-end',
+        padding: '5rem var(--pad-x) 3rem', position: 'relative', overflow: 'hidden',
+        background: 'linear-gradient(160deg, #1a1510 0%, #2a2018 50%, #1a1510 100%)',
+      }}>
+        <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', width: '100%', position: 'relative', zIndex: 1 }}>
+          <div style={{ fontFamily: 'var(--body)', fontSize: '12px', textTransform: 'uppercase', letterSpacing: '0.42em', fontWeight: 700, color: 'var(--amber)', marginBottom: '0.8rem' }}>
+            Archivo Documental
+          </div>
+          <h1 style={{ fontFamily: 'var(--disp)', fontWeight: 800, fontSize: 'clamp(2.2rem, 5vw, 3.8rem)', lineHeight: 0.95, letterSpacing: '-0.025em', color: '#fff', marginBottom: '1rem' }}>
+            Catálogo
+          </h1>
+          <p style={{ fontFamily: 'var(--disp)', fontWeight: 500, fontSize: 'clamp(0.95rem, 1.4vw, 1.15rem)', color: 'rgba(255,255,255,0.65)', maxWidth: '60ch', lineHeight: 1.6 }}>
+            Explorá los documentos por región, período, tipo o tema. Filtros cruzados para investigadores.
+          </p>
         </div>
-        <h1 style={{ fontFamily: 'var(--disp)', fontWeight: 800, fontSize: 'clamp(1.8rem, 3.5vw, 2.8rem)', color: 'var(--text)', marginBottom: '1.5rem', letterSpacing: '-0.02em' }}>
-          Catálogo
-        </h1>
+      </section>
+
+      {/* Catalog content */}
+      <div className="section-body" style={{ paddingTop: '2rem' }}>
         <DocumentCatalog
           documentos={documentos}
           regiones={regiones}
