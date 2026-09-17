@@ -3,10 +3,12 @@ import { structureTool } from 'sanity/structure'
 export const structure = structureTool({
   structure: (S) =>
     S.list()
+      .id('archivo-root')
       .title('Archivo')
       .items([
         // --- Sitio (singleton) ---
         S.listItem()
+          .id('sitio')
           .title('Sitio')
           .icon(() => '⚙️')
           .child(
@@ -19,71 +21,151 @@ export const structure = structureTool({
         S.divider(),
 
         // --- Core documents ---
-        S.documentTypeListItem('documento').title('Documentos'),
-        S.documentTypeListItem('narrativa').title('Narrativas'),
-        S.documentTypeListItem('actor').title('Actores'),
+        S.listItem()
+          .id('doc-documento')
+          .title('Documentos')
+          .child(
+            S.documentTypeList('documento')
+              .title('Documentos')
+          ),
+        S.listItem()
+          .id('doc-narrativa')
+          .title('Narrativas')
+          .child(
+            S.documentTypeList('narrativa')
+              .title('Narrativas')
+          ),
+        S.listItem()
+          .id('doc-actor')
+          .title('Actores')
+          .child(
+            S.documentTypeList('actor')
+              .title('Actores')
+          ),
 
         S.divider(),
 
-        // --- Taxonomies (using documentTypeList with explicit views to keep list panel) ---
+        // --- Taxonomías ---
         S.listItem()
+          .id('taxonomias')
           .title('Taxonomías')
           .child(
             S.list()
+              .id('taxonomias-list')
               .title('Taxonomías')
               .items([
+                // --- Catálogos (prefijadas: solo selección al cargar) ---
                 S.listItem()
-                  .title('Regiones')
+                  .id('tax-catalogos')
+                  .title('Catálogos')
                   .child(
-                    S.documentTypeList('region')
-                      .title('Regiones')
-                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                    S.list()
+                      .id('catalogos-list')
+                      .title('Catálogos')
+                      .items([
+                        S.listItem()
+                          .id('tax-region')
+                          .title('Regiones')
+                          .child(
+                            S.documentTypeList('region')
+                              .id('region-list')
+                              .title('Regiones')
+                              .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                          ),
+                        S.listItem()
+                          .id('tax-localidad')
+                          .title('Localidades')
+                          .child(
+                            S.documentTypeList('localidad')
+                              .id('localidad-list')
+                              .title('Localidades')
+                              .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                          ),
+                        S.listItem()
+                          .id('tax-periodo')
+                          .title('Tiempo')
+                          .child(
+                            S.list()
+                              .id('tiempo-list')
+                              .title('Tiempo')
+                              .items([
+                                S.listItem()
+                                  .id('tiempo-periodos')
+                                  .title('Períodos')
+                                  .child(
+                                    S.documentTypeList('periodo')
+                                      .id('periodos-list')
+                                      .title('Períodos')
+                                      .filter('_type == "periodo" && !defined(periodoPadre)')
+                                      .defaultOrdering([{ field: 'anioInicio', direction: 'asc' }])
+                                  ),
+                                S.listItem()
+                                  .id('tiempo-subperiodos')
+                                  .title('Sub-períodos')
+                                  .child(
+                                    S.documentTypeList('periodo')
+                                      .id('subperiodos-list')
+                                      .title('Sub-períodos')
+                                      .filter('_type == "periodo" && defined(periodoPadre)')
+                                      .defaultOrdering([{ field: 'anioInicio', direction: 'asc' }])
+                                  ),
+                              ])
+                          ),
+                        S.listItem()
+                          .id('tax-institucion-custodia')
+                          .title('Instituciones de custodia')
+                          .child(
+                            S.documentTypeList('institucionCustodia')
+                              .id('institucion-custodia-list')
+                              .title('Instituciones de custodia')
+                          ),
+                        S.listItem()
+                          .id('tax-formato-salida')
+                          .title('Formatos de salida')
+                          .child(
+                            S.documentTypeList('formatoSalida')
+                              .id('formato-salida-list')
+                              .title('Formatos de salida')
+                          ),
+                      ])
                   ),
+
+                // --- Etiquetas (creables al cargar documento) ---
                 S.listItem()
-                  .title('Localidades')
+                  .id('tax-etiquetas')
+                  .title('Etiquetas')
                   .child(
-                    S.documentTypeList('localidad')
-                      .title('Localidades')
-                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
-                  ),
-                S.listItem()
-                  .title('Tiempo')
-                  .child(
-                    S.documentTypeList('periodo')
-                      .title('Períodos y sub-períodos')
-                      .defaultOrdering([{ field: 'anioInicio', direction: 'asc' }])
-                  ),
-                S.listItem()
-                  .title('Tipos de documento')
-                  .child(
-                    S.documentTypeList('tipoDocumento')
-                      .title('Tipos de documento')
-                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
-                  ),
-                S.listItem()
-                  .title('Entes productores')
-                  .child(
-                    S.documentTypeList('enteProductor')
-                      .title('Entes productores')
-                  ),
-                S.listItem()
-                  .title('Instituciones de custodia')
-                  .child(
-                    S.documentTypeList('institucionCustodia')
-                      .title('Instituciones de custodia')
-                  ),
-                S.listItem()
-                  .title('Temas')
-                  .child(
-                    S.documentTypeList('tema')
-                      .title('Temas')
-                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
-                  ),
-                S.listItem()
-                  .title('Formatos de salida')
-                  .child(
-                    S.documentTypeList('formatoSalida')
-                      .title('Formatos de salida')
+                    S.list()
+                      .id('etiquetas-list')
+                      .title('Etiquetas')
+                      .items([
+                        S.listItem()
+                          .id('tax-tipo-documento')
+                          .title('Tipos de documento')
+                          .child(
+                            S.documentTypeList('tipoDocumento')
+                              .id('tipo-documento-list')
+                              .title('Tipos de documento')
+                              .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                          ),
+                        S.listItem()
+                          .id('tax-ente-productor')
+                          .title('Entes productores')
+                          .child(
+                            S.documentTypeList('enteProductor')
+                              .id('ente-productor-list')
+                              .title('Entes productores')
+                          ),
+                        S.listItem()
+                          .id('tax-tema')
+                          .title('Temas')
+                          .child(
+                            S.documentTypeList('tema')
+                              .id('tema-list')
+                              .title('Temas')
+                              .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                          ),
+                      ])
                   ),
               ])
           ),

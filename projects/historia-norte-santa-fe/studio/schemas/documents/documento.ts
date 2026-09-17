@@ -88,25 +88,26 @@ export default defineType({
       },
       initialValue: 'es',
     }),
-    // Cross-cutting taxonomy references
+    // Catálogos (prefijadas: solo selección, no se crean desde acá)
     defineField({
       name: 'regiones',
       title: 'Regiones',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'region' }] }],
+      of: [{ type: 'reference', to: [{ type: 'region' }], options: { disableNew: true } }],
     }),
     defineField({
       name: 'localidades',
       title: 'Localidades',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'localidad' }] }],
+      of: [{ type: 'reference', to: [{ type: 'localidad' }], options: { disableNew: true } }],
     }),
     defineField({
       name: 'periodos',
       title: 'Períodos históricos',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'periodo' }] }],
+      of: [{ type: 'reference', to: [{ type: 'periodo' }], options: { disableNew: true } }],
     }),
+    // Etiquetas (creables al cargar: autocomplete + crear nuevo inline)
     defineField({
       name: 'tiposDocumento',
       title: 'Tipos de documento',
@@ -125,6 +126,7 @@ export default defineType({
       title: 'Institución actual / custodia',
       type: 'reference',
       to: [{ type: 'institucionCustodia' }],
+      options: { disableNew: true },
       description: 'Quien tiene el documento guardado hoy (ISAD-G campo 7). Puede coincidir con el ente productor o ser distinta.',
     }),
     defineField({
@@ -144,7 +146,7 @@ export default defineType({
       name: 'formatosSalida',
       title: 'Formatos de salida',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'formatoSalida' }] }],
+      of: [{ type: 'reference', to: [{ type: 'formatoSalida' }], options: { disableNew: true } }],
     }),
     // Politicized provenance (Digital Benin pattern)
     defineField({

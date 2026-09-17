@@ -45,25 +45,26 @@ export default defineType({
       of: [{ type: 'reference', to: [{ type: 'documento' }] }],
       description: 'Documentos que esta narrativa contextualiza o referencia',
     }),
-    // Same cross-cutting dimensions as documento
+    // Catálogos (prefijadas: solo selección)
     defineField({
       name: 'regiones',
       title: 'Regiones',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'region' }] }],
+      of: [{ type: 'reference', to: [{ type: 'region' }], options: { disableNew: true } }],
     }),
     defineField({
       name: 'localidades',
       title: 'Localidades',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'localidad' }] }],
+      of: [{ type: 'reference', to: [{ type: 'localidad' }], options: { disableNew: true } }],
     }),
     defineField({
       name: 'periodos',
       title: 'Períodos históricos',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'periodo' }] }],
+      of: [{ type: 'reference', to: [{ type: 'periodo' }], options: { disableNew: true } }],
     }),
+    // Etiqueta (creable al cargar)
     defineField({
       name: 'temas',
       title: 'Temas',
