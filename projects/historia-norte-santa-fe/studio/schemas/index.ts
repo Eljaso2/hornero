@@ -15,14 +15,12 @@ import institucionCustodia from './taxonomies/institucionCustodia'
 import fechaRango from './objects/fechaRango'
 import datoOriginal from './objects/datoOriginal'
 import actorConRol from './objects/actorConRol'
-import subPeriodo from './objects/subPeriodo'
 
 export const schemaTypes = [
   // Objects first
   fechaRango,
   datoOriginal,
   actorConRol,
-  subPeriodo,
   // Taxonomies
   region,
   localidad,

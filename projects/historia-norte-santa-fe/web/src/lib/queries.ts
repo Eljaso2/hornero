@@ -1,12 +1,14 @@
 // GROQ queries for the frontend
 
-// Recursive sub-period projection (3 levels deep: periodo → sub1 → sub2)
-const SUB_PERIODOS_PROJECTION = `titulo, slug, anioInicio, anioFin,
-  "subPeriodos": subPeriodos[]{ titulo, slug, anioInicio, anioFin,
-    "subPeriodos": subPeriodos[]{ titulo, slug, anioInicio, anioFin }
+// Periodos: top-level (sin padre) con sub-períodos anidados recursivamente (3 niveles)
+const SUB_PERIODO_DEEP = `_id, titulo, slug, nivel, anioInicio, anioFin,
+  "subPeriodos": *[_type == "periodo" && periodoPadre._ref == ^._id] | order(anioInicio asc) { _id, titulo, slug, nivel, anioInicio, anioFin,
+    "subPeriodos": *[_type == "periodo" && periodoPadre._ref == ^._id] | order(anioInicio asc) { _id, titulo, slug, nivel, anioInicio, anioFin }
   }`
 
-const PERIODOS_WITH_SUBS = `"periodos": periodos[]->{ _id, titulo, slug, anioInicio, anioFin, "subPeriodos": subPeriodos[]{ ${SUB_PERIODOS_PROJECTION} } }`
+const PERIODOS_TREE = `"periodos": periodos[]->{ _id, titulo, slug, nivel, anioInicio, anioFin,
+  "subPeriodos": *[_type == "periodo" && periodoPadre._ref == ^._id] | order(anioInicio asc) { ${SUB_PERIODO_DEEP} }
+}`
 
 export const ALL_DOCUMENTOS = `*[_type == "documento"] | order(fecha.fechaInicio desc) {
   _id,
@@ -19,7 +21,7 @@ export const ALL_DOCUMENTOS = `*[_type == "documento"] | order(fecha.fechaInicio
   soporteOriginal,
   idioma,
   "tiposDocumento": tiposDocumento[]->{ _id, titulo, slug, color },
-  ${PERIODOS_WITH_SUBS},
+  ${PERIODOS_TREE},
   "regiones": regiones[]->{ _id, titulo, slug },
   "localidades": localidades[]->{ _id, titulo, slug, "region": region->{ _id, titulo, slug } },
   "temas": temas[]->{ _id, titulo, slug },
@@ -30,7 +32,7 @@ export const DOCUMENTO_BY_SLUG = `*[_type == "documento" && slug.current == $slu
   _id, titulo, slug, descripcion, fecha,
   codigoReferencia, nivelDescripcion, soporteOriginal, idioma,
   "tiposDocumento": tiposDocumento[]->{ _id, titulo, slug, color },
-  ${PERIODOS_WITH_SUBS},
+  ${PERIODOS_TREE},
   "regiones": regiones[]->{ _id, titulo, slug },
   "localidades": localidades[]->{ _id, titulo, slug, departamento, "region": region->{ _id, titulo, slug } },
   "temas": temas[]->{ _id, titulo, slug },
@@ -67,7 +69,7 @@ export const NARRATIVA_BY_SLUG = `*[_type == "narrativa" && slug.current == $slu
 
 export const ALL_REGIONES = `*[_type == "region"] | order(orden asc) { _id, titulo, slug, nombrePopular }`
 export const ALL_LOCALIDADES = `*[_type == "localidad"] | order(orden asc) { _id, titulo, slug, departamento, "region": region->{ _id, titulo, slug } }`
-export const ALL_PERIODOS = `*[_type == "periodo"] | order(anioInicio asc) { _id, titulo, slug, anioInicio, anioFin, "subPeriodos": subPeriodos[]{ ${SUB_PERIODOS_PROJECTION} } }`
+export const ALL_PERIODOS = `*[_type == "periodo"] | order(anioInicio asc) { _id, titulo, slug, nivel, anioInicio, anioFin, "periodoPadre": periodoPadre->{ _id, titulo } }`
 export const ALL_TIPOS_DOCUMENTO = `*[_type == "tipoDocumento"] | order(orden asc) { _id, titulo, slug, color }`
 export const ALL_TEMAS = `*[_type == "tema"] | order(orden asc) { _id, titulo, slug }`
 export const ALL_INSTITUCIONES_CUSTODIA = `*[_type == "institucionCustodia"] | order(orden asc) { _id, titulo, slug, tipo, ubicacion }`
