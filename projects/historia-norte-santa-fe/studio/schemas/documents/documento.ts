@@ -159,6 +159,13 @@ export default defineType({
     }),
     // Digital assets
     defineField({
+      name: 'imagenPortada',
+      title: 'Imagen de portada',
+      type: 'image',
+      options: { hotspot: true },
+      description: 'Primera página o cara visible del documento. Se usa como thumbnail en listados y catálogo.',
+    }),
+    defineField({
       name: 'archivos',
       title: 'Archivos digitales',
       type: 'array',
@@ -225,7 +232,7 @@ export default defineType({
       fechaDisplay: 'fecha.fechaDisplay',
       fechaInicio: 'fecha.fechaInicio',
       tipo0: 'tiposDocumento.0.titulo',
-      imagen: 'archivos.0',
+      imagen: 'imagenPortada',
     },
     prepare({ titulo, codigo, fechaDisplay, fechaInicio, tipo0, imagen }: { titulo?: string; codigo?: string; fechaDisplay?: string; fechaInicio?: string; tipo0?: string; imagen?: any }) {
       return {
