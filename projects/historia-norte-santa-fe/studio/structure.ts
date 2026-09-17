@@ -25,20 +25,66 @@ export const structure = structureTool({
 
         S.divider(),
 
-        // --- Taxonomies ---
+        // --- Taxonomies (using documentTypeList with explicit views to keep list panel) ---
         S.listItem()
           .title('Taxonomías')
           .child(
             S.list()
               .title('Taxonomías')
               .items([
-                S.documentTypeListItem('region').title('Regiones'),
-                S.documentTypeListItem('localidad').title('Localidades'),
-                S.documentTypeListItem('periodo').title('Períodos'),
-                S.documentTypeListItem('tipoDocumento').title('Tipos de documento'),
-                S.documentTypeListItem('enteProductor').title('Entes productores'),
-                S.documentTypeListItem('tema').title('Temas'),
-                S.documentTypeListItem('formatoSalida').title('Formatos de salida'),
+                S.listItem()
+                  .title('Regiones')
+                  .child(
+                    S.documentTypeList('region')
+                      .title('Regiones')
+                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                  ),
+                S.listItem()
+                  .title('Localidades')
+                  .child(
+                    S.documentTypeList('localidad')
+                      .title('Localidades')
+                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                  ),
+                S.listItem()
+                  .title('Períodos')
+                  .child(
+                    S.documentTypeList('periodo')
+                      .title('Períodos')
+                      .defaultOrdering([{ field: 'anioInicio', direction: 'asc' }])
+                  ),
+                S.listItem()
+                  .title('Tipos de documento')
+                  .child(
+                    S.documentTypeList('tipoDocumento')
+                      .title('Tipos de documento')
+                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                  ),
+                S.listItem()
+                  .title('Entes productores')
+                  .child(
+                    S.documentTypeList('enteProductor')
+                      .title('Entes productores')
+                  ),
+                S.listItem()
+                  .title('Instituciones de custodia')
+                  .child(
+                    S.documentTypeList('institucionCustodia')
+                      .title('Instituciones de custodia')
+                  ),
+                S.listItem()
+                  .title('Temas')
+                  .child(
+                    S.documentTypeList('tema')
+                      .title('Temas')
+                      .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                  ),
+                S.listItem()
+                  .title('Formatos de salida')
+                  .child(
+                    S.documentTypeList('formatoSalida')
+                      .title('Formatos de salida')
+                  ),
               ])
           ),
       ]),
