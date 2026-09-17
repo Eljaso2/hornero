@@ -26,6 +26,8 @@ export default defineType({
       type: 'string',
       options: {
         list: [
+          { title: 'Persona', value: 'persona' },
+          { title: 'Familia', value: 'familia' },
           { title: 'Empresa privada', value: 'empresa-privada' },
           { title: 'Empresa estatal', value: 'empresa-estatal' },
           { title: 'Organismo gubernamental', value: 'organismo-gubernamental' },
