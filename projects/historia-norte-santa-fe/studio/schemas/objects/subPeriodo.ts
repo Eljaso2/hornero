@@ -10,12 +10,20 @@ export default defineType({
     defineField({ name: 'descripcion', title: 'Descripción', type: 'text', rows: 2 }),
     defineField({ name: 'anioInicio', title: 'Año inicio', type: 'number' }),
     defineField({ name: 'anioFin', title: 'Año fin', type: 'number' }),
+    defineField({
+      name: 'subPeriodos',
+      title: 'Sub-períodos',
+      type: 'array',
+      of: [{ type: 'subPeriodo' }],
+      description: 'Subdivisiones dentro de este sub-período (anidamiento recursivo)',
+    }),
   ],
   preview: {
-    select: { title: 'titulo', inicio: 'anioInicio', fin: 'anioFin' },
-    prepare({ title, inicio, fin }: { title?: string; inicio?: number; fin?: number }) {
+    select: { title: 'titulo', inicio: 'anioInicio', fin: 'anioFin', subCount: 'subPeriodos' },
+    prepare({ title, inicio, fin, subCount }: { title?: string; inicio?: number; fin?: number; subCount?: any[] }) {
       const range = inicio ? `${inicio}${fin ? `-${fin}` : '+'}` : ''
-      return { title, subtitle: range }
+      const subs = subCount?.length ? ` · ${subCount.length} sub` : ''
+      return { title, subtitle: range + subs }
     },
   },
 })

@@ -17,6 +17,24 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
 
   if (!doc) notFound()
 
+  // Recursive renderer for sub-periods (depth is bounded by GROQ query: 3 levels)
+  function renderSubPeriodos(subs: any[], depth = 0) {
+    const fontSize = Math.max(0.72, 0.82 - depth * 0.06)
+    const color = depth === 0 ? '#6c757d' : '#868e96'
+    return subs.map((sp: any, i: number) => (
+      <div key={i}>
+        <div style={{ fontSize: `${fontSize}rem`, color, lineHeight: 1.6 }}>
+          {sp.titulo}{sp.anioInicio ? ` (${sp.anioInicio}${sp.anioFin ? `-${sp.anioFin}` : '+'})` : ''}
+        </div>
+        {sp.subPeriodos?.length > 0 && (
+          <div style={{ marginLeft: '1rem', borderLeft: '2px solid #dee2e6', paddingLeft: '0.5rem' }}>
+            {renderSubPeriodos(sp.subPeriodos, depth + 1)}
+          </div>
+        )}
+      </div>
+    ))
+  }
+
   const dateDisplay = doc.fecha?.fechaDisplay ||
     (doc.fecha?.fechaInicio ? doc.fecha.fechaInicio.slice(0, 10) : '')
   const circa = doc.fecha?.circa ? 'c. ' : ''
@@ -156,14 +174,10 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
               <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Tiempo</div>
               {doc.periodos.map((p: any) => (
                 <div key={p._id}>
-                  <div style={{ fontSize: '0.88rem', color: '#495057' }}>{p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})</div>
+                  <div style={{ fontSize: '0.88rem', color: '#495057', fontWeight: 600 }}>{p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})</div>
                   {p.subPeriodos?.length > 0 && (
                     <div style={{ marginLeft: '1rem', borderLeft: '2px solid #dee2e6', paddingLeft: '0.5rem' }}>
-                      {p.subPeriodos.map((sp: any, si: number) => (
-                        <div key={si} style={{ fontSize: '0.82rem', color: '#6c757d', lineHeight: 1.6 }}>
-                          {sp.titulo}{sp.anioInicio ? ` (${sp.anioInicio}${sp.anioFin ? `-${sp.anioFin}` : '+'})` : ''}
-                        </div>
-                      ))}
+                      {renderSubPeriodos(p.subPeriodos)}
                     </div>
                   )}
                 </div>
