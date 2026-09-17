@@ -5,7 +5,28 @@ export default defineType({
   title: 'Documento',
   type: 'document',
   fields: [
-    // === CAPA CURADA (research layer) ===
+    // === BLOQUE 1: IDENTIFICACION (ISAD-G) ===
+    defineField({
+      name: 'codigoReferencia',
+      title: 'Código de referencia',
+      type: 'string',
+      description: 'Identificador único archivístico (ISAD-G). Formato: AR-HN-[institución]-[correlativo]. Ej: AR-HN-SEMPERM-000123',
+    }),
+    defineField({
+      name: 'nivelDescripcion',
+      title: 'Nivel de descripción',
+      type: 'string',
+      description: 'Posición jerárquica del item en el archivo (ISAD-G). La mayoría de las cargas iniciales son "pieza suelta".',
+      options: {
+        list: [
+          { title: 'Fondo', value: 'fondo' },
+          { title: 'Serie', value: 'serie' },
+          { title: 'Unidad documental compuesta', value: 'unidad-compuesta' },
+          { title: 'Unidad documental simple (pieza suelta)', value: 'pieza-suelta' },
+        ],
+      },
+      initialValue: 'pieza-suelta',
+    }),
     defineField({
       name: 'titulo',
       title: 'Título',
@@ -21,16 +42,51 @@ export default defineType({
     }),
     defineField({
       name: 'descripcion',
-      title: 'Descripción',
+      title: 'Alcance y contenido',
       type: 'text',
       rows: 4,
-      description: 'Descripción curada del documento. Sin narrativa: solo datos y contexto.',
+      description: 'Descripción curada del documento (ISAD-G campo 9). Sin narrativa: solo datos y contexto.',
     }),
     defineField({
       name: 'fecha',
-      title: 'Fecha',
+      title: 'Fecha(s)',
       type: 'fechaRango',
       description: 'Fecha del documento. Usar "Fecha para mostrar" para textos como "c. 1903" o "Fines de 1920".',
+    }),
+    defineField({
+      name: 'soporteOriginal',
+      title: 'Soporte / formato original',
+      type: 'string',
+      description: 'Medio físico o digital en que existe el documento originalmente (ISAD-G campo 5). Distinto de "Formato de salida" (presentación en frontend).',
+      options: {
+        list: [
+          { title: 'Papel', value: 'papel' },
+          { title: 'Fotografía', value: 'fotografia' },
+          { title: 'Cinta magnética', value: 'cinta-magnetica' },
+          { title: 'Vidrio (placa fotográfica)', value: 'vidrio' },
+          { title: 'Digital nativo', value: 'digital-nativo' },
+          { title: 'Otro', value: 'otro' },
+        ],
+      },
+    }),
+    defineField({
+      name: 'idioma',
+      title: 'Idioma',
+      type: 'string',
+      description: 'Idioma en que está escrito o hablado el documento (ISAD-G campo 10).',
+      options: {
+        list: [
+          { title: 'Español', value: 'es' },
+          { title: 'Inglés', value: 'en' },
+          { title: 'Italiano', value: 'it' },
+          { title: 'Portugués', value: 'pt' },
+          { title: 'Alemán', value: 'de' },
+          { title: 'Francés', value: 'fr' },
+          { title: 'Guaraní', value: 'gn' },
+          { title: 'Otro', value: 'otro' },
+        ],
+      },
+      initialValue: 'es',
     }),
     // Cross-cutting taxonomy references
     defineField({
@@ -63,6 +119,20 @@ export default defineType({
       title: 'Entes productores',
       type: 'array',
       of: [{ type: 'reference', to: [{ type: 'enteProductor' }] }],
+    }),
+    defineField({
+      name: 'institucionCustodia',
+      title: 'Institución actual / custodia',
+      type: 'reference',
+      to: [{ type: 'institucionCustodia' }],
+      description: 'Quien tiene el documento guardado hoy (ISAD-G campo 7). Puede coincidir con el ente productor o ser distinta.',
+    }),
+    defineField({
+      name: 'historiaArchivistica',
+      title: 'Historia archivística',
+      type: 'text',
+      rows: 3,
+      description: 'Cómo llegó el documento a donde está hoy: donación, compra, transferencia, hallazgo (ISAD-G campo 8).',
     }),
     defineField({
       name: 'temas',
@@ -148,14 +218,15 @@ export default defineType({
   preview: {
     select: {
       titulo: 'titulo',
+      codigo: 'codigoReferencia',
       fechaDisplay: 'fecha.fechaDisplay',
       fechaInicio: 'fecha.fechaInicio',
       tipo0: 'tiposDocumento.0.titulo',
     },
-    prepare({ titulo, fechaDisplay, fechaInicio, tipo0 }: { titulo?: string; fechaDisplay?: string; fechaInicio?: string; tipo0?: string }) {
+    prepare({ titulo, codigo, fechaDisplay, fechaInicio, tipo0 }: { titulo?: string; codigo?: string; fechaDisplay?: string; fechaInicio?: string; tipo0?: string }) {
       return {
         title: titulo,
-        subtitle: [tipo0, fechaDisplay || fechaInicio].filter(Boolean).join(' · '),
+        subtitle: [codigo, tipo0, fechaDisplay || fechaInicio].filter(Boolean).join(' · '),
       }
     },
   },

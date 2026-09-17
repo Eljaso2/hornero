@@ -402,6 +402,8 @@ img { max-width: 100%; height: auto; }
 }
 .section-card .card-img-header.light-primary { background: var(--primary-light); }
 .section-card .card-img-header.dark-primary { background: var(--primary-dark); }
+.doc-thumb.light-primary { background: var(--primary-light); }
+.doc-thumb.dark-primary { background: var(--primary-dark); }
 .section-card .card-img-header img {
   width: 100%;
   height: auto;

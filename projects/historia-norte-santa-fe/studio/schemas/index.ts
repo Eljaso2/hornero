@@ -10,6 +10,7 @@ import tipoDocumento from './taxonomies/tipoDocumento'
 import enteProductor from './taxonomies/enteProductor'
 import tema from './taxonomies/tema'
 import formatoSalida from './taxonomies/formatoSalida'
+import institucionCustodia from './taxonomies/institucionCustodia'
 
 import fechaRango from './objects/fechaRango'
 import datoOriginal from './objects/datoOriginal'
@@ -28,6 +29,7 @@ export const schemaTypes = [
   enteProductor,
   tema,
   formatoSalida,
+  institucionCustodia,
   // Core documents (last = top of Studio list)
   siteSettings,
   actor,

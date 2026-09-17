@@ -6,35 +6,64 @@ import { DocumentCard } from './DocumentCard'
 interface DocumentCatalogProps {
   documentos: any[]
   regiones: any[]
+  localidades: any[]
   periodos: any[]
   tiposDocumento: any[]
   temas: any[]
 }
 
-export function DocumentCatalog({ documentos, regiones, periodos, tiposDocumento, temas }: DocumentCatalogProps) {
+export function DocumentCatalog({ documentos, regiones, localidades, periodos, tiposDocumento, temas }: DocumentCatalogProps) {
   const [search, setSearch] = useState('')
   const [filterTipo, setFilterTipo] = useState<string | null>(null)
   const [filterPeriodo, setFilterPeriodo] = useState<string | null>(null)
   const [filterRegion, setFilterRegion] = useState<string | null>(null)
+  const [filterLocalidad, setFilterLocalidad] = useState<string | null>(null)
   const [filterTema, setFilterTema] = useState<string | null>(null)
+
+  // When region filter changes, clear localidad if it doesn't belong to that region
+  const handleRegionChange = (regionId: string | null) => {
+    setFilterRegion(regionId)
+    if (filterLocalidad && regionId) {
+      const loc = localidades.find((l: any) => l._id === filterLocalidad)
+      if (loc?.region?._id && loc.region._id !== regionId) {
+        setFilterLocalidad(null)
+      }
+    }
+  }
+
+  // Filter localidades: if region is selected, only show localidades from that region
+  const filteredLocalidades = useMemo(() => {
+    if (!filterRegion) return localidades
+    return localidades.filter((l: any) => l.region?._id === filterRegion)
+  }, [localidades, filterRegion])
 
   const filtered = useMemo(() => {
     return documentos.filter((doc: any) => {
       if (search) {
         const q = search.toLowerCase()
         const match = doc.titulo?.toLowerCase().includes(q) ||
-          doc.descripcion?.toLowerCase().includes(q)
+          doc.descripcion?.toLowerCase().includes(q) ||
+          doc.codigoReferencia?.toLowerCase().includes(q)
         if (!match) return false
       }
       if (filterTipo && !doc.tiposDocumento?.some((t: any) => t._id === filterTipo)) return false
       if (filterPeriodo && !doc.periodos?.some((p: any) => p._id === filterPeriodo)) return false
       if (filterRegion && !doc.regiones?.some((r: any) => r._id === filterRegion)) return false
+      if (filterLocalidad && !doc.localidades?.some((l: any) => l._id === filterLocalidad)) return false
       if (filterTema && !doc.temas?.some((t: any) => t._id === filterTema)) return false
       return true
     })
-  }, [documentos, search, filterTipo, filterPeriodo, filterRegion, filterTema])
+  }, [documentos, search, filterTipo, filterPeriodo, filterRegion, filterLocalidad, filterTema])
 
-  const activeFilters = [filterTipo, filterPeriodo, filterRegion, filterTema].filter(Boolean).length
+  const activeFilters = [filterTipo, filterPeriodo, filterRegion, filterLocalidad, filterTema].filter(Boolean).length
+
+  const clearAll = () => {
+    setFilterTipo(null)
+    setFilterPeriodo(null)
+    setFilterRegion(null)
+    setFilterLocalidad(null)
+    setFilterTema(null)
+  }
 
   return (
     <div>
@@ -111,7 +140,7 @@ export function DocumentCatalog({ documentos, regiones, periodos, tiposDocumento
 
         <select
           value={filterRegion || ''}
-          onChange={(e) => setFilterRegion(e.target.value || null)}
+          onChange={(e) => handleRegionChange(e.target.value || null)}
           style={{
             background: '#fff',
             color: '#495057',
@@ -126,6 +155,26 @@ export function DocumentCatalog({ documentos, regiones, periodos, tiposDocumento
           <option value="">Región</option>
           {regiones.map((r: any) => (
             <option key={r._id} value={r._id}>{r.titulo}</option>
+          ))}
+        </select>
+
+        <select
+          value={filterLocalidad || ''}
+          onChange={(e) => setFilterLocalidad(e.target.value || null)}
+          style={{
+            background: '#fff',
+            color: '#495057',
+            border: '1px solid #dee2e6',
+            borderRadius: 0,
+            padding: '0.3rem 0.6rem',
+            fontFamily: 'inherit',
+            fontSize: '0.8rem',
+            cursor: 'pointer',
+          }}
+        >
+          <option value="">Localidad</option>
+          {filteredLocalidades.map((l: any) => (
+            <option key={l._id} value={l._id}>{l.titulo}</option>
           ))}
         </select>
 
@@ -152,7 +201,7 @@ export function DocumentCatalog({ documentos, regiones, periodos, tiposDocumento
         {/* Clear */}
         {activeFilters > 0 && (
           <button
-            onClick={() => { setFilterTipo(null); setFilterPeriodo(null); setFilterRegion(null); setFilterTema(null) }}
+            onClick={clearAll}
             style={{
               background: 'none',
               border: '1px solid #a08841',

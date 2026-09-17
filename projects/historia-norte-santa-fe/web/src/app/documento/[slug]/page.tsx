@@ -34,6 +34,39 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
     'otro': 'Otro',
   }
 
+  const nivelDescripcionLabels: Record<string, string> = {
+    'fondo': 'Fondo',
+    'serie': 'Serie',
+    'unidad-compuesta': 'Unidad documental compuesta',
+    'pieza-suelta': 'Unidad documental simple (pieza suelta)',
+  }
+
+  const soporteLabels: Record<string, string> = {
+    'papel': 'Papel',
+    'fotografia': 'Fotografía',
+    'cinta-magnetica': 'Cinta magnética',
+    'vidrio': 'Vidrio (placa fotográfica)',
+    'digital-nativo': 'Digital nativo',
+    'otro': 'Otro',
+  }
+
+  const idiomaLabels: Record<string, string> = {
+    'es': 'Español',
+    'en': 'Inglés',
+    'it': 'Italiano',
+    'pt': 'Portugués',
+    'de': 'Alemán',
+    'fr': 'Francés',
+    'gn': 'Guaraní',
+    'otro': 'Otro',
+  }
+
+  const nivelAccesoLabels: Record<string, { label: string; color: string }> = {
+    'publico': { label: 'Público', color: '#28a745' },
+    'restringido': { label: 'Restringido', color: '#dc3545' },
+    'confidencial': { label: 'Confidencial', color: '#6c757d' },
+  }
+
   return (
     <div style={{ minHeight: '100vh' }}>
       <div className="section-body" style={{ paddingTop: '2rem' }}>
@@ -42,6 +75,34 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
           <Link href="/catalogo" style={{ color: '#6c757d' }}>Archivo</Link>
           <span style={{ margin: '0 0.4rem' }}>→</span>
           <span>Documento</span>
+        </div>
+
+        {/* ISAD-G identification strip */}
+        <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '1rem', alignItems: 'center' }}>
+          {doc.codigoReferencia && (
+            <span style={{
+              fontSize: '0.72rem', fontFamily: 'monospace', letterSpacing: '0.04em',
+              background: '#f8f9fa', border: '1px solid #dee2e6',
+              padding: '0.15rem 0.5rem', color: '#495057',
+            }}>
+              {doc.codigoReferencia}
+            </span>
+          )}
+          {doc.nivelDescripcion && nivelDescripcionLabels[doc.nivelDescripcion] && (
+            <span className="badge-tag" style={{ background: '#495057' }}>
+              {nivelDescripcionLabels[doc.nivelDescripcion]}
+            </span>
+          )}
+          {doc.nivelAcceso && nivelAccesoLabels[doc.nivelAcceso] && (
+            <span style={{
+              fontSize: '0.68rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em',
+              color: nivelAccesoLabels[doc.nivelAcceso].color,
+              border: `1px solid ${nivelAccesoLabels[doc.nivelAcceso].color}`,
+              padding: '0.1rem 0.45rem',
+            }}>
+              {nivelAccesoLabels[doc.nivelAcceso].label}
+            </span>
+          )}
         </div>
 
         {/* Title + Date */}
@@ -87,7 +148,7 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
           {doc.localidades?.length > 0 && (
             <div>
               <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Localidades</div>
-              {doc.localidades.map((l: any) => <div key={l._id} style={{ fontSize: '0.88rem', color: '#495057' }}>{l.titulo}{l.departamento ? ` (${l.departamento})` : ''}</div>)}
+              {doc.localidades.map((l: any) => <div key={l._id} style={{ fontSize: '0.88rem', color: '#495057' }}>{l.titulo}{l.region ? ` (${l.region.titulo})` : l.departamento ? ` (${l.departamento})` : ''}</div>)}
             </div>
           )}
           {doc.periodos?.length > 0 && (
@@ -102,6 +163,15 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
               {doc.entesProductores.map((e: any) => <div key={e._id} style={{ fontSize: '0.88rem', color: '#495057' }}>{e.titulo}{e.nombrePopular ? ` (${e.nombrePopular})` : ''}</div>)}
             </div>
           )}
+          {doc.institucionCustodia && (
+            <div>
+              <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Institución de custodia</div>
+              <div style={{ fontSize: '0.88rem', color: '#495057' }}>
+                {doc.institucionCustodia.titulo}
+                {doc.institucionCustodia.ubicacion ? ` — ${doc.institucionCustodia.ubicacion}` : ''}
+              </div>
+            </div>
+          )}
           {doc.temas?.length > 0 && (
             <div>
               <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Temas</div>
@@ -112,11 +182,33 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
           )}
           {doc.formatosSalida?.length > 0 && (
             <div>
-              <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Formatos</div>
+              <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Formatos de salida</div>
               {doc.formatosSalida.map((f: any) => <div key={f._id} style={{ fontSize: '0.88rem', color: '#495057' }}>{f.titulo}</div>)}
             </div>
           )}
+          {doc.soporteOriginal && soporteLabels[doc.soporteOriginal] && (
+            <div>
+              <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Soporte original</div>
+              <div style={{ fontSize: '0.88rem', color: '#495057' }}>{soporteLabels[doc.soporteOriginal]}</div>
+            </div>
+          )}
+          {doc.idioma && idiomaLabels[doc.idioma] && (
+            <div>
+              <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Idioma</div>
+              <div style={{ fontSize: '0.88rem', color: '#495057' }}>{idiomaLabels[doc.idioma]}</div>
+            </div>
+          )}
         </div>
+
+        {/* Archival history */}
+        {doc.historiaArchivistica && (
+          <div style={{ marginBottom: '2rem' }}>
+            <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.6rem' }}>Historia archivística</div>
+            <div style={{ fontSize: '0.92rem', lineHeight: 1.7, color: '#495057', maxWidth: '72ch' }}>
+              {doc.historiaArchivistica}
+            </div>
+          </div>
+        )}
 
         {/* Actors */}
         {doc.actores?.length > 0 && (
