@@ -30,6 +30,11 @@ export const ALL_DOCUMENTOS = `*[_type == "documento"] | order(fecha.fechaInicio
       _id, nombre, tipoActor
     }
   },
+  "imagenPortada": imagenPortada{
+    asset->{
+      _id, url, metadata { dimensions }
+    }
+  },
   "archivos": archivos[0]{
     asset->{
       _id, url, metadata { dimensions }

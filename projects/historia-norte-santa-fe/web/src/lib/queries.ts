@@ -25,6 +25,7 @@ export const ALL_DOCUMENTOS = `*[_type == "documento"] | order(fecha.fechaInicio
   "regiones": regiones[]->{ _id, titulo, slug },
   "localidades": localidades[]->{ _id, titulo, slug, "region": region->{ _id, titulo, slug } },
   "temas": temas[]->{ _id, titulo, slug },
+  "imagenPortada": imagenPortada{ asset->{ _id, url, metadata { dimensions } } },
   "archivos": archivos[0]{ asset->{ _id, url, metadata { dimensions } } }
 }`
 
@@ -36,7 +37,7 @@ export const DOCUMENTO_BY_SLUG = `*[_type == "documento" && slug.current == $slu
   "regiones": regiones[]->{ _id, titulo, slug },
   "localidades": localidades[]->{ _id, titulo, slug, departamento, "region": region->{ _id, titulo, slug } },
   "temas": temas[]->{ _id, titulo, slug },
-  "entesProductores": entesProductores[]->{ _id, titulo, slug, nombrePopular, nombreLegal, tipoEnte },
+  "entesProductores": entesProductores[]{ rol, rolDetalle, "actor": actor->{ _id, nombre, tipoActor, nombreAlternativo } },
   "institucionCustodia": institucionCustodia->{ _id, titulo, slug, tipo, ubicacion },
   historiaArchivistica,
   "formatosSalida": formatosSalida[]->{ _id, titulo, slug, icono },

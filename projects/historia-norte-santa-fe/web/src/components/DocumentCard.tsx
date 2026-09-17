@@ -27,6 +27,13 @@ interface DocumentCardProps {
       titulo: string
       slug: string
     }>
+    imagenPortada?: {
+      asset?: {
+        _id: string
+        url: string
+        metadata?: { dimensions?: { width: number; height: number } }
+      }
+    }
     archivos?: Array<{
       asset?: {
         _id: string
@@ -40,7 +47,8 @@ interface DocumentCardProps {
 export function DocumentCard({ documento }: DocumentCardProps) {
   const dateDisplay = documento.fecha?.fechaDisplay || documento.fecha?.fechaInicio?.slice(0, 4) || ''
   const circa = documento.fecha?.circa ? 'c. ' : ''
-  const hasImage = documento.archivos?.[0]?.asset?.url
+  const imageUrl = documento.imagenPortada?.asset?.url || documento.archivos?.[0]?.asset?.url
+  const hasImage = !!imageUrl
 
   // Alternate header colors like Digital Benin
   const headerClass = hasImage ? 'light-primary' : 'dark-primary'
@@ -52,7 +60,7 @@ export function DocumentCard({ documento }: DocumentCardProps) {
         <div className={`doc-thumb ${headerClass}`}>
           {hasImage ? (
             <img
-              src={documento.archivos![0].asset!.url + '?w=600&h=600&fit=crop'}
+              src={imageUrl! + '?w=600&h=600&fit=crop'}
               alt={documento.titulo}
               loading="lazy"
             />
