@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/catalogo/page": "/catalogo",
+  "/documento/[slug]/page": "/documento/[slug]",
+  "/favicon.ico/route": "/favicon.ico",
+  "/narrativa/[slug]/page": "/narrativa/[slug]",
+  "/narrativas/page": "/narrativas",
+  "/page": "/"
+}

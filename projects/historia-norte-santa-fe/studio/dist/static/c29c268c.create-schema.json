@@ -1,0 +1,1743 @@
+[
+  {
+    "fields": [
+      {
+        "description": "Si es una fecha única, usar solo este campo",
+        "name": "fechaInicio",
+        "type": "date",
+        "title": "Fecha inicio"
+      },
+      {
+        "description": "Dejar vacío si es fecha única o el evento no tiene fin definido",
+        "name": "fechaFin",
+        "type": "date",
+        "title": "Fecha fin"
+      },
+      {
+        "initialValue": false,
+        "name": "circa",
+        "type": "boolean",
+        "title": "Aproximada (circa)"
+      },
+      {
+        "description": "Texto libre para display (ej: \"c. 1903\", \"Fines de 1920\", \"Ene-Feb 1921\")",
+        "name": "fechaDisplay",
+        "type": "string",
+        "title": "Fecha para mostrar"
+      }
+    ],
+    "name": "fechaRango",
+    "type": "object",
+    "title": "Fecha"
+  },
+  {
+    "fields": [
+      {
+        "description": "Nombre normalizado del campo en la capa curada (ej: \"fecha\", \"titulo\", \"autor\")",
+        "name": "campo",
+        "type": "string",
+        "title": "Campo (normalizado)"
+      },
+      {
+        "description": "Nombre tal cual aparece en el archivo de origen (ej: \"FECHA DOC\", \"Nro. Exp.\")",
+        "name": "campoOriginal",
+        "type": "string",
+        "title": "Campo original"
+      },
+      {
+        "rows": 2,
+        "description": "Valor textual tal cual aparece en la fuente, sin normalizar",
+        "name": "valor",
+        "type": "text"
+      }
+    ],
+    "name": "datoOriginal",
+    "type": "object",
+    "title": "Dato original"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "to": [
+          {
+            "type": "actor"
+          }
+        ],
+        "name": "actor",
+        "type": "reference"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Empresa responsable de desalojos",
+              "value": "empresa-desalojo"
+            },
+            {
+              "title": "Fuerza represiva",
+              "value": "fuerza-represiva"
+            },
+            {
+              "title": "Organizador de huelga",
+              "value": "organizador-huelga"
+            },
+            {
+              "title": "Sindicato",
+              "value": "sindicato"
+            },
+            {
+              "title": "Autor / productor del documento",
+              "value": "autor-productor"
+            },
+            {
+              "title": "Destinatario",
+              "value": "destinatario"
+            },
+            {
+              "title": "Legislador",
+              "value": "legislador"
+            },
+            {
+              "title": "Fiscal / investigador",
+              "value": "fiscal-investigador"
+            },
+            {
+              "title": "Testigo",
+              "value": "testigo"
+            },
+            {
+              "title": "Otro",
+              "value": "otro"
+            }
+          ]
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "valid",
+                "constraint": [
+                  "empresa-desalojo",
+                  "fuerza-represiva",
+                  "organizador-huelga",
+                  "sindicato",
+                  "autor-productor",
+                  "destinatario",
+                  "legislador",
+                  "fiscal-investigador",
+                  "testigo",
+                  "otro"
+                ]
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "rol",
+        "type": "string"
+      },
+      {
+        "description": "Descripción libre si el rol no está en la lista o requiere matiz",
+        "name": "rolDetalle",
+        "type": "string",
+        "title": "Detalle del rol"
+      }
+    ],
+    "name": "actorConRol",
+    "type": "object",
+    "title": "Actor con rol"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Nombre"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 80
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 3,
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "description": "Nombre de uso corriente (ej: \"La Cuña Boscosa\" para la región forestal)",
+        "name": "nombrePopular",
+        "type": "string",
+        "title": "Nombre popular"
+      },
+      {
+        "description": "Denominaciones tal como aparecen en documentos de época (una por entrada)",
+        "of": [
+          {
+            "type": "string"
+          }
+        ],
+        "name": "nombreOriginal",
+        "type": "array",
+        "title": "Nombres en archivos"
+      },
+      {
+        "name": "coordenadas",
+        "type": "geopoint",
+        "title": "Coordenadas centro"
+      },
+      {
+        "hidden": true,
+        "name": "orden",
+        "type": "number"
+      }
+    ],
+    "name": "region",
+    "type": "document",
+    "title": "Región / Zona"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Nombre"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 80
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 3,
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "name": "nombrePopular",
+        "type": "string",
+        "title": "Nombre popular"
+      },
+      {
+        "of": [
+          {
+            "type": "string"
+          }
+        ],
+        "name": "nombreOriginal",
+        "type": "array",
+        "title": "Nombres en archivos"
+      },
+      {
+        "description": "Región a la que pertenece esta localidad",
+        "to": [
+          {
+            "type": "region"
+          }
+        ],
+        "name": "region",
+        "type": "reference",
+        "title": "Región"
+      },
+      {
+        "name": "coordenadas",
+        "type": "geopoint"
+      },
+      {
+        "description": "Departamento provincial (ej: General Obligado)",
+        "name": "departamento",
+        "type": "string"
+      },
+      {
+        "hidden": true,
+        "name": "orden",
+        "type": "number"
+      }
+    ],
+    "name": "localidad",
+    "type": "document",
+    "title": "Pueblo o localidad"
+  },
+  {
+    "fields": [
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Período",
+              "value": "periodo"
+            },
+            {
+              "title": "Sub-período",
+              "value": "subperiodo"
+            }
+          ]
+        },
+        "initialValue": "periodo",
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "valid",
+                "constraint": [
+                  "periodo",
+                  "subperiodo"
+                ]
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "description": "Si es Período (nivel superior) o Sub-período (anidado dentro de un Período u otro Sub-período)",
+        "name": "nivel",
+        "type": "string"
+      },
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "description": "Obligatorio si es Sub-período. Indica dentro de qué Período o Sub-período se anida.",
+        "to": [
+          {
+            "type": "periodo"
+          }
+        ],
+        "hidden": "conditional",
+        "name": "periodoPadre",
+        "type": "reference",
+        "title": "Período padre"
+      },
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Nombre"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 80
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 3,
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "description": "Ej: \"La era del tanino\", \"Los años forestales\"",
+        "name": "nombrePopular",
+        "type": "string",
+        "title": "Nombre popular"
+      },
+      {
+        "of": [
+          {
+            "type": "string"
+          }
+        ],
+        "name": "nombreOriginal",
+        "type": "array",
+        "title": "Nombres en archivos"
+      },
+      {
+        "description": "Año aproximado de inicio del período",
+        "name": "anioInicio",
+        "type": "number",
+        "title": "Año inicio"
+      },
+      {
+        "name": "anioFin",
+        "type": "number",
+        "title": "Año fin"
+      },
+      {
+        "description": "Referencia a la unidad del programa académico (ej: \"Unidad III\")",
+        "name": "unidadSeminario",
+        "type": "string",
+        "title": "Unidad del seminario"
+      },
+      {
+        "hidden": true,
+        "name": "orden",
+        "type": "number"
+      }
+    ],
+    "name": "periodo",
+    "type": "document",
+    "title": "Período / Sub-período"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Nombre"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 80
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 3,
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "name": "nombrePopular",
+        "type": "string",
+        "title": "Nombre popular"
+      },
+      {
+        "of": [
+          {
+            "type": "string"
+          }
+        ],
+        "name": "nombreOriginal",
+        "type": "array",
+        "title": "Nombres en archivos"
+      },
+      {
+        "description": "Hex color para representar este tipo en la UI (ej: \"#2D5F3E\" para Ley)",
+        "name": "color",
+        "type": "string",
+        "title": "Color (para badges/UI)"
+      },
+      {
+        "hidden": true,
+        "name": "orden",
+        "type": "number"
+      }
+    ],
+    "name": "tipoDocumento",
+    "type": "document",
+    "title": "Tipo de documento"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Nombre"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 80
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 3,
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "name": "nombrePopular",
+        "type": "string",
+        "title": "Nombre popular"
+      },
+      {
+        "of": [
+          {
+            "type": "string"
+          }
+        ],
+        "name": "nombreOriginal",
+        "type": "array",
+        "title": "Nombres en archivos"
+      },
+      {
+        "hidden": true,
+        "name": "orden",
+        "type": "number"
+      }
+    ],
+    "name": "tema",
+    "type": "document"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Nombre"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 80
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 3,
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "name": "nombrePopular",
+        "type": "string",
+        "title": "Nombre popular"
+      },
+      {
+        "description": "Nombre de icono para la UI (ej: \"documento\", \"audio\", \"video\")",
+        "name": "icono",
+        "type": "string"
+      },
+      {
+        "hidden": true,
+        "name": "orden",
+        "type": "number"
+      }
+    ],
+    "name": "formatoSalida",
+    "type": "document",
+    "title": "Formato de salida"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Nombre"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 80
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Archivo público",
+              "value": "archivo-publico"
+            },
+            {
+              "title": "Archivo privado",
+              "value": "archivo-privado"
+            },
+            {
+              "title": "Museo",
+              "value": "museo"
+            },
+            {
+              "title": "Biblioteca",
+              "value": "biblioteca"
+            },
+            {
+              "title": "Organismo gubernamental",
+              "value": "organismo-gubernamental"
+            },
+            {
+              "title": "Institución académica",
+              "value": "institucion-academica"
+            },
+            {
+              "title": "Familia / colección privada",
+              "value": "coleccion-privada"
+            },
+            {
+              "title": "Otro",
+              "value": "otro"
+            }
+          ]
+        },
+        "name": "tipo",
+        "type": "string",
+        "title": "Tipo de institución"
+      },
+      {
+        "rows": 3,
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "description": "Ciudad o localidad donde se encuentra la institución",
+        "name": "ubicacion",
+        "type": "string",
+        "title": "Ubicación"
+      },
+      {
+        "hidden": true,
+        "name": "orden",
+        "type": "number"
+      }
+    ],
+    "name": "institucionCustodia",
+    "type": "document",
+    "title": "Institución de custodia"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "description": "Documento que aparece en la portada del sitio. Solo uno a la vez.",
+        "to": [
+          {
+            "type": "documento"
+          }
+        ],
+        "name": "destacadoDocumento",
+        "type": "reference",
+        "title": "Documento destacado"
+      },
+      {
+        "initialValue": "Archivo destacado",
+        "description": "Texto chico arriba del título (ej: \"Archivo destacado\", \"Fuentes primarias\"). Si queda vacío, usa \"Archivo destacado\".",
+        "name": "destacadoVolanta",
+        "type": "string",
+        "title": "Volanta"
+      },
+      {
+        "description": "Título del destacado. Si queda vacío, usa el título del documento.",
+        "name": "destacadoTitulo",
+        "type": "string",
+        "title": "Título"
+      },
+      {
+        "rows": 3,
+        "description": "Descripción corta debajo del título. Si queda vacía, usa la descripción del documento.",
+        "name": "destacadoBajada",
+        "type": "text",
+        "title": "Bajada"
+      },
+      {
+        "options": {
+          "hotspot": true
+        },
+        "description": "Imagen del destacado en la portada. Si queda vacía, usa la primera imagen del documento.",
+        "name": "destacadoImagen",
+        "type": "image",
+        "title": "Imagen"
+      }
+    ],
+    "name": "siteSettings",
+    "type": "document",
+    "title": "Configuración del sitio"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "nombre",
+        "type": "string"
+      },
+      {
+        "options": {
+          "source": "nombre",
+          "maxLength": 96
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Persona",
+              "value": "persona"
+            },
+            {
+              "title": "Organización / Empresa",
+              "value": "organizacion"
+            },
+            {
+              "title": "Empresa privada",
+              "value": "empresa-privada"
+            },
+            {
+              "title": "Empresa estatal",
+              "value": "empresa-estatal"
+            },
+            {
+              "title": "Organismo gubernamental",
+              "value": "organismo-gubernamental"
+            },
+            {
+              "title": "Sindicato",
+              "value": "sindicato"
+            },
+            {
+              "title": "Institución estatal",
+              "value": "institucion-estatal"
+            },
+            {
+              "title": "Fuerza de seguridad",
+              "value": "fuerza-seguridad"
+            },
+            {
+              "title": "Institución académica",
+              "value": "institucion-academica"
+            },
+            {
+              "title": "Organismo internacional",
+              "value": "organismo-internacional"
+            },
+            {
+              "title": "Colectivo / Comunidad",
+              "value": "colectivo"
+            }
+          ]
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "valid",
+                "constraint": [
+                  "persona",
+                  "organizacion",
+                  "empresa-privada",
+                  "empresa-estatal",
+                  "organismo-gubernamental",
+                  "sindicato",
+                  "institucion-estatal",
+                  "fuerza-seguridad",
+                  "institucion-academica",
+                  "organismo-internacional",
+                  "colectivo"
+                ]
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "tipoActor",
+        "type": "string",
+        "title": "Tipo de actor"
+      },
+      {
+        "rows": 4,
+        "description": "Breve descripción del actor y su relevancia en la historia del norte santafesino",
+        "name": "descripcion",
+        "type": "text",
+        "title": "Descripción"
+      },
+      {
+        "description": "Nombre popular, alias, o denominación institucional alternativa",
+        "name": "nombreAlternativo",
+        "type": "string",
+        "title": "Nombre alternativo / paralelo"
+      },
+      {
+        "description": "Razón social completa (ej: \"The Forestal Land, Timber and Railways Company Limited\")",
+        "name": "nombreLegal",
+        "type": "string",
+        "title": "Nombre legal / oficial"
+      },
+      {
+        "name": "fechaNacimiento",
+        "type": "fechaRango",
+        "title": "Fecha de nacimiento / fundación"
+      },
+      {
+        "name": "fechaFallecimiento",
+        "type": "fechaRango",
+        "title": "Fecha de fallecimiento / disolución"
+      },
+      {
+        "to": [
+          {
+            "type": "localidad"
+          }
+        ],
+        "name": "localidad",
+        "type": "reference",
+        "title": "Localidad asociada"
+      }
+    ],
+    "name": "actor",
+    "type": "document"
+  },
+  {
+    "fields": [
+      {
+        "description": "Identificador único archivístico (ISAD-G). Formato: AR-HN-[institución]-[correlativo]. Ej: AR-HN-SEMPERM-000123",
+        "name": "codigoReferencia",
+        "type": "string",
+        "title": "Código de referencia"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Fondo",
+              "value": "fondo"
+            },
+            {
+              "title": "Serie",
+              "value": "serie"
+            },
+            {
+              "title": "Unidad documental compuesta",
+              "value": "unidad-compuesta"
+            },
+            {
+              "title": "Unidad documental simple (pieza suelta)",
+              "value": "pieza-suelta"
+            }
+          ]
+        },
+        "initialValue": "pieza-suelta",
+        "description": "Posición jerárquica del item en el archivo (ISAD-G). La mayoría de las cargas iniciales son \"pieza suelta\".",
+        "name": "nivelDescripcion",
+        "type": "string",
+        "title": "Nivel de descripción"
+      },
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Título"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 120
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 4,
+        "description": "Descripción curada del documento (ISAD-G campo 9). Sin narrativa: solo datos y contexto.",
+        "name": "descripcion",
+        "type": "text",
+        "title": "Alcance y contenido"
+      },
+      {
+        "description": "Fecha del documento. Usar \"Fecha para mostrar\" para textos como \"c. 1903\" o \"Fines de 1920\".",
+        "name": "fecha",
+        "type": "fechaRango",
+        "title": "Fecha(s)"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Papel",
+              "value": "papel"
+            },
+            {
+              "title": "Fotografía",
+              "value": "fotografia"
+            },
+            {
+              "title": "Cinta magnética",
+              "value": "cinta-magnetica"
+            },
+            {
+              "title": "Vidrio (placa fotográfica)",
+              "value": "vidrio"
+            },
+            {
+              "title": "Digital nativo",
+              "value": "digital-nativo"
+            },
+            {
+              "title": "Otro",
+              "value": "otro"
+            }
+          ]
+        },
+        "description": "Medio físico o digital en que existe el documento originalmente (ISAD-G campo 5). Distinto de \"Formato de salida\" (presentación en frontend).",
+        "name": "soporteOriginal",
+        "type": "string",
+        "title": "Soporte / formato original"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Español",
+              "value": "es"
+            },
+            {
+              "title": "Inglés",
+              "value": "en"
+            },
+            {
+              "title": "Italiano",
+              "value": "it"
+            },
+            {
+              "title": "Portugués",
+              "value": "pt"
+            },
+            {
+              "title": "Alemán",
+              "value": "de"
+            },
+            {
+              "title": "Francés",
+              "value": "fr"
+            },
+            {
+              "title": "Guaraní",
+              "value": "gn"
+            },
+            {
+              "title": "Otro",
+              "value": "otro"
+            }
+          ]
+        },
+        "initialValue": "es",
+        "description": "Idioma en que está escrito o hablado el documento (ISAD-G campo 10).",
+        "name": "idioma",
+        "type": "string"
+      },
+      {
+        "of": [
+          {
+            "options": {
+              "disableNew": true
+            },
+            "to": [
+              {
+                "type": "region"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to región / zona"
+          }
+        ],
+        "name": "regiones",
+        "type": "array"
+      },
+      {
+        "of": [
+          {
+            "options": {
+              "disableNew": true
+            },
+            "to": [
+              {
+                "type": "localidad"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to pueblo o localidad"
+          }
+        ],
+        "name": "localidades",
+        "type": "array"
+      },
+      {
+        "of": [
+          {
+            "options": {
+              "disableNew": true
+            },
+            "to": [
+              {
+                "type": "periodo"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to período / sub-período"
+          }
+        ],
+        "name": "periodos",
+        "type": "array",
+        "title": "Períodos históricos"
+      },
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              },
+              {
+                "flag": "min",
+                "constraint": 1
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "of": [
+          {
+            "to": [
+              {
+                "type": "tipoDocumento"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to tipo de documento"
+          }
+        ],
+        "name": "tiposDocumento",
+        "type": "array",
+        "title": "Tipos de documento"
+      },
+      {
+        "description": "Actor(es) que produjeron el documento (ISAD-G campo 7). Mismo listado que Actores involucrados.",
+        "of": [
+          {
+            "type": "actorConRol",
+            "title": "Actor con rol"
+          }
+        ],
+        "name": "entesProductores",
+        "type": "array",
+        "title": "Entes productores"
+      },
+      {
+        "options": {
+          "disableNew": true
+        },
+        "description": "Quien tiene el documento guardado hoy (ISAD-G campo 7). Puede coincidir con el ente productor o ser distinta.",
+        "to": [
+          {
+            "type": "institucionCustodia"
+          }
+        ],
+        "name": "institucionCustodia",
+        "type": "reference",
+        "title": "Institución actual / custodia"
+      },
+      {
+        "rows": 3,
+        "description": "Cómo llegó el documento a donde está hoy: donación, compra, transferencia, hallazgo (ISAD-G campo 8).",
+        "name": "historiaArchivistica",
+        "type": "text",
+        "title": "Historia archivística"
+      },
+      {
+        "of": [
+          {
+            "to": [
+              {
+                "type": "tema"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to tema"
+          }
+        ],
+        "name": "temas",
+        "type": "array"
+      },
+      {
+        "of": [
+          {
+            "options": {
+              "disableNew": true
+            },
+            "to": [
+              {
+                "type": "formatoSalida"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to formato de salida"
+          }
+        ],
+        "name": "formatosSalida",
+        "type": "array",
+        "title": "Formatos de salida"
+      },
+      {
+        "description": "Personas u organizaciones con rol en la producción o contenido del documento",
+        "of": [
+          {
+            "type": "actorConRol",
+            "title": "Actor con rol"
+          }
+        ],
+        "name": "actores",
+        "type": "array",
+        "title": "Actores involucrados"
+      },
+      {
+        "options": {
+          "hotspot": true
+        },
+        "description": "Primera página o cara visible del documento. Se usa como thumbnail en listados y catálogo.",
+        "name": "imagenPortada",
+        "type": "image",
+        "title": "Imagen de portada"
+      },
+      {
+        "description": "Imágenes, PDFs, u otros archivos adjuntos al documento",
+        "of": [
+          {
+            "type": "image"
+          },
+          {
+            "type": "file"
+          }
+        ],
+        "name": "archivos",
+        "type": "array",
+        "title": "Archivos digitales"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "Público",
+              "value": "publico"
+            },
+            {
+              "title": "Restringido",
+              "value": "restringido"
+            },
+            {
+              "title": "Confidencial",
+              "value": "confidencial"
+            }
+          ]
+        },
+        "initialValue": "publico",
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "valid",
+                "constraint": [
+                  "publico",
+                  "restringido",
+                  "confidencial"
+                ]
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "nivelAcceso",
+        "type": "string",
+        "title": "Nivel de acceso"
+      },
+      {
+        "description": "Narrativa que contextualiza este documento (vínculo explícito, no narrativa embebida)",
+        "to": [
+          {
+            "type": "narrativa"
+          }
+        ],
+        "name": "narrativa",
+        "type": "reference",
+        "title": "Narrativa asociada"
+      },
+      {
+        "rows": 6,
+        "description": "Transcripción textual del documento (si aplica)",
+        "name": "transcripcion",
+        "type": "text",
+        "title": "Transcripción"
+      },
+      {
+        "description": "Nombre del archivo o fondo de donde proviene el documento (ej: \"Archivo General de la Provincia de Santa Fe\")",
+        "name": "fuenteArchivo",
+        "type": "string",
+        "title": "Archivo de origen"
+      },
+      {
+        "description": "Signatura o referencia dentro del archivo de origen (ej: \"Exp. N 20, 1921\")",
+        "name": "referenciaArchivo",
+        "type": "string",
+        "title": "Referencia del archivo"
+      },
+      {
+        "description": "Datos tal cual aparecen en el archivo de origen. Nunca alterar una vez ingresados.",
+        "of": [
+          {
+            "type": "datoOriginal",
+            "title": "Dato original"
+          }
+        ],
+        "name": "datosOriginales",
+        "type": "array",
+        "title": "Datos originales del archivo"
+      }
+    ],
+    "name": "documento",
+    "type": "document"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "titulo",
+        "type": "string",
+        "title": "Título"
+      },
+      {
+        "options": {
+          "source": "titulo",
+          "maxLength": 120
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "name": "subtitulo",
+        "type": "string",
+        "title": "Subtítulo"
+      },
+      {
+        "rows": 3,
+        "description": "Breve resumen para cards y listados",
+        "name": "resumen",
+        "type": "text"
+      },
+      {
+        "description": "Texto narrativo. Las fichas de documentos se vinculan por referencia, no se embeben.",
+        "of": [
+          {
+            "marks": {
+              "annotations": [
+                {
+                  "i18nTitleKey": "inputs.portable-text.annotation.link",
+                  "options": {
+                    "modal": {
+                      "type": "popover"
+                    }
+                  },
+                  "fields": [
+                    {
+                      "validation": [
+                        {
+                          "rules": [
+                            {
+                              "flag": "uri",
+                              "constraint": {
+                                "options": {
+                                  "scheme": [
+                                    "/^http$/",
+                                    "/^https$/",
+                                    "/^tel$/",
+                                    "/^mailto$/"
+                                  ],
+                                  "allowRelative": true,
+                                  "relativeOnly": false,
+                                  "allowCredentials": false
+                                }
+                              }
+                            }
+                          ],
+                          "level": "error"
+                        }
+                      ],
+                      "description": "A valid web, email, phone, or relative link.",
+                      "name": "href",
+                      "type": "url",
+                      "title": "Link"
+                    }
+                  ],
+                  "name": "link",
+                  "type": "object"
+                }
+              ],
+              "decorators": [
+                {
+                  "value": "strong",
+                  "title": "Strong"
+                },
+                {
+                  "value": "em",
+                  "title": "Italic"
+                },
+                {
+                  "value": "code",
+                  "title": "Code"
+                },
+                {
+                  "value": "underline",
+                  "title": "Underline"
+                },
+                {
+                  "value": "strike-through",
+                  "title": "Strike"
+                }
+              ]
+            },
+            "lists": [
+              {
+                "value": "bullet",
+                "title": "Bulleted list"
+              },
+              {
+                "value": "number",
+                "title": "Numbered list"
+              }
+            ],
+            "styles": [
+              {
+                "value": "normal",
+                "title": "Normal"
+              },
+              {
+                "value": "h1",
+                "title": "Heading 1"
+              },
+              {
+                "value": "h2",
+                "title": "Heading 2"
+              },
+              {
+                "value": "h3",
+                "title": "Heading 3"
+              },
+              {
+                "value": "h4",
+                "title": "Heading 4"
+              },
+              {
+                "value": "h5",
+                "title": "Heading 5"
+              },
+              {
+                "value": "h6",
+                "title": "Heading 6"
+              },
+              {
+                "value": "blockquote",
+                "title": "Quote"
+              }
+            ],
+            "of": [],
+            "type": "block"
+          }
+        ],
+        "name": "contenido",
+        "type": "array"
+      },
+      {
+        "description": "Documentos que esta narrativa contextualiza o referencia",
+        "of": [
+          {
+            "to": [
+              {
+                "type": "documento"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to documento"
+          }
+        ],
+        "name": "documentos",
+        "type": "array",
+        "title": "Documentos referenciados"
+      },
+      {
+        "of": [
+          {
+            "options": {
+              "disableNew": true
+            },
+            "to": [
+              {
+                "type": "region"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to región / zona"
+          }
+        ],
+        "name": "regiones",
+        "type": "array"
+      },
+      {
+        "of": [
+          {
+            "options": {
+              "disableNew": true
+            },
+            "to": [
+              {
+                "type": "localidad"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to pueblo o localidad"
+          }
+        ],
+        "name": "localidades",
+        "type": "array"
+      },
+      {
+        "of": [
+          {
+            "options": {
+              "disableNew": true
+            },
+            "to": [
+              {
+                "type": "periodo"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to período / sub-período"
+          }
+        ],
+        "name": "periodos",
+        "type": "array",
+        "title": "Períodos históricos"
+      },
+      {
+        "of": [
+          {
+            "to": [
+              {
+                "type": "tema"
+              }
+            ],
+            "type": "reference",
+            "title": "Reference to tema"
+          }
+        ],
+        "name": "temas",
+        "type": "array"
+      },
+      {
+        "of": [
+          {
+            "type": "actorConRol",
+            "title": "Actor con rol"
+          }
+        ],
+        "name": "actores",
+        "type": "array",
+        "title": "Actores mencionados"
+      },
+      {
+        "options": {
+          "hotspot": true
+        },
+        "name": "imagenPortada",
+        "type": "image",
+        "title": "Imagen de portada"
+      },
+      {
+        "description": "Encuentro del seminario al que pertenece esta narrativa (ej: \"Encuentro 3\")",
+        "name": "encuentroSeminario",
+        "type": "string",
+        "title": "Encuentro del seminario"
+      }
+    ],
+    "name": "narrativa",
+    "type": "document"
+  }
+]
