@@ -187,7 +187,12 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
           {doc.entesProductores?.length > 0 && (
             <div>
               <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Entes productores</div>
-              {doc.entesProductores.map((e: any) => <div key={e._id} style={{ fontSize: '0.88rem', color: '#495057' }}>{e.titulo}{e.nombrePopular ? ` (${e.nombrePopular})` : ''}</div>)}
+              {doc.entesProductores.map((e: any, i: number) => (
+                <div key={i} style={{ fontSize: '0.88rem', color: '#495057' }}>
+                  {e.actor?.nombre}
+                  {e.rol && <span style={{ fontSize: '0.72rem', color: '#a08841', fontWeight: 600, marginLeft: '0.5rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>{rolLabels[e.rol] || e.rol}</span>}
+                </div>
+              ))}
             </div>
           )}
           {doc.institucionCustodia && (

@@ -149,14 +149,6 @@ export const structure = structureTool({
                               .defaultOrdering([{ field: 'orden', direction: 'asc' }])
                           ),
                         S.listItem()
-                          .id('tax-ente-productor')
-                          .title('Entes productores')
-                          .child(
-                            S.documentTypeList('enteProductor')
-                              .id('ente-productor-list')
-                              .title('Entes productores')
-                          ),
-                        S.listItem()
                           .id('tax-tema')
                           .title('Temas')
                           .child(
@@ -164,6 +156,17 @@ export const structure = structureTool({
                               .id('tema-list')
                               .title('Temas')
                               .defaultOrdering([{ field: 'orden', direction: 'asc' }])
+                          ),
+                        // Entes productores → ver Actores (mismo listado)
+                        S.listItem()
+                          .id('tax-entes-productores')
+                          .title('Entes productores')
+                          .child(
+                            S.documentTypeList('actor')
+                              .id('entes-productores-list')
+                              .title('Entes productores → Ver Actores')
+                              .filter('_type == "actor" && tipoActor in ["organizacion", "empresa-privada", "empresa-estatal", "organismo-gubernamental", "sindicato", "institucion-academica", "organismo-internacional"]')
+                              .defaultOrdering([{ field: 'nombre', direction: 'asc' }])
                           ),
                       ])
                   ),

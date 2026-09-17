@@ -7,7 +7,6 @@ import region from './taxonomies/region'
 import localidad from './taxonomies/localidad'
 import periodo from './taxonomies/periodo'
 import tipoDocumento from './taxonomies/tipoDocumento'
-import enteProductor from './taxonomies/enteProductor'
 import tema from './taxonomies/tema'
 import formatoSalida from './taxonomies/formatoSalida'
 import institucionCustodia from './taxonomies/institucionCustodia'
@@ -26,7 +25,6 @@ export const schemaTypes = [
   localidad,
   periodo,
   tipoDocumento,
-  enteProductor,
   tema,
   formatoSalida,
   institucionCustodia,

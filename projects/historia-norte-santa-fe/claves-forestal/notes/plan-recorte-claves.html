@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan de recorte — Claves N°23</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F7F4F0;
+  --surface: #FFFFFF;
+  --text: #2A2319;
+  --text-muted: #6B5E4F;
+  --accent: #8B4513;
+  --accent-light: #C4874A;
+  --danger: #B33A2A;
+  --danger-bg: #FDF0EE;
+  --ok: #3A7D44;
+  --ok-bg: #EEF5EF;
+  --warn: #B8860B;
+  --warn-bg: #FDF8EC;
+  --border: #E0D6CA;
+  --rule: #D4C9BB;
+  --shadow: 0 1px 3px rgba(42,35,25,0.08);
+  --shadow-lg: 0 4px 12px rgba(42,35,25,0.1);
+  --radius: 6px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1C1915;
+    --surface: #262220;
+    --text: #E8E0D4;
+    --text-muted: #9B8E7E;
+    --accent: #C4874A;
+    --accent-light: #D4A06A;
+    --danger: #E05A48;
+    --danger-bg: #3A1A16;
+    --ok: #5AAF62;
+    --ok-bg: #1A2E1C;
+    --warn: #D4A030;
+    --warn-bg: #2E2610;
+    --border: #3E362C;
+    --rule: #4A4035;
+    --shadow: 0 1px 3px rgba(0,0,0,0.2);
+    --shadow-lg: 0 4px 12px rgba(0,0,0,0.3);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #1C1915;
+  --surface: #262220;
+  --text: #E8E0D4;
+  --text-muted: #9B8E7E;
+  --accent: #C4874A;
+  --accent-light: #D4A06A;
+  --danger: #E05A48;
+  --danger-bg: #3A1A16;
+  --ok: #5AAF62;
+  --ok-bg: #1A2E1C;
+  --warn: #D4A030;
+  --warn-bg: #2E2610;
+  --border: #3E362C;
+  --rule: #4A4035;
+  --shadow: 0 1px 3px rgba(0,0,0,0.2);
+  --shadow-lg: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Source Sans 3', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  padding: 0;
+}
+
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 48px 32px 80px;
+}
+
+header {
+  margin-bottom: 40px;
+  padding-bottom: 28px;
+  border-bottom: 2px solid var(--accent);
+}
+
+header h1 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+header .subtitle {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+h2 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 36px 0 16px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+}
+
+h3 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 24px 0 10px;
+}
+
+p { margin-bottom: 14px; }
+
+/* Summary cards */
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin: 20px 0 28px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  box-shadow: var(--shadow);
+}
+
+.card.danger { border-left: 4px solid var(--danger); }
+.card.ok { border-left: 4px solid var(--ok); }
+.card.warn { border-left: 4px solid var(--warn); }
+
+.card .label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.card .value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.card.danger .value { color: var(--danger); }
+.card.ok .value { color: var(--ok); }
+.card.warn .value { color: var(--warn); }
+
+.card .note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0 24px;
+  font-size: 0.92rem;
+}
+
+th {
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  padding: 8px 10px;
+  border-bottom: 2px solid var(--rule);
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  font-variant-numeric: tabular-nums;
+}
+
+tr:hover { background: var(--bg); }
+
+td.nowrap { white-space: nowrap; }
+
+.badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge.over { background: var(--danger-bg); color: var(--danger); }
+.badge.under { background: var(--ok-bg); color: var(--ok); }
+.badge.fix { background: var(--warn-bg); color: var(--warn); }
+.badge.neutral { background: var(--bg); color: var(--text-muted); }
+
+/* Cut proposals */
+.cut-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin: 14px 0;
+  box-shadow: var(--shadow);
+}
+
+.cut-block .section-title {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.cut-block .cut-meta {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.cut-block ul {
+  margin: 0 0 10px 20px;
+}
+
+.cut-block li {
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+}
+
+.cut-block li strong {
+  color: var(--accent);
+}
+
+.cut-block .keep {
+  background: var(--ok-bg);
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  margin-top: 8px;
+}
+
+.cut-block .keep::before {
+  content: '✓ Mantener: ';
+  font-weight: 700;
+  color: var(--ok);
+}
+
+/* Fix items */
+.fix-item {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin: 10px 0;
+}
+
+.fix-item .fix-label {
+  font-weight: 700;
+  color: var(--warn);
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.fix-item p {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  margin: 16px 0;
+  padding: 0;
+}
+
+.checklist li {
+  padding: 8px 0 8px 28px;
+  position: relative;
+  font-size: 0.92rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.checklist li::before {
+  content: '☐';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.checklist li.done { color: var(--text-muted); text-decoration: line-through; }
+.checklist li.done::before { content: '☑'; color: var(--ok); }
+
+.footnote {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-style: italic;
+}
+
+/* Print-friendly */
+@media print {
+  body { background: white; }
+  .page { padding: 20px; }
+  .card, .cut-block { box-shadow: none; break-inside: avoid; }
+}
+
+@media (max-width: 600px) {
+  .summary-grid { grid-template-columns: 1fr; }
+  .page { padding: 24px 16px 48px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Plan de recorte para Claves N°23</h1>
+  <p class="subtitle">La disciplina que supimos conseguir — Extensión y propuestas de recorte</p>
+</header>
+
+<h2>1. Diagnóstico</h2>
+
+<div class="summary-grid">
+  <div class="card danger">
+    <div class="label">Palabras actuales</div>
+    <div class="value">8.105</div>
+    <div class="note">sin bibliografía</div>
+  </div>
+  <div class="card danger">
+    <div class="label">Total estimado</div>
+    <div class="value">~9.800</div>
+    <div class="note">+ ~1.700 biblio</div>
+  </div>
+  <div class="card ok">
+    <div class="label">Objetivo Claves</div>
+    <div class="value">≤ 7.000</div>
+    <div class="note">25 pág. A4, todo incluido</div>
+  </div>
+</div>
+
+<p>Hay que recortar <strong>~3.000 palabras</strong> del cuerpo para entrar en las 25 páginas incluyendo la bibliografía. Eso equivale a aproximadamente <strong>9-10 páginas</strong> de recorte.</p>
+
+<h2>2. Distribución actual por sección</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sección</th>
+      <th>Palabras</th>
+      <th>% del total</th>
+      <th>Páginas est.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Resumen + Abstract + Keywords</td><td class="nowrap">296</td><td>4%</td><td>~1</td></tr>
+    <tr><td>I. Introducción</td><td class="nowrap">900</td><td>11%</td><td>~3,2</td></tr>
+    <tr><td>II. La lógica «paternalista»</td><td class="nowrap">1.783</td><td>22%</td><td>~6,4</td></tr>
+    <tr><td>III. La lógica del capital: sus violencias</td><td class="nowrap">1.569</td><td>19%</td><td>~5,6</td></tr>
+    <tr><td>IV. La lógica imperialista</td><td class="nowrap">2.470</td><td>31%</td><td>~8,8</td></tr>
+    <tr><td>V. Reflexiones finales</td><td class="nowrap">944</td><td>12%</td><td>~3,4</td></tr>
+    <tr style="font-weight:700; border-top:2px solid var(--rule)"><td>Total cuerpo</td><td class="nowrap">7.962</td><td>100%</td><td>~28,4</td></tr>
+  </tbody>
+</table>
+
+<p>Las secciones II y IV concentran el <strong>53% del artículo</strong>. Son los principales candidatos al recorte.</p>
+
+<h2>3. Objetivo por sección</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sección</th>
+      <th>Actual</th>
+      <th>Objetivo</th>
+      <th>Recorte</th>
+      <th>Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Resumen + Keywords</td><td class="nowrap">296</td><td class="nowrap">296</td><td class="nowrap">0</td><td><span class="badge neutral">ok</span></td></tr>
+    <tr><td>I. Introducción</td><td class="nowrap">900</td><td class="nowrap">600</td><td class="nowrap">-300</td><td><span class="badge over">recortar</span></td></tr>
+    <tr><td>II. Paternalismo</td><td class="nowrap">1.783</td><td class="nowrap">1.000</td><td class="nowrap">-783</td><td><span class="badge over">recortar</span></td></tr>
+    <tr><td>III. Violencias</td><td class="nowrap">1.569</td><td class="nowrap">1.000</td><td class="nowrap">-569</td><td><span class="badge over">recortar</span></td></tr>
+    <tr><td>IV. Imperialismo</td><td class="nowrap">2.470</td><td class="nowrap">1.300</td><td class="nowrap">-1.170</td><td><span class="badge over">recortar</span></td></tr>
+    <tr><td>V. Reflexiones</td><td class="nowrap">944</td><td class="nowrap">600</td><td class="nowrap">-344</td><td><span class="badge over">recortar</span></td></tr>
+    <tr><td>Bibliografía</td><td class="nowrap">—</td><td class="nowrap">~1.200</td><td class="nowrap">+1.200</td><td><span class="badge fix">agregar</span></td></tr>
+    <tr style="font-weight:700; border-top:2px solid var(--rule)"><td>Total</td><td class="nowrap">7.962</td><td class="nowrap">~5.000</td><td class="nowrap">-3.166</td><td></td></tr>
+    <tr style="font-weight:700"><td>Con bibliografía</td><td class="nowrap">~9.800</td><td class="nowrap">~6.200</td><td></td><td><span class="badge under">≤ 25 pág.</span></td></tr>
+  </tbody>
+</table>
+
+<h2>4. Propuestas de recorte por sección</h2>
+
+<div class="cut-block">
+  <div class="section-title">I. Introducción — Recortar ~300 palabras</div>
+  <div class="cut-meta">Actual: 900 → Objetivo: 600</div>
+  <ul>
+    <li><strong>Condensar los tres episodios de apertura</strong> (Margarita 2013, Fortín Olmos 2021, Harteneck 2024). Ahora ocupan ~450 palabras. Se pueden comprimir en ~250: un párrafo con los tres ejemplos encadenados, sin describir cada uno con el mismo nivel de detalle.</li>
+    <li><strong>Recortar el segundo párrafo de la pregunta teórica</strong> («¿Pero cómo se explica su fuerza…?»). La batería de preguntas puede ir en una sola frase compuesta.</li>
+  </ul>
+  <div class="keep">Los tres episodios son el ancla empírica del artículo y la tesis de la triple negación. No eliminar ninguno, solo comprimir.</div>
+</div>
+
+<div class="cut-block">
+  <div class="section-title">II. La lógica «paternalista» — Recortar ~783 palabras</div>
+  <div class="cut-meta">Actual: 1.783 → Objetivo: 1.000</div>
+  <ul>
+    <li><strong>Comprimir las citas sobre el gerente Diambri y Honnorat</strong> (~150 palabras). Un solo testimonio basta para ilustrar la figura del «padre proveedor»; los dos son redundantes.</li>
+    <li><strong>Condensar el «hacer carrera» y los ejemplos de Moreschi / medalla</strong> (~200 palabras). Reducir a un párrafo: la movilidad social existía pero dependía de la lealtad.</li>
+    <li><strong>Fusionar los dos episodios del párrafo del contratista y el obrero del sindicato</strong> (1945). La tensión entre gratitud y dependencia se ilustra con el obrero del sindicato; el contratista es prescindible.</li>
+    <li><strong>Recortar el giro de 1923: Gómez + Edwards</strong> (~200 palabras). El plan de reformas y los afiches se pueden mencionar en dos frases en lugar de describir ambos por separado.</li>
+    <li><strong>Condensar la reforma social posterior</strong> (~150 palabras). La enumeración de clubes, cines, iglesias, fiestas puede ir como lista breve o una frase.</li>
+    <li><strong>Comprimir el cierre: Hicks + publicación institucional + testamento de Nicasio Velazco</strong> (~200 palabras). El testamento escolar es potente pero largo; se puede reducir a la cita clave + una frase de contextualización.</li>
+  </ul>
+  <div class="keep">El concepto de «gran familia» y la periodización (despótico → autoritario → disolución) son estructura portante del artículo. La transformación post-masacre como reconfiguración deliberada del dominio: esencial.</div>
+</div>
+
+<div class="cut-block">
+  <div class="section-title">III. La lógica del capital: sus violencias — Recortar ~569 palabras</div>
+  <div class="cut-meta">Actual: 1.569 → Objetivo: 1.000</div>
+  <ul>
+    <li><strong>Condensar violencia laboral</strong> (~200 palabras). La tuberculosis y la «substanciosa merienda» de Honnorat son un solo ejemplo potente; no hace falta desplegar la cita extensa.</li>
+    <li><strong>Comprimir lockout</strong> (~150 palabras). La cita de Pagano/Doldán y la del obrero ante Soiza Reilly ilustran lo mismo; mantener solo la de Pagano (más conceptual) y una referencia breve al Soiza Reilly.</li>
+    <li><strong>Condensar violencia represiva</strong> (~150 palabras). El asesinato de Villa Ana 1928 y Lamazón 1940 son dos ejemplos de un mismo registro; se pueden mencionar juntos en un párrafo.</li>
+    <li><strong>Comprimir violencia silente / tierra arrasada</strong> (~100 palabras). Acevedo ya se cita en extenso en la sección IV; aquí basta una referencia cruzada.</li>
+  </ul>
+  <div class="keep">La tipología de violencias (laboral, represiva, estructural, cultural, silente) es la contribución analítica central. No eliminar ninguna categoría, solo comprimir las ilustraciones empíricas.</div>
+</div>
+
+<div class="cut-block">
+  <div class="section-title">IV. La lógica imperialista — Recortar ~1.170 palabras</div>
+  <div class="cut-meta">Actual: 2.470 → Objetivo: 1.300 (sección más sobredimensionada)</div>
+  <ul>
+    <li><strong>Condensar Coronación de Jorge V y Crowder</strong> (~250 palabras). Es un ancla narrativa fuerte pero se puede comprimir: la anécdota de la fiesta en una frase, Crowder en dos.</li>
+    <li><strong>Comprimir la segmentación étnica y los «distingos de casta»</strong> (~200 palabras). La cita de El Orden 1930 es potente pero larga; se puede recortar. Vagni ya ilustró lo mismo con el peón Ireneo Sosa.</li>
+    <li><strong>Fusionar banderas + 25 de mayo + Gervasoni</strong> (~300 palabras). Los tres episodios (bandera alemana, bandera inglesa 1919, trabajo en 25 de mayo) ilustran la misma dimensión imperial simbólica. Reducir a un párrafo con los tres encadenados.</li>
+    <li><strong>Comprimir disputas imperiales (Harteneck / Foreign Office / D'Erlanger)</strong> (~200 palabras). Es contexto importante pero secundario respecto del argumento principal. Reducir a un párrafo.</li>
+    <li><strong>Condensar violencia ecológica / Ross</strong> (~200 palabras). La referencia a Ross es teóricamente clave; mantenerla pero comprimir la explicación de los tres principios a una frase cada uno.</li>
+    <li><strong>Comprimir la cadena legislativa</strong> (~100 palabras). Las leyes 2.532, 13.273, etc. se pueden mencionar en una sola frase enumerativa.</li>
+    <li><strong>Condensar Acevedo / Comisión Intercamarista</strong> (~200 palabras). La cita de Acevedo ya aparece en sección III; aquí se puede reducir a la cita clave «capital colonialista» + mención del apoyo multipartidario.</li>
+  </ul>
+  <div class="keep">El argumento de Ross (imperialismo como proyecto socio-ecológico) y la conexión degüello/mimosa/África son el aporte más original de la sección. La resolución del SOIQ de 1940 («el pueblo está obligado a terminar sus días»): imprescindible.</div>
+</div>
+
+<div class="cut-block">
+  <div class="section-title">V. Reflexiones finales — Recortar ~344 palabras</div>
+  <div class="cut-meta">Actual: 944 → Objetivo: 600</div>
+  <ul>
+    <li><strong>Condensar la anécdota de Cacerito</strong> (~150 palabras). Es un cierre narrativo potente pero se puede comprimir: la subida a la chimenea y las dos banderas en una frase compacta.</li>
+    <li><strong>Comprimir la discusión sobre Cowen</strong> (~200 palabras). El matiz de que La Forestal no era «gran propiedad del imperio» es importante pero se puede reducir a dos frases.</li>
+    <li><strong>Resolver la frase truncada</strong> línea 161: «Estas observaciones adicionales, si las memorias nostálgicas apelan a…». Eliminar o completar según el sentido que querías.</li>
+  </ul>
+  <div class="keep">La tesis de la normalización como puente entre violencia y nostalgización es la contribución teórica del artículo. El párrafo final con las cinco contribuciones al dossier: mantener como cierre.</div>
+</div>
+
+<h2>5. Correcciones adicionales</h2>
+
+<div class="fix-item">
+  <div class="fix-label">Frase truncada — línea 161</div>
+  <p>«Estas observaciones adicionales , si las memorias nostálgicas apelan a» — queda colgada sin completar. Eliminar o reconectar con el párrafo siguiente sobre negacionismo.</p>
+</div>
+
+<div class="fix-item">
+  <div class="fix-label">Palabras clave — excedidas</div>
+  <p>Tenés 5 keywords en español: <em>Imperialismo británico, violencia empresarial, La Forestal, memoria</em>. El límite es 4. Sugerencia: eliminar «memoria» (ya está implícita en el título y las otras tres) o fusionar «violencia empresarial» con «La Forestal» si el journal lo permite.</p>
+</div>
+
+<div class="fix-item">
+  <div class="fix-label">Keywords en inglés — verificar</div>
+  <p>Tenés 4 en inglés (<em>British imperialism, corporate violence, The Forestal, memory</em>). Si eliminás «memoria» en español, eliminá <em>memory</em> en inglés para mantener correspondencia.</p>
+</div>
+
+<h2>6. Checklist de envío</h2>
+
+<ul class="checklist">
+  <li>Cuerpo ≤ ~5.000 palabras (sin biblio)</li>
+  <li>Resumen ≤ 10 líneas (español)</li>
+  <li>Abstract ≤ 10 líneas (inglés)</li>
+  <li>Keywords ≤ 4 (español)</li>
+  <li>Keywords ≤ 4 (inglés)</li>
+  <li>Resolver frase truncada (línea 161)</li>
+  <li>Obras Citadas en formato Claves</li>
+  <li>Total ≤ 25 páginas A4 (TNR 12pt, 1,5 interlineado, márgenes 2,5 cm)</li>
+  <li>Documento acompañante: solicitud, datos personales, CV ≤ 10 líneas, declaración originalidad</li>
+</ul>
+
+<p class="footnote">Estimaciones basadas en ~280 palabras/página con Times New Roman 12pt, interlineado 1,5 y márgenes de 2,5 cm. Las cuentas de palabras se midieron con wc sobre articulo-v7.md (10/09/2026).</p>
+
+</div>
+</body>
+</html>

@@ -35,11 +35,13 @@ if (isHub) {
     }, 600);
   }
 
-  // Main nav links (anchor-based on hub page)
+  // Main nav links — only intercept anchor links (#), let .html links navigate normally
   document.querySelectorAll('.nav-links a, .nav-brand').forEach(a => {
     a.addEventListener('click', e => {
+      const href = a.getAttribute('href');
+      if (!href || !href.startsWith('#')) return; // external links pass through
       e.preventDefault();
-      scrollToSection(a.getAttribute('href').replace('#', ''));
+      scrollToSection(href.replace('#', ''));
     });
   });
 

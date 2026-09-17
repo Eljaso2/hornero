@@ -330,7 +330,7 @@ img { max-width: 100%; height: auto; }
   width: 120%;
   height: calc(100% + var(--topbar-height) + 5%);
   object-fit: cover;
-  object-position: 50% 40%;
+  object-position: 50% 20%;
   transform: rotate(3deg);
   box-shadow: -8px 8px 30px rgba(0,0,0,0.2);
 }
@@ -644,7 +644,7 @@ img { max-width: 100%; height: auto; }
     linear-gradient(to top, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.35) 40%, rgba(0,0,0,0.10) 100%),
     url('/catalogo-bg.png');
   background-size: cover;
-  background-position: center top;
+  background-position: center 15%;
   background-repeat: no-repeat;
 }
 .section-cover .cover-inner {

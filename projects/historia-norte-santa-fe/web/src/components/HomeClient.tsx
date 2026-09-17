@@ -17,8 +17,11 @@ interface HeroData {
     titulo: string
     slug: { current: string }
     descripcion?: string
-    archivos?: Array<{
+    imagenPortada?: {
       asset?: { _id: string; url: string; metadata?: { dimensions?: { width: number; height: number } } }
+    }
+    archivos?: Array<{
+      asset?: { _id: string; url: string; metadata?: { dimensions?: { width: number; height: number }; mimeType?: string } }
     }>
   }
 }
@@ -87,13 +90,30 @@ const sections = [
   },
 ]
 
-/* Resolve hero image URL — custom image takes priority, then document's first archivo */
+/* Resolve hero image URL — priority: imagenPortada > first image in archivos > first PDF > custom destacadoImagen */
 function getHeroImageUrl(hero: HeroData): string | null {
-  if (hero.destacadoImagen?.asset?.url) {
-    return urlFor(hero.destacadoImagen).width(1200).height(900).fit('crop').crop('entropy').url()
+  const doc = hero.destacadoDocumento
+  // 1. imagenPortada from the document (curated thumbnail)
+  if (doc?.imagenPortada?.asset?.url) {
+    return urlFor(doc.imagenPortada).width(900).height(1260).fit('crop').crop('top').url()
   }
-  if (hero.destacadoDocumento?.archivos?.[0]?.asset?.url) {
-    return urlFor(hero.destacadoDocumento.archivos[0]).width(1200).height(900).fit('crop').crop('entropy').url()
+  // 2. First image in archivos (skip PDFs)
+  const firstImage = doc?.archivos?.find(a =>
+    a.asset?.metadata?.mimeType?.startsWith('image/')
+  )
+  if (firstImage?.asset?.url) {
+    return urlFor(firstImage).width(900).height(1260).fit('crop').crop('top').url()
+  }
+  // 3. First PDF — Sanity auto-generates a thumbnail of page 1
+  const firstPdf = doc?.archivos?.find(a =>
+    a.asset?.metadata?.mimeType === 'application/pdf'
+  )
+  if (firstPdf?.asset?.url) {
+    return `${firstPdf.asset.url}?w=900&h=1260&fit=crop`
+  }
+  // 4. Custom destacadoImagen (manual override, last resort)
+  if (hero.destacadoImagen?.asset?.url) {
+    return urlFor(hero.destacadoImagen).width(900).height(1260).fit('crop').crop('top').url()
   }
   return null
 }

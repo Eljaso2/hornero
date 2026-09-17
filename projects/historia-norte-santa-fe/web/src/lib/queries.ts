@@ -91,8 +91,16 @@ export const SITE_SETTINGS = `*[_id == "site-settings"][0] {
   },
   "destacadoDocumento": destacadoDocumento->{
     _id, titulo, slug, descripcion,
-    "archivos": archivos[0]{
-      asset->{ _id, url, metadata { dimensions } }
-    }
+    "imagenPortada": imagenPortada{ asset->{ _id, url, metadata { dimensions } } },
+    "archivos": archivos[]{ asset->{ _id, url, metadata { dimensions }, mimeType } }
+  },
+  catalogoDestacadoTitulo,
+  catalogoDestacadoBajada,
+  catalogoDestacadoRefAutor,
+  catalogoDestacadoRefObra,
+  catalogoDestacadoRefAnio,
+  catalogoDestacadoRefPaginas,
+  "catalogoDestacadoDocumento": catalogoDestacadoDocumento->{
+    _id, titulo, slug, descripcion
   }
 }`
