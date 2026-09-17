@@ -130,7 +130,7 @@ export function DocumentCatalog({ documentos, regiones, localidades, periodos, t
             cursor: 'pointer',
           }}
         >
-          <option value="">Período</option>
+          <option value="">Tiempo</option>
           {periodos.map((p: any) => (
             <optgroup key={p._id} label={`${p.titulo} (${p.anioInicio}${p.anioFin ? `-${p.anioFin}` : '+'})`}>
               <option value={p._id}>{p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})</option>

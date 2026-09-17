@@ -153,7 +153,7 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
           )}
           {doc.periodos?.length > 0 && (
             <div>
-              <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Períodos</div>
+              <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Tiempo</div>
               {doc.periodos.map((p: any) => (
                 <div key={p._id}>
                   <div style={{ fontSize: '0.88rem', color: '#495057' }}>{p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})</div>

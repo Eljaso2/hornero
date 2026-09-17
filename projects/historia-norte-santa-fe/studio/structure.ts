@@ -47,10 +47,10 @@ export const structure = structureTool({
                       .defaultOrdering([{ field: 'orden', direction: 'asc' }])
                   ),
                 S.listItem()
-                  .title('Períodos')
+                  .title('Tiempo')
                   .child(
                     S.documentTypeList('periodo')
-                      .title('Períodos')
+                      .title('Períodos y sub-períodos')
                       .defaultOrdering([{ field: 'anioInicio', direction: 'asc' }])
                   ),
                 S.listItem()
