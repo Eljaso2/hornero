@@ -257,15 +257,15 @@ img { max-width: 100%; height: auto; }
   min-height: 70vh;
   position: relative;
   background-color: #f8f9fa;
-  overflow: hidden;
+  overflow: visible;
   display: flex;
   align-items: stretch;
 }
 .hero-featured-text {
   position: relative;
   z-index: 2;
-  flex: 0 0 55%;
-  max-width: 55%;
+  flex: 0 0 50%;
+  max-width: 50%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -318,18 +318,19 @@ img { max-width: 100%; height: auto; }
 }
 .hero-featured-image {
   position: relative;
-  flex: 1;
+  flex: 0 0 50%;
+  max-width: 50%;
   overflow: visible;
   z-index: 1;
 }
 .hero-featured-image img {
   position: absolute;
-  top: -5%;
-  right: -15%;
-  width: 110%;
-  height: 110%;
+  top: calc(-1 * var(--topbar-height));
+  right: -10%;
+  width: 120%;
+  height: calc(100% + var(--topbar-height) + 5%);
   object-fit: cover;
-  object-position: 50% 30%;
+  object-position: 50% 40%;
   transform: rotate(3deg);
   box-shadow: -8px 8px 30px rgba(0,0,0,0.2);
 }
@@ -565,6 +566,7 @@ img { max-width: 100%; height: auto; }
   object-fit: cover;
   object-position: center 40%;
   display: block;
+  filter: invert(1);
 }
 .doc-card .doc-thumb .doc-thumb-placeholder {
   width: 100%;
@@ -673,6 +675,54 @@ img { max-width: 100%; height: auto; }
   color: rgba(255,255,255,0.75);
   max-width: 60ch;
   line-height: 1.6;
+}
+
+/* --- Catalog destacado: bibliographic reference --- */
+.section-cover .cover-referencia {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  max-width: 55ch;
+}
+.section-cover .ref-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  line-height: 1.5;
+}
+.section-cover .ref-cita {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+  color: rgba(255,255,255,0.85);
+  line-height: 1.6;
+  font-style: normal;
+}
+.section-cover .ref-cita em {
+  font-style: italic;
+  color: rgba(255,255,255,0.95);
+}
+
+/* --- Catalog destacado: CTA link --- */
+.section-cover .cover-cta {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1.4rem;
+  border: none;
+  border-radius: 0;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.section-cover .cover-cta:hover {
+  background: var(--primary-dark);
+  color: var(--white);
 }
 
 /* --- Tags & Badges --- */
