@@ -563,6 +563,7 @@ img { max-width: 100%; height: auto; }
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
+  object-position: center 40%;
   display: block;
 }
 .doc-card .doc-thumb .doc-thumb-placeholder {
@@ -636,7 +637,13 @@ img { max-width: 100%; height: auto; }
   padding: 5rem var(--pad-x) 3rem;
   position: relative;
   overflow: hidden;
-  background: var(--primary);
+  background-color: #2a2210;
+  background-image:
+    linear-gradient(to top, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.35) 40%, rgba(0,0,0,0.10) 100%),
+    url('/catalogo-bg.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
 }
 .section-cover .cover-inner {
   max-width: var(--max-w);
