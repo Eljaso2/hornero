@@ -16,9 +16,10 @@ export default defineType({
     }),
     defineField({
       name: 'nombreOriginal',
-      title: 'Nombre en archivos',
-      type: 'string',
-      description: 'Denominación tal como aparece en documentos de época',
+      title: 'Nombres en archivos',
+      type: 'array',
+      of: [{ type: 'string' }],
+      description: 'Denominaciones tal como aparecen en documentos de época (una por entrada)',
     }),
     defineField({ name: 'coordenadas', title: 'Coordenadas centro', type: 'geopoint' }),
     defineField({ name: 'orden', title: 'Orden', type: 'number', hidden: true }),

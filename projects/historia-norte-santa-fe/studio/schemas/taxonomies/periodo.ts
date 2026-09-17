@@ -9,7 +9,7 @@ export default defineType({
     defineField({ name: 'slug', title: 'Slug', type: 'slug', options: { source: 'titulo', maxLength: 80 }, validation: (Rule: any) => Rule.required() }),
     defineField({ name: 'descripcion', title: 'Descripción', type: 'text', rows: 3 }),
     defineField({ name: 'nombrePopular', title: 'Nombre popular', type: 'string', description: 'Ej: "La era del tanino", "Los años forestales"' }),
-    defineField({ name: 'nombreOriginal', title: 'Nombre en archivos', type: 'string' }),
+    defineField({ name: 'nombreOriginal', title: 'Nombres en archivos', type: 'array', of: [{ type: 'string' }] }),
     defineField({ name: 'anioInicio', title: 'Año inicio', type: 'number', description: 'Año aproximado de inicio del período' }),
     defineField({ name: 'anioFin', title: 'Año fin', type: 'number' }),
     defineField({
