@@ -132,9 +132,14 @@ export function DocumentCatalog({ documentos, regiones, localidades, periodos, t
         >
           <option value="">Período</option>
           {periodos.map((p: any) => (
-            <option key={p._id} value={p._id}>
-              {p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})
-            </option>
+            <optgroup key={p._id} label={`${p.titulo} (${p.anioInicio}${p.anioFin ? `-${p.anioFin}` : '+'})`}>
+              <option value={p._id}>{p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})</option>
+              {p.subPeriodos?.map((sp: any, si: number) => (
+                <option key={si} value={p._id} disabled>
+                    {sp.titulo}{sp.anioInicio ? ` (${sp.anioInicio}${sp.anioFin ? `-${sp.anioFin}` : '+'})` : ''}
+                </option>
+              ))}
+            </optgroup>
           ))}
         </select>
 

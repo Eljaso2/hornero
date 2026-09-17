@@ -154,7 +154,20 @@ export default async function DocumentoPage({ params }: { params: Promise<{ slug
           {doc.periodos?.length > 0 && (
             <div>
               <div style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.15em', fontWeight: 700, color: '#a08841', marginBottom: '0.4rem' }}>Períodos</div>
-              {doc.periodos.map((p: any) => <div key={p._id} style={{ fontSize: '0.88rem', color: '#495057' }}>{p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})</div>)}
+              {doc.periodos.map((p: any) => (
+                <div key={p._id}>
+                  <div style={{ fontSize: '0.88rem', color: '#495057' }}>{p.titulo} ({p.anioInicio}{p.anioFin ? `-${p.anioFin}` : '+'})</div>
+                  {p.subPeriodos?.length > 0 && (
+                    <div style={{ marginLeft: '1rem', borderLeft: '2px solid #dee2e6', paddingLeft: '0.5rem' }}>
+                      {p.subPeriodos.map((sp: any, si: number) => (
+                        <div key={si} style={{ fontSize: '0.82rem', color: '#6c757d', lineHeight: 1.6 }}>
+                          {sp.titulo}{sp.anioInicio ? ` (${sp.anioInicio}${sp.anioFin ? `-${sp.anioFin}` : '+'})` : ''}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
             </div>
           )}
           {doc.entesProductores?.length > 0 && (

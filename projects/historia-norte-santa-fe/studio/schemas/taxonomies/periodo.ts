@@ -13,6 +13,13 @@ export default defineType({
     defineField({ name: 'anioInicio', title: 'Año inicio', type: 'number', description: 'Año aproximado de inicio del período' }),
     defineField({ name: 'anioFin', title: 'Año fin', type: 'number' }),
     defineField({
+      name: 'subPeriodos',
+      title: 'Sub-períodos',
+      type: 'array',
+      of: [{ type: 'subPeriodo' }],
+      description: 'Subdivisiones dentro de este período (ej: "Huelga de 1921", "Represión y patronal" dentro de "Auge industrial y masacre")',
+    }),
+    defineField({
       name: 'unidadSeminario',
       title: 'Unidad del seminario',
       type: 'string',
@@ -21,10 +28,11 @@ export default defineType({
     defineField({ name: 'orden', title: 'Orden', type: 'number', hidden: true }),
   ],
   preview: {
-    select: { title: 'titulo', inicio: 'anioInicio', fin: 'anioFin' },
-    prepare({ title, inicio, fin }: { title?: string; inicio?: number; fin?: number }) {
+    select: { title: 'titulo', inicio: 'anioInicio', fin: 'anioFin', subCount: 'subPeriodos' },
+    prepare({ title, inicio, fin, subCount }: { title?: string; inicio?: number; fin?: number; subCount?: any[] }) {
       const range = inicio ? `${inicio}${fin ? `-${fin}` : '+'}` : ''
-      return { title, subtitle: range }
+      const subs = subCount?.length ? ` · ${subCount.length} sub-período${subCount.length > 1 ? 's' : ''}` : ''
+      return { title, subtitle: range + subs }
     },
   },
 })
