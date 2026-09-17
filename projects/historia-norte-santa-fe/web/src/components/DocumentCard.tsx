@@ -47,7 +47,7 @@ interface DocumentCardProps {
 export function DocumentCard({ documento }: DocumentCardProps) {
   const dateDisplay = documento.fecha?.fechaDisplay || documento.fecha?.fechaInicio?.slice(0, 4) || ''
   const circa = documento.fecha?.circa ? 'c. ' : ''
-  const imageUrl = documento.imagenPortada?.asset?.url || documento.archivos?.[0]?.asset?.url
+  const imageUrl = documento.imagenPortada?.asset?.url || (documento.archivos as any)?.asset?.url || (documento.archivos as any)?.[0]?.asset?.url
   const hasImage = !!imageUrl
 
   // Alternate header colors like Digital Benin
