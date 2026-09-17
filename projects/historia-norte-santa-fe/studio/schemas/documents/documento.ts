@@ -119,7 +119,8 @@ export default defineType({
       name: 'entesProductores',
       title: 'Entes productores',
       type: 'array',
-      of: [{ type: 'reference', to: [{ type: 'enteProductor' }] }],
+      of: [{ type: 'actorConRol' }],
+      description: 'Actor(es) que produjeron el documento (ISAD-G campo 7). Mismo listado que Actores involucrados.',
     }),
     defineField({
       name: 'institucionCustodia',
@@ -224,11 +225,13 @@ export default defineType({
       fechaDisplay: 'fecha.fechaDisplay',
       fechaInicio: 'fecha.fechaInicio',
       tipo0: 'tiposDocumento.0.titulo',
+      imagen: 'archivos.0',
     },
-    prepare({ titulo, codigo, fechaDisplay, fechaInicio, tipo0 }: { titulo?: string; codigo?: string; fechaDisplay?: string; fechaInicio?: string; tipo0?: string }) {
+    prepare({ titulo, codigo, fechaDisplay, fechaInicio, tipo0, imagen }: { titulo?: string; codigo?: string; fechaDisplay?: string; fechaInicio?: string; tipo0?: string; imagen?: any }) {
       return {
         title: titulo,
         subtitle: [codigo, tipo0, fechaDisplay || fechaInicio].filter(Boolean).join(' · '),
+        media: imagen,
       }
     },
   },
