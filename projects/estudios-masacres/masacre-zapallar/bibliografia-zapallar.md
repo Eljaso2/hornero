@@ -132,18 +132,30 @@
 
 - Pedro Balquinta, anciano moqoit sobreviviente. 18 de junio de 2014. Fiscalía Federal, Expte. FF N° 81/14.
 
+### Testimonios recogidos por Orlando Sánchez (2007)
+
+- Nachicyi Juan Zorrilla. Comunidad Qom (entrevista 1978).
+
 ### Testimonios recogidos por Mercedes Silva (1998)
 
 - Justino Lalecorí. Comunidad Moqoit.
 - Ramona Pérez. Comunidad Moqoit.
 
-### Testimonios recogidos en 2026 (marco Convenio 169 OIT)
+### Testimonios tomados por la Fiscalía Federal (febrero-abril 2026, marco Convenio 169 OIT)
 
-- Alfredo Salteño. Comunidad Moqoit.
-- Gustavo Ariel Casares. Comunidad Moqoit.
-- Héctor José. Comunidad Moqoit.
-- Juan Carlos Martínez. Comunidad Moqoit.
-- Sixto Lalecorí. Comunidad Moqoit.
+1. Alfredo Salteño. Comunidad Moqoit.
+2. Anselmo Córdoba. Comunidad Moqoit.
+3. Avelino Oliva. Comunidad Moqoit.
+4. Florencio Ruiz. Comunidad Moqoit.
+5. Francisco Rojas. Comunidad Moqoit.
+6. Gustavo Ariel Casares. Comunidad Moqoit.
+7. Héctor José. Comunidad Moqoit.
+8. Juan Carlos Martínez. Comunidad Moqoit.
+9. Mario Tomas. Comunidad Moqoit.
+10. Rubén Salteño. Comunidad Moqoit.
+11. Sixto Lalecorí. Comunidad Moqoit.
+
+*(Héctor José cita además a su tío Enrique José como fuente)*
 
 ---
 
