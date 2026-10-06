@@ -206,6 +206,7 @@ body {
 
 /* Section image — full-width image within a section */
 .section-img { margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
+.toc-content .section-img { margin-left: calc(-1 * var(--pad-x)); margin-right: calc(-1 * var(--pad-x)); }
 .section-img img { width: 100%; height: auto; display: block; object-fit: cover; max-height: 60vh; }
 .section-img figcaption { padding: 0.6rem 1rem; font-family: var(--body); font-size: 0.75rem; color: var(--muted); background: var(--surface); border-top: 1px solid var(--rule); }
 
@@ -290,7 +291,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .section-cover + .split-toc,
 .section-cover + * > .split-toc:first-child { background: transparent; }
 /* Split-toc container — full width background */
-.split-toc-wrap { background: var(--ground); padding: 4rem 0 0; }
+.split-toc-wrap { background: var(--ground); padding: 6rem 0 0; }
 .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; max-width: calc(var(--max-w) + 200px); margin: 0 auto; padding: 0 var(--pad-x); }
 .toc-section { position: sticky; top: 6rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; background: var(--ground); }
 .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
@@ -317,6 +318,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .corpus-slide-title { font-family: var(--disp); font-weight: 700; font-size: clamp(1.2rem, 2vw, 1.6rem); color: var(--text); line-height: 1.2; margin-bottom: 1rem; }
 .corpus-slide-desc { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); max-width: 50ch; }
 .corpus-slide-badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.2rem 0.5rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); margin-bottom: 0.8rem; }
+
+/* Morfologia carousel — fixed frame, content aligned top */
+#morfologia-carousel .corpus-track { align-items: flex-start; }
 
 /* Corpus timeline nav */
 .corpus-timeline-nav { padding: 1.2rem 2.5rem 1.5rem; }
@@ -603,6 +607,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
       </div>
     </div>
 
+    <figure class="section-img" style="margin:2rem 0 0;">
+      <img src="img/casos-cierre.png" alt="Casos históricos">
+    </figure>
+
   </div>
 </section>
 
@@ -618,7 +626,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje a) Régimen político -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge">Eje a</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Régimen político</div>
               <div style="margin-top:1.2rem;">
@@ -652,7 +660,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje b) Población atacada -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge">Eje b</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Población atacada</div>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
@@ -674,7 +682,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje c) Escenario -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge">Eje c</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Escenario</div>
               <div class="two-col" style="margin-top:1.5rem;">
@@ -692,7 +700,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje d) Actor ejecutante -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge">Eje d</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Actor ejecutante</div>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
@@ -710,7 +718,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje e) Actitud de las víctimas -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge" style="background:var(--amber-dim); color:var(--amber); border-color:rgba(196,138,58,0.2);">Eje e</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Actitud de las víctimas</div>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
@@ -730,10 +738,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje f) Metodología del perpetrador -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge">Eje f</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Metodología del perpetrador</div>
-              <div class="semelin-cards" style="margin-top:1.2rem;">
+              <div class="semelin-cards" style="margin-top:1.2rem; grid-template-columns:repeat(4, 1fr);">
                 <div class="semelin-card" style="border-top:3px solid var(--accent);">
                   <h4>Bombardeo</h4>
                   <p>Aviación, artillería, fuego desde distancia. La violencia desde arriba.</p>
@@ -756,7 +764,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje g) Actitud posterior y medio -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge" style="background:var(--amber-dim); color:var(--amber); border-color:rgba(196,138,58,0.2);">Eje g</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Actitud posterior y medio</div>
               <div style="margin-top:1.2rem;">
@@ -782,7 +790,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje h) Intereses, motivos y efectos -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-badge">Eje h</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Intereses, motivos y efectos de la represión</div>
               <div style="margin-top:1.2rem;">
@@ -810,7 +818,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje i) Conexión -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="justify-content:center; padding:3rem;">
+            <div class="corpus-slide-text" style="padding:2.5rem;">
               <div class="corpus-slide-badge" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Eje i</div>
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Conexión</div>
               <div class="corpus-slide-desc" style="max-width:none; margin-top:1.2rem;">Leer el acontecimiento en relación al proceso histórico en su conjunto y a otros acontecimientos. Ninguna masacre es un hecho aislado: cada una se inscribe en una cadena de continuidades, rupturas y transformaciones que exceden el caso particular.</div>
@@ -832,6 +840,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
         </div>
       </div>
     </div>
+
+    <figure class="section-img" style="margin-top:2rem;">
+      <img src="img/causa-napalpi-morfologia.png" alt="">
+    </figure>
 
   </div>
 </section>
@@ -895,26 +907,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
     <p>Las masacres en el último siglo y medio han alcanzado una magnitud descomunal. Se ha calculado que entre 1900 y 1987, cerca de 170 millones de civiles y 35 millones de soldados fueron asesinados en contextos bélicos (El Kenz, 2005, citado en Galperin, 2010). Eric Hobsbawm concibió el siglo XX como una "era de las catástrofes"; Mark Levene dijo que es el tiempo de los genocidios; Malešević habla de un auge creciente de la brutalidad organizada. No sólo por la cantidad de hechos y víctimas, sino por la idea de que el capitalismo, los estados-nación y el mundo moderno se fundan sobre la base de crímenes masivos y guerras.</p>
 
-    <!-- Síntesis: dos columnas -->
-    <div class="two-col" style="margin-top:3rem;">
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Puntos en común</div>
-        <ul style="margin-top:0.3rem; padding-left:1.2rem;">
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;">Violencia masiva y extrema contra las clases populares (obreras, campesinas, militantes) y los pueblos originarios.</li>
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;">Continuidad de larga duración en el tipo de víctima.</li>
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;">Carácter productivo, performativo y organizador de la sociedad: la masacre no es solo excepción, es modalidad de funcionamiento.</li>
-        </ul>
-      </div>
-      <div class="sidebar-card">
-        <div class="sidebar-card-label">Ejes de diferenciación a explorar</div>
-        <ul style="margin-top:0.3rem; padding-left:1.2rem;">
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Actor ejecutor:</strong> Estado, fuerzas de seguridad, patrones privados o combinación.</li>
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Contexto político:</strong> democracia, dictadura, zona límite.</li>
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Escenario:</strong> rural/urbano y sector afectado.</li>
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim);"><strong>Relación masacre-genocidio:</strong> la masacre como unidad mínima de análisis hacia el proceso genocida.</li>
-        </ul>
-      </div>
-    </div>
 
   </div>
 </section>
@@ -965,11 +957,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
       </blockquote>
     </div>
 
-    <figure class="section-img" style="margin-top:2rem;">
-      <img src="img/zapallar-ecos-sucesos.jpg" alt='La Voz del Chaco, 13/09/1933: "Ecos de los sucesos en El Zapallar"'>
-      <figcaption>La Voz del Chaco, 13 de septiembre de 1933</figcaption>
-    </figure>
-
   </div>
 </section>
 
@@ -1009,12 +996,87 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   <div class="section-body">
 
     <h2 class="section-num">Políticas de memoria, verdad, justicia y reparación</h2>
-    <p>Argentina construyó una política que permitió la reparación por medio de la verdad judicial, generando un corpus, una práctica y una experiencia.</p>
-    <p>En el último tiempo, ese paradigma corrió la frontera <strong>hacia atrás</strong>, hacia los crímenes del pasado más remoto.</p>
+    <p>Argentina construyó una política que permitió la reparación por medio de la verdad judicial, generando un corpus, una práctica y una experiencia. En el último tiempo, ese paradigma corrió la frontera <strong>hacia atrás</strong>, hacia los crímenes del pasado más remoto.</p>
+
+    <div class="corpus-carousel" id="memoria-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="memoria-track">
+
+          <!-- 1. Alfonsín -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/verdad-y-justicia.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1983</div>
+              <div class="corpus-slide-title">Alfonsín: la primera ruptura</div>
+              <div class="corpus-slide-desc">Al asumir la presidencia en 1983, Raúl Alfonsín tomó medidas clave: derogó la Ley de Autoamnistía, creó la CONADEP y promovió el Juicio a las Juntas Militares. La CONADEP fue pionera: su informe <em>Nunca Más</em> incluyó un capítulo sobre militantes sindicales, nombró 11 empresas y documentó que las firmas proporcionaron a las fuerzas represivas listas de militantes y dirigentes gremiales.</div>
+            </div>
+          </div>
+
+          <!-- 2. Juicio a las Juntas -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/juicio-juntas.jpg'); background-size:cover; background-position:left center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1985</div>
+              <div class="corpus-slide-title">Juicio a las Juntas Militares</div>
+              <div class="corpus-slide-desc">Primera vez que un tribunal latinoamericano condenó a líderes de Estado por crímenes de lesa humanidad. La querella privada impulsó la expansión de las causas contra oficiales de menor rango, generando causas contra casi trescientos militares. La presión castrense y los intentos de golpe llevaron al gobierno de Alfonsín a sancionar la Ley de Obediencia Debida y la Ley de Punto Final, que bloquearon los juicios. Menem completó esta fase de impunidad con los indultos.</div>
+            </div>
+          </div>
+
+          <!-- 3. Vía internacional -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/justicia-internacional.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">2004</div>
+              <div class="corpus-slide-title">Vía internacional</div>
+              <div class="corpus-slide-desc">Con los caminos judiciales cerrados en Argentina, los sobrevivientes de Ford intentaron demandar en tribunales estadounidenses en 2004 bajo el <em>Alien Tort Statute</em>, asistidos por el abogado Tomás Ojea Quintana. La estrategia no tuvo éxito a corto plazo por precedentes legales desfavorables, pero sentó un precedente de búsqueda de justicia transnacional.</div>
+            </div>
+          </div>
+
+          <!-- 4. Reapertura de causas -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/nulidad-leyes-impunidad.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">2003–2005</div>
+              <div class="corpus-slide-title">Reapertura de causas</div>
+              <div class="corpus-slide-desc">El Congreso, con respaldo de Néstor Kirchner, anuló las leyes de amnistía en 2003. En 2005, la Corte Suprema las declaró inconstitucionales por 7 a 1, con base en la supremacía del derecho internacional de derechos humanos. Convergieron varios factores: la crisis de 2001 deslegitimó las políticas neoliberales asociadas a la impunidad de los 90; el movimiento de derechos humanos mantuvo la presión; los fiscales desarrollaron jurisprudencia sofisticada aplicando conceptos del derecho internacional a causas domésticas.</div>
+            </div>
+          </div>
+
+          <!-- 5. Ventana de oportunidad -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/kirchner-ddhh.avif'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Consolidación</div>
+              <div class="corpus-slide-title">Ventana de oportunidad</div>
+              <div class="corpus-slide-desc">Kirchner hizo explícita su alianza con los movimientos de derechos humanos, rompiendo con la "política del olvido". Esta confluencia creó una ventana para juzgar no solo a actores estatales directos sino también a colaboradores empresariales. El caso Ford se hizo posible dentro de ese marco. Pero la ventana requirió décadas de preparación —capacidad organizativa, desarrollo jurídico y presión política—, demostrando que las oportunidades no emergen espontáneamente sino por trabajo sostenido.</div>
+            </div>
+          </div>
+
+          <!-- 6. Emprendedores de memoria -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/corporate-violence-juicios.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Exploración</div>
+              <div class="corpus-slide-title">Emprendedores de memoria</div>
+              <div class="corpus-slide-desc">Las víctimas de Ford, sus cónyuges e hijos se transformaron en "emprendedores de memoria": se organizaron, testificaron reiteradamente, preservaron documentos y sostuvieron las denuncias públicas cuando la Argentina "oficial" prefería el silencio. Los <strong>Juicios por la Verdad</strong> fueron un escenario privilegiado para esa labor.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="memoria-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="memoria-timeline-nodes"></div>
+        </div>
+      </div>
+    </div>
 
     <figure class="section-img" style="margin-top:2rem;">
-      <img src="img/napalpi-reparacion.png" alt="Acto de reparación histórica por la masacre de Napalpí, 2022">
-      <figcaption>Reparación histórica por la masacre de Napalpí, 2022</figcaption>
+      <img src="img/causa-napalpi-memoria.png" alt="">
     </figure>
 
   </div>
@@ -1040,10 +1102,76 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   <div class="section-body">
 
     <h2 class="section-num">Napalpí: el caso bisagra</h2>
-    <p>Juicio por la masacre de Napalpí (1924), realizado en 2022.</p>
-    <p>Napalpí abre la puerta hacia dos casos límite:</p>
 
-    <div class="two-col" style="margin:1.5rem 0;">
+    <p>A comienzos de los años setenta, un equipo de investigadores viajó al Chaco para realizar un estudio situacional sobre la vida de la población indígena. Uno de ellos llegó a Colonia Aborigen, donde había funcionado la Reducción de Indios de Napalpí hasta mediados del siglo XX, y recogió diversos testimonios. La memoria de la masacre que se reflejaba en sus notas provenía de miembros de las clases dominantes y conservaba un tono disciplinador: <em>"El único indio bueno es el indio muerto"</em>, le dijeron. El tipo de memoria instalada por el Estado y las clases dominantes desde la época de la masacre seguía vigente.</p>
+
+    <p>Medio siglo después, en 2022, se llevó a cabo un <strong>Juicio por la Verdad</strong> en un juzgado federal del Chaco, en el que declararon más de cincuenta testigos —familiares de las víctimas, investigadores y peritos indígenas y no indígenas—. El juicio concluyó con una condena al Estado por la masacre y la orden de una serie de reparaciones, junto con la creación de una Unidad de Ejecución de Sentencia encargada de monitorear las políticas reparatorias. La Masacre de Napalpí se transformó así en un <strong>caso ejemplar</strong>: demostró cómo un acto de violencia fundacional logró cruzar el umbral del olvido centenario, utilizando un terreno novedoso y un formato ya probado en Argentina para los crímenes del terrorismo de Estado en tiempos de impunidad: los Juicios por la Verdad.</p>
+
+    <!-- ¿Cómo se superó el silencio? -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">¿Cómo se superó el silencio?</h3>
+
+    <p>¿Cómo se superó el silencio en medio siglo, y cómo se estiraron los límites del modelo clásico de justicia transicional —construido por las organizaciones de derechos humanos para juzgar los crímenes de la dictadura—?</p>
+
+    <p>En primer lugar, hay que situar la reemergencia de una narrativa indígena en los años noventa, coincidiendo con el V Centenario de la llegada de los conquistadores españoles a las islas del Caribe. En Argentina, este impulso derivó en la incorporación de un artículo que reconocía a las poblaciones indígenas en la <strong>Reforma Constitucional de 1994</strong>. Simultáneamente, el proceso de memoria, verdad y justicia fue comprendido por las comunidades como una oportunidad para la emergencia de narrativas sobre las violaciones a los derechos humanos sufridas por las poblaciones indígenas.</p>
+
+    <!-- Juan Chico -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Juan Chico y la construcción del sujeto colectivo</h3>
+
+    <p>Esta iniciativa comunitaria se ejemplifica en gran medida en la trayectoria política e intelectual de <strong>Juan Chico</strong>, historiador y docente qom que, en los años noventa siendo aún muy joven, comenzó a recuperar las memorias de abuelos y abuelas de Colonia Aborigen. Su impulso convergió con las inquietudes de historiadores y antropólogos de la Universidad del Nordeste y otras instituciones académicas, que comenzaron a pensar la masacre como unidad de análisis y no como un episodio aislado y silenciado.</p>
+
+    <p>Cuando Juan Chico logró convencer a los fiscales federales en 2014 de iniciar la solicitud de un Juicio por la Verdad, ya existía una acumulación trascendental de trabajo político en reconstrucción de la memoria e investigación: la creación de la Fundación Napalpí, la participación institucional en el INAI, el compromiso de las Secretarías de Derechos Humanos de la Nación y de la Provincia del Chaco. Pero más que nada, lo que influyó en el resultado fue la capacidad de convencer a la comunidad indígena de involucrarse en la reclamación de abrir el camino de la justicia —una institución que históricamente había negado su historia—. Así, el sujeto colectivo se construyó como víctima y querellante a la vez.</p>
+
+    <!-- Cuatro condiciones -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Cuatro condiciones para cruzar el umbral</h3>
+
+    <div class="semelin-cards" style="margin-top:1.5rem;">
+      <div class="semelin-card fade-in">
+        <h4 style="font-size:0.95rem;">1. Memoria subterránea</h4>
+        <p>Comunidades qom y moqoit preservaron la memoria por transmisión oral intergeneracional, conmemoraciones rituales y testimonio colectivo que contradecía la negación oficial. Esta "memoria subterránea" (Pollak) circularía dentro de las comunidades a pesar del silencio estatal —y a causa de él.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.1s;">
+        <h4 style="font-size:0.95rem;">2. Investigación académica</h4>
+        <p>Antropólogos e historiadores comenzaron a documentar los testimonios décadas más tarde, creando archivos alternativos. La investigación reconstruyó la masacre a través de investigación archivística, historias orales y lectura crítica de documentos oficiales, produciendo evidencia de calidad jurídica.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.2s;">
+        <h4 style="font-size:0.95rem;">3. Innovación jurídica</h4>
+        <p>El Juicio por la Verdad —al no buscar condenas penales individuales ni acusar a autoridad estatal o actor civil alguno en ausencia— permitió un reconocimiento histórico-jurídico. Las víctimas fueron representadas por el IDACH; la acusación formal recayó en la fiscalía federal.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.3s;">
+        <h4 style="font-size:0.95rem;">4. Voluntad política</h4>
+        <p>La Secretaría de Derechos Humanos del Chaco fue admitida como querellante. La Secretaría Nacional comprometió su apoyo político designando el lugar como Sitio de Memoria y presentando investigación histórica y testimonio pericial.</p>
+      </div>
+    </div>
+
+    <!-- La figura del genocidio en la sentencia -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Genocidio en la sentencia</h3>
+
+    <p>Un punto central durante las audiencias fue la proyección de algunos actores de presentar argumentos para incorporar la figura jurídica del genocidio en una posible sentencia. Este era un objetivo que carecía de unanimidad, en el mismo sentido en que históricamente generó conflictos en los juicios clásicos por crímenes de lesa humanidad. Finalmente, la fiscalía no acusó por genocidio: solicitó el reconocimiento de la imprescriptibilidad vía el concepto de <strong>crímenes de lesa humanidad</strong> y reclamó condenas basadas en las figuras del código penal vigentes al momento de los hechos: asesinato alevoso y servidumbre.</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>La jueza reconoció la legitimidad del reclamo y condenó por <strong>crímenes de lesa humanidad en el marco de un proceso de genocidio</strong>. A continuación, tomó los reclamos de reparación y ordenó diversas medidas, considerando a la propia sentencia como la primera política reparadora.</p>
+    </div>
+
+    <p style="margin-top:1rem;">Las medidas posteriores incluyeron preservación de la memoria histórica, construcción de monumentos, programas educativos con perspectiva indígena, apoyo a reclamos territoriales, y programas de infraestructura, salud y educación para las comunidades afectadas.</p>
+
+    <!-- La paradoja de la reparación -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">La paradoja de la reparación</h3>
+
+    <p>La sentencia llegó 98 años después de la masacre. Si bien significativa en términos simbólicos y jurídicos —al validar la memoria comunitaria y establecer la responsabilidad estatal—, no puede resucitar a los muertos ni deshacer un siglo de despojo. Las comunidades indígenas de toda Argentina enfrentan despojo territorial, pobreza, discriminación y marginación en el presente. La pregunta persiste: ¿este reconocimiento contribuye a transformar las condiciones actuales o proporciona principalmente un cierre histórico mientras la violencia estructural continúa?</p>
+
+    <p style="margin-top:1rem;">Aunque el mensaje de la sentencia fue difundido con gran legitimidad a través de los medios, hubo voces que, por distintas razones, rechazaron este reconocimiento judicial. Una de ellas se vincula a otro proceso judicial —anterior y de naturaleza civil— llevado a cabo en el mismo juzgado sobre la masacre de Napalpí y otra cometida en 1947 en la provincia de Formosa, más al norte: la <strong>Masacre de Rincón Bomba</strong>, contra comunidades pilagá.</p>
+
+    <!-- Umbral político, no temporal -->
+    <div class="pull" style="margin-top:3rem;">
+      <p>Napalpí demuestra que el umbral de la memoria es político, no meramente temporal.</p>
+    </div>
+
+    <p style="margin-top:1.5rem;">El caso cruzó de evento negado a atrocidad reconocida a través de organización indígena sostenida, traducción académica de la memoria oral en evidencia jurídica y condiciones político-jurídicas favorables. Establece un precedente para procesar la violencia centenaria como crímenes imprescriptibles de lesa humanidad. Pero también revela la <strong>paradoja de la reparación</strong>: reconocer la injusticia histórica mientras las condiciones estructurales que la generaron permanecen en gran medida inalteradas.</p>
+
+    <p style="margin-top:1rem;">Y revela una pregunta incómoda: ¿por qué esta masacre específica cruzó el umbral mientras incontables otros episodios de violencia indígena permanecen sin ser abordados? La respuesta no es que Napalpí fue "peor" que otras violencias, sino que convergieron condiciones organizativas, jurídicas y políticas específicas. Esto subraya el carácter fundamentalmente político del umbral: no toda violencia, por severa que sea, cruza hacia el reconocimiento y la reparación.</p>
+
+    <!-- Napalpí abre la puerta -->
+    <div class="two-col" style="margin-top:3rem;">
       <div class="sidebar-card" style="text-align:center;">
         <div class="stat">1887</div>
         <div class="stat-label">San Antonio de Obligado</div>
@@ -1054,10 +1182,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
       </div>
     </div>
 
-    <p>Ejemplos adicionales que refuerzan la misma dinámica: <strong>masacre de El Zapallar</strong> (1933) y <strong>masacre de José León Suárez</strong> (1956).</p>
+    <p style="margin-top:1.5rem;">Napalpí abre la puerta hacia dos casos límite. Ejemplos adicionales que refuerzan la misma dinámica: <strong>masacre de El Zapallar</strong> (1933) y <strong>masacre de José León Suárez</strong> (1956).</p>
 
     <figure class="section-img" style="margin-top:1.5rem;">
-      <img src="img/napalpi-rosa-grilo.jpeg" alt="Entrevista a Rosa Grilo, sobreviviente de Napalpí">
+      <img src="img/napalpi-rosa-grilo.jpeg" alt="Entervista a Rosa Grilo, sobreviviente de Napalpí">
       <figcaption>Rosa Grilo, sobreviviente qom de la masacre de Napalpí</figcaption>
     </figure>
 
@@ -1344,6 +1472,61 @@ document.addEventListener('keydown', function(e) {
   if (rect.top > window.innerHeight || rect.bottom < 0) return;
   if (e.key === 'ArrowLeft') { e.preventDefault(); corpusGo(-1); }
   if (e.key === 'ArrowRight') { e.preventDefault(); corpusGo(1); }
+});
+
+// === Memoria carousel (6 slides with timeline) ===
+const memoriaLabels = ['1983', '1985', '2004', '2003–05', 'Consolidación', 'Exploración'];
+let memoriaCurrent = 0;
+const memoriaTotal = 6;
+
+function memoriaGo(dir) {
+  memoriaCurrent = ((memoriaCurrent + dir) % memoriaTotal + memoriaTotal) % memoriaTotal;
+  memoriaUpdate();
+}
+
+function memoriaJumpTo(n) {
+  memoriaCurrent = n;
+  memoriaUpdate();
+}
+
+function memoriaUpdate() {
+  const track = document.getElementById('memoria-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (memoriaCurrent * 100) + '%)';
+
+  const nodes = document.querySelectorAll('#memoria-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === memoriaCurrent);
+    node.classList.toggle('visited', i < memoriaCurrent);
+  });
+
+  const progressLine = document.getElementById('memoria-progress-line');
+  if (progressLine) {
+    const pct = memoriaTotal > 1 ? (memoriaCurrent / (memoriaTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('memoria-timeline-nodes');
+  if (!container) return;
+  memoriaLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { memoriaCurrent = i; memoriaUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+// Keyboard nav for memoria carousel
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('memoria-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); memoriaGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); memoriaGo(1); }
 });
 
 // === Morfologia carousel (8 eje cards with timeline) ===
