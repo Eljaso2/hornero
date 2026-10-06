@@ -206,7 +206,7 @@ body {
 
 /* Section image — full-width image within a section */
 .section-img { margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
-.toc-content .section-img { margin-left: calc(-1 * var(--pad-x)); margin-right: calc(-1 * var(--pad-x)); }
+
 .section-img img { width: 100%; height: auto; display: block; object-fit: cover; max-height: 60vh; }
 .section-img figcaption { padding: 0.6rem 1rem; font-family: var(--body); font-size: 0.75rem; color: var(--muted); background: var(--surface); border-top: 1px solid var(--rule); }
 
@@ -357,9 +357,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   max-width: 100vw;
   margin-left: calc(-50vw + 50%);
   margin-right: calc(-50vw + 50%);
-  height: 10pt;
+  height: 50pt;
   overflow: hidden;
   opacity: 0.5;
+  position: relative;
 }
 .section-divider img {
   width: 100%;
@@ -367,6 +368,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   object-fit: cover;
   display: block;
 }
+/* Allow section-divider to break out of its containers */
+.toc-content { overflow: visible; }
+.section { overflow: visible; }
+.section-body { overflow: visible; }
 </style>
 </head>
 <body>
@@ -502,10 +507,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
       </div>
     </div>
 
-    <div class="section-divider">
-      <img src="img/causa-napalpi-memoria.png" alt="">
-    </div>
-
   </div>
 </section>
 
@@ -598,24 +599,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     <p style="margin-top:1.5rem;">El caso cruzó de evento negado a atrocidad reconocida a través de organización indígena sostenida, traducción académica de la memoria oral en evidencia jurídica y condiciones político-jurídicas favorables. Establece un precedente para procesar la violencia centenaria como crímenes imprescriptibles de lesa humanidad. Pero también revela la <strong>paradoja de la reparación</strong>: reconocer la injusticia histórica mientras las condiciones estructurales que la generaron permanecen en gran medida inalteradas.</p>
 
     <p style="margin-top:1rem;">Y revela una pregunta incómoda: ¿por qué esta masacre específica cruzó el umbral mientras incontables otros episodios de violencia indígena permanecen sin ser abordados? La respuesta no es que Napalpí fue "peor" que otras violencias, sino que convergieron condiciones organizativas, jurídicas y políticas específicas. Esto subraya el carácter fundamentalmente político del umbral: no toda violencia, por severa que sea, cruza hacia el reconocimiento y la reparación.</p>
-
-    <!-- Napalpí abre la puerta -->
-    <div class="two-col" style="margin-top:3rem;">
-      <div class="sidebar-card" style="text-align:center;">
-        <div class="stat">1887</div>
-        <div class="stat-label">San Antonio de Obligado</div>
-      </div>
-      <div class="sidebar-card" style="text-align:center;">
-        <div class="stat">1921</div>
-        <div class="stat-label">Patagonia Trágica</div>
-      </div>
-    </div>
-
-    <p style="margin-top:1.5rem;">Napalpí abre la puerta hacia dos casos límite. Ejemplos adicionales que refuerzan la misma dinámica: <strong>masacre de El Zapallar</strong> (1933) y <strong>masacre de José León Suárez</strong> (1956).</p>
-
-    <div class="section-divider">
-      <img src="img/napalpi-rosa-grilo.jpeg" alt="Rosa Grilo, sobreviviente qom de la masacre de Napalpí">
-    </div>
 
   </div>
 </section>
