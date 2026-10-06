@@ -280,9 +280,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 /* Cierre section — special styling */
 
 /* Split TOC — left sidebar for each block */
-/* Force bloque1 cover to fill to top edge */
-#bloque1 { padding-top: 0 !important; margin-top: -1px !important; border-top: none !important; }
-#bloque1 .section-cover-bg { top: 0 !important; }
+/* Force bloque1 cover to overlap hero — eliminates white line */
+#bloque1 { padding-top: 0 !important; margin-top: -4px !important; border-top: none !important; position: relative; z-index: 1; }
+#bloque1 .section-cover-bg { top: -4px !important; bottom: -4px !important; }
 /* Eliminar cualquier gap entre section-covers consecutivos */
 .section-cover + .section-cover { margin-top: 0; border-top: none; }
 /* Full-width background wrapper for content after section-cover */
@@ -290,7 +290,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .section-cover + .split-toc,
 .section-cover + * > .split-toc:first-child { background: transparent; }
 /* Split-toc container — full width background */
-.split-toc-wrap { background: var(--ground); padding: 0; }
+.split-toc-wrap { background: var(--ground); padding: 4rem 0 0; }
 .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; max-width: calc(var(--max-w) + 200px); margin: 0 auto; padding: 0 var(--pad-x); }
 .toc-section { position: sticky; top: 6rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; background: var(--ground); }
 .toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
@@ -397,7 +397,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 <!-- =========================================
      BLOQUE 1 — CORPUS Y MORFOLOGÍA
      ========================================= -->
-<div class="section-cover" id="bloque1" style="padding-top:0 !important; margin-top:0; border-top:none;">
+<div class="section-cover" id="bloque1" style="padding-top:0 !important; margin-top:-4px !important; border-top:none;">
   <div class="section-cover-bg" style="background-image:url('img/corporate-violence-oct26-bloque1.png'); background-size:cover; background-position:center; top:0;" aria-hidden="true"></div>
   <div class="section-cover-inner" style="padding-top:30vh;">
     <span class="tag" style="margin-bottom:1rem;">Bloque 1</span>
@@ -888,38 +888,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
     <p>Para los historiadores, Sémelin señala que las masacres se presentan como la <strong>unidad mínima de análisis</strong> y primera referencia léxica, para comprender, eventualmente —de existir— el proceso genocida (Sémelin, 2013, pp. 310 y 326). Una masacre o varias pueden ser el <em>tránsito de una situación genocida</em> (Sémelin, 2013, p. 28).</p>
 
-    <!-- 4. Genocidio constituyente: Lenton -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Genocidio constituyente: Diana Lenton</h3>
+    <p style="margin-top:1rem;">Es cierto, como plantea Devoto, que el carácter de las masacres es excepcional, aun cuando las encontremos de manera recurrente (Devoto, 2010, p. 35); sin embargo, también hay que subrayar su carácter <strong>productivo, performativo y organizador</strong> de la sociedad (Sémelin, 2013).</p>
 
-    <p>Diana Lenton ha mostrado que el genocidio <strong>no se define únicamente por el exterminio sistemático en un lapso acotado de tiempo</strong>, sino que se constituye y se extiende en términos simbólicos y políticos en la medida en que se siguen reproduciendo las condiciones estructurales que lo posibilitan.</p>
-
-    <div class="cita" style="margin-top:1rem;">
-      <p>Cuando los procesos genocidas no obtienen un reconocimiento jurídico, moral y público, nos encontramos ante un proceso histórico que, lejos de crearse cerrado, mantiene su vigencia (Lenton, 2014, p. 40).</p>
-    </div>
-
-    <p style="margin-top:1rem;">Bajo la idea de que <em>"cabe el genocidio respetándose la vida de los individuos"</em> (Clavero, 2018, p. 11), Lenton y otros autores como Walter Delrío buscan evitar una comprensión limitada del término —tal como fue elaborada pragmática y negociadamente en las Naciones Unidas en 1948— y también evitar parábolas conceptuales como transculturación, aculturación, etnocidio, que suponen que el genocidio se limita al aniquilamiento físico.</p>
-
-    <!-- 5. Estructura genocida: Moses / Musante -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Estructura genocida: Moses y Musante</h3>
-
-    <p>Siguiendo a Anthony Dirk Moses, Musante propone entender las reducciones y la violencia que las acompañó no como excesos individuales —<em>"la imagen del loco, del asesino extralimitado"</em>— sino como instituciones que operan <strong>dentro de un proceso y estructura genocida</strong> (Musante, 2013, p. 14). Lo decisivo: desplaza la explicación desde la psicología de los perpetradores individuales hacia la <strong>lógica estructural del proceso colonizador</strong>. La violencia no es la falla del sistema sino una de sus modalidades de funcionamiento.</p>
-
-    <div class="cita" style="margin-top:1rem;">
-      <p>"La estructura genocida radica en que en la propia conciencia de los colonos se crean los temores de seguridad provocados por las formas de resistencia indígena", de modo que "estas inquietudes de seguridad expresan las consecuencias genocidas de la conquista" (Moses, citado por Musante, 2013, p. 15).</p>
-    </div>
-
-    <!-- 6. La cautela de Vezub y la respuesta de Lenton -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Cautela conceptual: Vezub vs. Lenton</h3>
-
-    <p>Julio Vezub planteó la existencia de un "conflicto primario relativo a la verificación o no de crímenes masivos durante el proceso de formación del Estado Nacional y el capitalismo", aunque advierte que <em>"el uso o el rechazo de la categoría 'genocidio' es subsidiario de la valoración y gravedad que se atribuyen a hechos mayormente constatados, incluso a desgano"</em>. Llamó a construir una morfología de la violencia estatal que se ejerció masivamente sobre distintos colectivos, y a priorizar conocer y comprender antes que obtener "resultados administrables para las luchas sociales y políticas".</p>
-
-    <p style="margin-top:1rem;">Lenton distingue entre negacionismo y prudencia conceptual:</p>
-
-    <div class="cita" style="margin-top:1rem;">
-      <p>"El negacionismo propiamente dicho es radicalmente diferente de aquellas posturas que no niegan los hechos pero los interpretan o los articulan de diversa manera, o realizan una evaluación tal del concepto de genocidio que las lleva a manifestarse más prudentes en cuanto a su aplicabilidad [...] En estas posiciones, sin embargo, se asienta la búsqueda de una verdad histórica, entendida como una interpretación lo más eficaz posible para entender lo sucedido" (Lenton, 2014, p. 35).</p>
-    </div>
-
-    <!-- 7. Era de catástrofes / genocidios -->
+    <!-- 4. Era de catástrofes / genocidios -->
     <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">La era de las catástrofes y los genocidios</h3>
 
     <p>Las masacres en el último siglo y medio han alcanzado una magnitud descomunal. Se ha calculado que entre 1900 y 1987, cerca de 170 millones de civiles y 35 millones de soldados fueron asesinados en contextos bélicos (El Kenz, 2005, citado en Galperin, 2010). Eric Hobsbawm concibió el siglo XX como una "era de las catástrofes"; Mark Levene dijo que es el tiempo de los genocidios; Malešević habla de un auge creciente de la brutalidad organizada. No sólo por la cantidad de hechos y víctimas, sino por la idea de que el capitalismo, los estados-nación y el mundo moderno se fundan sobre la base de crímenes masivos y guerras.</p>
@@ -940,7 +911,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Actor ejecutor:</strong> Estado, fuerzas de seguridad, patrones privados o combinación.</li>
           <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Contexto político:</strong> democracia, dictadura, zona límite.</li>
           <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Escenario:</strong> rural/urbano y sector afectado.</li>
-          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim);"><strong>Relación masacre-genocidio:</strong> la masacre como unidad mínima de análisis hacia el proceso genocida; genocidio constituyente como categoría histórica.</li>
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim);"><strong>Relación masacre-genocidio:</strong> la masacre como unidad mínima de análisis hacia el proceso genocida.</li>
         </ul>
       </div>
     </div>
@@ -953,12 +924,44 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   <div class="section-body">
 
     <div class="section-label">d) La historiografía argentina</div>
-    <p>Bajo el paraguas de masacre, crimen sistemático y masivo, e incluso genocidio / genocidio constituyente, los casos fueron estudiados en profundidad de forma aislada a lo largo de la historiografía argentina.</p>
+    <p>Bajo el paraguas de masacre, crimen sistemático y masivo, e incluso <strong>genocidio / genocidio constituyente</strong>, los casos fueron estudiados en profundidad de forma aislada a lo largo de la historiografía argentina.</p>
 
-    <div class="quote-card">
+    <!-- Genocidio constituyente: Lenton -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:2.5rem; margin-bottom:1rem; letter-spacing:0.02em;">Genocidio constituyente: Diana Lenton</h3>
+
+    <p>Diana Lenton ha mostrado que el genocidio <strong>no se define únicamente por el exterminio sistemático en un lapso acotado de tiempo</strong>, sino que se constituye y se extiende en términos simbólicos y políticos en la medida en que se siguen reproduciendo las condiciones estructurales que lo posibilitan.</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>Cuando los procesos genocidas no obtienen un reconocimiento jurídico, moral y público, nos encontramos ante un proceso histórico que, lejos de crearse cerrado, mantiene su vigencia (Lenton, 2014, p. 40).</p>
+    </div>
+
+    <p style="margin-top:1rem;">Bajo la idea de que <em>"cabe el genocidio respetándose la vida de los individuos"</em> (Clavero, 2018, p. 11), Lenton y otros autores como Walter Delrío buscan evitar una comprensión limitada del término —tal como fue elaborada pragmática y negociadamente en las Naciones Unidas en 1948— y también evitar parábolas conceptuales como transculturación, aculturación, etnocidio, que suponen que el genocidio se limita al aniquilamiento físico.</p>
+
+    <!-- Estructura genocida: Moses / Musante -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Estructura genocida: Moses y Musante</h3>
+
+    <p>Siguiendo a Anthony Dirk Moses, Musante propone entender las reducciones y la violencia que las acompañó no como excesos individuales —<em>"la imagen del loco, del asesino extralimitado"</em>— sino como instituciones que operan <strong>dentro de un proceso y estructura genocida</strong> (Musante, 2013, p. 14). Lo decisivo: desplaza la explicación desde la psicología de los perpetradores individuales hacia la <strong>lógica estructural del proceso colonizador</strong>. La violencia no es la falla del sistema sino una de sus modalidades de funcionamiento.</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>"La estructura genocida radica en que en la propia conciencia de los colonos se crean los temores de seguridad provocados por las formas de resistencia indígena", de modo que "estas inquietudes de seguridad expresan las consecuencias genocidas de la conquista" (Moses, citado por Musante, 2013, p. 15).</p>
+    </div>
+
+    <!-- Cautela conceptual: Vezub vs. Lenton -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Cautela conceptual: Vezub vs. Lenton</h3>
+
+    <p>Julio Vezub planteó la existencia de un "conflicto primario relativo a la verificación o no de crímenes masivos durante el proceso de formación del Estado Nacional y el capitalismo", aunque advierte que <em>"el uso o el rechazo de la categoría 'genocidio' es subsidiario de la valoración y gravedad que se atribuyen a hechos mayormente constatados, incluso a desgano"</em>. Llamó a construir una morfología de la violencia estatal que se ejerció masivamente sobre distintos colectivos, y a priorizar conocer y comprender antes que obtener "resultados administrables para las luchas sociales y políticas".</p>
+
+    <p style="margin-top:1rem;">Lenton distingue entre negacionismo y prudencia conceptual:</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>"El negacionismo propiamente dicho es radicalmente diferente de aquellas posturas que no niegan los hechos pero los interpretan o los articulan de diversa manera, o realizan una evaluación tal del concepto de genocidio que las lleva a manifestarse más prudentes en cuanto a su aplicabilidad [...] En estas posiciones, sin embargo, se asienta la búsqueda de una verdad histórica, entendida como una interpretación lo más eficaz posible para entender lo sucedido" (Lenton, 2014, p. 35).</p>
+    </div>
+
+    <!-- Hacia un marco compartido -->
+    <div class="quote-card" style="margin-top:3rem;">
       <div class="quote-card-label">Hacia un marco compartido</div>
       <blockquote>
-        <p>Tips para pensarlos en conjunto: hacia un marco compartido en lugar de estudios de caso aislados.</p>
+        <p>Cumpliendo con la demanda hecha por Devoto, de adoptar una actitud operativa para avanzar en estos estudios (Devoto, 2010, p. 36), los casos dejaron de leerse de forma aislada: hacia un marco compartido en lugar de estudios de caso separados.</p>
       </blockquote>
     </div>
 
