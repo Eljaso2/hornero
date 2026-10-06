@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="es" class="spoke-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La historiografía de las masacres — Campus Condorcet</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   SHARED STYLES — adapted from seminario HnSF
+   ============================================ */
+
+:root {
+  --ground: #16120F;
+  --surface: #221D19;
+  --surface-2: #2D2722;
+  --text: #DDD5C8;
+  --text-dim: #A89B8A;
+  --muted: #6E6256;
+  --accent: #A8412B;
+  --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A;
+  --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D;
+  --rule-light: rgba(58, 51, 45, 0.5);
+  --disp: 'Archivo Expanded', 'Archivo', sans-serif;
+  --body: 'Archivo', -apple-system, sans-serif;
+  --sans: 'Archivo', -apple-system, sans-serif;
+  --max-w: 1100px;
+  --pad-x: clamp(1.5rem, 4vw, 3rem);
+  --nav-h: 5rem;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground: #F5F0E8;
+    --surface: #EDE6DB;
+    --surface-2: #E3DACE;
+    --text: #2A221A;
+    --text-dim: #6B5E4F;
+    --muted: #9E9080;
+    --accent: #8F3220;
+    --accent-glow: rgba(143, 50, 32, 0.08);
+    --amber: #A06E20;
+    --amber-dim: rgba(160, 110, 32, 0.08);
+    --rule: #D4CABB;
+    --rule-light: rgba(212, 202, 187, 0.6);
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+  --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+  --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+}
+:root[data-theme="light"] {
+  --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+  --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+  --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+  --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+  --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html.spoke-page body { min-height: 100vh; overflow-y: auto; }
+
+body {
+  font-family: var(--body); font-size: 1.04rem; line-height: 1.78;
+  color: var(--text); background: var(--ground);
+  -webkit-font-smoothing: antialiased;
+  margin: 0; border: 0;
+}
+::selection { background: var(--accent); color: #fff; }
+
+.progress { position: fixed; top: 0; left: 0; height: 3px; z-index: 100; background: var(--accent); width: 0%; transition: width 0.1s linear; }
+
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: rgba(22,18,15,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: background 0.3s ease, backdrop-filter 0.3s ease; }
+.nav.over-home { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.nav.over-section { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.nav.over-section .nav-links a,
+.nav.over-section .nav-brand,
+.nav.over-section .nav-mark,
+.nav.over-section .nav-t1,
+.nav.over-section .nav-t2 { color: #fff; }
+.nav.over-section .nav-mark { border-color: rgba(255,255,255,0.5); }
+.nav.over-section .nav-links a::before { color: rgba(255,255,255,0.3); }
+.nav.over-section .theme-toggle { color: #fff; }
+@media (prefers-color-scheme: light) { .nav { background: rgba(245,240,232,0.9); } .nav.over-home { background: transparent; backdrop-filter: none; } .nav.over-section { background: transparent; backdrop-filter: none; } }
+:root[data-theme="light"] .nav { background: rgba(245,240,232,0.9); }
+:root[data-theme="light"] .nav.over-home { background: transparent; backdrop-filter: none; }
+:root[data-theme="light"] .nav.over-section { background: transparent; backdrop-filter: none; }
+:root[data-theme="dark"] .nav { background: rgba(22,18,15,0.85); }
+:root[data-theme="dark"] .nav.over-home { background: transparent; backdrop-filter: none; }
+:root[data-theme="dark"] .nav.over-section { background: transparent; backdrop-filter: none; }
+
+.nav-inner { margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
+.nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
+.nav-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1.5px solid var(--text-dim); font-family: var(--disp); font-weight: 800; font-size: 0.7rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; overflow: hidden; }
+.nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
+.nav-t1 { font-family: var(--disp); font-weight: 700; font-size: 15px; letter-spacing: 0.01em; line-height: 1; color: var(--text); }
+.nav-t2 { font-size: 11px; letter-spacing: 0.08em; color: var(--text-dim); line-height: 1; margin-top: 5px; }
+.nav-links { display: flex; align-items: center; gap: 0; }
+.nav-links a { font-family: var(--body); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
+.nav-links a + a::before { content: '|'; margin-right: 1rem; margin-left: 0.5rem; color: var(--rule); }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+.nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
+.theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--body); flex-shrink: 0; }
+.theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+
+/* Grain overlay */
+.grain-overlay { position: fixed; inset: 0; z-index: 999; pointer-events: none; opacity: 0.05; mix-blend-mode: overlay; }
+.grain-overlay svg { width: 100%; height: 100%; }
+
+/* Section cover — full-viewport image */
+.section-cover { position: relative; height: 100vh; display: flex; padding-top: var(--nav-h); margin-bottom: 0; overflow: hidden; border: none; }
+.section-cover-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.section-cover-bg::after { content: ''; position: absolute; inset: 0; background: transparent; }
+@media (prefers-color-scheme: light) { .section-cover-bg::after { background: transparent; } }
+:root[data-theme="light"] .section-cover-bg::after { background: transparent; }
+:root[data-theme="dark"] .section-cover-bg::after { background: transparent; }
+.section-cover-inner { position: relative; z-index: 1; padding-top: 30vh; padding-bottom: 2rem; padding-left: var(--pad-x); padding-right: var(--pad-x); max-width: var(--max-w); margin: 0 auto; width: 100%; box-sizing: border-box; }
+.section-cover .section-num { margin-bottom: 0; color: #fff; font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
+.section-intro { font-size: clamp(1.05rem, 1.8vw, 1.4rem); line-height: 1.6; color: rgba(255,255,255,0.85); max-width: none; margin-top: 1.5rem; }
+
+/* Cover TOC panel */
+.cover-toc { margin-top: 2rem; padding: 1rem 1.4rem; background: rgba(22,18,15,0.6); backdrop-filter: blur(8px); border-radius: 6px; max-width: 680px; }
+.cover-toc-label { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
+.cover-toc-link { display: block; font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); text-decoration: none; padding: 0.15rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s; }
+.cover-toc-link:last-child { border-bottom: none; }
+.cover-toc-link:hover { color: var(--text); }
+@media (prefers-color-scheme: light) { .cover-toc { background: rgba(245,240,232,0.6); } .cover-toc-link { border-bottom-color: rgba(0,0,0,0.06); } }
+:root[data-theme="light"] .cover-toc { background: rgba(245,240,232,0.6); }
+:root[data-theme="light"] .cover-toc-link { border-bottom-color: rgba(0,0,0,0.06); }
+
+.section { padding: 0; min-height: 100vh; scroll-margin-top: 5rem; padding-top: 4rem; }
+.section-cover + .section { border-top: 2px solid var(--rule); margin-top: 0; }
+.section-body { padding: 3rem var(--pad-x) 5rem; max-width: var(--max-w); margin: 0 auto; }
+.section-label { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
+.section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(1.55rem, 2.4vw, 2rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
+.section h3 { font-family: var(--disp); font-weight: 700; font-size: 1.28rem; color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
+.section p { max-width: 80ch; margin-bottom: 1.2rem; }
+
+/* Inline info cards */
+.sidebar-card-inline { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem; margin: 2rem 0; }
+.sidebar-card-inline .sidebar-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.6rem; }
+
+.sidebar-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.4rem; margin-bottom: 1.5rem; }
+.sidebar-card-label { font-family: var(--body); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
+.sidebar-card p { font-size: 13px; line-height: 1.62; color: var(--text-dim); }
+.sidebar-card .stat { font-family: var(--disp); font-size: 2rem; color: var(--accent); line-height: 1; }
+.sidebar-card .stat-label { font-family: var(--body); font-size: 11px; letter-spacing: 0.08em; color: var(--muted); margin-top: 0.25rem; }
+
+/* Cita / highlight block */
+.cita { border-left: 3px solid var(--amber); padding: 0.8rem 1.4rem; margin: 1.5rem 0; background: rgba(180,140,60,0.06); border-radius: 0 4px 4px 0; }
+.cita p { font-family: var(--body); font-weight: 500; font-size: 0.95rem; line-height: 1.55; color: var(--text); }
+.cita cite { display: block; margin-top: 0.5rem; font-family: var(--body); font-size: 0.8rem; color: var(--muted); font-weight: 600; font-style: normal; }
+
+/* Pull quote */
+.pull { border-left: 3px solid var(--accent); padding-left: 1.4rem; margin: 2.5rem 0; max-width: 44ch; }
+.pull p { font-family: var(--disp); font-weight: 700; font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.32; color: var(--text); letter-spacing: -0.012em; }
+.pull cite { display: block; margin-top: 0.6rem; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+
+/* Quote card — full-width highlighted citation */
+.quote-card { margin: 2rem 0; padding: 1.8rem 2rem; border-left: 4px solid var(--amber); background: var(--surface); border-radius: 0 8px 8px 0; }
+.quote-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.8rem; font-weight: 700; }
+.quote-card blockquote { margin: 0; padding: 0; border: none; font-style: normal; }
+.quote-card blockquote p { font-size: clamp(1.05rem, 1.8vw, 1.25rem); font-weight: 600; line-height: 1.65; color: var(--text); }
+.quote-card .source { font-size: 0.72rem; color: var(--muted); margin-top: 0.5rem; }
+
+/* Data table */
+.data-table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+.data-table { width: 100%; border-collapse: collapse; font-family: var(--body); font-size: 13px; }
+.data-table th { text-align: left; padding: 0.6rem 0.8rem; background: var(--surface-2); color: var(--text-dim); font-weight: 600; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; border-bottom: 2px solid var(--rule); }
+.data-table td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim); }
+.data-table tr:hover td { color: var(--text); background: var(--surface); }
+.data-table .accent { color: var(--accent); font-weight: 600; }
+.data-table .amber { color: var(--amber); font-weight: 600; }
+.data-table caption { text-align: left; padding: 0 0.8rem 0.5rem; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
+
+/* Badges */
+.badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 3px; border: 1px solid transparent; }
+.badge-accent { background: var(--accent-glow); color: var(--accent); border-color: rgba(168,65,43,0.2); }
+.badge-amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
+
+/* Tags */
+.tag { display: inline-block; font-family: var(--body); font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+.tag.amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
+
+/* Image carousel */
+.img-carousel { position: relative; margin: 1.5rem 0; border-radius: 8px; overflow: hidden; background: var(--surface-2); }
+.img-carousel-track { display: flex; transition: transform 0.4s ease; }
+.img-carousel-track img { flex: 0 0 100%; width: 100%; height: auto; object-fit: cover; display: block; }
+.img-carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.2rem; height: 2.2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; z-index: 2; backdrop-filter: blur(4px); transition: background 0.2s; }
+.img-carousel-btn:hover { background: var(--accent); }
+.img-carousel-btn.prev { left: 0.75rem; }
+.img-carousel-btn.next { right: 0.75rem; }
+.img-carousel-dots { display: flex; gap: 0.4rem; margin-top: 0.5rem; justify-content: center; }
+.img-carousel-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); border: none; cursor: pointer; transition: background 0.2s, transform 0.2s; padding: 0; }
+.img-carousel-dot.active { background: var(--accent); transform: scale(1.4); }
+
+/* Section image — full-width image within a section */
+.section-img { margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
+.section-img img { width: 100%; height: auto; display: block; object-fit: cover; max-height: 60vh; }
+.section-img figcaption { padding: 0.6rem 1rem; font-family: var(--body); font-size: 0.75rem; color: var(--muted); background: var(--surface); border-top: 1px solid var(--rule); }
+
+/* Breadcrumb */
+.section-cover .breadcrumb { position: relative; z-index: 2; padding: 0; margin-bottom: 0.8rem; max-width: none; font-family: var(--body); font-size: 0.72rem; letter-spacing: 0.08em; color: rgba(255,255,255,0.6); text-transform: uppercase; display: inline-block; }
+.section-cover .breadcrumb a { color: #fff; text-decoration: none; }
+.section-cover .breadcrumb a:hover { color: var(--accent); }
+
+/* Two-column grid */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+@media (max-width: 768px) { .two-col { grid-template-columns: 1fr; } }
+
+/* Spoke page scrollbar */
+html.spoke-page ::-webkit-scrollbar { width: 6px; }
+html.spoke-page ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+html.spoke-page ::-webkit-scrollbar-track { background: transparent; }
+
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) { .fade-in { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+@media (max-width: 600px) {
+  .section-body { padding: 2rem 1.2rem 3rem; }
+  .nav-links { display: none; }
+  .two-col { grid-template-columns: 1fr; }
+  .img-carousel-btn { width: 1.8rem; height: 1.8rem; font-size: 0.85rem; }
+}
+
+/* ============ PRESENTATION-SPECIFIC ============ */
+
+/* Peritaje cards — side by side */
+.peritaje-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 1.4rem;
+}
+.peritaje-card h3 {
+  font-family: var(--disp);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+  line-height: 1.2;
+}
+.peritaje-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+  max-width: none;
+  margin-bottom: 0;
+}
+
+/* Timeline visual for the corpus table */
+.corpus-timeline { margin: 2rem 0; }
+.corpus-item { display: flex; align-items: flex-start; gap: 1.2rem; padding: 0.8rem 0; border-bottom: 1px solid var(--rule-light); }
+.corpus-item:last-child { border-bottom: none; }
+.corpus-year { font-family: var(--disp); font-weight: 800; font-size: 1.1rem; color: var(--accent); min-width: 100px; flex-shrink: 0; }
+.corpus-case { font-size: 0.92rem; color: var(--text-dim); line-height: 1.5; }
+.corpus-item:hover .corpus-case { color: var(--text); }
+
+/* Three Semelin types — visual cards */
+.semelin-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 1.5rem 0; }
+@media (max-width: 768px) { .semelin-cards { grid-template-columns: 1fr; } }
+.semelin-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.4rem; position: relative; overflow: hidden; }
+.semelin-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); }
+.semelin-card h4 { font-family: var(--disp); font-weight: 700; font-size: 1rem; color: var(--text); margin-bottom: 0.5rem; }
+.semelin-card p { font-size: 0.88rem; line-height: 1.55; color: var(--text-dim); margin-bottom: 0; }
+
+/* Cierre section — special styling */
+
+/* Split TOC — left sidebar for each block */
+/* Force bloque1 cover to fill to top edge */
+#bloque1 { padding-top: 0 !important; margin-top: -1px !important; border-top: none !important; }
+#bloque1 .section-cover-bg { top: 0 !important; }
+/* Eliminar cualquier gap entre section-covers consecutivos */
+.section-cover + .section-cover { margin-top: 0; border-top: none; }
+/* Full-width background wrapper for content after section-cover */
+.section-cover + * { background: var(--ground); }
+.section-cover + .split-toc,
+.section-cover + * > .split-toc:first-child { background: transparent; }
+/* Split-toc container — full width background */
+.split-toc-wrap { background: var(--ground); padding: 0; }
+.split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; max-width: calc(var(--max-w) + 200px); margin: 0 auto; padding: 0 var(--pad-x); }
+.toc-section { position: sticky; top: 6rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; background: var(--ground); }
+.toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
+.toc-section-link:hover { color: var(--text); }
+.toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
+.toc-content { min-width: 0; }
+.toc-content p { max-width: none; }
+.toc-content .section { padding-top: 2rem; min-height: auto; }
+.toc-content .section-body { padding-top: 1rem; }
+@media (max-width: 900px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } }
+
+/* Corpus carousel — large photo + text */
+.corpus-carousel { position: relative; margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); background: var(--ground); }
+.corpus-viewport { overflow: hidden; }
+.corpus-track { display: flex; width: 100%; transition: transform 0.5s ease; }
+.corpus-slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr 1fr; min-height: 420px; }
+.corpus-slide.text-only { grid-template-columns: 1fr; min-height: auto; }
+@media (max-width: 768px) { .corpus-slide { grid-template-columns: 1fr; min-height: auto; } }
+.corpus-slide-img { background-size: cover; background-position: center; background-repeat: no-repeat; min-height: 300px; position: relative; }
+.corpus-slide-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(22,18,15,0.3), transparent); }
+.corpus-slide-text { display: flex; flex-direction: column; justify-content: flex-start; padding: 2rem 2.5rem; }
+.text-only .corpus-slide-text { padding: 2rem 2.5rem; }
+.corpus-slide-year { font-family: var(--disp); font-weight: 800; font-size: clamp(2.5rem, 5vw, 3.5rem); color: var(--accent); line-height: 1; margin-bottom: 0.5rem; }
+.corpus-slide-title { font-family: var(--disp); font-weight: 700; font-size: clamp(1.2rem, 2vw, 1.6rem); color: var(--text); line-height: 1.2; margin-bottom: 1rem; }
+.corpus-slide-desc { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); max-width: 50ch; }
+.corpus-slide-badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.2rem 0.5rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); margin-bottom: 0.8rem; }
+
+/* Corpus timeline nav */
+.corpus-timeline-nav { padding: 1.2rem 2.5rem 1.5rem; }
+.corpus-timeline-rail { position: relative; display: flex; align-items: center; margin: 0 auto; max-width: 90%; }
+.corpus-timeline-line { position: absolute; top: 50%; left: 0; right: 0; height: 2px; background: var(--rule); transform: translateY(-50%); z-index: 0; }
+.corpus-timeline-progress { position: absolute; top: 50%; left: 0; height: 2px; background: var(--accent); transform: translateY(-50%); z-index: 1; transition: width 0.4s ease; }
+.corpus-timeline-nodes { display: flex; justify-content: space-between; width: 100%; position: relative; z-index: 2; }
+.corpus-timeline-node { display: flex; flex-direction: column; align-items: center; cursor: pointer; flex: 1; transition: transform 0.2s; }
+.corpus-timeline-node:hover { transform: scale(1.1); }
+.corpus-timeline-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--rule); background: var(--ground); transition: all 0.3s; flex-shrink: 0; }
+.corpus-timeline-node.active .corpus-timeline-dot { border-color: var(--accent); background: var(--accent); box-shadow: 0 0 8px var(--accent-glow); }
+.corpus-timeline-node.visited .corpus-timeline-dot { border-color: var(--accent); background: var(--accent); opacity: 0.5; }
+.corpus-timeline-label { font-family: var(--body); font-size: 0.68rem; color: var(--muted); margin-top: 0.5rem; letter-spacing: 0.04em; transition: color 0.3s; white-space: nowrap; }
+.corpus-timeline-node.active .corpus-timeline-label { color: var(--accent); font-weight: 700; }
+
+/* Carousel nav buttons */
+.corpus-nav-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.5rem; height: 2.5rem; cursor: pointer; font-size: 1.1rem; display: flex; align-items: center; justify-content: center; z-index: 5; backdrop-filter: blur(4px); transition: background 0.2s; }
+.corpus-nav-btn:hover { background: var(--accent); }
+.corpus-nav-btn.prev { left: 0.75rem; }
+.corpus-nav-btn.next { right: 0.75rem; }
+.cierre-question {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.2;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+  margin: 1.5rem 0;
+}
+</style>
+</head>
+<body>
+
+<!-- GRAIN OVERLAY -->
+<div class="grain-overlay" aria-hidden="true">
+  <svg><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">
+      <span class="nav-mark">HyJ</span>
+      <span class="nav-label">
+        <span class="nav-t1">Historiografía de las Masacres</span>
+        <span class="nav-t2">Campus Condorcet · 15 de octubre</span>
+      </span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#bloque1">Corpus &amp; Morfología</a>
+        <a href="#bloque2">Memoria &amp; Justicia</a>
+        <a href="#bloque3">¿Quién es el juez?</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Cambiar tema">&#9728;</button>
+    </div>
+  </div>
+</nav>
+
+<!-- =========================================
+     HERO — PORTADA
+     ========================================= -->
+<div class="section-cover" id="hero">
+  <div class="section-cover-bg" style="background-image:url('img/corporate-violence-oct26.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:25vh;">
+    <div class="section-label" style="color:var(--amber); margin-bottom:1rem;">Ponencia · Campus Condorcet · 15 de octubre</div>
+    <h1 class="section-num" style="font-size:clamp(2.2rem, 5vw, 4rem); line-height:1.05; max-width:18ch;">
+      La historiografía de las masacres frente a las demandas de las víctimas y de la justicia
+    </h1>
+    <p class="section-intro" style="max-width:72ch;">
+      Corpus de casos &rarr; morfología de la masacre &rarr; políticas de memoria, verdad y justicia &rarr; <em>¿quién es el juez?</em>
+    </p>
+  </div>
+</div>
+
+<!-- =========================================
+     BLOQUE 1 — CORPUS Y MORFOLOGÍA
+     ========================================= -->
+<div class="section-cover" id="bloque1" style="padding-top:0 !important; margin-top:0; border-top:none;">
+  <div class="section-cover-bg" style="background-image:url('img/corporate-violence-oct26-bloque1.png'); background-size:cover; background-position:center; top:0;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:30vh;">
+    <span class="tag" style="margin-bottom:1rem;">Bloque 1</span>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">Masacres en la historia argentina: estudios y morfologías</h1>
+    <div style="margin-top:2rem;">
+      <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
+      <a href="#casos" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">a) Casos históricos</a>
+      <a href="#morfologia" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">b) Morfología</a>
+      <a href="#apuntes" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">c) Apuntes conceptuales</a>
+      <a href="#historiografia" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; transition:color 0.2s;">d) La historiografía argentina</a>
+    </div>
+  </div>
+</div>
+
+<!-- BLOQUE 1 — SPLIT TOC -->
+<div class="split-toc-wrap">
+<div class="split-toc">
+  <nav class="toc-section" id="toc-b1">
+    <a href="#casos" class="toc-section-link active">a) Casos históricos</a>
+    <a href="#morfologia" class="toc-section-link">b) Morfología</a>
+    <a href="#apuntes" class="toc-section-link">c) Apuntes conceptuales</a>
+    <a href="#historiografia" class="toc-section-link">d) La historiografía argentina</a>
+    <div style="margin-top:2rem; border-top:1px solid var(--rule); padding-top:1rem;">
+      <img src="img/mapa-masacres.png" alt="Mapa de masacres en Argentina" style="width:100%; border-radius:6px; border:1px solid var(--rule);">
+    </div>
+  </nav>
+  <div class="toc-content">
+
+<!-- a) CASOS HISTÓRICOS -->
+<section class="section" id="casos">
+  <div class="section-body" style="padding-top:2rem;">
+
+    <div class="section-label">a) Casos históricos</div>
+
+    <div class="corpus-carousel" id="corpus-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="corpus-track">
+
+          <!-- 1. San Antonio de Obligado -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/san-antonio-obligado.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Siglo XIX</div>
+              <div class="corpus-slide-year">1887</div>
+              <div class="corpus-slide-title">San Antonio de Obligado</div>
+              <div class="corpus-slide-desc">Masacre de trabajadores del obraje durante el conflicto por condiciones laborales en los obrajes de quebracho del norte santafesino. Primer caso del corpus, marca el inicio de una larga secuencia de violencia contra las clases populares.</div>
+            </div>
+          </div>
+
+          <!-- 2. San Javier -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/san-javier-1904.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Rural &middot; Litoral</div>
+              <div class="corpus-slide-year">1904</div>
+              <div class="corpus-slide-title">San Javier</div>
+              <div class="corpus-slide-desc">Represión contra trabajadores y pobladores en el conflicto rural de San Javier, Santa Fe. La violencia estatal y paraestatal contra las comunidades rurales en el contexto de expansión del modelo agroexportador.</div>
+            </div>
+          </div>
+
+          <!-- 3. Semana Trágica -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/semana-tragica.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Urbano &middot; Buenos Aires</div>
+              <div class="corpus-slide-year">1919</div>
+              <div class="corpus-slide-title">Semana Trágica</div>
+              <div class="corpus-slide-desc">Represión masiva contra los trabajadores metalúrgicos en huelga en Buenos Aires. Grupos parapoliciales y fuerzas de seguridad actuaron de forma conjunta. El saldo: cientos de muertos, miles de heridos y detenidos.</div>
+            </div>
+          </div>
+
+          <!-- 4. Fortín Yunká -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/fortin-yunka.webp'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Violencia empresarial &middot; Chaco</div>
+              <div class="corpus-slide-year">1919</div>
+              <div class="corpus-slide-title">Fortín Yunká</div>
+              <div class="corpus-slide-desc">Masacre de trabajadores de La Forestal en el obraje Fortín Yunká, norte santafesino. Las guardias blancas de la empresa abren fuego contra obreros en huelga. Un caso emblemático de violencia empresarial organizada.</div>
+            </div>
+          </div>
+
+          <!-- 5. La Forestal -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Violencia empresarial</div>
+              <div class="corpus-slide-year">1919&ndash;1921</div>
+              <div class="corpus-slide-title">La Forestal</div>
+              <div class="corpus-slide-desc">La empresa taninera despliega guardias blancas y fuerzas represivas contra los trabajadores del norte santafesino en huelga. Un caso paradigmático de violencia empresarial: la corporación organiza y financia la represión.</div>
+            </div>
+          </div>
+
+          <!-- 6. Patagonia Trágica -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/patagonia-tragica.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Rural &middot; Patagonia</div>
+              <div class="corpus-slide-year">1921</div>
+              <div class="corpus-slide-title">Patagonia Trágica / Rebelde</div>
+              <div class="corpus-slide-desc">El Ejército reprime a los peones rurales en huelga en Santa Cruz. Más de mil trabajadores fusilados por orden del teniente coronel Varela. Uno de los casos de mayor dimensión cuantitativa del corpus.</div>
+            </div>
+          </div>
+
+          <!-- 7. Napalpí -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/napalpi-causa.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Indígena &middot; Chaco</div>
+              <div class="corpus-slide-year">1924</div>
+              <div class="corpus-slide-title">Napalpí</div>
+              <div class="corpus-slide-desc">Masacre de población qom y moqoit en la reducción de Napalpí, Chaco. Policía territorial y civiles armados ametrallan a indígenas que reclamaban mejores condiciones. Juicio por la verdad realizado en 2022: caso bisagra.</div>
+            </div>
+          </div>
+
+          <!-- 8. El Zapallar -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/zapallar-1933.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Indígena &middot; Chaco</div>
+              <div class="corpus-slide-year">1933</div>
+              <div class="corpus-slide-title">El Zapallar</div>
+              <div class="corpus-slide-desc">Nuevo ataque contra indígenas mocovíes en Colonia El Zapallar, Chaco. La prensa regional cubre los hechos, pero la cifra oficial de muertos se limita a dos. La disputa por la cifra marca un problema metodológico central.</div>
+            </div>
+          </div>
+
+          <!-- 9. Oberá -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/obera.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Misiones</div>
+              <div class="corpus-slide-year">1936</div>
+              <div class="corpus-slide-title">Oberá</div>
+              <div class="corpus-slide-desc">Represión contra trabajadores y pobladores en Oberá, Misiones. La violencia estatal y paraestatal en el contexto de expansión del modelo agroexportador y la conflictividad social en el territorio misionero.</div>
+            </div>
+          </div>
+
+          <!-- 10. Rincón Bomba -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/rincon-bomba.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Indígena &middot; Formosa</div>
+              <div class="corpus-slide-year">1947</div>
+              <div class="corpus-slide-title">Rincón Bomba</div>
+              <div class="corpus-slide-desc">Masacre de miembros del pueblo pilagá en Rincón Bomba, Formosa. Gendarmería nacional reprimió una concentración indígena que reclamaba alimentos y condiciones de vida. Otro caso de violencia estatal contra pueblos originarios en el nordeste argentino.</div>
+            </div>
+          </div>
+
+          <!-- 11. Bombardeo / José León Suárez -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/bombardeo-plaza-mayo.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Urbano &middot; Buenos Aires</div>
+              <div class="corpus-slide-year">1955&ndash;1956</div>
+              <div class="corpus-slide-title">Bombardeo a Plaza de Mayo / José León Suárez</div>
+              <div class="corpus-slide-desc">Dos hechos conectados: el bombardeo de la Aviación Naval sobre Plaza de Mayo (1955) y la masacre de civiles peronistas en los basurales de José León Suárez (1956). Violencia de Estado en contexto de golpe y dictadura.</div>
+            </div>
+          </div>
+
+          <!-- 12. Dictadura -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/dictadura.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Dictadura 1976&ndash;1983</div>
+              <div class="corpus-slide-year">Dictadura</div>
+              <div class="corpus-slide-title">Trelew, Margarita Belén, Caso Ford</div>
+              <div class="corpus-slide-desc">Tres dimensiones de la violencia dictatorial: la masacre de Trelew (1972), la de Margarita Belén (1976) y la violencia empresarial en el caso Ford (secuestro y tortura de delegados dentro de la fábrica). El caso Ford introduce la dimensión de complicidad empresarial.</div>
+            </div>
+          </div>
+
+          <!-- 13. Post-dictadura -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/floresta-2001.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Neoliberalismo</div>
+              <div class="corpus-slide-year">Post-dictadura</div>
+              <div class="corpus-slide-title">La crisis de 2001, represión y la masacre de Floresta</div>
+              <div class="corpus-slide-desc">La represión estatal durante la crisis de diciembre de 2001 y la masacre de Floresta, donde la policía mató a manifestantes en el barrio porteño. La violencia estatal en democracia reaches su punto más visible durante el colapso del modelo neoliberal.</div>
+            </div>
+          </div>
+
+          <!-- 14. Cierre del corpus -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/post-dictadura.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge" style="background:var(--amber-dim); color:var(--amber); border-color:rgba(196,138,58,0.2);">Cierre</div>
+              <div class="corpus-slide-year" style="color:var(--amber);">hasta 2003</div>
+              <div class="corpus-slide-title">Desapariciones forzadas en Democracia</div>
+              <div class="corpus-slide-desc">La desaparición forzada de personas como práctica que excede los límites temporales de la dictadura. Iván Torres Miliacura y otros casos muestran la continuidad de la violencia estatal en democracia, extendiendo el arco del corpus más allá de 2003.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="corpus-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="corpus-timeline-nodes"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- b) MORFOLOGÍA — carrusel de 8 ejes -->
+<section class="section" id="morfologia">
+  <div class="section-body" style="padding-top:2rem;">
+
+    <div class="section-label">b) Morfología</div>
+
+    <div class="corpus-carousel" id="morfologia-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="morfologia-track">
+
+          <!-- Eje a) Régimen político -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge">Eje a</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Régimen político</div>
+              <div style="margin-top:1.2rem;">
+                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
+                  <span class="badge badge-accent">República Oligárquica</span>
+                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 1887, 1904</span>
+                </div>
+                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
+                  <span class="badge badge-accent">República Democrática</span>
+                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 1919, 1921, 1924</span>
+                </div>
+                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
+                  <span class="badge badge-amber">República Fraudulenta</span>
+                  <span style="font-size:0.85rem; color:var(--text-dim);">Dictadura, fraude electoral y abstención revolucionaria &mdash; 1933, 1936</span>
+                </div>
+                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
+                  <span class="badge badge-accent">República Democrática</span>
+                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 1947</span>
+                </div>
+                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
+                  <span class="badge" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Dictaduras</span>
+                  <span style="font-size:0.85rem; color:var(--text-dim);">1956, 1972, 1976</span>
+                </div>
+                <div style="display:flex; align-items:baseline; gap:0.6rem;">
+                  <span class="badge badge-accent">República Democrática</span>
+                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 2001</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje b) Población atacada -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge">Eje b</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Población atacada</div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
+                <span class="tag">Indígenas expropiados y reducidos</span>
+                <span class="tag">Clase trabajadora</span>
+                <span class="tag">Militantes políticos</span>
+                <span class="tag">Jóvenes vulnerables</span>
+                <span class="tag">Colonos extranjeros y trabajadores rurales</span>
+                <span class="tag">Activistas sindicales</span>
+              </div>
+              <div style="margin-top:1.5rem;">
+                <div class="two-col">
+                  <div class="sidebar-card" style="margin:0;"><div class="sidebar-card-label">Género</div><p style="font-size:0.88rem;">¿Quiénes son las víctimas según su género? La dimensión de género cruza todos los casos.</p></div>
+                  <div class="sidebar-card" style="margin:0;"><div class="sidebar-card-label">Edad</div><p style="font-size:0.88rem;">¿Qué edad tienen las víctimas? Niñez, juventud y vejez como variables de vulnerabilidad.</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje c) Escenario -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge">Eje c</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Escenario</div>
+              <div class="two-col" style="margin-top:1.5rem;">
+                <div class="sidebar-card" style="margin:0; text-align:center;">
+                  <div class="stat" style="font-size:1.4rem;">Rural</div>
+                  <p style="font-size:0.88rem; margin-top:0.5rem;">Obrajes, reducciones, campos, colonias. La masacre en el territorio del monte, la estancia, el obraje.</p>
+                </div>
+                <div class="sidebar-card" style="margin:0; text-align:center;">
+                  <div class="stat" style="font-size:1.4rem;">Urbano</div>
+                  <p style="font-size:0.88rem; margin-top:0.5rem;">Plazas, fábricas, barrios, basurales. La masacre en la ciudad, la plaza, el lugar de trabajo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje d) Actor ejecutante -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge">Eje d</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Actor ejecutante</div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
+                <span class="tag" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Ejército</span>
+                <span class="tag" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Policías</span>
+                <span class="tag" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Gendarmerías</span>
+                <span class="tag" style="background:rgba(100,160,100,0.12); color:#64A064; border-color:rgba(100,160,100,0.2);">Colonos</span>
+                <span class="tag amber">Empresarios</span>
+              </div>
+              <div class="cita" style="margin-top:1.5rem;">
+                <p>La combinación de actores estatales y no estatales es una constante: la violencia empresarial se ejerce con complicidad o participación directa del Estado.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje e) Actitud de las víctimas -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge" style="background:var(--amber-dim); color:var(--amber); border-color:rgba(196,138,58,0.2);">Eje e</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Actitud de las víctimas</div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
+                <span class="tag amber">Protesta pacífica</span>
+                <span class="tag">Rebelión</span>
+                <span class="tag">Insurrección</span>
+                <span class="tag amber">Lucha política</span>
+                <span class="tag amber">Concentración</span>
+                <span class="tag">Organización</span>
+                <span class="tag" style="background:rgba(168,100,140,0.12); color:#A8648C; border-color:rgba(168,100,140,0.2);">Indefensión</span>
+              </div>
+              <div class="cita" style="margin-top:1.5rem; border-left-color:var(--amber);">
+                <p>La actitud de las víctimas es un dato del análisis, no una atenuante del crimen. La indefensión no reduce la gravedad del hecho, ni la protesta lo provoca: la responsabilidad de la masacre recae siempre sobre quien la ejecuta.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje f) Metodología del perpetrador -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge">Eje f</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Metodología del perpetrador</div>
+              <div class="semelin-cards" style="margin-top:1.2rem;">
+                <div class="semelin-card" style="border-top:3px solid var(--accent);">
+                  <h4>Bombardeo</h4>
+                  <p>Aviación, artillería, fuego desde distancia. La violencia desde arriba.</p>
+                </div>
+                <div class="semelin-card" style="border-top:3px solid var(--accent);">
+                  <h4>Persecución</h4>
+                  <p>Acoso, cerco, cacería. La violencia como encierro y búsqueda.</p>
+                </div>
+                <div class="semelin-card" style="border-top:3px solid var(--accent);">
+                  <h4>Descarga de fusilería indiscriminada</h4>
+                  <p>Fuego grupal sin selectividad sobre concentraciones de personas. La violencia colectiva y masiva.</p>
+                </div>
+                <div class="semelin-card" style="border-top:3px solid var(--accent);">
+                  <h4>Fusilamientos</h4>
+                  <p>Ejecución sumaria, tiro a quemarropa. La violencia directa y definitiva.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje g) Actitud posterior y medio -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge" style="background:var(--amber-dim); color:var(--amber); border-color:rgba(196,138,58,0.2);">Eje g</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Actitud posterior y medio</div>
+              <div style="margin-top:1.2rem;">
+                <div style="margin-bottom:1rem;">
+                  <span style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:var(--amber);">Actitud</span>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.4rem;">
+                    <span class="tag">Negación</span>
+                    <span class="tag">Justificación</span>
+                    <span class="tag">Distorsión</span>
+                  </div>
+                </div>
+                <div>
+                  <span style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:var(--amber);">Medio</span>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.4rem;">
+                    <span class="tag amber">Prensa</span>
+                    <span class="tag amber">Política</span>
+                    <span class="tag amber">Legalidad / Ilegalidad</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje h) Intereses, motivos y efectos -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center;">
+              <div class="corpus-slide-badge">Eje h</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Intereses, motivos y efectos de la represión</div>
+              <div style="margin-top:1.2rem;">
+                <div style="margin-bottom:1.2rem;">
+                  <span style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:var(--amber);">Por actor</span>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.4rem;">
+                    <span class="tag" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Estado</span>
+                    <span class="tag amber">Empresarios</span>
+                    <span class="tag" style="background:rgba(100,160,100,0.12); color:#64A064; border-color:rgba(100,160,100,0.2);">Civiles</span>
+                    <span class="tag" style="background:rgba(100,160,100,0.12); color:#64A064; border-color:rgba(100,160,100,0.2);">Colonos</span>
+                    <span class="tag" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Cuerpos represivos</span>
+                  </div>
+                </div>
+                <div>
+                  <span style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:var(--amber);">Dimensiones</span>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.4rem;">
+                    <span class="tag" style="background:rgba(168,100,140,0.12); color:#A8648C; border-color:rgba(168,100,140,0.2);">Raciales</span>
+                    <span class="tag">Económicos</span>
+                    <span class="tag">Políticos</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Eje i) Conexión -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text" style="justify-content:center; padding:3rem;">
+              <div class="corpus-slide-badge" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Eje i</div>
+              <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Conexión</div>
+              <div class="corpus-slide-desc" style="max-width:none; margin-top:1.2rem;">Leer el acontecimiento en relación al proceso histórico en su conjunto y a otros acontecimientos. Ninguna masacre es un hecho aislado: cada una se inscribe en una cadena de continuidades, rupturas y transformaciones que exceden el caso particular.</div>
+              <div class="cita" style="margin-top:1.5rem; border-left-color:var(--amber);">
+                <p>La conexión como eje metodológico: la masacre no se comprende en sí misma, sino en relación con el proceso que la produce y las memorias que la atraviesan.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Timeline nav for morfología -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="morfologia-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="morfologia-timeline-nodes"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- c) APUNTES CONCEPTUALES — Masacre, genocidio, morfología -->
+<section class="section" id="apuntes">
+  <div class="section-body" style="padding-top:2rem;">
+
+    <div class="section-label">c) Apuntes conceptuales</div>
+    <p>A partir del corpus: pensar la <strong>noción y morfología de la masacre</strong> y su relación con el genocidio. Las definiciones, los autores y los debates.</p>
+
+    <!-- 1. ¿Qué es una masacre? -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:2.5rem; margin-bottom:1rem; letter-spacing:0.02em;">¿Qué define a una masacre?</h3>
+
+    <p>¿Debe existir una cantidad determinada de víctimas? Un criterio cuantitativo es definitorio en un sentido, pero no importante. Es obvio que el asesinato de una persona no puede ser considerado como masacre, pero ¿el de dos, tres, diez, cien, mil, millones?</p>
+
+    <p>Más allá del número, existen <strong>criterios cualitativos</strong>. La Real Academia Española define la masacre —proveniente del francés <em>massacre</em>— como la <em>matanza de personas, por lo general indefensas, producida por ataque armado o causa parecida</em>. La violencia, como acto relacional y subjetivo, es específicamente humana (Caviglia, 2011; Crettiez, 2009; Jasinski, 2021a).</p>
+
+    <div class="sidebar-card" style="margin-top:1.5rem;">
+      <div class="sidebar-card-label">La calificación no depende de la cifra</div>
+      <p style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-top:0.3rem;">Depende de la <strong>naturaleza del hecho</strong>: una población indefensa recibida a tiros por una fuerza represiva radicalmente asimétrica, sin que medie un claro ataque de las víctimas ni la intención de hacerlo. La calificación no varía si se acreditan dos muertos o cincuenta: depende de la naturaleza del acto, resumida en la metáfora de la "estúpida carnicería".</p>
+    </div>
+
+    <!-- 2. Morfología de la masacre: Sémelin -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Morfología de la masacre: Jacques Sémelin</h3>
+
+    <p>Para Sémelin, la masacre constituye una parte —la más espectacular y trágica— de un <strong>proceso de destrucción</strong>, que no es lineal y puede tener puntos de inflexión, suspensiones y aceleraciones. Existen tres tipos ideales de masacres:</p>
+
+    <div class="semelin-cards" style="margin-top:1.5rem;">
+      <div class="semelin-card fade-in">
+        <h4>Sometimiento</h4>
+        <p>Destrucción parcial de un grupo. Objetivo: la dominación sobre la población total.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.1s;">
+        <h4>Erradicación</h4>
+        <p>Eliminación de todo un grupo social: asimilación forzada, expulsión y/o asesinato.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.2s;">
+        <h4>Insurrección</h4>
+        <p>Levantamiento contra un orden opresivo, con fin legítimo. El ejemplo típico: la guerrilla armada o el tiranicidio.</p>
+      </div>
+    </div>
+
+    <div class="cita" style="margin-top:1.5rem;">
+      <p>Jacques Sémelin, <em>Purifier et détruire. Usages politiques des massacres et génocides</em>, 2005; <em>Penser en situation extrême</em>, 2013.</p>
+    </div>
+
+    <p style="margin-top:1.5rem;">Sémelin advierte además que la masacre se construye como una <strong>operación del espíritu</strong> primero: la reducción imaginaria del "otro", que es bestializado o animalizado, que viene a revelar la impureza del cuerpo social propio. Lo que denota es una <em>estructura infantil del odio social</em>, que soporta un imaginario específico, tanto como su sedimentación en un sistema de pensamiento más coherente: la ideología.</p>
+
+    <!-- 3. Masacre y genocidio -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Masacre y genocidio: la pregunta clave</h3>
+
+    <p>¿Existe una cantidad a partir de la cual un crimen masivo deja de ser masacre para convertirse en genocidio? La pregunta tiene lógica, sin embargo, <strong>tampoco el genocidio se define de manera principal por criterios cuantitativos</strong>.</p>
+
+    <p>Para los historiadores, Sémelin señala que las masacres se presentan como la <strong>unidad mínima de análisis</strong> y primera referencia léxica, para comprender, eventualmente —de existir— el proceso genocida (Sémelin, 2013, pp. 310 y 326). Una masacre o varias pueden ser el <em>tránsito de una situación genocida</em> (Sémelin, 2013, p. 28).</p>
+
+    <!-- 4. Genocidio constituyente: Lenton -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Genocidio constituyente: Diana Lenton</h3>
+
+    <p>Diana Lenton ha mostrado que el genocidio <strong>no se define únicamente por el exterminio sistemático en un lapso acotado de tiempo</strong>, sino que se constituye y se extiende en términos simbólicos y políticos en la medida en que se siguen reproduciendo las condiciones estructurales que lo posibilitan.</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>Cuando los procesos genocidas no obtienen un reconocimiento jurídico, moral y público, nos encontramos ante un proceso histórico que, lejos de crearse cerrado, mantiene su vigencia (Lenton, 2014, p. 40).</p>
+    </div>
+
+    <p style="margin-top:1rem;">Bajo la idea de que <em>"cabe el genocidio respetándose la vida de los individuos"</em> (Clavero, 2018, p. 11), Lenton y otros autores como Walter Delrío buscan evitar una comprensión limitada del término —tal como fue elaborada pragmática y negociadamente en las Naciones Unidas en 1948— y también evitar parábolas conceptuales como transculturación, aculturación, etnocidio, que suponen que el genocidio se limita al aniquilamiento físico.</p>
+
+    <!-- 5. Estructura genocida: Moses / Musante -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Estructura genocida: Moses y Musante</h3>
+
+    <p>Siguiendo a Anthony Dirk Moses, Musante propone entender las reducciones y la violencia que las acompañó no como excesos individuales —<em>"la imagen del loco, del asesino extralimitado"</em>— sino como instituciones que operan <strong>dentro de un proceso y estructura genocida</strong> (Musante, 2013, p. 14). Lo decisivo: desplaza la explicación desde la psicología de los perpetradores individuales hacia la <strong>lógica estructural del proceso colonizador</strong>. La violencia no es la falla del sistema sino una de sus modalidades de funcionamiento.</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>"La estructura genocida radica en que en la propia conciencia de los colonos se crean los temores de seguridad provocados por las formas de resistencia indígena", de modo que "estas inquietudes de seguridad expresan las consecuencias genocidas de la conquista" (Moses, citado por Musante, 2013, p. 15).</p>
+    </div>
+
+    <!-- 6. La cautela de Vezub y la respuesta de Lenton -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Cautela conceptual: Vezub vs. Lenton</h3>
+
+    <p>Julio Vezub planteó la existencia de un "conflicto primario relativo a la verificación o no de crímenes masivos durante el proceso de formación del Estado Nacional y el capitalismo", aunque advierte que <em>"el uso o el rechazo de la categoría 'genocidio' es subsidiario de la valoración y gravedad que se atribuyen a hechos mayormente constatados, incluso a desgano"</em>. Llamó a construir una morfología de la violencia estatal que se ejerció masivamente sobre distintos colectivos, y a priorizar conocer y comprender antes que obtener "resultados administrables para las luchas sociales y políticas".</p>
+
+    <p style="margin-top:1rem;">Lenton distingue entre negacionismo y prudencia conceptual:</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>"El negacionismo propiamente dicho es radicalmente diferente de aquellas posturas que no niegan los hechos pero los interpretan o los articulan de diversa manera, o realizan una evaluación tal del concepto de genocidio que las lleva a manifestarse más prudentes en cuanto a su aplicabilidad [...] En estas posiciones, sin embargo, se asienta la búsqueda de una verdad histórica, entendida como una interpretación lo más eficaz posible para entender lo sucedido" (Lenton, 2014, p. 35).</p>
+    </div>
+
+    <!-- 7. Era de catástrofes / genocidios -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">La era de las catástrofes y los genocidios</h3>
+
+    <p>Las masacres en el último siglo y medio han alcanzado una magnitud descomunal. Se ha calculado que entre 1900 y 1987, cerca de 170 millones de civiles y 35 millones de soldados fueron asesinados en contextos bélicos (El Kenz, 2005, citado en Galperin, 2010). Eric Hobsbawm concibió el siglo XX como una "era de las catástrofes"; Mark Levene dijo que es el tiempo de los genocidios; Malešević habla de un auge creciente de la brutalidad organizada. No sólo por la cantidad de hechos y víctimas, sino por la idea de que el capitalismo, los estados-nación y el mundo moderno se fundan sobre la base de crímenes masivos y guerras.</p>
+
+    <!-- Síntesis: dos columnas -->
+    <div class="two-col" style="margin-top:3rem;">
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Puntos en común</div>
+        <ul style="margin-top:0.3rem; padding-left:1.2rem;">
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;">Violencia masiva y extrema contra las clases populares (obreras, campesinas, militantes) y los pueblos originarios.</li>
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;">Continuidad de larga duración en el tipo de víctima.</li>
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;">Carácter productivo, performativo y organizador de la sociedad: la masacre no es solo excepción, es modalidad de funcionamiento.</li>
+        </ul>
+      </div>
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Ejes de diferenciación a explorar</div>
+        <ul style="margin-top:0.3rem; padding-left:1.2rem;">
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Actor ejecutor:</strong> Estado, fuerzas de seguridad, patrones privados o combinación.</li>
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Contexto político:</strong> democracia, dictadura, zona límite.</li>
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-bottom:0.5rem;"><strong>Escenario:</strong> rural/urbano y sector afectado.</li>
+          <li style="font-size:0.92rem; line-height:1.6; color:var(--text-dim);"><strong>Relación masacre-genocidio:</strong> la masacre como unidad mínima de análisis hacia el proceso genocida; genocidio constituyente como categoría histórica.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- d) LA HISTORIOGRAFÍA ARGENTINA -->
+<section class="section" id="historiografia">
+  <div class="section-body">
+
+    <div class="section-label">d) La historiografía argentina</div>
+    <p>Bajo el paraguas de masacre, crimen sistemático y masivo, e incluso genocidio / genocidio constituyente, los casos fueron estudiados en profundidad de forma aislada a lo largo de la historiografía argentina.</p>
+
+    <div class="quote-card">
+      <div class="quote-card-label">Hacia un marco compartido</div>
+      <blockquote>
+        <p>Tips para pensarlos en conjunto: hacia un marco compartido en lugar de estudios de caso aislados.</p>
+      </blockquote>
+    </div>
+
+    <figure class="section-img" style="margin-top:2rem;">
+      <img src="img/zapallar-ecos-sucesos.jpg" alt='La Voz del Chaco, 13/09/1933: "Ecos de los sucesos en El Zapallar"'>
+      <figcaption>La Voz del Chaco, 13 de septiembre de 1933</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+  </div><!-- /toc-content -->
+</div><!-- /split-toc Bloque 1 -->
+</div><!-- /split-toc-wrap Bloque 1 -->
+
+<!-- =========================================
+     BLOQUE 2 — MEMORIA Y JUSTICIA
+     ========================================= -->
+<div class="section-cover" id="bloque2" style="padding-top:0 !important; margin-top:0; border-top:none; scroll-margin-top:0;">
+  <div class="section-cover-bg" style="background-image:url('img/bloque2-bg.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:30vh;">
+    <span class="tag" style="margin-bottom:1rem;">Bloque 2</span>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">Políticas de memoria, verdad, justicia y reparación</h1>
+    <div style="margin-top:2rem;">
+      <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
+      <a href="#memoria" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Políticas de memoria, verdad, justicia y reparación</a>
+      <a href="#dialogo" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Primer diálogo: ciencias humanas y justicia</a>
+      <a href="#napalpi" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0;">Napalpí: el caso bisagra</a>
+    </div>
+  </div>
+</div>
+
+<!-- BLOQUE 2 — SPLIT TOC -->
+<div class="split-toc-wrap">
+<div class="split-toc">
+  <nav class="toc-section" id="toc-b2">
+    <a href="#memoria" class="toc-section-link active">Políticas de memoria, verdad y justicia</a>
+    <a href="#dialogo" class="toc-section-link">Primer diálogo: ciencias humanas y justicia</a>
+    <a href="#napalpi" class="toc-section-link">Napalpí: el caso bisagra</a>
+  </nav>
+  <div class="toc-content">
+
+<!-- Políticas de memoria -->
+<section class="section" id="memoria">
+  <div class="section-body">
+
+    <h2 class="section-num">Políticas de memoria, verdad, justicia y reparación</h2>
+    <p>Argentina construyó una política que permitió la reparación por medio de la verdad judicial, generando un corpus, una práctica y una experiencia.</p>
+    <p>En el último tiempo, ese paradigma corrió la frontera <strong>hacia atrás</strong>, hacia los crímenes del pasado más remoto.</p>
+
+    <figure class="section-img" style="margin-top:2rem;">
+      <img src="img/napalpi-reparacion.png" alt="Acto de reparación histórica por la masacre de Napalpí, 2022">
+      <figcaption>Reparación histórica por la masacre de Napalpí, 2022</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- SLIDE 7 — Primer diálogo ciencias humanas y justicia -->
+<section class="section" id="dialogo">
+  <div class="section-body">
+
+    <h2 class="section-num">Primer diálogo: ciencias humanas y justicia</h2>
+    <p>En la etapa vinculada a los crímenes de la última dictadura se constituyó un primer diálogo y dinámica entre la investigación científica en ciencias humanas y la justicia.</p>
+    <p>Ese escenario se abrió hacia atrás de la mano de comunidades y actores judiciales, que impulsaron pensar cómo articular verdad judicial y verdad histórica.</p>
+
+    <div class="pull" style="margin-top:2rem;">
+      <p>Verdad judicial y verdad histórica: dos registros, un mismo reclamo.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 8 — Napalpí, caso bisagra -->
+<section class="section" id="napalpi">
+  <div class="section-body">
+
+    <h2 class="section-num">Napalpí: el caso bisagra</h2>
+    <p>Juicio por la masacre de Napalpí (1924), realizado en 2022.</p>
+    <p>Napalpí abre la puerta hacia dos casos límite:</p>
+
+    <div class="two-col" style="margin:1.5rem 0;">
+      <div class="sidebar-card" style="text-align:center;">
+        <div class="stat">1887</div>
+        <div class="stat-label">San Antonio de Obligado</div>
+      </div>
+      <div class="sidebar-card" style="text-align:center;">
+        <div class="stat">1921</div>
+        <div class="stat-label">Patagonia Trágica</div>
+      </div>
+    </div>
+
+    <p>Ejemplos adicionales que refuerzan la misma dinámica: <strong>masacre de El Zapallar</strong> (1933) y <strong>masacre de José León Suárez</strong> (1956).</p>
+
+    <figure class="section-img" style="margin-top:1.5rem;">
+      <img src="img/napalpi-rosa-grilo.jpeg" alt="Entrevista a Rosa Grilo, sobreviviente de Napalpí">
+      <figcaption>Rosa Grilo, sobreviviente qom de la masacre de Napalpí</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+  </div><!-- /toc-content -->
+</div><!-- /split-toc Bloque 2 -->
+</div><!-- /split-toc-wrap Bloque 2 -->
+
+<!-- =========================================
+     BLOQUE 3 — ¿QUIÉN ES EL JUEZ?
+     ========================================= -->
+<div class="section-cover" id="bloque3" style="padding-top:0 !important; margin-top:0; border-top:none; scroll-margin-top:0;">
+  <div class="section-cover-bg" style="background-image:url('img/bloque3-bg.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:30vh;">
+    <span class="tag" style="margin-bottom:1rem;">Bloque 3</span>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">&iquest;Qui&eacute;n es el juez?</h1>
+    <p class="section-intro" style="max-width:60ch;">Reflexi&oacute;n a partir de la experiencia como perito en distintos casos.</p>
+    <div style="margin-top:2rem;">
+      <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
+      <a href="#peritaje-1" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Caso Ford &middot; Caso Napalp&iacute;</a>
+      <a href="#peritaje-2" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Caso San Antonio Obligado &middot; Caso Patagonia Tr&aacute;gica</a>
+      <a href="#peritaje-3" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Caso Iv&aacute;n Torres Miliacura &middot; Caso El Zapallar</a>
+      <a href="#peritaje-4" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Resp. empresarial vs. violencia empresarial</a>
+      <a href="#cierre" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0;">Pregunta de cierre</a>
+    </div>
+  </div>
+</div>
+
+<!-- BLOQUE 3 — SPLIT TOC -->
+<div class="split-toc-wrap">
+<div class="split-toc">
+  <nav class="toc-section" id="toc-b3">
+    <a href="#juez" class="toc-section-link active">¿Quién es el juez?</a>
+    <a href="#peritaje-1" class="toc-section-link">Ford &middot; Napalpí</a>
+    <a href="#peritaje-2" class="toc-section-link">San Antonio &middot; Patagonia</a>
+    <a href="#peritaje-3" class="toc-section-link">Iván Torres &middot; Zapallar</a>
+    <a href="#peritaje-4" class="toc-section-link">Resp. vs. violencia empresarial</a>
+    <a href="#cierre" class="toc-section-link">Pregunta de cierre</a>
+  </nav>
+  <div class="toc-content">
+
+<section class="section" id="juez" style="min-height:60vh; display:flex; align-items:center;">
+  <div class="section-body" style="text-align:center;">
+    <div class="section-label">Bloque 3 &middot; Cierre reflexivo</div>
+    <div class="cierre-question">¿Quién es el juez?</div>
+    <p style="max-width:60ch; margin:0 auto; color:var(--text-dim);">Reflexión a partir de la experiencia como perito en distintos casos.</p>
+  </div>
+</section>
+
+<!-- SLIDE 10 — Ejemplos periciales 1 -->
+<section class="section" id="peritaje-1">
+  <div class="section-body">
+
+    <div class="section-label">Experiencia pericial (1/4)</div>
+
+    <div class="two-col">
+      <div class="peritaje-card fade-in">
+        <h3>Caso Ford</h3>
+        <p>Parte del alegato de la querella redactado por el autor quedó plasmado tal cual en la sentencia judicial.</p>
+      </div>
+      <div class="peritaje-card fade-in" style="transition-delay:0.1s;">
+        <h3>Caso Napalpí</h3>
+        <p>La jueza y el secretario del juzgado consultan en privado para profundizar en la reconstrucción histórica de lo acontecido.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 11 — Ejemplos periciales 2 -->
+<section class="section" id="peritaje-2">
+  <div class="section-body">
+
+    <div class="section-label">Experiencia pericial (2/4)</div>
+
+    <div class="two-col">
+      <div class="peritaje-card fade-in">
+        <h3>Caso San Antonio Obligado</h3>
+        <p>Un fiscal federal plantea que la investigación debe armarla el propio historiador y presentarla ya construida, dada la escasa estructura y financiamiento de la fiscalía, volcada a delitos federales actuales como el narcotráfico.</p>
+      </div>
+      <div class="peritaje-card fade-in" style="transition-delay:0.1s;">
+        <h3>Caso Patagonia Trágica</h3>
+        <p>El fiscal reclama explícitamente no un libro de investigación, sino acceso directo a los documentos.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 12 — Ejemplos periciales 3 -->
+<section class="section" id="peritaje-3">
+  <div class="section-body">
+
+    <div class="section-label">Experiencia pericial (3/4)</div>
+
+    <div class="two-col">
+      <div class="peritaje-card fade-in">
+        <h3>Caso Iván Torres Miliacura</h3>
+        <p>La producción de un informe por parte de una Secretaría de Estado funciona como una forma de reparación en sí misma.</p>
+      </div>
+      <div class="peritaje-card fade-in" style="transition-delay:0.1s;">
+        <h3>Caso El Zapallar</h3>
+        <p>La disputa por la cifra de muertos: si la fuente oficial no reconocía más de dos, ¿se podía sostener judicialmente un juicio por la verdad de una masacre?</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 13 — Ejemplo pericial 4 -->
+<section class="section" id="peritaje-4">
+  <div class="section-body" style="max-width:72ch;">
+
+    <div class="section-label">Experiencia pericial (4/4)</div>
+
+    <div class="peritaje-card fade-in">
+      <h3>La distinción entre Responsabilidad Empresarial y Violencia Empresarial</h3>
+      <p>La categoría de responsabilidad empresarial (Corporate Responsibility) supone un marco normativo que la empresa acepta o rechaza. La categoría de violencia empresarial nombra lo que la empresa hizo: no lo que debió hacer, sino lo que hizo. Desplazar el eje de la responsabilidad a la violencia cambia la pregunta jurídica: ya no es si la empresa incumplió una norma, sino si ejerció violencia.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 13 — Pregunta de cierre -->
+<section class="section" id="cierre" style="min-height:80vh; display:flex; align-items:center;">
+  <div class="section-body" style="max-width:72ch;">
+
+    <div class="section-label">Pregunta de cierre</div>
+
+    <p>A partir de San Antonio de Obligado: <strong>¿hasta dónde puede extenderse una relación virtuosa entre justicia y producción histórica?</strong></p>
+
+    <div class="cita" style="margin:2rem 0; border-left-color:var(--accent);">
+      <p>La pregunta encierra la demanda contemporánea: ¿en el contexto específico de cada masacre esos hechos fueron vistos ya como inhumanos, y se reclamó entonces alguna forma de justicia y reparación contemporánea al hecho mismo?</p>
+    </div>
+
+    <p>Es esa <strong>continuidad de la demanda</strong> la que habilita, hoy, seguir formulando la pregunta por la justicia retroactiva.</p>
+
+  </div>
+</section>
+
+  </div><!-- /toc-content -->
+</div><!-- /split-toc Bloque 3 -->
+</div><!-- /split-toc-wrap Bloque 3 -->
+
+<!-- =========================================
+     SCRIPTS
+     ========================================= -->
+<script>
+// === Progress bar ===
+const progress = document.getElementById('progress');
+function updateProgress() {
+  const scrollTop = window.scrollY;
+  const scrollHeight = document.documentElement.scrollHeight;
+  const clientHeight = window.innerHeight;
+  const pct = (scrollTop / (scrollHeight - clientHeight)) * 100;
+  progress.style.width = Math.min(pct, 100) + '%';
+}
+window.addEventListener('scroll', updateProgress, { passive: true });
+
+// === Nav background detection ===
+const nav = document.getElementById('nav');
+function updateNavBg() {
+  const mainCover = document.getElementById('hero');
+  const sectionCovers = document.querySelectorAll('.section-cover');
+  const navH = nav.offsetHeight;
+  let overHome = false;
+  let overSection = false;
+  if (mainCover) {
+    const r = mainCover.getBoundingClientRect();
+    if (r.top < navH && r.bottom > 0) overHome = true;
+  }
+  sectionCovers.forEach(sc => {
+    const r = sc.getBoundingClientRect();
+    if (r.top < navH && r.bottom > 0) overSection = true;
+  });
+  nav.classList.toggle('over-home', overHome);
+  nav.classList.toggle('over-section', overSection && !overHome);
+}
+window.addEventListener('scroll', updateNavBg, { passive: true });
+updateNavBg();
+
+// === Fade-in observer ===
+const fadeEls = document.querySelectorAll('.fade-in');
+if (fadeEls.length) {
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
+}
+
+// === Theme toggle ===
+function toggleTheme() {
+  const root = document.documentElement;
+  const current = root.getAttribute('data-theme');
+  const btn = document.getElementById('themeBtn');
+  if (current === 'dark') { root.removeAttribute('data-theme'); if (btn) btn.innerHTML = '&#9728;'; }
+  else if (current === 'light') { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  else {
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) { root.setAttribute('data-theme', 'light'); if (btn) btn.innerHTML = '&#9728;'; }
+    else { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  }
+  try { localStorage.setItem('theme', root.getAttribute('data-theme') || 'system'); } catch(e) {}
+}
+(function() {
+  try {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
+    else if (saved === 'light') { document.documentElement.setAttribute('data-theme', 'light'); }
+    else { document.documentElement.removeAttribute('data-theme'); }
+  } catch(e) {}
+})();
+if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+  const btn = document.getElementById('themeBtn');
+  if (btn) btn.innerHTML = '&#9790;';
+}
+
+// === Smooth scroll for nav links ===
+document.querySelectorAll('.nav-links a, .cover-toc-link, .corpus-timeline-node').forEach(a => {
+  a.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (!href || !href.startsWith('#')) return;
+    e.preventDefault();
+    const target = document.getElementById(href.slice(1));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// === Corpus carousel with timeline ===
+const corpusLabels = ['1887','1904','1919','1919','19–21','1921','1924','1933','1936','1947','55–56','Dictad.','Post','2003'];
+let corpusCurrent = 0;
+const corpusTotal = 14;
+
+function corpusGo(dir) {
+  corpusCurrent = ((corpusCurrent + dir) % corpusTotal + corpusTotal) % corpusTotal;
+  corpusUpdate();
+}
+
+function corpusJumpTo(n) {
+  corpusCurrent = n;
+  corpusUpdate();
+}
+
+function corpusUpdate() {
+  const track = document.getElementById('corpus-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (corpusCurrent * 100) + '%)';
+
+  // Update timeline
+  const nodes = document.querySelectorAll('.corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === corpusCurrent);
+    node.classList.toggle('visited', i < corpusCurrent);
+  });
+
+  // Update progress line
+  const progressLine = document.getElementById('corpus-progress-line');
+  if (progressLine) {
+    const pct = corpusTotal > 1 ? (corpusCurrent / (corpusTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+// Build timeline nodes
+(function() {
+  const container = document.getElementById('corpus-timeline-nodes');
+  if (!container) return;
+  corpusLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => corpusJumpTo(i));
+    container.appendChild(node);
+  });
+})();
+
+// Keyboard nav for carousel
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('corpus-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  // Only respond if carousel is in view
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); corpusGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); corpusGo(1); }
+});
+
+// === Morfologia carousel (8 eje cards with timeline) ===
+const morfologiaLabels = ['Régimen', 'Población', 'Escenario', 'Ejecutante', 'Víctimas', 'Método', 'Posterior', 'Intereses', 'Conexión'];
+let morfologiaCurrent = 0;
+const morfologiaTotal = 9;
+
+function morfologiaGo(dir) {
+  morfologiaCurrent = ((morfologiaCurrent + dir) % morfologiaTotal + morfologiaTotal) % morfologiaTotal;
+  morfologiaUpdate();
+}
+
+function morfologiaUpdate() {
+  const track = document.getElementById('morfologia-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (morfologiaCurrent * 100) + '%)';
+
+  const nodes = document.querySelectorAll('#morfologia-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === morfologiaCurrent);
+    node.classList.toggle('visited', i < morfologiaCurrent);
+  });
+
+  const progressLine = document.getElementById('morfologia-progress-line');
+  if (progressLine) {
+    progressLine.style.width = (morfologiaCurrent / (morfologiaTotal - 1)) * 100 + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('morfologia-timeline-nodes');
+  if (!container) return;
+  morfologiaLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { morfologiaCurrent = i; morfologiaUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+// === Active nav tracking ===
+const navLinks = document.querySelectorAll('.nav-links a');
+const sections = document.querySelectorAll('section[id], .section-cover[id]');
+function updateActiveNav() {
+  let current = '';
+  const scrollMid = window.scrollY + window.innerHeight * 0.4;
+  sections.forEach(s => { if (s.offsetTop <= scrollMid) current = s.id; });
+  navLinks.forEach(a => {
+    const href = a.getAttribute('href');
+    if (!href || !href.startsWith('#')) return;
+    a.classList.toggle('active', href === '#' + current);
+  });
+
+  // Update split-toc sidebars
+  document.querySelectorAll('.toc-section').forEach(tocNav => {
+    const links = tocNav.querySelectorAll('.toc-section-link');
+    links.forEach(link => {
+      const href = link.getAttribute('href');
+      if (!href || !href.startsWith('#')) return;
+      const target = document.getElementById(href.slice(1));
+      if (!target) return;
+      link.classList.toggle('active', target.offsetTop <= scrollMid && (target.offsetTop + target.offsetHeight) > scrollMid - 100);
+    });
+  });
+}
+window.addEventListener('scroll', updateActiveNav, { passive: true });
+
+// === Split TOC click handlers ===
+document.querySelectorAll('.toc-section-link').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (!href || !href.startsWith('#')) return;
+    e.preventDefault();
+    const target = document.getElementById(href.slice(1));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+
+</body>
+</html>
