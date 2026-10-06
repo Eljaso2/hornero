@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es" class="spoke-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloque 2 — Memoria y Justicia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   SHARED STYLES — adapted from seminario HnSF
+   ============================================ */
+
+:root {
+  --ground: #16120F;
+  --surface: #221D19;
+  --surface-2: #2D2722;
+  --text: #DDD5C8;
+  --text-dim: #A89B8A;
+  --muted: #6E6256;
+  --accent: #A8412B;
+  --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A;
+  --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D;
+  --rule-light: rgba(58, 51, 45, 0.5);
+  --disp: 'Archivo Expanded', 'Archivo', sans-serif;
+  --body: 'Archivo', -apple-system, sans-serif;
+  --sans: 'Archivo', -apple-system, sans-serif;
+  --max-w: 1100px;
+  --pad-x: clamp(1.5rem, 4vw, 3rem);
+  --nav-h: 5rem;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground: #F5F0E8;
+    --surface: #EDE6DB;
+    --surface-2: #E3DACE;
+    --text: #2A221A;
+    --text-dim: #6B5E4F;
+    --muted: #9E9080;
+    --accent: #8F3220;
+    --accent-glow: rgba(143, 50, 32, 0.08);
+    --amber: #A06E20;
+    --amber-dim: rgba(160, 110, 32, 0.08);
+    --rule: #D4CABB;
+    --rule-light: rgba(212, 202, 187, 0.6);
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+  --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+  --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+}
+:root[data-theme="light"] {
+  --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+  --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+  --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+  --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+  --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html.spoke-page body { min-height: 100vh; overflow-y: auto; }
+
+body {
+  font-family: var(--body); font-size: 1.04rem; line-height: 1.78;
+  color: var(--text); background: var(--ground);
+  -webkit-font-smoothing: antialiased;
+  margin: 0; border: 0;
+}
+::selection { background: var(--accent); color: #fff; }
+
+.progress { position: fixed; top: 0; left: 0; height: 3px; z-index: 100; background: var(--accent); width: 0%; transition: width 0.1s linear; }
+
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: rgba(22,18,15,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: background 0.3s ease, backdrop-filter 0.3s ease; }
+.nav.over-home { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.nav.over-section { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.nav.over-section .nav-links a,
+.nav.over-section .nav-brand,
+.nav.over-section .nav-mark,
+.nav.over-section .nav-t1,
+.nav.over-section .nav-t2 { color: #fff; }
+.nav.over-section .nav-mark { border-color: rgba(255,255,255,0.5); }
+.nav.over-section .nav-links a::before { color: rgba(255,255,255,0.3); }
+.nav.over-section .theme-toggle { color: #fff; }
+@media (prefers-color-scheme: light) { .nav { background: rgba(245,240,232,0.9); } .nav.over-home { background: transparent; backdrop-filter: none; } .nav.over-section { background: transparent; backdrop-filter: none; } }
+:root[data-theme="light"] .nav { background: rgba(245,240,232,0.9); }
+:root[data-theme="light"] .nav.over-home { background: transparent; backdrop-filter: none; }
+:root[data-theme="light"] .nav.over-section { background: transparent; backdrop-filter: none; }
+:root[data-theme="dark"] .nav { background: rgba(22,18,15,0.85); }
+:root[data-theme="dark"] .nav.over-home { background: transparent; backdrop-filter: none; }
+:root[data-theme="dark"] .nav.over-section { background: transparent; backdrop-filter: none; }
+
+.nav-inner { margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
+.nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
+.nav-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1.5px solid var(--text-dim); font-family: var(--disp); font-weight: 800; font-size: 0.7rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; overflow: hidden; }
+.nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
+.nav-t1 { font-family: var(--disp); font-weight: 700; font-size: 15px; letter-spacing: 0.01em; line-height: 1; color: var(--text); }
+.nav-t2 { font-size: 11px; letter-spacing: 0.08em; color: var(--text-dim); line-height: 1; margin-top: 5px; }
+.nav-links { display: flex; align-items: center; gap: 0; }
+.nav-links a { font-family: var(--body); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
+.nav-links a + a::before { content: '|'; margin-right: 1rem; margin-left: 0.5rem; color: var(--rule); }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+.nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
+.theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--body); flex-shrink: 0; }
+.theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+
+/* Grain overlay */
+.grain-overlay { position: fixed; inset: 0; z-index: 999; pointer-events: none; opacity: 0.05; mix-blend-mode: overlay; }
+.grain-overlay svg { width: 100%; height: 100%; }
+
+/* Section cover — full-viewport image */
+.section-cover { position: relative; height: 100vh; display: flex; padding-top: var(--nav-h); margin-bottom: 0; overflow: hidden; border: none; }
+.section-cover-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.section-cover-bg::after { content: ''; position: absolute; inset: 0; background: transparent; }
+@media (prefers-color-scheme: light) { .section-cover-bg::after { background: transparent; } }
+:root[data-theme="light"] .section-cover-bg::after { background: transparent; }
+:root[data-theme="dark"] .section-cover-bg::after { background: transparent; }
+.section-cover-inner { position: relative; z-index: 1; padding-top: 30vh; padding-bottom: 2rem; padding-left: var(--pad-x); padding-right: var(--pad-x); max-width: var(--max-w); margin: 0 auto; width: 100%; box-sizing: border-box; }
+.section-cover .section-num { margin-bottom: 0; color: #fff; font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
+.section-intro { font-size: clamp(1.05rem, 1.8vw, 1.4rem); line-height: 1.6; color: rgba(255,255,255,0.85); max-width: none; margin-top: 1.5rem; }
+
+/* Cover TOC panel */
+.cover-toc { margin-top: 2rem; padding: 1rem 1.4rem; background: rgba(22,18,15,0.6); backdrop-filter: blur(8px); border-radius: 6px; max-width: 680px; }
+.cover-toc-label { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
+.cover-toc-link { display: block; font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); text-decoration: none; padding: 0.15rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s; }
+.cover-toc-link:last-child { border-bottom: none; }
+.cover-toc-link:hover { color: var(--text); }
+@media (prefers-color-scheme: light) { .cover-toc { background: rgba(245,240,232,0.6); } .cover-toc-link { border-bottom-color: rgba(0,0,0,0.06); } }
+:root[data-theme="light"] .cover-toc { background: rgba(245,240,232,0.6); }
+:root[data-theme="light"] .cover-toc-link { border-bottom-color: rgba(0,0,0,0.06); }
+
+.section { padding: 0; min-height: 100vh; scroll-margin-top: 5rem; padding-top: 4rem; }
+.section-cover + .section { border-top: 2px solid var(--rule); margin-top: 0; }
+.section-body { padding: 3rem var(--pad-x) 5rem; max-width: var(--max-w); margin: 0 auto; }
+.section-label { font-family: var(--body); font-size: 13px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
+.section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(2rem, 3.2vw, 2.8rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
+.section h3 { font-family: var(--disp); font-weight: 700; font-size: 1.28rem; color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
+.section p { max-width: 80ch; margin-bottom: 1.2rem; }
+
+/* Inline info cards */
+.sidebar-card-inline { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem; margin: 2rem 0; }
+.sidebar-card-inline .sidebar-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.6rem; }
+
+.sidebar-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.4rem; margin-bottom: 1.5rem; }
+.sidebar-card-label { font-family: var(--body); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
+.sidebar-card p { font-size: 13px; line-height: 1.62; color: var(--text-dim); }
+.sidebar-card .stat { font-family: var(--disp); font-size: 2rem; color: var(--accent); line-height: 1; }
+.sidebar-card .stat-label { font-family: var(--body); font-size: 11px; letter-spacing: 0.08em; color: var(--muted); margin-top: 0.25rem; }
+
+/* Cita / highlight block */
+.cita { border-left: 3px solid var(--amber); padding: 0.8rem 1.4rem; margin: 1.5rem 0; background: rgba(180,140,60,0.06); border-radius: 0 4px 4px 0; }
+.cita p { font-family: var(--body); font-weight: 500; font-size: 0.95rem; line-height: 1.55; color: var(--text); }
+.cita cite { display: block; margin-top: 0.5rem; font-family: var(--body); font-size: 0.8rem; color: var(--muted); font-weight: 600; font-style: normal; }
+
+/* Pull quote */
+.pull { border-left: 3px solid var(--accent); padding-left: 1.4rem; margin: 2.5rem 0; max-width: 44ch; }
+.pull p { font-family: var(--disp); font-weight: 700; font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.32; color: var(--text); letter-spacing: -0.012em; }
+.pull cite { display: block; margin-top: 0.6rem; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+
+/* Quote card — full-width highlighted citation */
+.quote-card { margin: 2rem 0; padding: 1.8rem 2rem; border-left: 4px solid var(--amber); background: var(--surface); border-radius: 0 8px 8px 0; }
+.quote-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.8rem; font-weight: 700; }
+.quote-card blockquote { margin: 0; padding: 0; border: none; font-style: normal; }
+.quote-card blockquote p { font-size: clamp(1.05rem, 1.8vw, 1.25rem); font-weight: 600; line-height: 1.65; color: var(--text); }
+.quote-card .source { font-size: 0.72rem; color: var(--muted); margin-top: 0.5rem; }
+
+/* Data table */
+.data-table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+.data-table { width: 100%; border-collapse: collapse; font-family: var(--body); font-size: 13px; }
+.data-table th { text-align: left; padding: 0.6rem 0.8rem; background: var(--surface-2); color: var(--text-dim); font-weight: 600; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; border-bottom: 2px solid var(--rule); }
+.data-table td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--rule-light); color: var(--text-dim); }
+.data-table tr:hover td { color: var(--text); background: var(--surface); }
+.data-table .accent { color: var(--accent); font-weight: 600; }
+.data-table .amber { color: var(--amber); font-weight: 600; }
+.data-table caption { text-align: left; padding: 0 0.8rem 0.5rem; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
+
+/* Badges */
+.badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 3px; border: 1px solid transparent; }
+.badge-accent { background: var(--accent-glow); color: var(--accent); border-color: rgba(168,65,43,0.2); }
+.badge-amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
+
+/* Tags */
+.tag { display: inline-block; font-family: var(--body); font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+.tag.amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
+
+/* Image carousel */
+.img-carousel { position: relative; margin: 1.5rem 0; border-radius: 8px; overflow: hidden; background: var(--surface-2); }
+.img-carousel-track { display: flex; transition: transform 0.4s ease; }
+.img-carousel-track img { flex: 0 0 100%; width: 100%; height: auto; object-fit: cover; display: block; }
+.img-carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.2rem; height: 2.2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; z-index: 2; backdrop-filter: blur(4px); transition: background 0.2s; }
+.img-carousel-btn:hover { background: var(--accent); }
+.img-carousel-btn.prev { left: 0.75rem; }
+.img-carousel-btn.next { right: 0.75rem; }
+.img-carousel-dots { display: flex; gap: 0.4rem; margin-top: 0.5rem; justify-content: center; }
+.img-carousel-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); border: none; cursor: pointer; transition: background 0.2s, transform 0.2s; padding: 0; }
+.img-carousel-dot.active { background: var(--accent); transform: scale(1.4); }
+
+/* Section image — full-width image within a section */
+.section-img { margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
+.toc-content .section-img { margin-left: calc(-1 * var(--pad-x)); margin-right: calc(-1 * var(--pad-x)); }
+.section-img img { width: 100%; height: auto; display: block; object-fit: cover; max-height: 60vh; }
+.section-img figcaption { padding: 0.6rem 1rem; font-family: var(--body); font-size: 0.75rem; color: var(--muted); background: var(--surface); border-top: 1px solid var(--rule); }
+
+/* Breadcrumb */
+.section-cover .breadcrumb { position: relative; z-index: 2; padding: 0; margin-bottom: 0.8rem; max-width: none; font-family: var(--body); font-size: 0.72rem; letter-spacing: 0.08em; color: rgba(255,255,255,0.6); text-transform: uppercase; display: inline-block; }
+.section-cover .breadcrumb a { color: #fff; text-decoration: none; }
+.section-cover .breadcrumb a:hover { color: var(--accent); }
+
+/* Two-column grid */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+@media (max-width: 768px) { .two-col { grid-template-columns: 1fr; } }
+
+/* Spoke page scrollbar */
+html.spoke-page ::-webkit-scrollbar { width: 6px; }
+html.spoke-page ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+html.spoke-page ::-webkit-scrollbar-track { background: transparent; }
+
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) { .fade-in { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+@media (max-width: 600px) {
+  .section-body { padding: 2rem 1.2rem 3rem; }
+  .nav-links { display: none; }
+  .two-col { grid-template-columns: 1fr; }
+  .img-carousel-btn { width: 1.8rem; height: 1.8rem; font-size: 0.85rem; }
+}
+
+/* ============ PRESENTATION-SPECIFIC ============ */
+
+/* Peritaje cards — side by side */
+.peritaje-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 1.4rem;
+}
+.peritaje-card h3 {
+  font-family: var(--disp);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+  line-height: 1.2;
+}
+.peritaje-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+  max-width: none;
+  margin-bottom: 0;
+}
+
+/* Timeline visual for the corpus table */
+.corpus-timeline { margin: 2rem 0; }
+.corpus-item { display: flex; align-items: flex-start; gap: 1.2rem; padding: 0.8rem 0; border-bottom: 1px solid var(--rule-light); }
+.corpus-item:last-child { border-bottom: none; }
+.corpus-year { font-family: var(--disp); font-weight: 800; font-size: 1.1rem; color: var(--accent); min-width: 100px; flex-shrink: 0; }
+.corpus-case { font-size: 0.92rem; color: var(--text-dim); line-height: 1.5; }
+.corpus-item:hover .corpus-case { color: var(--text); }
+
+/* Three Semelin types — visual cards */
+.semelin-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 1.5rem 0; }
+@media (max-width: 768px) { .semelin-cards { grid-template-columns: 1fr; } }
+.semelin-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.4rem; position: relative; overflow: hidden; }
+.semelin-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); }
+.semelin-card h4 { font-family: var(--disp); font-weight: 700; font-size: 1rem; color: var(--text); margin-bottom: 0.5rem; }
+.semelin-card p { font-size: 0.88rem; line-height: 1.55; color: var(--text-dim); margin-bottom: 0; }
+
+/* Cierre section — special styling */
+
+/* Split TOC — left sidebar for each block */
+/* Force bloque1 cover to overlap hero — eliminates white line */
+#bloque1 { padding-top: 0 !important; margin-top: -4px !important; border-top: none !important; position: relative; z-index: 1; }
+#bloque1 .section-cover-bg { top: -4px !important; bottom: -4px !important; }
+/* Eliminar cualquier gap entre section-covers consecutivos */
+.section-cover + .section-cover { margin-top: 0; border-top: none; }
+/* Full-width background wrapper for content after section-cover */
+.section-cover + * { background: var(--ground); }
+.section-cover + .split-toc,
+.section-cover + * > .split-toc:first-child { background: transparent; }
+/* Split-toc container — full width background */
+.split-toc-wrap { background: var(--ground); padding: 6rem 0 0; }
+.split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; max-width: calc(var(--max-w) + 200px); margin: 0 auto; padding: 0 var(--pad-x); }
+.toc-section { position: sticky; top: 6rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; background: var(--ground); }
+.toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
+.toc-section-link:hover { color: var(--text); }
+.toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
+.toc-content { min-width: 0; }
+.toc-content p { max-width: none; }
+.toc-content .section { padding-top: 2rem; min-height: auto; }
+.toc-content .section-body { padding-top: 1rem; }
+@media (max-width: 900px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } }
+
+/* Corpus carousel — large photo + text */
+.corpus-carousel { position: relative; margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); background: var(--ground); }
+.corpus-viewport { overflow: hidden; }
+.corpus-track { display: flex; width: 100%; transition: transform 0.5s ease; }
+.corpus-slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr 1fr; min-height: 420px; }
+.corpus-slide.text-only { grid-template-columns: 1fr; min-height: auto; }
+@media (max-width: 768px) { .corpus-slide { grid-template-columns: 1fr; min-height: auto; } }
+.corpus-slide-img { background-size: cover; background-position: center; background-repeat: no-repeat; min-height: 300px; position: relative; }
+.corpus-slide-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(22,18,15,0.3), transparent); }
+.corpus-slide-text { display: flex; flex-direction: column; justify-content: flex-start; padding: 2rem 2.5rem; }
+.text-only .corpus-slide-text { padding: 2rem 2.5rem; }
+.corpus-slide-year { font-family: var(--disp); font-weight: 800; font-size: clamp(2.5rem, 5vw, 3.5rem); color: var(--accent); line-height: 1; margin-bottom: 0.5rem; }
+.corpus-slide-title { font-family: var(--disp); font-weight: 700; font-size: clamp(1.2rem, 2vw, 1.6rem); color: var(--text); line-height: 1.2; margin-bottom: 1rem; }
+.corpus-slide-desc { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); max-width: 50ch; }
+.corpus-slide-badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.2rem 0.5rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); margin-bottom: 0.8rem; }
+
+/* Morfologia carousel — fixed frame, content aligned top */
+#morfologia-carousel .corpus-track { align-items: flex-start; }
+
+/* Corpus timeline nav */
+.corpus-timeline-nav { padding: 1.2rem 2.5rem 1.5rem; }
+.corpus-timeline-rail { position: relative; display: flex; align-items: center; margin: 0 auto; max-width: 90%; }
+.corpus-timeline-line { position: absolute; top: 50%; left: 0; right: 0; height: 2px; background: var(--rule); transform: translateY(-50%); z-index: 0; }
+.corpus-timeline-progress { position: absolute; top: 50%; left: 0; height: 2px; background: var(--accent); transform: translateY(-50%); z-index: 1; transition: width 0.4s ease; }
+.corpus-timeline-nodes { display: flex; justify-content: space-between; width: 100%; position: relative; z-index: 2; }
+.corpus-timeline-node { display: flex; flex-direction: column; align-items: center; cursor: pointer; flex: 1; transition: transform 0.2s; }
+.corpus-timeline-node:hover { transform: scale(1.1); }
+.corpus-timeline-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--rule); background: var(--ground); transition: all 0.3s; flex-shrink: 0; }
+.corpus-timeline-node.active .corpus-timeline-dot { border-color: var(--accent); background: var(--accent); box-shadow: 0 0 8px var(--accent-glow); }
+.corpus-timeline-node.visited .corpus-timeline-dot { border-color: var(--accent); background: var(--accent); opacity: 0.5; }
+.corpus-timeline-label { font-family: var(--body); font-size: 0.68rem; color: var(--muted); margin-top: 0.5rem; letter-spacing: 0.04em; transition: color 0.3s; white-space: nowrap; }
+.corpus-timeline-node.active .corpus-timeline-label { color: var(--accent); font-weight: 700; }
+
+/* Carousel nav buttons */
+.corpus-nav-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.5rem; height: 2.5rem; cursor: pointer; font-size: 1.1rem; display: flex; align-items: center; justify-content: center; z-index: 5; backdrop-filter: blur(4px); transition: background 0.2s; }
+.corpus-nav-btn:hover { background: var(--accent); }
+.corpus-nav-btn.prev { left: 0.75rem; }
+.corpus-nav-btn.next { right: 0.75rem; }
+.cierre-question {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.2;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+  margin: 1.5rem 0;
+}
+
+/* Section divider — full-width image strip */
+.section-divider {
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+  height: 10pt;
+  overflow: hidden;
+  opacity: 0.5;
+}
+.section-divider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+</style>
+</head>
+<body>
+<div class="grain-overlay" aria-hidden="true">
+  <svg><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+</div>
+<div class="progress" id="progress"></div>
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <span class="nav-mark">HyJ</span>
+      <span class="nav-label">
+        <span class="nav-t1">Historiografía de las Masacres</span>
+        <span class="nav-t2">Campus Condorcet · 15 de octubre</span>
+      </span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="bloque1.html">Corpus &amp; Morfología</a>
+        <a href="bloque2.html" class="active">Memoria &amp; Justicia</a>
+        <a href="bloque3.html">¿Quién es el juez?</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Cambiar tema">&#9728;</button>
+    </div>
+  </div>
+</nav>
+
+<div class="section-cover" id="bloque2" style="padding-top:0 !important; margin-top:0; border-top:none; scroll-margin-top:0;">
+  <div class="section-cover-bg" style="background-image:url('img/bloque2-bg.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:30vh;">
+    <span class="tag" style="margin-bottom:1rem;">Bloque 2</span>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">Políticas de memoria, verdad, justicia y reparación</h1>
+    <div style="margin-top:2rem;">
+      <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
+      <a href="#memoria" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Políticas de memoria, verdad, justicia y reparación</a>
+      <a href="#dialogo" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Primer diálogo: ciencias humanas y justicia</a>
+      <a href="#napalpi" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0;">Napalpí: el caso bisagra</a>
+    </div>
+  </div>
+</div>
+
+<!-- BLOQUE 2 — SPLIT TOC -->
+<div class="split-toc-wrap">
+<div class="split-toc">
+  <nav class="toc-section" id="toc-b2">
+    <a href="#memoria" class="toc-section-link active">Políticas de memoria, verdad y justicia</a>
+    <a href="#dialogo" class="toc-section-link">Primer diálogo: ciencias humanas y justicia</a>
+    <a href="#napalpi" class="toc-section-link">Napalpí: el caso bisagra</a>
+  </nav>
+  <div class="toc-content">
+
+<!-- Políticas de memoria -->
+<section class="section" id="memoria">
+  <div class="section-body">
+
+    <h2 class="section-num">Políticas de memoria, verdad, justicia y reparación</h2>
+    <p>Argentina construyó una política que permitió la reparación por medio de la verdad judicial, generando un corpus, una práctica y una experiencia. En el último tiempo, ese paradigma corrió la frontera <strong>hacia atrás</strong>, hacia los crímenes del pasado más remoto.</p>
+
+    <div class="corpus-carousel" id="memoria-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="memoria-track">
+
+          <!-- 1. Alfonsín -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/verdad-y-justicia.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1983</div>
+              <div class="corpus-slide-title">Alfonsín: la primera ruptura</div>
+              <div class="corpus-slide-desc">Al asumir la presidencia en 1983, Raúl Alfonsín tomó medidas clave: derogó la Ley de Autoamnistía, creó la CONADEP y promovió el Juicio a las Juntas Militares. La CONADEP fue pionera: su informe <em>Nunca Más</em> incluyó un capítulo sobre militantes sindicales, nombró 11 empresas y documentó que las firmas proporcionaron a las fuerzas represivas listas de militantes y dirigentes gremiales.</div>
+            </div>
+          </div>
+
+          <!-- 2. Juicio a las Juntas -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/juicio-juntas.jpg'); background-size:cover; background-position:left center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1985</div>
+              <div class="corpus-slide-title">Juicio a las Juntas Militares</div>
+              <div class="corpus-slide-desc">Primera vez que un tribunal latinoamericano condenó a líderes de Estado por crímenes de lesa humanidad. La querella privada impulsó la expansión de las causas contra oficiales de menor rango, generando causas contra casi trescientos militares. La presión castrense y los intentos de golpe llevaron al gobierno de Alfonsín a sancionar la Ley de Obediencia Debida y la Ley de Punto Final, que bloquearon los juicios. Menem completó esta fase de impunidad con los indultos.</div>
+            </div>
+          </div>
+
+          <!-- 3. Vía internacional -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/justicia-internacional.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">2004</div>
+              <div class="corpus-slide-title">Vía internacional</div>
+              <div class="corpus-slide-desc">Con los caminos judiciales cerrados en Argentina, los sobrevivientes de Ford intentaron demandar en tribunales estadounidenses en 2004 bajo el <em>Alien Tort Statute</em>, asistidos por el abogado Tomás Ojea Quintana. La estrategia no tuvo éxito a corto plazo por precedentes legales desfavorables, pero sentó un precedente de búsqueda de justicia transnacional.</div>
+            </div>
+          </div>
+
+          <!-- 4. Reapertura de causas -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/nulidad-leyes-impunidad.jpg'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">2003–2005</div>
+              <div class="corpus-slide-title">Reapertura de causas</div>
+              <div class="corpus-slide-desc">El Congreso, con respaldo de Néstor Kirchner, anuló las leyes de amnistía en 2003. En 2005, la Corte Suprema las declaró inconstitucionales por 7 a 1, con base en la supremacía del derecho internacional de derechos humanos. Convergieron varios factores: la crisis de 2001 deslegitimó las políticas neoliberales asociadas a la impunidad de los 90; el movimiento de derechos humanos mantuvo la presión; los fiscales desarrollaron jurisprudencia sofisticada aplicando conceptos del derecho internacional a causas domésticas.</div>
+            </div>
+          </div>
+
+          <!-- 5. Ventana de oportunidad -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/kirchner-ddhh.avif'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Consolidación</div>
+              <div class="corpus-slide-title">Ventana de oportunidad</div>
+              <div class="corpus-slide-desc">Kirchner hizo explícita su alianza con los movimientos de derechos humanos, rompiendo con la "política del olvido". Esta confluencia creó una ventana para juzgar no solo a actores estatales directos sino también a colaboradores empresariales. El caso Ford se hizo posible dentro de ese marco. Pero la ventana requirió décadas de preparación —capacidad organizativa, desarrollo jurídico y presión política—, demostrando que las oportunidades no emergen espontáneamente sino por trabajo sostenido.</div>
+            </div>
+          </div>
+
+          <!-- 6. Emprendedores de memoria -->
+          <div class="corpus-slide">
+            <div class="corpus-slide-img" style="background-image:url('img/corporate-violence-juicios.png'); background-size:cover; background-position:center;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">Exploración</div>
+              <div class="corpus-slide-title">Emprendedores de memoria</div>
+              <div class="corpus-slide-desc">Las víctimas de Ford, sus cónyuges e hijos se transformaron en "emprendedores de memoria": se organizaron, testificaron reiteradamente, preservaron documentos y sostuvieron las denuncias públicas cuando la Argentina "oficial" prefería el silencio. Los <strong>Juicios por la Verdad</strong> fueron un escenario privilegiado para esa labor.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="memoria-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="memoria-timeline-nodes"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider">
+      <img src="img/causa-napalpi-memoria.png" alt="">
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 7 — Primer diálogo ciencias humanas y justicia -->
+<section class="section" id="dialogo">
+  <div class="section-body">
+
+    <h2 class="section-num">Primer diálogo: ciencias humanas y justicia</h2>
+    <p>En la etapa vinculada a los crímenes de la última dictadura se constituyó un primer diálogo y dinámica entre la investigación científica en ciencias humanas y la justicia.</p>
+    <p>Ese escenario se abrió hacia atrás de la mano de comunidades y actores judiciales, que impulsaron pensar cómo articular verdad judicial y verdad histórica.</p>
+
+    <div class="pull" style="margin-top:2rem;">
+      <p>Verdad judicial y verdad histórica: dos registros, un mismo reclamo.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 8 — Napalpí, caso bisagra -->
+<section class="section" id="napalpi">
+  <div class="section-body">
+
+    <h2 class="section-num">Napalpí: el caso bisagra</h2>
+
+    <p>A comienzos de los años setenta, un equipo de investigadores viajó al Chaco para realizar un estudio situacional sobre la vida de la población indígena. Uno de ellos llegó a Colonia Aborigen, donde había funcionado la Reducción de Indios de Napalpí hasta mediados del siglo XX, y recogió diversos testimonios. La memoria de la masacre que se reflejaba en sus notas provenía de miembros de las clases dominantes y conservaba un tono disciplinador: <em>"El único indio bueno es el indio muerto"</em>, le dijeron. El tipo de memoria instalada por el Estado y las clases dominantes desde la época de la masacre seguía vigente.</p>
+
+    <p>Medio siglo después, en 2022, se llevó a cabo un <strong>Juicio por la Verdad</strong> en un juzgado federal del Chaco, en el que declararon más de cincuenta testigos —familiares de las víctimas, investigadores y peritos indígenas y no indígenas—. El juicio concluyó con una condena al Estado por la masacre y la orden de una serie de reparaciones, junto con la creación de una Unidad de Ejecución de Sentencia encargada de monitorear las políticas reparatorias. La Masacre de Napalpí se transformó así en un <strong>caso ejemplar</strong>: demostró cómo un acto de violencia fundacional logró cruzar el umbral del olvido centenario, utilizando un terreno novedoso y un formato ya probado en Argentina para los crímenes del terrorismo de Estado en tiempos de impunidad: los Juicios por la Verdad.</p>
+
+    <!-- ¿Cómo se superó el silencio? -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">¿Cómo se superó el silencio?</h3>
+
+    <p>¿Cómo se superó el silencio en medio siglo, y cómo se estiraron los límites del modelo clásico de justicia transicional —construido por las organizaciones de derechos humanos para juzgar los crímenes de la dictadura—?</p>
+
+    <p>En primer lugar, hay que situar la reemergencia de una narrativa indígena en los años noventa, coincidiendo con el V Centenario de la llegada de los conquistadores españoles a las islas del Caribe. En Argentina, este impulso derivó en la incorporación de un artículo que reconocía a las poblaciones indígenas en la <strong>Reforma Constitucional de 1994</strong>. Simultáneamente, el proceso de memoria, verdad y justicia fue comprendido por las comunidades como una oportunidad para la emergencia de narrativas sobre las violaciones a los derechos humanos sufridas por las poblaciones indígenas.</p>
+
+    <p style="margin-top:1rem;">Esto desplazó el foco desde el evento fundacional clásico del Estado argentino moderno —las campañas militares de ocupación del sur iniciadas en 1879—, reconociendo también la importancia del avance del dominio estatal hacia el Chaco, donde en 1883 se produjo el enfrentamiento con las poblaciones qom y moqoit en un lugar que llamaron Napalpí, consumando la derrota indígena y habilitando las primeras experiencias de "reducciones" estatales en ese territorio.</p>
+
+    <!-- Juan Chico -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Juan Chico y la construcción del sujeto colectivo</h3>
+
+    <p>Esta iniciativa comunitaria se ejemplifica en gran medida en la trayectoria política e intelectual de <strong>Juan Chico</strong>, historiador y docente qom que, en los años noventa siendo aún muy joven, comenzó a recuperar las memorias de abuelos y abuelas de Colonia Aborigen. Su impulso convergió con las inquietudes de historiadores y antropólogos de la Universidad del Nordeste y otras instituciones académicas, que comenzaron a pensar la masacre como unidad de análisis y no como un episodio aislado y silenciado.</p>
+
+    <p>Cuando Juan Chico logró convencer a los fiscales federales en 2014 de iniciar la solicitud de un Juicio por la Verdad, ya existía una acumulación trascendental de trabajo político en reconstrucción de la memoria e investigación: la creación de la Fundación Napalpí, la participación institucional en el INAI, el compromiso de las Secretarías de Derechos Humanos de la Nación y de la Provincia del Chaco. Pero más que nada, lo que influyó en el resultado fue la capacidad de convencer a la comunidad indígena de involucrarse en la reclamación de abrir el camino de la justicia —una institución que históricamente había negado su historia—. Así, el sujeto colectivo se construyó como víctima y querellante a la vez.</p>
+
+    <!-- Cuatro condiciones -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Cuatro condiciones para cruzar el umbral</h3>
+
+    <div class="semelin-cards" style="margin-top:1.5rem;">
+      <div class="semelin-card fade-in">
+        <h4 style="font-size:0.95rem;">1. Memoria subterránea</h4>
+        <p>Comunidades qom y moqoit preservaron la memoria por transmisión oral intergeneracional, conmemoraciones rituales y testimonio colectivo que contradecía la negación oficial. Esta "memoria subterránea" (Pollak) circuló dentro de las comunidades a pesar del silencio estatal —y a causa de él.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.1s;">
+        <h4 style="font-size:0.95rem;">2. Investigación académica</h4>
+        <p>Antropólogos e historiadores documentaron los testimonios décadas más tarde, creando archivos alternativos. La investigación reconstruyó la masacre a través de investigación archivística, historias orales y lectura crítica de documentos oficiales, produciendo evidencia de calidad jurídica.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.2s;">
+        <h4 style="font-size:0.95rem;">3. Innovación jurídica</h4>
+        <p>El Juicio por la Verdad —al no buscar condenas penales individuales ni acusar a autoridad alguna en ausencia— permitió un reconocimiento histórico-jurídico. Las víctimas fueron representadas por el IDACH; la acusación formal recayó en la fiscalía federal.</p>
+      </div>
+      <div class="semelin-card fade-in" style="transition-delay:0.3s;">
+        <h4 style="font-size:0.95rem;">4. Voluntad política</h4>
+        <p>La Secretaría de DDHH del Chaco fue admitida como querellante. La Nacional comprometió su apoyo designando el lugar como Sitio de Memoria y presentando investigación histórica y testimonio pericial.</p>
+      </div>
+    </div>
+
+    <!-- La figura del genocidio en la sentencia -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Genocidio en la sentencia</h3>
+
+    <p>Un punto central durante las audiencias fue la proyección de algunos actores de presentar argumentos para incorporar la figura jurídica del genocidio en una posible sentencia. Este era un objetivo que carecía de unanimidad, en el mismo sentido en que históricamente generó conflictos en los juicios clásicos por crímenes de lesa humanidad. Finalmente, la fiscalía no acusó por genocidio: solicitó el reconocimiento de la imprescriptibilidad vía el concepto de <strong>crímenes de lesa humanidad</strong> y reclamó condenas basadas en las figuras del código penal vigentes al momento de los hechos: asesinato alevoso y servidumbre.</p>
+
+    <div class="cita" style="margin-top:1rem;">
+      <p>La jueza reconoció la legitimidad del reclamo y condenó por <strong>crímenes de lesa humanidad en el marco de un proceso de genocidio</strong>. A continuación, tomó los reclamos de reparación y ordenó diversas medidas, considerando a la propia sentencia como la primera política reparadora.</p>
+    </div>
+
+    <p style="margin-top:1rem;">Las medidas posteriores incluyeron preservación de la memoria histórica, construcción de monumentos, programas educativos con perspectiva indígena, apoyo a reclamos territoriales, y programas de infraestructura, salud y educación para las comunidades afectadas.</p>
+
+    <!-- La paradoja de la reparación -->
+    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">La paradoja de la reparación</h3>
+
+    <p>La sentencia llegó 98 años después de la masacre. Si bien significativa en términos simbólicos y jurídicos —al validar la memoria comunitaria y establecer la responsabilidad estatal—, no puede resucitar a los muertos ni deshacer un siglo de despojo. Las comunidades indígenas de toda Argentina enfrentan despojo territorial, pobreza, discriminación y marginación en el presente. La pregunta persiste: ¿este reconocimiento contribuye a transformar las condiciones actuales o proporciona principalmente un cierre histórico mientras la violencia estructural continúa?</p>
+
+    <p style="margin-top:1rem;">Aunque el mensaje de la sentencia fue difundido con gran legitimidad a través de los medios, hubo voces que, por distintas razones, rechazaron este reconocimiento judicial. Una de ellas se vincula a otro proceso judicial —anterior y de naturaleza civil— llevado a cabo en el mismo juzgado sobre la masacre de Napalpí y otra cometida en 1947 en la provincia de Formosa, más al norte: la <strong>Masacre de Rincón Bomba</strong>, contra comunidades pilagá.</p>
+
+    <!-- Umbral político, no temporal -->
+    <div class="pull" style="margin-top:3rem;">
+      <p>Napalpí demuestra que el umbral de la memoria es político, no meramente temporal.</p>
+    </div>
+
+    <p style="margin-top:1.5rem;">El caso cruzó de evento negado a atrocidad reconocida a través de organización indígena sostenida, traducción académica de la memoria oral en evidencia jurídica y condiciones político-jurídicas favorables. Establece un precedente para procesar la violencia centenaria como crímenes imprescriptibles de lesa humanidad. Pero también revela la <strong>paradoja de la reparación</strong>: reconocer la injusticia histórica mientras las condiciones estructurales que la generaron permanecen en gran medida inalteradas.</p>
+
+    <p style="margin-top:1rem;">Y revela una pregunta incómoda: ¿por qué esta masacre específica cruzó el umbral mientras incontables otros episodios de violencia indígena permanecen sin ser abordados? La respuesta no es que Napalpí fue "peor" que otras violencias, sino que convergieron condiciones organizativas, jurídicas y políticas específicas. Esto subraya el carácter fundamentalmente político del umbral: no toda violencia, por severa que sea, cruza hacia el reconocimiento y la reparación.</p>
+
+    <!-- Napalpí abre la puerta -->
+    <div class="two-col" style="margin-top:3rem;">
+      <div class="sidebar-card" style="text-align:center;">
+        <div class="stat">1887</div>
+        <div class="stat-label">San Antonio de Obligado</div>
+      </div>
+      <div class="sidebar-card" style="text-align:center;">
+        <div class="stat">1921</div>
+        <div class="stat-label">Patagonia Trágica</div>
+      </div>
+    </div>
+
+    <p style="margin-top:1.5rem;">Napalpí abre la puerta hacia dos casos límite. Ejemplos adicionales que refuerzan la misma dinámica: <strong>masacre de El Zapallar</strong> (1933) y <strong>masacre de José León Suárez</strong> (1956).</p>
+
+    <div class="section-divider">
+      <img src="img/napalpi-rosa-grilo.jpeg" alt="Rosa Grilo, sobreviviente qom de la masacre de Napalpí">
+    </div>
+
+  </div>
+</section>
+
+  </div><!-- /toc-content -->
+</div><!-- /split-toc Bloque 2 -->
+</div><!-- /split-toc-wrap Bloque 2 -->
+
+
+<script>
+// === Progress bar ===
+const progress = document.getElementById('progress');
+function updateProgress() {
+  const scrollTop = window.scrollY;
+  const scrollHeight = document.documentElement.scrollHeight;
+  const clientHeight = window.innerHeight;
+  const pct = (scrollTop / (scrollHeight - clientHeight)) * 100;
+  progress.style.width = Math.min(pct, 100) + '%';
+}
+window.addEventListener('scroll', updateProgress, { passive: true });
+
+// === Nav background detection ===
+const nav = document.getElementById('nav');
+function updateNavBg() {
+  const mainCover = document.getElementById('hero');
+  const sectionCovers = document.querySelectorAll('.section-cover');
+  const navH = nav.offsetHeight;
+  let overHome = false;
+  let overSection = false;
+  if (mainCover) {
+    const r = mainCover.getBoundingClientRect();
+    if (r.top < navH && r.bottom > 0) overHome = true;
+  }
+  sectionCovers.forEach(sc => {
+    const r = sc.getBoundingClientRect();
+    if (r.top < navH && r.bottom > 0) overSection = true;
+  });
+  nav.classList.toggle('over-home', overHome);
+  nav.classList.toggle('over-section', overSection && !overHome);
+}
+window.addEventListener('scroll', updateNavBg, { passive: true });
+updateNavBg();
+
+// === Fade-in observer ===
+const fadeEls = document.querySelectorAll('.fade-in');
+if (fadeEls.length) {
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
+}
+
+// === Theme toggle ===
+function toggleTheme() {
+  const root = document.documentElement;
+  const current = root.getAttribute('data-theme');
+  const btn = document.getElementById('themeBtn');
+  if (current === 'dark') { root.removeAttribute('data-theme'); if (btn) btn.innerHTML = '&#9728;'; }
+  else if (current === 'light') { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  else {
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) { root.setAttribute('data-theme', 'light'); if (btn) btn.innerHTML = '&#9728;'; }
+    else { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  }
+  try { localStorage.setItem('theme', root.getAttribute('data-theme') || 'system'); } catch(e) {}
+}
+(function() {
+  try {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
+    else if (saved === 'light') { document.documentElement.setAttribute('data-theme', 'light'); }
+    else { document.documentElement.removeAttribute('data-theme'); }
+  } catch(e) {}
+})();
+if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+  const btn = document.getElementById('themeBtn');
+  if (btn) btn.innerHTML = '&#9790;';
+}
+
+// === Smooth scroll for internal links ===
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (!href || !href.startsWith('#')) return;
+    e.preventDefault();
+    const target = document.getElementById(href.slice(1));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// === Active nav tracking ===
+const sections = document.querySelectorAll('section[id], .section-cover[id]');
+function updateActiveNav() {
+  const scrollMid = window.scrollY + window.innerHeight * 0.4;
+  document.querySelectorAll('.toc-section').forEach(tocNav => {
+    const links = tocNav.querySelectorAll('.toc-section-link');
+    links.forEach(link => {
+      const href = link.getAttribute('href');
+      if (!href || !href.startsWith('#')) return;
+      const target = document.getElementById(href.slice(1));
+      if (!target) return;
+      link.classList.toggle('active', target.offsetTop <= scrollMid && (target.offsetTop + target.offsetHeight) > scrollMid - 100);
+    });
+  });
+}
+window.addEventListener('scroll', updateActiveNav, { passive: true });
+
+// === Split TOC click handlers ===
+document.querySelectorAll('.toc-section-link').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (!href || !href.startsWith('#')) return;
+    e.preventDefault();
+    const target = document.getElementById(href.slice(1));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// === Memoria carousel (6 slides with timeline) ===
+const memoriaLabels = ['1983', '1985', '2004', '2003–05', 'Consolidación', 'Exploración'];
+let memoriaCurrent = 0;
+const memoriaTotal = 6;
+
+function memoriaGo(dir) {
+  memoriaCurrent = ((memoriaCurrent + dir) % memoriaTotal + memoriaTotal) % memoriaTotal;
+  memoriaUpdate();
+}
+
+function memoriaJumpTo(n) {
+  memoriaCurrent = n;
+  memoriaUpdate();
+}
+
+function memoriaUpdate() {
+  const track = document.getElementById('memoria-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (memoriaCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#memoria-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === memoriaCurrent);
+    node.classList.toggle('visited', i < memoriaCurrent);
+  });
+  const progressLine = document.getElementById('memoria-progress-line');
+  if (progressLine) {
+    const pct = memoriaTotal > 1 ? (memoriaCurrent / (memoriaTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('memoria-timeline-nodes');
+  if (!container) return;
+  memoriaLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { memoriaCurrent = i; memoriaUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('memoria-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); memoriaGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); memoriaGo(1); }
+});
+</script>
+
+</body>
+</html>
