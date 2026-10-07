@@ -646,34 +646,89 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje a) Régimen político -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text">
+            <div class="corpus-slide-text" style="position:relative;">
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Régimen político</div>
-              <div style="margin-top:1.2rem;">
-                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
-                  <span class="badge badge-accent">República Oligárquica</span>
-                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 1887, 1904</span>
+
+              <!-- Vertical timeline -->
+              <div style="display:flex; margin-top:1.5rem; gap:0;">
+                <!-- Left: year rail -->
+                <div style="display:flex; flex-direction:column; align-items:center; flex-shrink:0; width:52px; position:relative;">
+                  <!-- Vertical line -->
+                  <div style="position:absolute; top:0; bottom:0; left:50%; width:2px; background:var(--rule); transform:translateX(-50%);"></div>
+                  <!-- Year nodes -->
+                  <div style="position:relative; z-index:1; display:flex; flex-direction:column; align-items:center; gap:1.8rem; padding:0.3rem 0;">
+                    <div style="text-align:center;">
+                      <div style="width:10px; height:10px; border-radius:50%; background:var(--accent); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--accent); margin-top:0.3rem; font-weight:700;">1887</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1904</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1919</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1921</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1936</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1947</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1956</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1976</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">2001</div>
+                    </div>
+                    <div style="text-align:center;">
+                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
+                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">2003</div>
+                    </div>
+                  </div>
                 </div>
-                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
-                  <span class="badge badge-accent">República Democrática</span>
-                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 1919, 1921, 1924</span>
-                </div>
-                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
-                  <span class="badge badge-amber">República Fraudulenta</span>
-                  <span style="font-size:0.85rem; color:var(--text-dim);">Dictadura, fraude electoral y abstención revolucionaria &mdash; 1933, 1936</span>
-                </div>
-                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
-                  <span class="badge badge-accent">República Democrática</span>
-                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 1947</span>
-                </div>
-                <div style="display:flex; align-items:baseline; gap:0.6rem; margin-bottom:0.6rem;">
-                  <span class="badge" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Dictaduras</span>
-                  <span style="font-size:0.85rem; color:var(--text-dim);">1956, 1972, 1976</span>
-                </div>
-                <div style="display:flex; align-items:baseline; gap:0.6rem;">
-                  <span class="badge badge-accent">República Democrática</span>
-                  <span style="font-size:0.85rem; color:var(--text-dim);">Constitucional &mdash; 2001</span>
+
+                <!-- Right: regime labels -->
+                <div style="flex:1; display:flex; flex-direction:column; gap:0.15rem; padding-left:1rem;">
+                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
+                    <span class="badge badge-accent">República Oligárquica</span>
+                    <span style="font-size:0.85rem; color:var(--text-dim);">1887, 1904</span>
+                  </div>
+                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
+                    <span class="badge badge-accent">República Democrática</span>
+                    <span style="font-size:0.85rem; color:var(--text-dim);">1919, 1921, 1924</span>
+                  </div>
+                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
+                    <span class="badge badge-amber">República Fraudulenta</span>
+                    <span style="font-size:0.85rem; color:var(--text-dim);">1933, 1936</span>
+                  </div>
+                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
+                    <span class="badge badge-accent">República Democrática</span>
+                    <span style="font-size:0.85rem; color:var(--text-dim);">1947</span>
+                  </div>
+                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
+                    <span class="badge" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Dictaduras</span>
+                    <span style="font-size:0.85rem; color:var(--text-dim);">1956, 1972, 1976</span>
+                  </div>
+                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
+                    <span class="badge badge-accent">República Democrática</span>
+                    <span style="font-size:0.85rem; color:var(--text-dim);">2001, 2003</span>
+                  </div>
                 </div>
               </div>
+
             </div>
           </div>
 
