@@ -341,7 +341,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
 /* Corpus timeline nav */
 .corpus-timeline-nav { padding: 1.2rem 2.5rem 1.5rem; }
-.corpus-timeline-rail { position: relative; display: flex; align-items: center; margin: 0 auto; max-width: 90%; }
+.corpus-timeline-rail { position: relative; display: flex; align-items: center; margin: 0 auto; max-width: 90%; min-height: 56px; }
 .corpus-timeline-line { position: absolute; top: 50%; left: 0; right: 0; height: 2px; background: var(--rule); transform: translateY(-50%); z-index: 0; }
 .corpus-timeline-progress { position: absolute; top: 50%; left: 0; height: 2px; background: var(--accent); transform: translateY(-50%); z-index: 1; transition: width 0.4s ease; }
 .corpus-timeline-nodes { display: flex; justify-content: space-between; width: 100%; position: relative; z-index: 2; }
@@ -353,9 +353,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .corpus-timeline-label { font-family: var(--body); font-size: 0.68rem; color: var(--muted); margin-top: 0.5rem; letter-spacing: 0.04em; transition: color 0.3s; white-space: nowrap; }
 .corpus-timeline-node.active .corpus-timeline-label { color: var(--accent); font-weight: 700; }
 /* Staggered timeline labels for morfología */
-#morfologia-timeline-nodes .corpus-timeline-node { margin-top: 0; }
-#morfologia-timeline-nodes .corpus-timeline-node.label-up .corpus-timeline-label { margin-top: 0; margin-bottom: 0.5rem; order: -1; }
+#morfologia-timeline-nodes .corpus-timeline-rail { min-height: 62px; }
 #morfologia-timeline-nodes .corpus-timeline-node.label-up { flex-direction: column-reverse; }
+#morfologia-timeline-nodes .corpus-timeline-node.label-up .corpus-timeline-label { margin-top: 0; margin-bottom: 0.5rem; }
+#morfologia-timeline-nodes .corpus-timeline-node:not(.label-up) .corpus-timeline-label { margin-top: 0.5rem; }
 
 /* Carousel nav buttons */
 .corpus-nav-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.5rem; height: 2.5rem; cursor: pointer; font-size: 1.1rem; display: flex; align-items: center; justify-content: center; z-index: 5; backdrop-filter: blur(4px); transition: background 0.2s; }
@@ -690,8 +691,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
               </div>
               <div style="margin-top:1.5rem;">
                 <div class="two-col">
-                  <div class="sidebar-card" style="margin:0;"><div class="sidebar-card-label">Género</div><p style="font-size:0.88rem;">¿Quiénes son las víctimas según su género? La dimensión de género cruza todos los casos.</p></div>
-                  <div class="sidebar-card" style="margin:0;"><div class="sidebar-card-label">Edad</div><p style="font-size:0.88rem;">¿Qué edad tienen las víctimas? Niñez, juventud y vejez como variables de vulnerabilidad.</p></div>
+                  <div class="sidebar-card" style="margin:0; padding:0.8rem 1rem;"><div class="sidebar-card-label">Género</div><p style="font-size:0.82rem; margin-bottom:0;">¿Quiénes son las víctimas según su género? Cruza todos los casos.</p></div>
+                  <div class="sidebar-card" style="margin:0; padding:0.8rem 1rem;"><div class="sidebar-card-label">Edad</div><p style="font-size:0.82rem; margin-bottom:0;">Niñez, juventud y vejez como variables de vulnerabilidad.</p></div>
                 </div>
               </div>
             </div>
