@@ -352,6 +352,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .corpus-timeline-node.visited .corpus-timeline-dot { border-color: var(--accent); background: var(--accent); opacity: 0.5; }
 .corpus-timeline-label { font-family: var(--body); font-size: 0.68rem; color: var(--muted); margin-top: 0.5rem; letter-spacing: 0.04em; transition: color 0.3s; white-space: nowrap; }
 .corpus-timeline-node.active .corpus-timeline-label { color: var(--accent); font-weight: 700; }
+/* Staggered timeline labels for morfología */
+#morfologia-timeline-nodes .corpus-timeline-node { margin-top: 0; }
+#morfologia-timeline-nodes .corpus-timeline-node.label-up .corpus-timeline-label { margin-top: 0; margin-bottom: 0.5rem; order: -1; }
+#morfologia-timeline-nodes .corpus-timeline-node.label-up { flex-direction: column-reverse; }
 
 /* Carousel nav buttons */
 .corpus-nav-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.5rem; height: 2.5rem; cursor: pointer; font-size: 1.1rem; display: flex; align-items: center; justify-content: center; z-index: 5; backdrop-filter: blur(4px); transition: background 0.2s; }
@@ -677,12 +681,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             <div class="corpus-slide-text">
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Población atacada</div>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
-                <span class="tag">Indígenas expropiados y reducidos</span>
-                <span class="tag">Clase trabajadora</span>
-                <span class="tag">Militantes políticos</span>
-                <span class="tag">Jóvenes vulnerables</span>
-                <span class="tag">Colonos extranjeros y trabajadores rurales</span>
-                <span class="tag">Activistas sindicales</span>
+                <span class="tag">Indígenas expropiados y reducidos <span style="font-weight:400;opacity:0.7">1887, 1904, 1919, 1924, 1933, 1947</span></span>
+                <span class="tag">Clase trabajadora <span style="font-weight:400;opacity:0.7">1919, 1921, 1976</span></span>
+                <span class="tag">Militantes políticos <span style="font-weight:400;opacity:0.7">1919, 1921, 1956, 1976, 2001</span></span>
+                <span class="tag">Jóvenes vulnerables <span style="font-weight:400;opacity:0.7">2001, 2003</span></span>
+                <span class="tag">Colonos extranjeros <span style="font-weight:400;opacity:0.7">1921, 1936, 1976</span></span><span class="tag">Trabajadores rurales <span style="font-weight:400;opacity:0.7">1919, 1921, 1924, 1933, 1936, 1947, 1976</span></span>
+                <span class="tag">Activistas sindicales <span style="font-weight:400;opacity:0.7">1919, 1921, 1956, 1976</span></span>
               </div>
               <div style="margin-top:1.5rem;">
                 <div class="two-col">
@@ -1184,7 +1188,7 @@ function morfologiaUpdate() {
   if (!container) return;
   morfologiaLabels.forEach((label, i) => {
     const node = document.createElement('div');
-    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '') + (i % 2 === 1 ? ' label-up' : '');
     node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
     node.addEventListener('click', () => { morfologiaCurrent = i; morfologiaUpdate(); });
     container.appendChild(node);
