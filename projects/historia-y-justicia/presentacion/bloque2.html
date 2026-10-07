@@ -101,12 +101,12 @@ body {
 
 .nav-inner { margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
 .nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
-.nav-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1.5px solid var(--text-dim); font-family: var(--disp); font-weight: 800; font-size: 0.7rem; letter-spacing: -0.5px; color: var(--text); line-height: 1; flex: none; overflow: hidden; }
+.nav-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1.5px solid #5a5a5a; font-family: var(--disp); font-weight: 800; font-size: 0.7rem; letter-spacing: -0.5px; color: #3a3a3a; line-height: 1; flex: none; overflow: hidden; }
 .nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
-.nav-t1 { font-family: var(--disp); font-weight: 700; font-size: 15px; letter-spacing: 0.01em; line-height: 1; color: var(--text); }
-.nav-t2 { font-size: 11px; letter-spacing: 0.08em; color: var(--text-dim); line-height: 1; margin-top: 5px; }
+.nav-t1 { font-family: var(--disp); font-weight: 800; font-size: 15px; letter-spacing: 0.01em; line-height: 1; color: #3a3a3a; }
+.nav-t2 { font-size: 11px; letter-spacing: 0.08em; font-weight: 700; color: #4a4a4a; line-height: 1; margin-top: 5px; }
 .nav-links { display: flex; align-items: center; gap: 0; }
-.nav-links a { font-family: var(--body); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 600; color: var(--text-dim); text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
+.nav-links a { font-family: var(--body); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; color: #3a3a3a; text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
 .nav-links a + a::before { content: '|'; margin-right: 1rem; margin-left: 0.5rem; color: var(--rule); }
 .nav-links a:hover, .nav-links a.active { color: var(--accent); }
 .nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
@@ -141,8 +141,8 @@ body {
 .section { padding: 0; min-height: 100vh; scroll-margin-top: 5rem; padding-top: 4rem; }
 .section-cover + .section { border-top: 2px solid var(--rule); margin-top: 0; }
 .section-body { padding: 3rem var(--pad-x) 5rem; max-width: var(--max-w); margin: 0 auto; }
-.section-label { font-family: var(--body); font-size: 13px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
-.section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(2rem, 3.2vw, 2.8rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
+.section-label { font-family: var(--disp); font-size: 15px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 800; color: var(--accent); margin-bottom: 0.5rem; }
+.section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(2.4rem, 4vw, 3.4rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
 .section h3 { font-family: var(--disp); font-weight: 700; font-size: 1.28rem; color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
 .section p { max-width: 80ch; margin-bottom: 1.2rem; }
 
@@ -294,7 +294,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .split-toc-wrap { background: var(--ground); padding: 6rem 0 0; }
 .split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; max-width: calc(var(--max-w) + 200px); margin: 0 auto; padding: 0 var(--pad-x); }
 .toc-section { position: sticky; top: 6rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; background: var(--ground); }
-.toc-section-link { display: block; font-family: var(--body); font-size: 0.78rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
+.toc-section-link { display: block; font-family: var(--body); font-size: 0.88rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
 .toc-section-link:hover { color: var(--text); }
 .toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
 .toc-content { min-width: 0; }
@@ -406,10 +406,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">Políticas de memoria, verdad, justicia y reparación</h1>
     <div style="margin-top:2rem;">
       <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
-      <a href="#memoria" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Políticas de memoria, verdad, justicia y reparación</a>
-      <a href="#dialogo" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Primer diálogo: ciencias humanas y justicia</a>
-      <a href="#napalpi" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Napalpí: el caso bisagra</a>
-      <a href="#otros-juicios" style="display:block; font-family:var(--body); font-size:0.82rem; color:rgba(255,255,255,0.7); text-decoration:none; padding:0.15rem 0;">Otros juicios históricos por la verdad</a>
+      <a href="#memoria" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Políticas de memoria, verdad, justicia y reparación</a>
+      <a href="#dialogo" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Primer diálogo: ciencias humanas y justicia</a>
+      <a href="#napalpi" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Napalpí: el caso bisagra</a>
+      <a href="#otros-juicios" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0;">Otros juicios históricos por la verdad</a>
     </div>
   </div>
 </div>
