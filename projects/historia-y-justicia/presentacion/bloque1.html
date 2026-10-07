@@ -646,77 +646,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
           <!-- Eje a) Régimen político -->
           <div class="corpus-slide text-only">
-            <div class="corpus-slide-text" style="position:relative;">
+            <div class="corpus-slide-text">
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Régimen político</div>
-
-              <!-- Vertical timeline -->
-              <div style="display:flex; margin-top:1.5rem; gap:0;">
-                <!-- Left: year rail -->
-                <div style="display:flex; flex-direction:column; align-items:center; flex-shrink:0; width:52px; position:relative;">
-                  <!-- Vertical line -->
-                  <div style="position:absolute; top:0; bottom:0; left:50%; width:2px; background:var(--rule); transform:translateX(-50%);"></div>
-                  <!-- Year nodes -->
-                  <div style="position:relative; z-index:1; display:flex; flex-direction:column; align-items:center; gap:1rem; padding:0.3rem 0;">
-                    <div style="text-align:center;">
-                      <div style="width:10px; height:10px; border-radius:50%; background:var(--accent); margin:0 auto;"></div>
-                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--accent); margin-top:0.3rem; font-weight:700;">1887</div>
-                    </div>
-                    <div style="text-align:center;">
-                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
-                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1921</div>
-                    </div>
-                    <div style="text-align:center;">
-                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
-                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1933</div>
-                    </div>
-                    <div style="text-align:center;">
-                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
-                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1946</div>
-                    </div>
-                    <div style="text-align:center;">
-                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
-                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1956</div>
-                    </div>
-                    <div style="text-align:center;">
-                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
-                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">1976</div>
-                    </div>
-                    <div style="text-align:center;">
-                      <div style="width:8px; height:8px; border-radius:50%; border:2px solid var(--rule); background:var(--ground); margin:0 auto;"></div>
-                      <div style="font-family:var(--disp); font-size:0.72rem; color:var(--muted); margin-top:0.3rem;">2001</div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Right: regime labels -->
-                <div style="flex:1; display:flex; flex-direction:column; gap:0.15rem; padding-left:1rem;">
-                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
-                    <span class="badge badge-accent">República Oligárquica</span>
-                    <span style="font-size:0.85rem; color:var(--text-dim);">1887, 1904</span>
-                  </div>
-                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
-                    <span class="badge badge-accent">República Democrática</span>
-                    <span style="font-size:0.85rem; color:var(--text-dim);">1919, 1921, 1924</span>
-                  </div>
-                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
-                    <span class="badge badge-amber">República Fraudulenta</span>
-                    <span style="font-size:0.85rem; color:var(--text-dim);">1933, 1936</span>
-                  </div>
-                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
-                    <span class="badge badge-accent">República Democrática</span>
-                    <span style="font-size:0.85rem; color:var(--text-dim);">1947</span>
-                  </div>
-                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
-                    <span class="badge" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Dictaduras</span>
-                    <span style="font-size:0.85rem; color:var(--text-dim);">1956, 1972, 1976</span>
-                  </div>
-                  <div style="display:flex; align-items:baseline; gap:0.6rem; min-height:2.1rem;">
-                    <span class="badge badge-accent">República Democrática</span>
-                    <span style="font-size:0.85rem; color:var(--text-dim);">2001, 2003</span>
-                  </div>
-                </div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
+                <span class="badge badge-accent">República Oligárquica <span style="font-weight:400; opacity:0.7;">1887, 1904</span></span>
+                <span class="badge badge-accent">República Democrática <span style="font-weight:400; opacity:0.7;">1919, 1921, 1924</span></span>
+                <span class="badge badge-amber">República Fraudulenta <span style="font-weight:400; opacity:0.7;">1933, 1936</span></span>
+                <span class="badge badge-accent">República Democrática <span style="font-weight:400; opacity:0.7;">1947</span></span>
+                <span class="badge" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Dictaduras <span style="font-weight:400; opacity:0.7;">1956, 1972, 1976</span></span>
+                <span class="badge badge-accent">República Democrática <span style="font-weight:400; opacity:0.7;">2001, 2003</span></span>
               </div>
-
             </div>
           </div>
 
@@ -746,9 +685,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             <div class="corpus-slide-text">
               <div class="corpus-slide-title" style="font-size:clamp(1.3rem, 2.2vw, 1.8rem);">Escenario</div>
               <p style="max-width:none; margin-top:1rem;">Las masacres señaladas se registran a lo largo y ancho del país, en provincias y en territorios nacionales, en centros urbanos, en ámbitos rurales y en territorios empresariales tipo <em>company-town</em>.</p>
-              <div class="two-col" style="margin-top:1.5rem;">
-                <div class="sidebar-card" style="margin:0; padding:0.8rem 1rem;"><div class="sidebar-card-label">Rural</div><p style="font-size:0.82rem; margin-bottom:0;">Obrajes, reducciones, campos, colonias. La masacre en el territorio del monte, la estancia, el obraje.</p></div>
-                <div class="sidebar-card" style="margin:0; padding:0.8rem 1rem;"><div class="sidebar-card-label">Urbano</div><p style="font-size:0.82rem; margin-bottom:0;">Plazas, fábricas, barrios, basurales. La masacre en la ciudad, la plaza, el lugar de trabajo.</p></div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
+                <span class="tag">Rural: obrajes, reducciones, campos, colonias</span>
+                <span class="tag">Urbano: plazas, fábricas, barrios, basurales</span>
+              </div>
+              <div class="sidebar-card-inline" style="margin-top:1.2rem;">
+                <div class="sidebar-card-label">Caso Ford</div>
+                <p style="font-size:0.82rem; line-height:1.6; color:var(--text-dim); margin-bottom:0;">En 1976, el territorio de la compañía Ford fue utilizado para ejecutar la represión ilegal y clandestina. El quincho de la fábrica se transformó en un centro de detención y tortura.</p>
               </div>
             </div>
           </div>
@@ -768,7 +711,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
               </div>
               <div class="sidebar-card-inline" style="margin-top:1.5rem;">
                 <div class="sidebar-card-label">Caso La Forestal</div>
-                <p style="font-size:0.88rem; line-height:1.6; color:var(--text-dim);">El modo de involucramiento del actor empresarial en las torturas y en los hechos calificados como "lesa humanidad", en un contexto donde existía la fuerza paraestatal Liga Patriótica y la organización de choque empresarial Asociación del Trabajo.</p>
+                <p style="font-size:0.82rem; line-height:1.6; color:var(--text-dim); margin-bottom:0;">El modo de involucramiento del actor empresarial en las torturas y en los hechos calificados como "lesa humanidad", en un contexto donde existía la fuerza paraestatal Liga Patriótica y la organización de choque empresarial Asociación del Trabajo.</p>
               </div>
             </div>
           </div>
