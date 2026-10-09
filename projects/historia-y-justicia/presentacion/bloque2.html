@@ -204,6 +204,10 @@ body {
 .img-carousel-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); border: none; cursor: pointer; transition: background 0.2s, transform 0.2s; padding: 0; }
 .img-carousel-dot.active { background: var(--accent); transform: scale(1.4); }
 
+/* La Forestal carousel — same format as other carousels */
+#forestal-carousel .corpus-slide { grid-template-columns: 1fr !important; grid-template-rows: 40vh auto; min-height: auto; }
+#forestal-carousel .corpus-slide-img { min-height: 0; width: 100%; position: relative; background-size: contain; background-color: var(--surface); }
+
 /* Section image — full-width image within a section */
 .section-img { margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
 
@@ -307,23 +311,52 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .corpus-carousel { position: relative; margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); background: var(--ground); }
 .corpus-viewport { overflow: hidden; }
 .corpus-track { display: flex; width: 100%; transition: transform 0.5s ease; }
-.corpus-slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr 1fr; min-height: 420px; }
+.corpus-slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr; min-height: auto; }
+#memoria-carousel .corpus-slide-badge { display: none; }
+#memoria-carousel .corpus-slide { grid-template-columns: 1fr !important; grid-template-rows: 40vh auto; min-height: auto; }
+#memoria-carousel .slide-overlay { grid-template-rows: 1fr; min-height: 75vh; position: relative; }
+#memoria-carousel .slide-overlay .corpus-slide-text { align-self: flex-end; }
+#memoria-carousel .corpus-slide-img { min-height: 0; width: 100%; position: relative; background-size: contain; background-color: var(--surface); }
+#napalpi-carousel .corpus-slide-badge { display: none; }
+#napalpi-carousel .corpus-track { align-items: flex-start; }
+#napalpi-carousel .corpus-slide { grid-template-columns: 1fr !important; grid-template-rows: 40vh auto; min-height: auto; }
+#napalpi-carousel .slide-overlay { grid-template-rows: 1fr; min-height: 75vh; position: relative; }
+#napalpi-carousel .slide-overlay .corpus-slide-text { position: relative; z-index: 2; margin-top: auto; align-self: flex-end; background: rgba(22,18,15,0.82); backdrop-filter: blur(4px); border-radius: 0; }
+#napalpi-carousel .slide-overlay .corpus-slide-desc { color: rgba(255,255,255,0.88); }
+#napalpi-carousel .slide-overlay .corpus-slide-title { color: var(--amber); }
+#napalpi-carousel .corpus-slide-img { min-height: 0; width: 100%; position: relative; background-size: contain; background-color: var(--surface); }
+#juicios-carousel .corpus-slide-badge { display: none; }
+#juicios-carousel .corpus-slide { grid-template-columns: 1fr !important; grid-template-rows: 40vh auto; min-height: auto; }
+#juicios-carousel .slide-overlay { grid-template-rows: 1fr; min-height: 75vh; position: relative; }
+#juicios-carousel .slide-overlay .corpus-slide-text { position: relative; z-index: 2; margin-top: auto; align-self: flex-end; background: rgba(22,18,15,0.82); backdrop-filter: blur(4px); border-radius: 0; }
+#juicios-carousel .slide-overlay .corpus-slide-desc { color: rgba(255,255,255,0.88); }
+#juicios-carousel .slide-overlay .corpus-slide-title { color: var(--amber); }
+#juicios-carousel .corpus-slide-img { min-height: 0; width: 100%; position: relative; background-size: contain; background-color: var(--surface); }
+#juicios-carousel .corpus-timeline-nav { padding: 1.5rem 2.5rem 0.5rem; }
 .corpus-slide.text-only { grid-template-columns: 1fr; min-height: auto; }
 @media (max-width: 768px) { .corpus-slide { grid-template-columns: 1fr; min-height: auto; } }
 .corpus-slide-img { background-size: cover; background-position: center; background-repeat: no-repeat; min-height: 300px; position: relative; }
-.corpus-slide-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(22,18,15,0.3), transparent); }
-.corpus-slide-text { display: flex; flex-direction: column; justify-content: flex-start; padding: 2rem 2.5rem; }
-.text-only .corpus-slide-text { padding: 2rem 2.5rem; }
+.corpus-slide-img::after { content: ''; position: absolute; inset: 0; background: none; pointer-events: none; }
+.corpus-slide-text { display: flex; flex-direction: column; justify-content: flex-start; padding: 1rem 1.5rem 0.5rem; }
+.text-only .corpus-slide-text { padding: 1rem 1.5rem 0.5rem; }
 .corpus-slide-year { font-family: var(--disp); font-weight: 800; font-size: clamp(2.5rem, 5vw, 3.5rem); color: var(--accent); line-height: 1; margin-bottom: 0.5rem; }
-.corpus-slide-title { font-family: var(--disp); font-weight: 700; font-size: clamp(1.2rem, 2vw, 1.6rem); color: var(--text); line-height: 1.2; margin-bottom: 1rem; }
-.corpus-slide-desc { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); max-width: 50ch; }
+.corpus-slide-title { font-family: var(--body); font-size: clamp(1rem, 1.5vw, 1.2rem); text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); line-height: 1.2; margin-bottom: 0.4rem; }
+.corpus-slide-desc { font-size: 0.95rem; line-height: 1.55; color: var(--text-dim); max-width: none; }
 .corpus-slide-badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.2rem 0.5rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); margin-bottom: 0.8rem; }
 
 /* Morfologia carousel — fixed frame, content aligned top */
 #morfologia-carousel .corpus-track { align-items: flex-start; }
 
+#napalpi-carousel .corpus-timeline-nav { padding: 1.5rem 2.5rem 0.5rem; }
+#juicios-carousel .corpus-timeline-nav { padding: 1rem 2.5rem 1rem; background: var(--ground); }
+#forestal-carousel .slide-overlay { grid-template-rows: 1fr; min-height: 75vh; position: relative; }
+#forestal-carousel .slide-overlay .corpus-slide-img { position: absolute; inset: 0; width: 100%; height: 100%; }
+#forestal-carousel .slide-overlay .corpus-slide-text { position: relative; z-index: 2; margin-top: auto; align-self: flex-end; background: rgba(22,18,15,0.82); backdrop-filter: blur(4px); border-radius: 0; padding: 1rem 1.5rem; }
+#forestal-carousel .slide-overlay .corpus-slide-desc { color: rgba(255,255,255,0.88); }
+#forestal-carousel .slide-overlay .corpus-slide-title { color: var(--amber); }
+#forestal-carousel .corpus-timeline-nav { margin-top: 0; padding: 1rem 2.5rem 1rem; background: var(--ground); }
 /* Corpus timeline nav */
-.corpus-timeline-nav { padding: 1.2rem 2.5rem 1.5rem; }
+.corpus-timeline-nav { padding: 0.5rem 2.5rem 1rem; }
 .corpus-timeline-rail { position: relative; display: flex; align-items: center; margin: 0 auto; max-width: 90%; }
 .corpus-timeline-line { position: absolute; top: 50%; left: 0; right: 0; height: 2px; background: var(--rule); transform: translateY(-50%); z-index: 0; }
 .corpus-timeline-progress { position: absolute; top: 50%; left: 0; height: 2px; background: var(--accent); transform: translateY(-50%); z-index: 1; transition: width 0.4s ease; }
@@ -409,7 +442,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
       <a href="#memoria" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Políticas de memoria, verdad, justicia y reparación</a>
       <a href="#dialogo" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Primer diálogo: ciencias humanas y justicia</a>
       <a href="#napalpi" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Napalpí: el caso bisagra</a>
-      <a href="#otros-juicios" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0;">Otros juicios históricos por la verdad</a>
+      <a href="#otros-juicios" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Otros juicios históricos por la verdad</a>
+      <a href="#memoria-sin-juicio" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0;">Políticas de memoria sin juicio</a>
     </div>
   </div>
 </div>
@@ -422,6 +456,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     <a href="#dialogo" class="toc-section-link">Primer diálogo: ciencias humanas y justicia</a>
     <a href="#napalpi" class="toc-section-link">Napalpí: el caso bisagra</a>
     <a href="#otros-juicios" class="toc-section-link">Otros juicios históricos por la verdad</a>
+    <a href="#memoria-sin-juicio" class="toc-section-link">Políticas de memoria sin juicio</a>
   </nav>
   <div class="toc-content">
 
@@ -437,62 +472,62 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
         <div class="corpus-track" id="memoria-track">
 
           <!-- 1. Alfonsín -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/verdad-y-justicia.jpg'); background-size:cover; background-position:center;"></div>
-            <div class="corpus-slide-text">
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/verdad-y-justicia.jpg'); background-position:center 20%; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text" style="position:relative; z-index:2; margin-top:auto; background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-radius:0;">
               <div class="corpus-slide-badge">1983</div>
               <div class="corpus-slide-title">Alfonsín: la primera ruptura</div>
-              <div class="corpus-slide-desc">Al asumir la presidencia en 1983, Raúl Alfonsín tomó medidas clave: derogó la Ley de Autoamnistía, creó la CONADEP y promovió el Juicio a las Juntas Militares. La CONADEP fue pionera: su informe <em>Nunca Más</em> incluyó un capítulo sobre militantes sindicales, nombró 11 empresas y documentó que las firmas proporcionaron a las fuerzas represivas listas de militantes y dirigentes gremiales.</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Al asumir la presidencia en 1983, Raúl Alfonsín tomó medidas clave: promovió la declaración de nulidad absoluta de la Ley de Autoamnistía (Ley 23.040), creó la CONADEP y habilitó el enjuiciamiento a las Juntas Militares. La CONADEP fue pionera: su informe <em>Nunca Más</em> incluyó testimonios sobre la represión a militantes sindicales, nombró 11 empresas y documentó cómo proporcionaron a las fuerzas represivas listas de activistas y logística para los secuestros en los lugares de trabajo.</div>
             </div>
           </div>
 
           <!-- 2. Juicio a las Juntas -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/juicio-juntas.jpg'); background-size:cover; background-position:left center;"></div>
-            <div class="corpus-slide-text">
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/juicio-juntas.jpg'); background-position:center; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text" style="position:relative; z-index:2; margin-top:auto; background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-radius:0;">
               <div class="corpus-slide-badge">1985</div>
               <div class="corpus-slide-title">Juicio a las Juntas Militares</div>
-              <div class="corpus-slide-desc">Primera vez que un tribunal latinoamericano condenó a líderes de Estado por crímenes de lesa humanidad. La querella privada impulsó la expansión de las causas contra oficiales de menor rango, generando causas contra casi trescientos militares. La presión castrense y los intentos de golpe llevaron al gobierno de Alfonsín a sancionar la Ley de Obediencia Debida y la Ley de Punto Final, que bloquearon los juicios. Menem completó esta fase de impunidad con los indultos.</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Primera vez que un tribunal latinoamericano condenó a líderes de Estado por crímenes de lesa humanidad. La querella privada impulsó la expansión de las causas contra oficiales de menor rango, generando causas contra casi trescientos militares. La presión castrense y los intentos de golpe llevaron al gobierno de Alfonsín a sancionar la Ley de Obediencia Debida y la Ley de Punto Final, que bloquearon los juicios. Menem completó esta fase de impunidad con los indultos.</div>
             </div>
           </div>
 
           <!-- 3. Vía internacional -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/justicia-internacional.jpg'); background-size:cover; background-position:center;"></div>
-            <div class="corpus-slide-text">
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/justicia-internacional.jpg'); background-position:center; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text" style="position:relative; z-index:2; margin-top:auto; background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-radius:0;">
               <div class="corpus-slide-badge">2004</div>
               <div class="corpus-slide-title">Vía internacional</div>
-              <div class="corpus-slide-desc">Con los caminos judiciales cerrados en Argentina, los sobrevivientes de Ford intentaron demandar en tribunales estadounidenses en 2004 bajo el <em>Alien Tort Statute</em>, asistidos por el abogado Tomás Ojea Quintana. La estrategia no tuvo éxito a corto plazo por precedentes legales desfavorables, pero sentó un precedente de búsqueda de justicia transnacional.</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Con los caminos judiciales clausurados en Argentina por las leyes de impunidad, los sobrevivientes de Ford impulsaron la búsqueda de justicia trasnacional. Acudieron a la Audiencia Nacional de España mediante el principio de Justicia Universal liderado por el juez Baltasar Garzón. En 2004, grupos de víctimas como los de Ford demandaron en tribunales estadounidenses bajo el <em>Alien Tort Statute</em>. Aunque la vía estadounidense no prosperó por precedentes legales desfavorables, ambas acciones internacionales visibilizaron la responsabilidad corporativa global y mantuvieron encendida la demanda de justicia.</div>
             </div>
           </div>
 
           <!-- 4. Reapertura de causas -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/nulidad-leyes-impunidad.jpg'); background-size:cover; background-position:center;"></div>
-            <div class="corpus-slide-text">
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/nulidad-leyes-impunidad.jpg'); background-position:center; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text" style="position:relative; z-index:2; margin-top:auto; background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-radius:0;">
               <div class="corpus-slide-badge">2003–2005</div>
               <div class="corpus-slide-title">Reapertura de causas</div>
-              <div class="corpus-slide-desc">El Congreso, con respaldo de Néstor Kirchner, anuló las leyes de amnistía en 2003. En 2005, la Corte Suprema las declaró inconstitucionales por 7 a 1, con base en la supremacía del derecho internacional de derechos humanos. Convergieron varios factores: la crisis de 2001 deslegitimó las políticas neoliberales asociadas a la impunidad de los 90; el movimiento de derechos humanos mantuvo la presión; los fiscales desarrollaron jurisprudencia sofisticada aplicando conceptos del derecho internacional a causas domésticas.</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">El Congreso, con respaldo de Néstor Kirchner, declaró la nulidad de las leyes de impunidad en 2003. En 2005, la Corte Suprema ratificó esa nulidad y declaró su inconstitucionalidad por una mayoría de 7 votos a 1 (con una abstención), con base en la supremacía del derecho internacional de derechos humanos. Convergieron varios factores: la crisis de 2001 deslegitimó las políticas neoliberales asociadas a la impunidad de los 90; el movimiento de derechos humanos mantuvo la presión; los fiscales desarrollaron jurisprudencia sofisticada aplicando conceptos del derecho internacional a causas domésticas.</div>
             </div>
           </div>
 
           <!-- 5. Ventana de oportunidad -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/kirchner-ddhh.avif'); background-size:cover; background-position:center;"></div>
-            <div class="corpus-slide-text">
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/kirchner-ddhh.avif'); background-position:center; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text" style="position:relative; z-index:2; margin-top:auto; background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-radius:0;">
               <div class="corpus-slide-badge">Consolidación</div>
               <div class="corpus-slide-title">Ventana de oportunidad</div>
-              <div class="corpus-slide-desc">Kirchner hizo explícita su alianza con los movimientos de derechos humanos, rompiendo con la "política del olvido". Esta confluencia creó una ventana para juzgar no solo a actores estatales directos sino también a colaboradores empresariales. El caso Ford se hizo posible dentro de ese marco. Pero la ventana requirió décadas de preparación —capacidad organizativa, desarrollo jurídico y presión política—, demostrando que las oportunidades no emergen espontáneamente sino por trabajo sostenido.</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Kirchner hizo explícita su alianza con los movimientos de derechos humanos, rompiendo con la "política del olvido". Esta confluencia creó una ventana para juzgar no solo a actores estatales directos sino también a colaboradores empresariales. El caso Ford se hizo posible dentro de ese marco. Pero la ventana requirió décadas de preparación —capacidad organizativa, desarrollo jurídico y presión política—, demostrando que las oportunidades no emergen espontáneamente sino por trabajo sostenido. Desde la reapertura de los procesos en 2006 se han dictado 357 sentencias federales. A través de estos fallos, un total de 1.208 personas resultaron condenadas y 247 absueltas por delitos de lesa humanidad. Actualmente, más de 3.800 personas han sido imputadas en el marco de estas causas judiciales en todo el país.</div>
             </div>
           </div>
 
           <!-- 6. Emprendedores de memoria -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/corporate-violence-juicios.png'); background-size:cover; background-position:center;"></div>
-            <div class="corpus-slide-text">
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/causa-ford3.jpg'); background-position:center; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text" style="position:relative; z-index:2; margin-top:auto; background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-radius:0;">
               <div class="corpus-slide-badge">Exploración</div>
               <div class="corpus-slide-title">Emprendedores de memoria</div>
-              <div class="corpus-slide-desc">Las víctimas de Ford, sus cónyuges e hijos se transformaron en "emprendedores de memoria": se organizaron, testificaron reiteradamente, preservaron documentos y sostuvieron las denuncias públicas cuando la Argentina "oficial" prefería el silencio. Los <strong>Juicios por la Verdad</strong> fueron un escenario privilegiado para esa labor.</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">El proceso trascendió su modo clásico para enfocarse en la trama cívico-militar que sostuvo la dictadura, dando cuenta de la responsabilidad de otros sectores de poder: magistrados, jerarcas eclesiásticos y directivos y dueños de empresas. Emblemática "Causa Ford". Actualmente se encuentran en curso los juicios orales vinculados a Mercedes-Benz y Molinos Río de la Plata y el ingenio azucarero La Fronterita.</div>
             </div>
           </div>
 
@@ -517,11 +552,53 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   <div class="section-body">
 
     <h2 class="section-num">Primer diálogo: ciencias humanas y justicia</h2>
-    <p>En la etapa vinculada a los crímenes de la última dictadura se constituyó un primer diálogo y dinámica entre la investigación científica en ciencias humanas y la justicia.</p>
-    <p>Ese escenario se abrió hacia atrás de la mano de comunidades y actores judiciales, que impulsaron pensar cómo articular verdad judicial y verdad histórica.</p>
 
-    <div class="pull" style="margin-top:2rem;">
-      <p>Verdad judicial y verdad histórica: dos registros, un mismo reclamo.</p>
+    <div class="corpus-carousel" id="dialogo-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="dialogo-track">
+
+          <!-- 1. Disociación -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">La disociación inicial</div>
+              <div class="corpus-slide-desc">En un primer momento, cuando se impulsaron las investigaciones y juicios en los 80 y 90, mientras los organismos de derechos humanos y la justicia buscaban reconstruir las características del accianar represivo, las ciencias sociales miraban para otro lado, dejando ver una disociación (G. Águila).</div>
+            </div>
+          </div>
+
+          <!-- 2. Historia reciente -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Historia reciente</div>
+              <div class="corpus-slide-desc">Muy lentamente, los historiadores comenzaron a construir el campo que llamamos "historia reciente". Sus investigaciones se nutrían de los primeros trabajos de polítólogos, sociólogos, periodistas y de los propios protagonistas, que estaban en proceso de reconstruir el proceso represivo.</div>
+            </div>
+          </div>
+
+          <!-- 3. Historia como prueba -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">La historia como prueba</div>
+              <div class="corpus-slide-desc">Con el impulso de los juicios en los 2000, los querellantes y operadores judiciales buscaron en las investigaciones sobre la historia reciente pruebas, hechos, reconstrucciones, que entendieron que les servían para proceder con las imputaciones y denuncias.</div>
+            </div>
+          </div>
+
+          <!-- 4. El historiador como testigo -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El historiador como testigo</div>
+              <div class="corpus-slide-desc">En distintas causas judiciales, son incorporadas investigaciones, tesis, artículos, y sus autores son convocados a colaborar con las acusaciones y a declarar en calidad de "testigos". Reemplazan a la vieja figura de "testigo de concepto" y a los testigos no historiadores que habían comenzado a ser convocados en ese rol, como Adriana Calvo (víctima ella misma).</div>
+            </div>
+          </div>
+
+          <!-- 5. Academia y Estado -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Academia y Estado</div>
+              <div class="corpus-slide-desc">No son sólo los investigadores académicos. La política pública crea sus propios equipos de investigación con académicos: comisiones de investigación, programas de verdad y justicia, archivo nacional de la memoria, museos de memoria, secretaría de derechos humanos, ministerio de defensa, etc.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
     </div>
 
   </div>
@@ -533,74 +610,78 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
     <h2 class="section-num">Napalpí: el caso bisagra</h2>
 
-    <p>A comienzos de los años setenta, un equipo de investigadores viajó al Chaco para realizar un estudio situacional sobre la vida de la población indígena. Uno de ellos llegó a Colonia Aborigen, donde había funcionado la Reducción de Indios de Napalpí hasta mediados del siglo XX, y recogió diversos testimonios. La memoria de la masacre que se reflejaba en sus notas provenía de miembros de las clases dominantes y conservaba un tono disciplinador: <em>"El único indio bueno es el indio muerto"</em>, le dijeron. El tipo de memoria instalada por el Estado y las clases dominantes desde la época de la masacre seguía vigente.</p>
+    <div class="corpus-carousel" id="napalpi-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="napalpi-track">
 
-    <p>Medio siglo después, en 2022, se llevó a cabo un <strong>Juicio por la Verdad</strong> en un juzgado federal del Chaco, en el que declararon más de cincuenta testigos —familiares de las víctimas, investigadores y peritos indígenas y no indígenas—. El juicio concluyó con una condena al Estado por la masacre y la orden de una serie de reparaciones, junto con la creación de una Unidad de Ejecución de Sentencia encargada de monitorear las políticas reparatorias. La Masacre de Napalpí se transformó así en un <strong>caso ejemplar</strong>: demostró cómo un acto de violencia fundacional logró cruzar el umbral del olvido centenario, utilizando un terreno novedoso y un formato ya probado en Argentina para los crímenes del terrorismo de Estado en tiempos de impunidad: los Juicios por la Verdad.</p>
+          <!-- 1. El silencio -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/napalpi2.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El silencio</div>
+              <div class="corpus-slide-desc">A comienzos de los años setenta, un equipo de investigadores viajó al Chaco para realizar un estudio situacional sobre la vida de la población indígena. Uno de ellos llegó a Colonia Aborigen, donde había funcionado la Reducción de Indios de Napalpí hasta mediados del siglo XX, y recogió diversos testimonios. La memoria de la masacre que se reflejaba en sus notas provenía de miembros de las clases dominantes y conservaba un tono disciplinador: <em>"El único indio bueno es el indio muerto"</em>, le dijeron. El tipo de memoria instalada por el Estado y las clases dominantes desde la época de la masacre seguía vigente.</div>
+            </div>
+          </div>
 
-    <!-- ¿Cómo se superó el silencio? -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">¿Cómo se superó el silencio?</h3>
+          <!-- 2. Recuperar la voz -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/diversidad3.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Recuperar la voz</div>
+              <div class="corpus-slide-desc">¿Cómo se superó el silencio en medio siglo, y cómo se estiraron los límites del modelo clásico de justicia transicional —construido por las organizaciones de derechos humanos para juzgar los crímenes de la dictadura—? En primer lugar, hay que situar la reemergencia de una narrativa indígena en los años noventa, coincidiendo con el V Centenario de la llegada de los conquistadores españoles a las islas del Caribe. En Argentina, este impulso derivó en la incorporación de un artículo que reconocía a las poblaciones indígenas en la <strong>Reforma Constitucional de 1994</strong>. Simultáneamente, el proceso de memoria, verdad y justicia fue comprendido por las comunidades como una oportunidad para la emergencia de narrativas sobre las violaciones a los derechos humanos sufridas por las poblaciones indígenas.</div>
+            </div>
+          </div>
 
-    <p>¿Cómo se superó el silencio en medio siglo, y cómo se estiraron los límites del modelo clásico de justicia transicional —construido por las organizaciones de derechos humanos para juzgar los crímenes de la dictadura—?</p>
+          <!-- 3. Juan Chico -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/konstanz3.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Juan Chico y la construcción del sujeto colectivo</div>
+              <div class="corpus-slide-desc">Esta iniciativa comunitaria se ejemplifica en gran medida en la trayectoria política e intelectual de <strong>Juan Chico</strong>, historiador y docente qom que, en los años noventa siendo aún muy joven, comenzó a recuperar las memorias de abuelos y abuelas de Colonia Aborigen. Su impulso convergió con las inquietudes de historiadores y antropólogos de la Universidad del Nordeste y otras instituciones académicas, que comenzaron a pensar la masacre como unidad de análisis y no como un episodio aislado y silenciado. Cuando Juan Chico logró convencer a los fiscales federales en 2014 de iniciar la solicitud de un Juicio por la Verdad, lo que influyó en el resultado fue la capacidad de convencer a la comunidad indígena de involucrarse en la reclamación.</div>
+            </div>
+          </div>
 
-    <p>En primer lugar, hay que situar la reemergencia de una narrativa indígena en los años noventa, coincidiendo con el V Centenario de la llegada de los conquistadores españoles a las islas del Caribe. En Argentina, este impulso derivó en la incorporación de un artículo que reconocía a las poblaciones indígenas en la <strong>Reforma Constitucional de 1994</strong>. Simultáneamente, el proceso de memoria, verdad y justicia fue comprendido por las comunidades como una oportunidad para la emergencia de narrativas sobre las violaciones a los derechos humanos sufridas por las poblaciones indígenas.</p>
+          <!-- 4. El juicio -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/napalpi3.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El juicio por la verdad</div>
+              <div class="corpus-slide-desc">Medio siglo después, en 2022, se llevó a cabo un <strong>Juicio por la Verdad</strong> en un juzgado federal del Chaco, en el que declararon más de cincuenta testigos —familiares de las víctimas, investigadores y peritos indígenas y no indígenas—. El juicio concluyó con una condena al Estado por la masacre y la orden de una serie de reparaciones, junto con la creación de una Unidad de Ejecución de Sentencia encargada de monitorear las políticas reparatorias. La Masacre de Napalpí se transformó así en un <strong>caso ejemplar</strong>: demostró cómo un acto de violencia fundacional logró cruzar el umbral del olvido centenario, utilizando un terreno novedoso y un formato ya probado en Argentina para los crímenes del terrorismo de Estado en tiempos de impunidad: los Juicios por la Verdad.</div>
+            </div>
+          </div>
 
-    <p style="margin-top:1rem;">Esto desplazó el foco desde el evento fundacional clásico del Estado argentino moderno —las campañas militares de ocupación del sur iniciadas en 1879—, reconociendo también la importancia del avance del dominio estatal hacia el Chaco, donde en 1883 se produjo el enfrentamiento con las poblaciones qom y moqoit en un lugar que llamaron Napalpí, consumando la derrota indígena y habilitando las primeras experiencias de "reducciones" estatales en ese territorio.</p>
+          <!-- 5. Cuatro condiciones -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/diversidad1.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Cuatro condiciones para cruzar el umbral</div>
+              <div class="corpus-slide-desc"><strong>1. Memoria subterránea:</strong> Comunidades qom y moqoit preservaron la memoria por transmisión oral intergeneracional, conmemoraciones rituales y testimonio colectivo que contradecía la negación oficial.<br><strong>2. Investigación académica:</strong> Antropólogos e historiadores documentaron los testimonios décadas más tarde, creando archivos alternativos.<br><strong>3. Innovación jurídica:</strong> El Juicio por la Verdad —al no buscar condenas penales individuales— permitió un reconocimiento histórico-jurídico.<br><strong>4. Voluntad política:</strong> La Secretaría de DDHH del Chaco fue admitida como querellante. La Nacional comprometió su apoyo designando el lugar como Sitio de Memoria.</div>
+            </div>
+          </div>
 
-    <!-- Juan Chico -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Juan Chico y la construcción del sujeto colectivo</h3>
+          <!-- 6. Genocidio en la sentencia -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/diversidad.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Genocidio en la sentencia</div>
+              <div class="corpus-slide-desc">Un punto central durante las audiencias fue la proyección de algunos actores de presentar argumentos para incorporar la figura jurídica del genocidio en una posible sentencia. Este era un objetivo que carecía de unanimidad, en el mismo sentido en que históricamente generó conflictos en los juicios clásicos por crímenes de lesa humanidad. Finalmente, la fiscalía no acusó por genocidio: solicitó el reconocimiento de la imprescriptibilidad vía el concepto de <strong>crímenes de lesa humanidad</strong> y reclamó condenas basadas en las figuras del código penal vigentes al momento de los hechos: asesinato alevoso y servidumbre. La jueza reconoció la legitimidad del reclamo y condenó por <strong>crímenes de lesa humanidad en el marco de un proceso de genocidio</strong>. A continuación, tomó los reclamos de reparación y ordenó diversas medidas, considerando a la propia sentencia como la primera política reparadora.</div>
+            </div>
+          </div>
 
-    <p>Esta iniciativa comunitaria se ejemplifica en gran medida en la trayectoria política e intelectual de <strong>Juan Chico</strong>, historiador y docente qom que, en los años noventa siendo aún muy joven, comenzó a recuperar las memorias de abuelos y abuelas de Colonia Aborigen. Su impulso convergió con las inquietudes de historiadores y antropólogos de la Universidad del Nordeste y otras instituciones académicas, que comenzaron a pensar la masacre como unidad de análisis y no como un episodio aislado y silenciado.</p>
-
-    <p>Cuando Juan Chico logró convencer a los fiscales federales en 2014 de iniciar la solicitud de un Juicio por la Verdad, ya existía una acumulación trascendental de trabajo político en reconstrucción de la memoria e investigación: la creación de la Fundación Napalpí, la participación institucional en el INAI, el compromiso de las Secretarías de Derechos Humanos de la Nación y de la Provincia del Chaco. Pero más que nada, lo que influyó en el resultado fue la capacidad de convencer a la comunidad indígena de involucrarse en la reclamación de abrir el camino de la justicia —una institución que históricamente había negado su historia—. Así, el sujeto colectivo se construyó como víctima y querellante a la vez.</p>
-
-    <!-- Cuatro condiciones -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Cuatro condiciones para cruzar el umbral</h3>
-
-    <div class="semelin-cards" style="margin-top:1.5rem;">
-      <div class="semelin-card fade-in">
-        <h4 style="font-size:0.95rem;">1. Memoria subterránea</h4>
-        <p>Comunidades qom y moqoit preservaron la memoria por transmisión oral intergeneracional, conmemoraciones rituales y testimonio colectivo que contradecía la negación oficial. Esta "memoria subterránea" (Pollak) circuló dentro de las comunidades a pesar del silencio estatal —y a causa de él.</p>
+        </div>
       </div>
-      <div class="semelin-card fade-in" style="transition-delay:0.1s;">
-        <h4 style="font-size:0.95rem;">2. Investigación académica</h4>
-        <p>Antropólogos e historiadores documentaron los testimonios décadas más tarde, creando archivos alternativos. La investigación reconstruyó la masacre a través de investigación archivística, historias orales y lectura crítica de documentos oficiales, produciendo evidencia de calidad jurídica.</p>
-      </div>
-      <div class="semelin-card fade-in" style="transition-delay:0.2s;">
-        <h4 style="font-size:0.95rem;">3. Innovación jurídica</h4>
-        <p>El Juicio por la Verdad —al no buscar condenas penales individuales ni acusar a autoridad alguna en ausencia— permitió un reconocimiento histórico-jurídico. Las víctimas fueron representadas por el IDACH; la acusación formal recayó en la fiscalía federal.</p>
-      </div>
-      <div class="semelin-card fade-in" style="transition-delay:0.3s;">
-        <h4 style="font-size:0.95rem;">4. Voluntad política</h4>
-        <p>La Secretaría de DDHH del Chaco fue admitida como querellante. La Nacional comprometió su apoyo designando el lugar como Sitio de Memoria y presentando investigación histórica y testimonio pericial.</p>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="napalpi-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="napalpi-timeline-nodes"></div>
+        </div>
       </div>
     </div>
 
-    <!-- La figura del genocidio en la sentencia -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">Genocidio en la sentencia</h3>
-
-    <p>Un punto central durante las audiencias fue la proyección de algunos actores de presentar argumentos para incorporar la figura jurídica del genocidio en una posible sentencia. Este era un objetivo que carecía de unanimidad, en el mismo sentido en que históricamente generó conflictos en los juicios clásicos por crímenes de lesa humanidad. Finalmente, la fiscalía no acusó por genocidio: solicitó el reconocimiento de la imprescriptibilidad vía el concepto de <strong>crímenes de lesa humanidad</strong> y reclamó condenas basadas en las figuras del código penal vigentes al momento de los hechos: asesinato alevoso y servidumbre.</p>
-
-    <div class="cita" style="margin-top:1rem;">
-      <p>La jueza reconoció la legitimidad del reclamo y condenó por <strong>crímenes de lesa humanidad en el marco de un proceso de genocidio</strong>. A continuación, tomó los reclamos de reparación y ordenó diversas medidas, considerando a la propia sentencia como la primera política reparadora.</p>
-    </div>
-
-    <p style="margin-top:1rem;">Las medidas posteriores incluyeron preservación de la memoria histórica, construcción de monumentos, programas educativos con perspectiva indígena, apoyo a reclamos territoriales, y programas de infraestructura, salud y educación para las comunidades afectadas.</p>
-
-    <!-- La paradoja de la reparación -->
-    <h3 style="font-family:var(--disp); font-size:clamp(1.1rem, 1.8vw, 1.35rem); color:var(--accent); margin-top:3rem; margin-bottom:1rem; letter-spacing:0.02em;">La paradoja de la reparación</h3>
-
-    <p>La sentencia llegó 98 años después de la masacre. Si bien significativa en términos simbólicos y jurídicos —al validar la memoria comunitaria y establecer la responsabilidad estatal—, no puede resucitar a los muertos ni deshacer un siglo de despojo. Las comunidades indígenas de toda Argentina enfrentan despojo territorial, pobreza, discriminación y marginación en el presente. La pregunta persiste: ¿este reconocimiento contribuye a transformar las condiciones actuales o proporciona principalmente un cierre histórico mientras la violencia estructural continúa?</p>
-
-    <p style="margin-top:1rem;">Aunque el mensaje de la sentencia fue difundido con gran legitimidad a través de los medios, hubo voces que, por distintas razones, rechazaron este reconocimiento judicial. Una de ellas se vincula a otro proceso judicial —anterior y de naturaleza civil— llevado a cabo en el mismo juzgado sobre la masacre de Napalpí y otra cometida en 1947 en la provincia de Formosa, más al norte: la <strong>Masacre de Rincón Bomba</strong>, contra comunidades pilagá.</p>
-
-    <!-- Umbral político, no temporal -->
-    <div class="pull" style="margin-top:3rem;">
-      <p>Napalpí demuestra que el umbral de la memoria es político, no meramente temporal.</p>
-    </div>
-
-    <p style="margin-top:1.5rem;">El caso cruzó de evento negado a atrocidad reconocida a través de organización indígena sostenida, traducción académica de la memoria oral en evidencia jurídica y condiciones político-jurídicas favorables. Establece un precedente para procesar la violencia centenaria como crímenes imprescriptibles de lesa humanidad. Pero también revela la <strong>paradoja de la reparación</strong>: reconocer la injusticia histórica mientras las condiciones estructurales que la generaron permanecen en gran medida inalteradas.</p>
-
-    <p style="margin-top:1rem;">Y revela una pregunta incómoda: ¿por qué esta masacre específica cruzó el umbral mientras incontables otros episodios de violencia indígena permanecen sin ser abordados? La respuesta no es que Napalpí fue "peor" que otras violencias, sino que convergieron condiciones organizativas, jurídicas y políticas específicas. Esto subraya el carácter fundamentalmente político del umbral: no toda violencia, por severa que sea, cruza hacia el reconocimiento y la reparación.</p>
+    <!-- La paradoja de la reparación — ELIMINADO -->
 
   </div>
 </section>
@@ -612,49 +693,167 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     <h2 class="section-num">Otros juicios históricos por la verdad</h2>
     <p>Napalpí no fue un caso único. El precedente del Juicio por la Verdad —ya probado para los crímenes del terrorismo de Estado— abrió un camino que otros casos históricos comenzaron a recorrer, cada uno con sus propias condiciones, actores y desafíos.</p>
 
-    <div class="semelin-cards" style="margin-top:2rem;">
-      <div class="semelin-card fade-in">
-        <h4>San Antonio de Obligado</h4>
-        <p><span class="tag amber" style="margin-bottom:0.6rem;">1887</span></p>
-        <p style="margin-top:0.5rem;">Masacre de obreros italianos de La Forestal en Santa Fe. Informe pericial histórico de 211 páginas presentado en 2024. El caso extiende la frontera temporal hasta el siglo XIX y pone en primer plano la violencia empresarial.</p>
+    <p style="margin-top:1rem;">El caso cruzó de evento negado a atrocidad reconocida a través de organización indígena sostenida, traducción académica de la memoria oral en evidencia jurídica y condiciones político-jurídicas favorables. Establece un precedente para procesar la violencia centenaria como crímenes imprescriptibles de lesa humanidad. Pero también revela la <strong>paradoja de la reparación</strong>: reconocer la injusticia histórica mientras las condiciones estructurales que la generaron permanecen en gran medida inalteradas.</p>
+
+    <p style="margin-top:1rem;">Y revela una pregunta incómoda: ¿por qué esta masacre específica cruzó el umbral mientras incontables otros episodios de violencia indígena permanecen sin ser abordados? La respuesta no es que Napalpí fue "peor" que otras violencias, sino que convergieron condiciones organizativas, jurídicas y políticas específicas. Esto subraya el carácter fundamentalmente político del umbral: no toda violencia, por severa que sea, cruza hacia el reconocimiento y la reparación.</p>
+
+    <div class="corpus-carousel" id="juicios-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="juicios-track">
+
+          <!-- 1. San Antonio de Obligado -->
+          <div class="corpus-slide" style="grid-template-columns:1fr 1fr !important; grid-template-rows:1fr !important; min-height:75vh !important;">
+            <div class="corpus-slide-img" style="background:none; display:flex; align-items:center; justify-content:center;">
+              <video id="san-antonio-video" style="width:100%; height:100%; object-fit:contain; border-radius:0;" controls playsinline>
+                <source src="img/san-antonio.mp4">
+                <track kind="subtitles" srclang="es" label="Español" default src="data:text/vtt;charset=utf-8,WEBVTT%0A%0A00%3A00.000%20--%3E%2000%3A03.000%0AA%20favor%2C%20y%20gente%20que%20viene%20en%20contra.%0A%0A00%3A30.000%20--%3E%2000%3A52.000%0ACu%C3%A9ntenos%20qu%C3%A9%20est%C3%A1n%20haciendo%2C%20qu%C3%A9%20est%C3%A1%20pasando%20hoy%2C%2013%20de%20septiembre%3F%0A%0A00%3A52.000%20--%3E%2000%3A55.000%0AAs%C3%AD%20es%2C%2013%2C%2014%20de%20septiembre.%0A%0A00%3A55.000%20--%3E%2001%3A04.000%0A14%20de%20septiembre%2C%20bueno%2C%20como%20parte%20de%20la%20prueba%20forense%2C%20se%20est%C3%A1%20haciendo%20ac%C3%A1%20en%20la%20zona%20de%20la%20Cruz%20Alta%2C%0A%0A01%3A04.000%20--%3E%2001%3A11.000%0Adonde%20ya%20se%20hallaron%20dos%20restos%20humanos%2C%20se%20est%C3%A1%20en%20la%20b%C3%BAsqueda%20del%20resto%20de%20los%20cuerpos%2C%0A%0A01%3A11.000%20--%3E%2001%3A16.000%0Aque%20estimamos%20que%20tambi%C3%A9n%20deber%C3%ADan%20estar%20ac%C3%A1%20por%20una%20cuesti%C3%B3n%20de%20archivos%20y%20dem%C3%A1s%2C%0A%0A01%3A17.000%20--%3E%2001%3A25.000%0Ase%20estima%20que%20sean%20m%C3%A1s%20las%20personas%20que%20enterraron%20en%20este%20sitio.%0A%0A01%3A25.000%20--%3E%2001%3A30.000%0APor%20lo%20menos%20la%20memoria%20de%20las%20comunidades%20es%20que%20fue%20aqu%C3%AD%20el%20lugar%20donde%20los%20enterraron%2C%0A%0A01%3A30.000%20--%3E%2001%3A36.000%0Aas%C3%AD%20que%20se%20est%C3%A1%20en%20la%20b%C3%BAsqueda%20con%20el%20EAF%2C%20con%20el%20Equipo%20de%20Investigaci%C3%B3n%20Forense%0A%0A01%3A36.000%20--%3E%2001%3A39.000%0Apara%20la%20b%C3%BAsqueda%20de%20los%20dem%C3%A1s%2C%20de%20los%20que%20faltan.%0A%0A01%3A39.000%20--%3E%2001%3A44.000%0AEstamos%20en%20el%20marco%20de%20una%20causa%20judicial%20por%20una%20masacre%20cometida%2C%20%C2%BFcu%C3%A1ndo%3F%0A%0A01%3A44.000%20--%3E%2001%3A46.000%0AEn%201887.%0A%0A01%3A46.000%20--%3E%2001%3A54.000%0A11%20de%20marzo%20de%201887%2C%20seg%C3%BAn%20el%20acta%20de%20defunci%C3%B3n%20que%20est%C3%A1%20en%20el%20archivo%20de%20Las%20Toscas%2C%0A%0A01%3A54.000%20--%3E%2001%3A59.000%0Aescrito%20de%20pu%C3%B1o%20y%20letra%20por%20el%20Teniente%20Constancia%20que%20dice%20que%20el%2011%20de%20marzo%20de%201887%0A%0A01%3A59.000%20--%3E%2002%3A04.000%0Ael%20ej%C3%A9rcito%20argentino%20asesin%C3%B3%20a%2016%20ind%C3%ADgenas%2C%20entre%20ellos%20una%20mujer%20y%20un%20ni%C3%B1o.%0A%0A02%3A04.000%20--%3E%2002%3A09.000%0ABueno%2C%20esto%20es%20un%20poco%20lo%20que%20se%20est%C3%A1%20intentando%20hallar%20ac%C3%A1%20en%20este%20sitio%2C%0A%0A02%3A09.000%20--%3E%2002%3A12.000%0Aque%20es%20la%20Cruz%20Alta%2C%20que%20es%20el%20sitio%20que%20hist%C3%B3ricamente%20las%20comunidades%20reconocen%2C%0A%0A02%3A12.000%20--%3E%2002%3A18.000%0Acomo%20el%20sitio%20en%20el%20que%20fueron%20enterrados%20en%20una%20fosa%2C%20ellos%20masacrados.%0A%0A02%3A18.000%20--%3E%2002%3A23.000%0ASon%20las%20mismas%20comunidades%20de%20ac%C3%A1%2C%20de%20San%20Antonio%2C%20de%20Las%20Toscas%2C%20las%20que%20impulsan%2C%0A%0A02%3A23.000%20--%3E%2002%3A28.000%0Ala%20denuncia%20a%20la%20Fiscal%C3%ADa%20Federal%20de%20Reconquista%20y%20se%20est%C3%A1%20trabajando%20en%20la%20investigaci%C3%B3n%0A%0A02%3A28.000%20--%3E%2002%3A31.000%0Apara%20poder%20elevarlo%20a%20un%20juicio%20con%20la%20verdad%20hist%C3%B3rica.%0A">
+                <track kind="subtitles" srclang="fr" label="Français" src="data:text/vtt;charset=utf-8,WEBVTT%0A%0A00%3A00.000%20--%3E%2000%3A03.000%0APour%2C%20et%20des%20gens%20qui%20viennent%20contre.%0A%0A00%3A30.000%20--%3E%2000%3A52.000%0ARacontez-nous%20ce%20que%20vous%20faites%2C%20que%20se%20passe-t-il%20aujourd%27hui%2C%20le%2013%20septembre%20%3F%0A%0A00%3A52.000%20--%3E%2000%3A55.000%0AC%27est%20%C3%A7a%2C%20le%2013%2C%2014%20septembre.%0A%0A00%3A55.000%20--%3E%2001%3A04.000%0A14%20septembre%2C%20bon%2C%20dans%20le%20cadre%20des%20expertises%20forensiques%2C%20on%20travaille%20ici%20dans%20la%20zone%20de%20la%20Cruz%20Alta%2C%0A%0A01%3A04.000%20--%3E%2001%3A11.000%0Ao%C3%B9%20on%20a%20d%C3%A9j%C3%A0%20trouv%C3%A9%20deux%20restes%20humains%2C%20on%20est%20%C3%A0%20la%20recherche%20du%20reste%20des%20corps%2C%0A%0A01%3A11.000%20--%3E%2001%3A16.000%0Aqu%27on%20estime%20qu%27ils%20devraient%20aussi%20%C3%AAtre%20ici%20pour%20une%20question%20d%27archives%20et%20autres%2C%0A%0A01%3A17.000%20--%3E%2001%3A25.000%0Aon%20estime%20qu%27il%20y%20a%20plus%20de%20personnes%20enterr%C3%A9es%20sur%20ce%20site.%0A%0A01%3A25.000%20--%3E%2001%3A30.000%0AAu%20moins%20la%20m%C3%A9moire%20des%20communaut%C3%A9s%20dit%20que%20c%27est%20ici%20le%20lieu%20o%C3%B9%20on%20les%20a%20enterr%C3%A9s%2C%0A%0A01%3A30.000%20--%3E%2001%3A36.000%0Adonc%20on%20est%20%C3%A0%20la%20recherche%20avec%20l%27EAF%2C%20avec%20l%27%C3%89quipe%20d%27Investigation%20Forensique%0A%0A01%3A36.000%20--%3E%2001%3A39.000%0Apour%20la%20recherche%20des%20autres%2C%20de%20ceux%20qui%20manquent.%0A%0A01%3A39.000%20--%3E%2001%3A44.000%0AOn%20est%20dans%20le%20cadre%20d%27une%20cause%20judiciaire%20pour%20un%20massacre%20commis%2C%20quand%20%3F%0A%0A01%3A44.000%20--%3E%2001%3A46.000%0AEn%201887.%0A%0A01%3A46.000%20--%3E%2001%3A54.000%0A11%20mars%201887%2C%20selon%20l%27acte%20de%20d%C3%A9c%C3%A8s%20qui%20se%20trouve%20dans%20les%20archives%20de%20Las%20Toscas%2C%0A%0A01%3A54.000%20--%3E%2001%3A59.000%0A%C3%A9crit%20de%20la%20main%20du%20Lieutenant%20Constancia%20qui%20dit%20que%20le%2011%20mars%201887%0A%0A01%3A59.000%20--%3E%2002%3A04.000%0Al%27arm%C3%A9e%20argentine%20a%20assassin%C3%A9%2016%20autochtones%2C%20parmi%20eux%20une%20femme%20et%20un%20enfant.%0A%0A02%3A04.000%20--%3E%2002%3A09.000%0ABon%2C%20c%27est%20un%20peu%20ce%20qu%27on%20essaie%20de%20trouver%20ici%20sur%20ce%20site%2C%0A%0A02%3A09.000%20--%3E%2002%3A12.000%0Aqui%20est%20la%20Cruz%20Alta%2C%20le%20site%20que%20historiquement%20les%20communaut%C3%A9s%20reconnaissent%2C%0A%0A02%3A12.000%20--%3E%2002%3A18.000%0Acomme%20le%20site%20o%C3%B9%20ils%20ont%20%C3%A9t%C3%A9%20enterr%C3%A9s%20dans%20une%20fosse%2C%20eux%20massacr%C3%A9s.%0A%0A02%3A18.000%20--%3E%2002%3A23.000%0ACe%20sont%20les%20m%C3%Aames%20communaut%C3%A9s%20d%27ici%2C%20de%20San%20Antonio%2C%20de%20Las%20Toscas%2C%20qui%20impulsent%2C%0A%0A02%3A23.000%20--%3E%2002%3A28.000%0Ala%20d%C3%A9nonciation%20au%20Parquet%20F%C3%A9d%C3%A9ral%20de%20Reconquista%20et%20on%20travaille%20dans%20l%27enqu%C3%AAte%0A%0A02%3A28.000%20--%3E%2002%3A31.000%0Apour%20pouvoir%20l%27%C3%A9lever%20%C3%A0%20un%20proc%C3%A8s%20avec%20la%20v%C3%A9rit%C3%A9%20historique.%0A">
+              </video>
+            </div>
+            <div class="corpus-slide-text" style="background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-left:none; margin-top:0 !important; align-self:stretch !important; justify-content:center;">
+              <div class="corpus-slide-title" style="color:var(--amber);">San Antonio de Obligado</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Masacre de obreros italianos de La Forestal en Santa Fe. Informe pericial histórico de 211 páginas presentado en 2024. El caso extiende la frontera temporal hasta el siglo XIX y pone en primer plano la violencia empresarial.</div>
+            </div>
+          </div>
+
+          <!-- 2. Patagonia Trágica -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/patagonia-juicios.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1921</div>
+              <div class="corpus-slide-title">Patagonia Trágica</div>
+              <div class="corpus-slide-desc">Fusilamiento de huelguistas rurales en Santa Cruz por el ejército bajo órdenes de Héctor Benítez. La causa judicial se reabrió en 2022. Articula violencia estatal, represión al movimiento obrero y negacionismo historiográfico.</div>
+            </div>
+          </div>
+
+          <!-- 3. El Zapallar -->
+          <div class="corpus-slide" style="grid-template-columns:1fr 1fr !important; grid-template-rows:1fr !important; min-height:75vh !important;">
+            <div class="corpus-slide-img" style="background-image:url('img/zapallar.jpg'); background-position:center; background-size:contain; background-color:var(--surface);">
+            </div>
+            <div class="corpus-slide-text" style="background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-left:none; margin-top:0 !important; align-self:stretch !important; justify-content:center;">
+              <div class="corpus-slide-title" style="color:var(--amber);">El Zapallar</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Represión de población indígena mocoví en el Chaco, apenas nueve años después de Napalpí. Informe pericial presentado en 2026. Comparte con Napalpí la estructura genocida, el silenciamiento y la lucha de las comunidades por la verdad.</div>
+            </div>
+          </div>
+
+          <!-- 4. San Javier -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/san-javier.webp'); background-position:center; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1904</div>
+              <div class="corpus-slide-title">San Javier</div>
+              <div class="corpus-slide-desc">Masacre de huelguistas en los obrajes quebrachaleros del norte santafesino. Articula violencia empresarial, represión policial y gremialismo combativo. La causa judicial convirtió la investigación histórica en evidencia judicial.</div>
+            </div>
+          </div>
+
+          <!-- 5. José León Suárez -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/jose-leon-suarez.webp'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1956</div>
+              <div class="corpus-slide-title">José León Suárez</div>
+              <div class="corpus-slide-desc">Fusilamiento clandestino de civiles y militares peronistas tras el golpe de Estado de Aramburu. Rodolfo Walsh lo convirtió en símbolo con <em>Operación Masacre</em>. El caso conecta violencia estatal en democracia restrictiva con la tradición de los crímenes de Estado.</div>
+            </div>
+          </div>
+
+          <!-- 6. Rincón Bomba -->
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/rincon-bomba-tumbas.jpg'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1947</div>
+              <div class="corpus-slide-title">Rincón Bomba</div>
+              <div class="corpus-slide-desc">Masacre de comunidades pilagá en Formosa. Proceso judicial civil previo al de Napalpí en el mismo juzgado. Su existencia complejiza el mapa de la violencia estatal contra los pueblos originarios en el Chaco y la región chaqueña.</div>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <div class="semelin-card fade-in" style="transition-delay:0.1s;">
-        <h4>Patagonia Trágica</h4>
-        <p><span class="tag amber" style="margin-bottom:0.6rem;">1921</span></p>
-        <p style="margin-top:0.5rem;">Fusilamiento de huelguistas rurales en Santa Cruz por el ejército bajo órdenes de Héctor Benítez. La causa judicial se reabrió en 2022. Articula violencia estatal, represión al movimiento obrero y negacionismo historiográfico.</p>
-      </div>
-      <div class="semelin-card fade-in" style="transition-delay:0.2s;">
-        <h4>El Zapallar</h4>
-        <p><span class="tag amber" style="margin-bottom:0.6rem;">1933</span></p>
-        <p style="margin-top:0.5rem;">Represión de población indígena mocoví en el Chaco, apenas nueve años después de Napalpí. Informe pericial presentado en 2026. Comparte con Napalpí la estructura genocida, el silenciamiento y la lucha de las comunidades por la verdad.</p>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="juicios-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="juicios-timeline-nodes"></div>
+        </div>
       </div>
     </div>
 
-    <div class="semelin-cards" style="margin-top:1.2rem;">
-      <div class="semelin-card fade-in">
-        <h4>San Javier</h4>
-        <p><span class="tag amber" style="margin-bottom:0.6rem;">1904</span></p>
-        <p style="margin-top:0.5rem;">Masacre de huelguistas en los obrajes quebrachaleros del norte santafesino. Articula violencia empresarial, represión policial y gremialismo combativo. La causa judicial convirtió la investigación histórica en evidencia judicial.</p>
-      </div>
-      <div class="semelin-card fade-in" style="transition-delay:0.1s;">
-        <h4>José León Suárez</h4>
-        <p><span class="tag amber" style="margin-bottom:0.6rem;">1956</span></p>
-        <p style="margin-top:0.5rem;">Fusilamiento clandestino de civiles y militares peronistas tras el golpe de Estado de Aramburu. Rodolfo Walsh lo convirtió en símbolo con <em>Operación Masacre</em>. El caso conecta violencia estatal en democracia restrictiva con la tradición de los crímenes de Estado.</p>
-      </div>
-      <div class="semelin-card fade-in" style="transition-delay:0.2s;">
-        <h4>Rincón Bomba</h4>
-        <p><span class="tag amber" style="margin-bottom:0.6rem;">1947</span></p>
-        <p style="margin-top:0.5rem;">Masacre de comunidades pilagá en Formosa. Proceso judicial civil previo al de Napalpí en el mismo juzgado. Su existencia complejiza el mapa de la violencia estatal contra los pueblos originarios en el Chaco y la región chaqueña.</p>
-      </div>
-    </div>
+  </div>
+</section>
 
-    <div class="sidebar-card-inline" style="margin-top:2rem;">
-      <div class="sidebar-card-label">Políticas de memoria sin juicio</div>
-      <p style="font-size:0.92rem; line-height:1.6; color:var(--text-dim); margin-top:0.3rem;">No todos los casos cruzaron el umbral judicial. La <strong>Masacre de La Forestal</strong> (1921) —huelguistas fusilados en los obrajes quebrachaleros del norte santafesino— no tuvo juicio, pero sí impulsó políticas de memoria: investigación histórica, difusión pública y reconocimiento institucional. El caso muestra que la justicia no es la única vía de reparación simbólica, aunque su ausencia marca un límite.</p>
-    </div>
+<!-- Políticas de memoria sin juicio -->
+<section class="section" id="memoria-sin-juicio">
+  <div class="section-body">
 
-    <div class="pull" style="margin-top:3rem;">
-      <p>De la excepcionalidad al patrón: la acumulación de casos transforma la lectura de la violencia.</p>
+    <h2 class="section-num">Políticas de memoria sin juicio</h2>
+    <p>La <strong>Masacre de La Forestal</strong> (1921) —huelguistas fusilados en los obrajes quebrachaleros del norte santafesino— no tuvo juicio, pero sí impulsó políticas de memoria: investigación histórica, difusión pública y reconocimiento institucional. El caso muestra que la justicia no es la única vía de reparación simbólica, aunque su ausencia marca un límite. En 2021, se hizo un gran acto conmemorativo con participación de todas las comunas y referentes políticos, académicos y sindicales locales y nacionales.</p>
+
+    <div class="corpus-carousel" id="forestal-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="forestal-track">
+
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal-00.png'); background-position:center; background-size:contain;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Estatua a Teófilo Lafuente</div>
+              <div class="corpus-slide-desc">Estatua homenaje al primer dirigente sindical del gremio taninero ferozmente torturado, Teófilo Lafuente. Sus nietos estuvieron presentes.</div>
+            </div>
+          </div>
+
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal-01.png'); background-position:center; background-size:contain;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Daniel Yofra</div>
+              <div class="corpus-slide-desc">El dirigente de la poderosa federación aceitera Daniel Yofra estuvo presente.</div>
+            </div>
+          </div>
+
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal-02.png'); background-position:center; background-size:contain;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Mesas de debate</div>
+              <div class="corpus-slide-desc">Se hicieron mesas de debate conjugando pasado y presente en cada pueblo forestal.</div>
+            </div>
+          </div>
+
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal-04.png'); background-position:center; background-size:contain;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Mural conmemorativo</div>
+              <div class="corpus-slide-desc">Se inauguró un mural conmemorativo de las huelgas en Villa Ana, frente a las ruinas de la fábrica.</div>
+            </div>
+          </div>
+
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal-05.png'); background-position:center; background-size:contain;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Memoria polémica</div>
+              <div class="corpus-slide-desc">Durante el evento, se hicieron presentes las memorias que tensionan la interpretación del pasado.</div>
+            </div>
+          </div>
+
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal-06.jpeg'); background-position:center; background-size:contain;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Municiones de Winchester</div>
+              <div class="corpus-slide-desc">Recientemente se encontraron municiones de Winchester. Se trabaja con arqueólogos bajo la hipótesis de ser restos de un combate.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="corpus-nav-btn prev" onclick="forestalGo(-1)" aria-label="Anterior">&#8249;</button>
+      <button class="corpus-nav-btn next" onclick="forestalGo(1)" aria-label="Siguiente">&#8250;</button>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="forestal-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="forestal-timeline-nodes"></div>
+        </div>
+      </div>
     </div>
 
   </div>
@@ -823,6 +1022,161 @@ document.addEventListener('keydown', function(e) {
   if (rect.top > window.innerHeight || rect.bottom < 0) return;
   if (e.key === 'ArrowLeft') { e.preventDefault(); memoriaGo(-1); }
   if (e.key === 'ArrowRight') { e.preventDefault(); memoriaGo(1); }
+});
+
+// === Napalpí carousel (6 slides with timeline) ===
+const napalpiLabels = ['El silencio', 'Recuperar la voz', 'Juan Chico', 'El juicio', '4 condiciones', 'Genocidio'];
+let napalpiCurrent = 0;
+const napalpiTotal = 6;
+
+function napalpiGo(dir) {
+  napalpiCurrent = ((napalpiCurrent + dir) % napalpiTotal + napalpiTotal) % napalpiTotal;
+  napalpiUpdate();
+}
+
+function napalpiJumpTo(n) {
+  napalpiCurrent = n;
+  napalpiUpdate();
+}
+
+function napalpiUpdate() {
+  const track = document.getElementById('napalpi-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (napalpiCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#napalpi-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === napalpiCurrent);
+    node.classList.toggle('visited', i < napalpiCurrent);
+  });
+  const progressLine = document.getElementById('napalpi-progress-line');
+  if (progressLine) {
+    const pct = napalpiTotal > 1 ? (napalpiCurrent / (napalpiTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('napalpi-timeline-nodes');
+  if (!container) return;
+  napalpiLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { napalpiCurrent = i; napalpiUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('napalpi-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); napalpiGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); napalpiGo(1); }
+});
+
+// === Juicios carousel (6 slides with timeline) ===
+const juiciosLabels = ['S. A. Obligado', 'Patagonia', 'El Zapallar', 'San Javier', 'J. L. Suárez', 'Rincón Bomba'];
+let juiciosCurrent = 0;
+const juiciosTotal = 6;
+
+function juiciosGo(dir) {
+  juiciosCurrent = ((juiciosCurrent + dir) % juiciosTotal + juiciosTotal) % juiciosTotal;
+  juiciosUpdate();
+}
+
+function juiciosJumpTo(n) {
+  juiciosCurrent = n;
+  juiciosUpdate();
+}
+
+function juiciosUpdate() {
+  const track = document.getElementById('juicios-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (juiciosCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#juicios-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === juiciosCurrent);
+    node.classList.toggle('visited', i < juiciosCurrent);
+  });
+  const progressLine = document.getElementById('juicios-progress-line');
+  if (progressLine) {
+    const pct = juiciosTotal > 1 ? (juiciosCurrent / (juiciosTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('juicios-timeline-nodes');
+  if (!container) return;
+  juiciosLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { juiciosCurrent = i; juiciosUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('juicios-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); juiciosGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); juiciosGo(1); }
+});
+// === La Forestal carousel (6 slides with timeline) ===
+const forestalLabels = ['Lafuente', 'Yofra', 'Debate', 'Mural', 'Polémica', 'Winchester'];
+let forestalCurrent = 0;
+const forestalTotal = 6;
+
+function forestalGo(dir) {
+  forestalCurrent = ((forestalCurrent + dir) % forestalTotal + forestalTotal) % forestalTotal;
+  forestalUpdate();
+}
+
+function forestalJumpTo(n) {
+  forestalCurrent = n;
+  forestalUpdate();
+}
+
+function forestalUpdate() {
+  const track = document.getElementById('forestal-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (forestalCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#forestal-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === forestalCurrent);
+    node.classList.toggle('visited', i < forestalCurrent);
+  });
+  const progressLine = document.getElementById('forestal-progress-line');
+  if (progressLine) {
+    const pct = forestalTotal > 1 ? (forestalCurrent / (forestalTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('forestal-timeline-nodes');
+  if (!container) return;
+  forestalLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { forestalCurrent = i; forestalUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('forestal-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); forestalGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); forestalGo(1); }
 });
 </script>
 
