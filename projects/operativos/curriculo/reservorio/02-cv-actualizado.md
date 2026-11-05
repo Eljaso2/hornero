@@ -61,7 +61,7 @@ c) Juicios históricos – Masacres y genocidios
 	•	Relevamiento e investigación sobre masacres históricas contra población indígena y trabajadores: San Antonio de Obligado (1887), Patagonia (1921), Napalpí (1924), El Zapallar (1933).
 	•	Redacción de Proyecto de Ley de Comisión Bicameral Mixta para esclarecer los hechos represivos de La Patagonia (1919–1921), presentado ante el Congreso Nacional (2021).
 	•	Autor del Informe histórico de investigación para el Juicio por la Verdad de la Masacre de Napalpí (1924), presentado por la SDH ante el Juzgado Federal Nº 1 de Resistencia (Chaco) – 250 páginas.
-	•	Integrante de la Unidad Ejecutora de Sentencia (UES) del fallo histórico de la jueza Zunilda Niremperger (Juzgado Federal Nº 1 de Resistencia, Chaco), orientada a la reparación y participación indígena. Desde 2022.
+	•	Integrante de la Unidad Ejecutora de Sentencia (UES) del fallo histórico de la jueza Zunilda Niremperger (Juzgado Federal Nº 1 de Resistencia, Chaco), orientada a la reparación y participación indígena. 2022–2025.
 	•	Autor del Informe sobre la Masacre de San Antonio de Obligado (1887), presentado ante la Fiscalía Federal de Reconquista, Santa Fe – 211 páginas (2024).
 d) Violencia institucional y desapariciones en democracia
 	•	Investigación sobre el caso Iván Torres Millacura (2003), en el marco de la Mesa Integral de Búsqueda (SDH, Ministerio de Seguridad y EAAF).
@@ -106,7 +106,8 @@ Link: https://www.uni-konstanz.de/forschen/forschungseinrichtungen/zentrum-fuer-
 
 5.8 Transferencia (como investigador independiente)
 Institución: Justicia Federal de Resistencia 
-Rol: Perito Investigador designado en la causa “Unidad de Derechos Humanos s/ inicia investigación de oficio sobre Masacre de Zapallar (1933)”, Expediente FF Nº 81/14 “B”. Elaboración de Informe de análisis histórico sobre los hechos conocidos como la Masacre de Zapallar (1933), ocurrida en el entonces Territorio Nacional del Chaco.
+Rol: Perito Investigador designado en la causa “Unidad de Derechos Humanos s/ inicia investigación de oficio sobre Masacre de Zapallar (1933)”, Expediente FF Nº 81/14 “B”. Elaboración de Informe pericial de análisis histórico sobre la Masacre de El Zapallar (1933), ocurrida en el entonces Territorio Nacional del Chaco. Informe presentado e incorporado a la causa.
+Link: https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
 Período: 2026
 
 
@@ -194,7 +195,11 @@ Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-a
 	•	Jasinski, Alejandro (2012). "Ciclo de protestas obreras, revuelta y masacre en territorios de La Forestal (1918–1921). Dossier documental". Estudios del Trabajo, Nº 43/44, 1° y 2° semestre 2012, ASET. ISSN: 0327-5744
 	•	Jasinski, Alejandro (2012). "El Régimen Social de La Forestal en sus primeras décadas. Condiciones de vida en el chaco santafesino (1900–1920)". Folia Histórica del Nordeste, Nº 20, IIGHI-CONICET/UNNE, 2012. ISSN: 0325-8238
 
+	•	Jasinski, Alejandro (en evaluación). "La disciplina que supimos conseguir. Violencia empresarial y nostalgia de un enclave británico en el Chaco santafesino". Claves. Revista de Historia, Nº 23. [En evaluación]
+	•	Jasinski, Alejandro (en evaluación). "El historiador ante la justicia: problemas de la traducción entre evidencia histórica y prueba judicial". Ensamblés. Revista de la Universidad Nacional de General Sarmiento. [En evaluación]
+
 6.6 Informes Oficiales (selección)
+	•	Jasinski, Alejandro (2026). Informe pericial de análisis histórico sobre la Masacre de El Zapallar (1933) [Informe histórico]. Presentado ante el Juzgado Federal de Resistencia, Chaco. Causa "Unidad de Derechos Humanos s/ investigación de oficio sobre Masacre de El Zapallar (1933)", Expediente FF Nº 81/14 "B". https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
 	•	Jasinski, Alejandro (2024). La Masacre de San Antonio de Obligado de 1887 [Informe histórico]. Dirección Nacional de Asuntos Jurídicos en Materia de DDHH, SDH, Buenos Aires. 211 pp. Presentado ante la Fiscalía Federal de Reconquista, Santa Fe.
 	•	Jasinski, A. y Strajman, E. (2023). Informe sobre la búsqueda de Iván Eladio Torres Millacura. SDH, presentado ante el Juzgado Federal Nº 1 de Caleta Olivia y ante la Corte IDH ("Torres Millacura y Otros vs. Argentina"). 190 pp.
 	•	Jasinski, Alejandro (2021). Informe de Investigación para la causa judicial que investiga la Masacre de Napalpí de 1924. SDH, presentado ante el Juzgado Federal Nº 1 de Resistencia, Chaco. 250 pp.
@@ -307,11 +312,33 @@ Período: Enero de 2018
 Rol: Docente titular
 Actividad: Seminario de Verano (Summer School): "Empresas y trabajadores en Dictadura. Transformaciones productivas y violaciones a los derechos humanos. Aportes desde el caso argentino", Facultad de Filosofía, Letras y Ciencias Humanas, USP
 
-13.4 Países Bajos – Utrecht University (2026)
+13.4 Francia – CNRS Mondes Amériques (2026)
+Período: Octubre de 2026
+Rol: Visiting Fellow (CNRS AAP 1 Consolidation)
+Institución: CNRS – Mondes Amériques, Archivos y Anthropologie d'Amériques, París
+Investigadores anfitriones: Dr. Ernesto Bohoslavsky (Mondes Américains, CNRS) y Dra. Sabrina Melenotte (IRD)
+Actividades: Consolidación del eje de violencia empresarial dentro de la Red de Estudios sobre Masacres en América Latina; avance del artículo "Beyond the Threshold of Memory"; preparación de proyecto Horizon Europe EU-CELAC.
+
+13.5 Países Bajos – Utrecht University (2026)
 Período: 13–14 agosto (componente online) + 17–21 agosto 2026 (componente presencial)
 Rol: Lecturer
 Actividad: Summer School "Advocacy for Academic Freedom and Human Rights — Internationalization in a fragmented world". Curso Advanced Master (3 ECTS), organizado por Utrecht University – Faculty of Law, Economics and Governance, en colaboración con Ruhr University Bochum, Utrecht Network y COST Action 23149 "Democratization at Stake"
 Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-and-human-rights
+
+13.6 Francia – Université Paris Cité / URMIS (2026)
+Período: 13 de octubre de 2026
+Rol: Conferencista invitado
+Actividad: "Corporate Violence in Latin America in the 20th Century: Between Memory, History, and Justice (Argentina, Brazil, and Colombia)". Université Paris Cité, URMIS – Bâtiment Olympe de Gouges, Place Paul Ricoeur 75013, Sala 628.
+
+13.7 Francia – EHESS / Campus Condorcet (2026)
+Período: 15 de octubre de 2026
+Rol: Conferencista invitado
+Actividad: "La historiografía de las masacres frente a las demandas de las víctimas y de la justicia". EHESS, Campus Condorcet, Sala A402.
+
+13.8 Francia – Université Picardie Jules Verne, Amiens (2026)
+Período: 21–22 de octubre de 2026
+Rol: Expositor
+Actividad: Coloquio "Penser l'Amérique latine: débats transdisciplinaires. À 50 ans du coup d'État en Argentine". Co-organizado por CEHA (UPJV) y Mondes Américains (EHESS). Presentación: "«Violencia empresarial», aproximaciones a un concepto historiográfico esquivo a la luz de la última dictadura argentina".
 
 13. CONFERENCIAS, PANELES Y PARTICIPACIÓN EN EVENTOS ACADÉMICOS
 13.1 Conferencias (selección)
@@ -346,11 +373,11 @@ Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-a
 	•	"Las revueltas obreras en los pueblos forestales del Chaco santafesino". FCE-UNNE, Corrientes, noviembre de 2021.
 
 13.4 Jornadas Interescuelas de Historia (selección)
-	•	XIX Jornadas Interescuelas. UNR, Rosario, septiembre de 2024. Co-coordinador y expositor.
-	•	XVIII Jornadas Interescuelas. UNSE, Santiago del Estero, mayo de 2022. Co-coordinador y expositor.
-	•	XVII Jornadas Interescuelas Departamentos de Historia. UNCa, Catamarca, octubre de 2019. Co-coordinador, comentarista y expositor. Comentarista en presentación del libro de Laura Ortiz: "Con los vientos del Cordobazo". Ponencia: "La Forestal: un problema inacabado. Un balance de imágenes contradictorias a un siglo de las huelgas y la masacre".
-	•	XVI Jornadas Interescuelas Departamentos de Historia. FH-UNMdP, Mar del Plata, agosto de 2017. Co-coordinador y expositor. Mesa: "Escenario de conflicto: historias del capital y del trabajo en el Siglo XX argentino", coordinada por Copani, Andrea; Jasinski, Alejandro; Nassif, Silvia y Peláez, Pablo.
-	•	XV Jornadas Interescuelas. UNPSJB (Patagonia San Juan Bosco), Comodoro Rivadavia, 2015. Co-coordinador, comentarista y expositor.
+	•	XIX Jornadas Interescuelas. UNR, Rosario, septiembre de 2024. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates" y expositor.
+	•	XVIII Jornadas Interescuelas. UNSE, Santiago del Estero, mayo de 2022. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates" y expositor.
+	•	XVII Jornadas Interescuelas Departamentos de Historia. UNCa, Catamarca, octubre de 2019. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates", comentarista y expositor. Comentarista en presentación del libro de Laura Ortiz: "Con los vientos del Cordobazo". Ponencia: "La Forestal: un problema inacabado. Un balance de imágenes contradictorias a un siglo de las huelgas y la masacre".
+	•	XVI Jornadas Interescuelas Departamentos de Historia. FH-UNMdP, Mar del Plata, agosto de 2017. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates" y expositor.
+	•	XV Jornadas Interescuelas. UNPSJB (Patagonia San Juan Bosco), Comodoro Rivadavia, 2015. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates", comentarista y expositor.
 	•	Coloquio de Historia Latinoamericana 'América Latina hoy: conflictos, luchas y movimientos'. Cátedra Historia de América III B, FFyL-UBA / UBACYT, noviembre de 2013. Expositor.
 	•	XIV Jornadas Interescuelas Departamentos de Historia. FFyL-UNCuyo, Mendoza, octubre de 2013. Co-coordinador y expositor. Ponencia: "La vuelta al trabajo, ¿la vuelta al sindicato? Los obreros de la forestal y la reapertura de fábricas tras la masacre de 1921". Publicada en Actas ISBN: 978-950-774-250-7.
 	•	XII Jornadas Interescuelas Departamentos de Historia. FaHu-CRUB-UNCo, Bariloche, octubre de 2009. Ponencia: "En busca del mundo ypefiano perdido. La experiencia de la UTD-Gral Mosconi (Salta)". Publicada en CD de Actas ISBN: 978-987-604-153-9.
@@ -464,8 +491,9 @@ Portugués: Lectura avanzada – Tres niveles aprobados, Departamento de Lenguas
 Ruso: A2 – Tres años cursados y aprobados en el Centro Cultural Sábato (UBA). Certificado avalado por la Casa de Rusia / Centro de Idiomas Esperanto. Retomó clases de perfeccionamiento (2017–).
 
 18. ACTIVIDADES FUTURAS CONFIRMADAS
-	•	Coloquio Internacional de Historiadores, Berlín, Alemania, 19 de enero de 2027.
-	•	XX Jornadas Interescuelas Departamentos de Historia, Universidad Nacional de Río Cuarto, Río Cuarto, Córdoba, 2026.
+	•	Coloquio Internacional de Historiadores. Lateinamerika-Institut, Freie Universität Berlin (LAI-FUB), 19 de enero de 2027.
+	•	Seminario de Maestría, Universidad de la República (UDELAR), Montevideo, Uruguay, mayo de 2027. [Datos a confirmar]
+	•	XX Jornadas Interescuelas Departamentos de Historia. UNRC, Río Cuarto, Córdoba, 2026. Coordinador de la Mesa 16: "Conflicto capital-trabajo" y expositor.
 
 Nota: Este es el CV Maestro completo. Para presentaciones específicas (CONICET, SIGEVA, beca, concurso, perfil académico internacional), se elaboran versiones abreviadas seleccionando las secciones relevantes.
-Última actualización: Febrero de 2026
+Última actualización: Noviembre de 2026
