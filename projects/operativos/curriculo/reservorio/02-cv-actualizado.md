@@ -106,7 +106,7 @@ Link: https://www.uni-konstanz.de/forschen/forschungseinrichtungen/zentrum-fuer-
 
 5.8 Transferencia (como investigador independiente)
 Institución: Justicia Federal de Resistencia 
-Rol: Perito Investigador designado en la causa “Unidad de Derechos Humanos s/ inicia investigación de oficio sobre Masacre de Zapallar (1933)”, Expediente FF Nº 81/14 “B”. Elaboración de Informe pericial de análisis histórico sobre la Masacre de El Zapallar (1933), ocurrida en el entonces Territorio Nacional del Chaco. Informe presentado e incorporado a la causa.
+Rol: Perito Investigador designado en la causa “Unidad de Derechos Humanos s/ inicia investigación de oficio sobre Masacre de Zapallar (1933)”, Expediente FF Nº 81/14 “B”. Elaboración de “Informe pericial histórico para la Justicia Federal de Resistencia. Masacre en El Zapallar (Chaco, 1933)”, 123 pp. Informe presentado e incorporado a la causa.
 Link: https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
 Período: 2026
 
@@ -200,7 +200,7 @@ Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-a
 	•	Jasinski, Alejandro (en evaluación). "El historiador ante la justicia: problemas de la traducción entre evidencia histórica y prueba judicial". Ensamblés. Revista de la Universidad Nacional de General Sarmiento. [En evaluación]
 
 6.6 Informes Oficiales (selección)
-	•	Jasinski, Alejandro (2026). Informe pericial de análisis histórico sobre la Masacre de El Zapallar (1933) [Informe histórico]. Presentado ante el Juzgado Federal de Resistencia, Chaco. Causa "Unidad de Derechos Humanos s/ investigación de oficio sobre Masacre de El Zapallar (1933)", Expediente FF Nº 81/14 "B". https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
+	•	Jasinski, Alejandro (2026). “Informe pericial histórico para la Justicia Federal de Resistencia. Masacre en El Zapallar (Chaco, 1933)” [Informe histórico]. 123 pp. Presentado ante el Juzgado Federal de Resistencia, Chaco. Causa "Unidad de Derechos Humanos s/ investigación de oficio sobre Masacre de El Zapallar (1933)", Expediente FF Nº 81/14 "B". https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
 	•	Jasinski, Alejandro (2024). La Masacre de San Antonio de Obligado de 1887 [Informe histórico]. Dirección Nacional de Asuntos Jurídicos en Materia de DDHH, SDH, Buenos Aires. 211 pp. Presentado ante la Fiscalía Federal de Reconquista, Santa Fe.
 	•	Jasinski, A. y Strajman, E. (2023). Informe sobre la búsqueda de Iván Eladio Torres Millacura. SDH, presentado ante el Juzgado Federal Nº 1 de Caleta Olivia y ante la Corte IDH ("Torres Millacura y Otros vs. Argentina"). 190 pp.
 	•	Jasinski, Alejandro (2021). Informe de Investigación para la causa judicial que investiga la Masacre de Napalpí de 1924. SDH, presentado ante el Juzgado Federal Nº 1 de Resistencia, Chaco. 250 pp.
