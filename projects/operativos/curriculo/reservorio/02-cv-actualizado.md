@@ -117,6 +117,7 @@ Docente Titular – Procesos Sociales en América Latina
 Programa: Maestría en Estudios Latinoamericanos del Trabajo, FFyL-UBA
 Cotitular: Prof. Pablo Volkind
 Período: 2024–presente
+Segunda cohorte: agosto–octubre 2027
 Perfil UBA: https://posgrado.filo.uba.ar/jasinski-alejandro
 
 Docente Asistente – Historia del Movimiento Obrero Argentino
@@ -492,7 +493,7 @@ Ruso: A2 – Tres años cursados y aprobados en el Centro Cultural Sábato (UBA)
 
 18. ACTIVIDADES FUTURAS CONFIRMADAS
 	•	Coloquio Internacional de Historiadores. Lateinamerika-Institut, Freie Universität Berlin (LAI-FUB), 19 de enero de 2027.
-	•	Seminario de Maestría, Universidad de la República (UDELAR), Montevideo, Uruguay, mayo de 2027. [Datos a confirmar]
+	•	Seminario intensivo (20 hs). Maestría en Historia, Facultad de Humanidades, Universidad de la República (UDELAR), Montevideo, Uruguay, mayo de 2027.
 	•	XX Jornadas Interescuelas Departamentos de Historia. UNRC, Río Cuarto, Córdoba, 2026. Coordinador de la Mesa 16: "Conflicto capital-trabajo" y expositor.
 
 Nota: Este es el CV Maestro completo. Para presentaciones específicas (CONICET, SIGEVA, beca, concurso, perfil académico internacional), se elaboran versiones abreviadas seleccionando las secciones relevantes.
