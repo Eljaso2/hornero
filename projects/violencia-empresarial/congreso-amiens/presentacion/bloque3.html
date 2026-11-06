@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es" class="spoke-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloque 3 — Conclusiones</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   SHARED STYLES
+   ============================================ */
+:root {
+  --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+  --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+  --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+  --disp: 'Archivo Expanded', 'Archivo', sans-serif;
+  --body: 'Archivo', -apple-system, sans-serif;
+  --sans: 'Archivo', -apple-system, sans-serif;
+  --max-w: 1100px; --pad-x: clamp(1.5rem, 4vw, 3rem); --nav-h: 5rem;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+    --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+    --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+    --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+    --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+  }
+}
+:root[data-theme="dark"] { --ground:#16120F; --surface:#221D19; --surface-2:#2D2722; --text:#DDD5C8; --text-dim:#A89B8A; --muted:#6E6256; --accent:#A8412B; --accent-glow:rgba(168,65,43,.15); --amber:#C48A3A; --amber-dim:rgba(196,138,58,.12); --rule:#3A332D; --rule-light:rgba(58,51,45,.5); }
+:root[data-theme="light"] { --ground:#F5F0E8; --surface:#EDE6DB; --surface-2:#E3DACE; --text:#2A221A; --text-dim:#6B5E4F; --muted:#9E9080; --accent:#8F3220; --accent-glow:rgba(143,50,32,.08); --amber:#A06E20; --amber-dim:rgba(160,110,32,.08); --rule:#D4CABB; --rule-light:rgba(212,202,187,.6); }
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html.spoke-page body{min-height:100vh;overflow-y:auto}
+body{font-family:var(--body);font-size:1.04rem;line-height:1.78;color:var(--text);background:var(--ground);-webkit-font-smoothing:antialiased;margin:0;border:0}
+::selection{background:var(--accent);color:#fff}
+.progress{position:fixed;top:0;left:0;height:3px;z-index:100;background:var(--accent);width:0%;transition:width .1s linear}
+.nav{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(22,18,15,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background .3s ease,backdrop-filter .3s ease}
+.nav.over-home,.nav.over-section{background:transparent;backdrop-filter:none}
+.nav.over-section .nav-links a,.nav.over-section .nav-brand,.nav.over-section .nav-mark,.nav.over-section .nav-t1,.nav.over-section .nav-t2{color:#fff}
+.nav.over-section .nav-mark{border-color:rgba(255,255,255,.5)}
+.nav.over-section .nav-links a::before{color:rgba(255,255,255,.3)}
+.nav.over-section .theme-toggle{color:#fff}
+@media(prefers-color-scheme:light){.nav{background:rgba(245,240,232,.9)}.nav.over-home,.nav.over-section{background:transparent;backdrop-filter:none}}
+:root[data-theme="light"] .nav{background:rgba(245,240,232,.9)}:root[data-theme="light"] .nav.over-home,:root[data-theme="light"] .nav.over-section{background:transparent;backdrop-filter:none}
+:root[data-theme="dark"] .nav{background:rgba(22,18,15,.85)}:root[data-theme="dark"] .nav.over-home,:root[data-theme="dark"] .nav.over-section{background:transparent;backdrop-filter:none}
+.nav-inner{margin:0 auto;padding:.6rem var(--pad-x);display:flex;justify-content:space-between;align-items:center}
+.nav-brand{color:var(--text);text-decoration:none;flex-shrink:0;display:flex;align-items:center;gap:.65rem}
+.nav-mark{display:grid;place-items:center;width:2.8rem;height:2.8rem;border:1.5px solid #5a5a5a;font-family:var(--disp);font-weight:800;font-size:.7rem;letter-spacing:-.5px;color:#3a3a3a;line-height:1;flex:none}
+.nav-label{display:flex;flex-direction:column;gap:.1rem}
+.nav-t1{font-family:var(--disp);font-weight:800;font-size:15px;letter-spacing:.01em;line-height:1;color:#3a3a3a}
+.nav-t2{font-size:11px;letter-spacing:.08em;font-weight:700;color:#4a4a4a;line-height:1;margin-top:5px}
+.nav-links{display:flex;align-items:center;gap:0}
+.nav-links a{font-family:var(--body);font-size:12.5px;text-transform:uppercase;letter-spacing:.15em;font-weight:700;color:#3a3a3a;text-decoration:none;padding:.4rem 0;transition:color .2s;white-space:nowrap}
+.nav-links a+a::before{content:'|';margin-right:1rem;margin-left:.5rem;color:var(--rule)}
+.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+.nav-right{display:flex;align-items:center;gap:.8rem;flex-shrink:0}
+.theme-toggle{background:none;border:1px solid var(--rule);border-radius:6px;color:var(--text-dim);cursor:pointer;padding:.3rem .5rem;font-size:.85rem;line-height:1;font-family:var(--body);flex-shrink:0}
+.theme-toggle:hover{color:var(--accent);border-color:var(--accent)}
+.grain-overlay{position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.05;mix-blend-mode:overlay}
+.grain-overlay svg{width:100%;height:100%}
+.section-cover{position:relative;height:100vh;display:flex;padding-top:var(--nav-h);margin-bottom:0;overflow:hidden;border:none}
+.section-cover-bg{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat}
+.section-cover-inner{position:relative;z-index:1;padding-top:30vh;padding-bottom:2rem;padding-left:var(--pad-x);padding-right:var(--pad-x);max-width:var(--max-w);margin:0 auto;width:100%}
+.section-cover .section-num{margin-bottom:0;color:#fff;font-size:clamp(2rem,4.6vw,3.7rem);line-height:1;letter-spacing:-.02em}
+.section-intro{font-size:clamp(1.05rem,1.8vw,1.4rem);line-height:1.6;color:rgba(255,255,255,.85);max-width:none;margin-top:1.5rem}
+.section{padding:0;min-height:100vh;scroll-margin-top:5rem;padding-top:4rem}
+.section-cover+.section{border-top:2px solid var(--rule);margin-top:0}
+.section-body{padding:3rem var(--pad-x) 5rem;max-width:var(--max-w);margin:0 auto}
+.section-label{font-family:var(--disp);font-size:15px;text-transform:uppercase;letter-spacing:.22em;font-weight:800;color:var(--accent);margin-bottom:.5rem}
+.section-num{font-family:var(--disp);font-weight:800;font-size:clamp(2.4rem,4vw,3.4rem);letter-spacing:-.012em;line-height:1.1;color:var(--text);margin-bottom:1.5rem}
+.section h3{font-family:var(--disp);font-weight:700;font-size:1.28rem;color:var(--text);margin-bottom:1rem;line-height:1.2}
+.section p{max-width:80ch;margin-bottom:1.2rem}
+.sidebar-card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:1.4rem;margin:2rem 0}
+.sidebar-card-label{font-family:var(--body);font-size:10.5px;text-transform:uppercase;letter-spacing:.22em;font-weight:700;color:var(--amber);margin-bottom:.6rem}
+.sidebar-card p{font-size:13px;line-height:1.62;color:var(--text-dim)}
+.pull{border-left:3px solid var(--accent);padding-left:1.4rem;margin:2.5rem 0;max-width:44ch}
+.pull p{font-family:var(--disp);font-weight:700;font-size:clamp(1.4rem,2.2vw,1.85rem);line-height:1.32;color:var(--text);letter-spacing:-.012em}
+.pull cite{display:block;margin-top:.6rem;font-family:var(--body);font-size:10.5px;letter-spacing:.22em;color:var(--muted);font-weight:600;text-transform:uppercase}
+.tag{display:inline-block;font-family:var(--body);font-size:10px;text-transform:uppercase;letter-spacing:.18em;font-weight:700;padding:.2rem .55rem;border-radius:3px;background:var(--accent-glow);color:var(--accent);border:1px solid rgba(168,65,43,.2)}
+.tag.amber{background:var(--amber-dim);color:var(--amber);border-color:rgba(196,138,58,.2)}
+/* Tension box */
+.tension-box{margin:2.5rem 0;padding:2rem;background:var(--surface);border:2px solid var(--amber);border-radius:8px;position:relative}
+.tension-box::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--amber);border-radius:8px 8px 0 0}
+.tension-label{font-family:var(--disp);font-weight:800;font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--amber);margin-bottom:.8rem}
+.tension-box p{font-size:1rem;line-height:1.7;color:var(--text);max-width:none}
+.tension-box .accent-text{color:var(--accent);font-weight:600}
+/* Condition cards */
+.condition-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin:2rem 0}
+@media(max-width:768px){.condition-cards{grid-template-columns:1fr}}
+.condition-card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:1.6rem;position:relative;overflow:hidden}
+.condition-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--accent)}
+.condition-card .cond-num{font-family:var(--disp);font-weight:800;font-size:2rem;color:var(--accent);line-height:1;margin-bottom:.5rem}
+.condition-card h4{font-family:var(--disp);font-weight:700;font-size:1.1rem;color:var(--text);margin-bottom:.6rem;line-height:1.2}
+.condition-card p{font-size:.9rem;line-height:1.6;color:var(--text-dim);margin-bottom:0}
+html.spoke-page::-webkit-scrollbar{width:6px}
+html.spoke-page::-webkit-scrollbar-thumb{background:var(--rule);border-radius:3px}
+html.spoke-page::-webkit-scrollbar-track{background:transparent}
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.fade-in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+@media(max-width:600px){.section-body{padding:2rem 1.2rem 3rem}.nav-links{display:none}}
+
+/* ============ PRESENTATION-SPECIFIC ============ */
+#bloque3{padding-top:0!important;margin-top:-4px!important;border-top:none!important;position:relative;z-index:1}
+#bloque3 .section-cover-bg{top:-4px!important;bottom:-4px!important}
+.section-cover+.section-cover{margin-top:0;border-top:none}
+.section-cover+*{background:var(--ground)}
+.section-cover+.split-toc,.section-cover+*>.split-toc:first-child{background:transparent}
+.split-toc-wrap{background:var(--ground);padding:6rem 0 0}
+.split-toc{display:grid;gap:2.5rem;grid-template-columns:180px 1fr;align-items:start;max-width:calc(var(--max-w) + 200px);margin:0 auto;padding:0 var(--pad-x)}
+.toc-section{position:sticky;top:6rem;border-right:1px solid var(--rule);padding-right:1.2rem;z-index:2;background:var(--ground)}
+.toc-section-link{display:block;font-family:var(--body);font-size:.88rem;color:var(--muted);text-decoration:none;padding:.4rem 0 .4rem .8rem;border-left:2px solid transparent;margin-left:-1px;transition:color .2s,border-color .2s;line-height:1.4}
+.toc-section-link:hover{color:var(--text)}
+.toc-section-link.active{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+.toc-content{min-width:0}
+.toc-content p{max-width:none}
+.toc-content .section{padding-top:2rem;min-height:auto}
+.toc-content .section-body{padding-top:1rem}
+@media(max-width:900px){.split-toc{grid-template-columns:1fr}.toc-section{display:none}}
+
+/* Cierre section */
+.cierre-section{padding:4rem 0 6rem;text-align:center;max-width:var(--max-w);margin:0 auto;padding-left:var(--pad-x);padding-right:var(--pad-x)}
+.cierre-question{font-family:var(--disp);font-weight:800;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;color:var(--accent);letter-spacing:-.02em;margin:1.5rem 0}
+.cierre-text{font-size:1.1rem;line-height:1.7;color:var(--text);max-width:60ch;margin:0 auto 1.5rem}
+.cierre-thanks{font-family:var(--disp);font-weight:800;font-size:clamp(1.8rem,3.5vw,2.8rem);color:var(--text);letter-spacing:-.02em;margin-top:3rem}
+</style>
+</head>
+<body>
+
+<div class="grain-overlay" aria-hidden="true">
+  <svg><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <span class="nav-mark">VE</span>
+      <span class="nav-label">
+        <span class="nav-t1">Violencia Empresarial</span>
+        <span class="nav-t2">Amiens · 21–22 de octubre</span>
+      </span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="bloque1.html">La empiria</a>
+        <a href="bloque2.html">El concepto</a>
+        <a href="bloque3.html" class="active">Conclusiones</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Cambiar tema">&#9728;</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== BLOQUE 3 — COVER ==================== -->
+<div class="section-cover" id="bloque3" style="padding-top:0 !important; margin-top:-4px !important; border-top:none;">
+  <div class="section-cover-bg" style="background-image:url('img/conclusiones-cover.jpg'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:auto; padding-bottom:3rem; display:flex; flex-direction:column; justify-content:flex-end; min-height:calc(100vh - var(--nav-h)); background:linear-gradient(to top, rgba(15,18,16,0.85) 0%, rgba(15,18,16,0.4) 50%, transparent 100%);">
+    <span class="tag" style="margin-bottom:1rem;">Bloque 3</span>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">Conclusiones</h1>
+    <p class="section-intro" style="max-width:60ch;">Hacia una definición operativa de «violencia empresarial»</p>
+    <div style="margin-top:2rem;">
+      <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
+      <a href="#tension" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0;">Hacia una definición operativa</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== CONTENT (no split-toc) ==================== -->
+<div style="background:var(--ground); padding:6rem 0 0;">
+<div style="max-width:var(--max-w); margin:0 auto; padding:0 var(--pad-x);">
+
+<section class="section" id="tension" style="padding-top:0;">
+  <div class="section-body" style="padding-top:0;">
+
+    <h2 class="section-num">Hacia una definición operativa de «violencia empresarial»</h2>
+
+    <div class="tension-box">
+      <div class="tension-label">Hacia una definición operativa de «violencia empresarial»</div>
+      <p>Se propone la <span class="accent-text">«violencia empresarial»</span> como una <strong>categoría analítica intermedia</strong> que conecta la escala micro del taller y el obraje con la escala macro del Estado y la acumulación de capital. Una categoría que tiene historicidad, variabilidad y un umbral políticamente contingente.</p>
+    </div>
+
+    <p style="margin-bottom:0;"></p>
+
+    <div style="margin:2.5rem 0;">
+      <h3 style="font-family:var(--disp); font-weight:700; font-size:1.3rem; color:var(--text); margin-bottom:1.2rem;">Cuatro desplazamientos necesarios</h3>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.2rem;">
+
+        <div style="background:var(--surface); border:1px solid var(--rule); border-radius:8px; padding:1.6rem; position:relative; overflow:hidden;">
+          <div style="position:absolute; top:0; left:0; right:0; height:4px; background:var(--accent);"></div>
+          <div style="font-family:var(--disp); font-weight:800; font-size:2rem; color:var(--accent); line-height:1; margin-bottom:0.5rem;">1</div>
+          <h4 style="font-family:var(--disp); font-weight:700; font-size:1.1rem; color:var(--text); margin-bottom:0.6rem; line-height:1.2;">De la «complicidad» a la «responsabilidad», de la responsabilidad a la «violencia empresarial»</h4>
+          <p style="font-size:0.9rem; line-height:1.6; color:var(--text-dim); margin:0;">El tránsito conceptual desde la figura penal accesoria hacia una categoría que reconoce la autonomía e iniciativa propia del actor empresarial.</p>
+        </div>
+
+        <div style="background:var(--surface); border:1px solid var(--rule); border-radius:8px; padding:1.6rem; position:relative; overflow:hidden;">
+          <div style="position:absolute; top:0; left:0; right:0; height:4px; background:var(--accent);"></div>
+          <div style="font-family:var(--disp); font-weight:800; font-size:2rem; color:var(--accent); line-height:1; margin-bottom:0.5rem;">2</div>
+          <h4 style="font-family:var(--disp); font-weight:700; font-size:1.1rem; color:var(--text); margin-bottom:0.6rem; line-height:1.2;">De la «violencia empresarial» cuando no ocurre bajo dictaduras o conflictos armados</h4>
+          <p style="font-size:0.9rem; line-height:1.6; color:var(--text-dim); margin:0;">La violencia empresarial no se limita a regímenes dictatoriales o contextos de guerra civil: existe también bajo democracias formales, articulando coerción y consenso.</p>
+        </div>
+
+      </div>
+
+      <p style="font-size:1.05rem; line-height:1.75; color:var(--text); max-width:70ch; margin:2rem 0; font-weight:600;">Lo que la última dictadura nos enseña es la existencia de un fenómeno con nombre propio: la <strong style="color:var(--accent);">«violencia empresarial»</strong> en sus formas extremas, de combinación con las prácticas legales e ilegales de la represión estatal, pero también de prácticas autónomas.</p>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.2rem;">
+
+        <div style="background:var(--surface); border:1px solid var(--rule); border-radius:8px; padding:1.6rem; position:relative; overflow:hidden;">
+          <div style="position:absolute; top:0; left:0; right:0; height:4px; background:var(--accent);"></div>
+          <div style="font-family:var(--disp); font-weight:800; font-size:2rem; color:var(--accent); line-height:1; margin-bottom:0.5rem;">3</div>
+          <h4 style="font-family:var(--disp); font-weight:700; font-size:1.1rem; color:var(--text); margin-bottom:0.6rem; line-height:1.2;">De la «violencia empresarial» cuando no es extrema</h4>
+          <p style="font-size:0.9rem; line-height:1.6; color:var(--text-dim); margin:0;">La violencia empresarial excede la violencia física abierta o extrema: abarca modalidades laborales, silentes, ecológicas, estructurales y culturales inseparables del proceso de acumulación.</p>
+        </div>
+
+        <div style="background:var(--surface); border:1px solid var(--rule); border-radius:8px; padding:1.6rem; position:relative; overflow:hidden;">
+          <div style="position:absolute; top:0; left:0; right:0; height:4px; background:var(--accent);"></div>
+          <div style="font-family:var(--disp); font-weight:800; font-size:2rem; color:var(--accent); line-height:1; margin-bottom:0.5rem;">4</div>
+          <h4 style="font-family:var(--disp); font-weight:700; font-size:1.1rem; color:var(--text); margin-bottom:0.6rem; line-height:1.2;">De un sujeto en el que no se personifica la iniciativa de la violencia</h4>
+          <p style="font-size:0.9rem; line-height:1.6; color:var(--text-dim); margin:0;">El empresario como actor social asociado a la racionalidad, la modernización o el progreso: un sujeto en el que el pensamiento hegemónico no suele reconocer la iniciativa de la violencia.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="pull">
+      <p>Lo que propongo al pensar un esquema sobre la violencia empresarial, en definitiva, es combatir la excesiva preocupación por el consenso en el sistema hegemónico actual y contribuir a reconocer que, más allá de sus formas especialmente virulentas y las sensibilidades propias de cada época y espacio, esta violencia es un fenómeno complejo que existe sin solución de continuidad desde los orígenes de las formas de producción capitalistas hasta hoy.</p>
+    </div>
+
+  </div>
+</section>
+
+</div>
+</div>
+
+<!-- ==================== SCRIPTS ==================== -->
+<script>
+const progress = document.getElementById('progress');
+function updateProgress() {
+  const scrollTop = window.scrollY;
+  const scrollHeight = document.documentElement.scrollHeight;
+  const clientHeight = window.innerHeight;
+  const pct = (scrollTop / (scrollHeight - clientHeight)) * 100;
+  progress.style.width = Math.min(pct, 100) + '%';
+}
+window.addEventListener('scroll', updateProgress, { passive: true });
+
+const nav = document.getElementById('nav');
+function updateNavBg() {
+  const sectionCovers = document.querySelectorAll('.section-cover');
+  const navH = nav.offsetHeight;
+  let overSection = false;
+  sectionCovers.forEach(sc => {
+    const r = sc.getBoundingClientRect();
+    if (r.top < navH && r.bottom > 0) overSection = true;
+  });
+  nav.classList.toggle('over-section', overSection);
+}
+window.addEventListener('scroll', updateNavBg, { passive: true });
+updateNavBg();
+
+const fadeEls = document.querySelectorAll('.fade-in');
+if (fadeEls.length) {
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
+}
+
+const tocLinks = document.querySelectorAll('.toc-section-link');
+const tocSections = document.querySelectorAll('.toc-content .section');
+function updateToc() {
+  let current = '';
+  tocSections.forEach(s => {
+    const r = s.getBoundingClientRect();
+    if (r.top <= 200) current = s.id;
+  });
+  tocLinks.forEach(l => {
+    l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+  });
+}
+window.addEventListener('scroll', updateToc, { passive: true });
+updateToc();
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+function toggleTheme() {
+  const root = document.documentElement;
+  const current = root.getAttribute('data-theme');
+  const btn = document.getElementById('themeBtn');
+  if (current === 'dark') { root.removeAttribute('data-theme'); if (btn) btn.innerHTML = '&#9728;'; }
+  else if (current === 'light') { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  else {
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) { root.setAttribute('data-theme', 'light'); if (btn) btn.innerHTML = '&#9728;'; }
+    else { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  }
+  try { localStorage.setItem('theme', root.getAttribute('data-theme') || 'system'); } catch(e) {}
+}
+(function() {
+  try {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
+    else if (saved === 'light') { document.documentElement.setAttribute('data-theme', 'light'); }
+    else { document.documentElement.removeAttribute('data-theme'); }
+  } catch(e) {}
+})();
+if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+  const btn = document.getElementById('themeBtn');
+  if (btn) btn.innerHTML = '&#9790;';
+}
+</script>
+
+</body>
+</html>

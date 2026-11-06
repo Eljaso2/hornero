@@ -1,7 +1,7 @@
 # Emails del Seminario Historia del Norte de Santa Fe
 
 > Listado de emails extraído de la hoja "5. Mails" del archivo `temas_investigacion_140.xlsx`
-> Total: 162 emails
+> Total: 165 emails
 
 ---
 
@@ -167,3 +167,8 @@ guillesanchezmorzan@gmail.com
 raulrossi2002@gmail.com
 43jariso@gmail.com
 mariaforlin987@gmail.com
+olivialore@hotmail.com
+didieragustin@gmail.com
+paojh.mart@gmail.com
+matias.diasrrll@gmail.com
+francisco.rodriguez.rrll@gmail.com

@@ -308,29 +308,33 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .corpus-viewport { overflow: hidden; }
 .corpus-track { display: flex; width: 100%; transition: transform 0.5s ease; }
 .corpus-slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr 1fr; min-height: 420px; }
-#corpus-carousel .corpus-slide { grid-template-columns: 1fr !important; min-height: auto; }
-#corpus-carousel .corpus-slide-img { min-height: 0; aspect-ratio: 1/1; width: 100%; position: relative; }
-#corpus-carousel .corpus-slide-year { position: absolute; bottom: 0.8rem; left: 1.2rem; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,0.7); font-size: clamp(2rem, 4vw, 3rem); z-index: 2; margin-bottom: 0; }
-#corpus-carousel .corpus-slide-text { padding: 1rem 1.5rem; }
+#corpus-carousel .corpus-slide { grid-template-columns: 1fr !important; grid-template-rows: 40vh auto; min-height: auto; }
+#corpus-carousel .slide-overlay { grid-template-rows: 1fr; min-height: 75vh; position: relative; }
+#corpus-carousel .slide-overlay .corpus-slide-text { position: relative; z-index: 2; margin-top: auto; align-self: flex-end; background: rgba(22,18,15,0.82); backdrop-filter: blur(4px); border-radius: 0; }
+#corpus-carousel .slide-text-top .corpus-slide-text { margin-top: 0; align-self: flex-start; }
+#corpus-carousel .slide-overlay .corpus-slide-desc { color: rgba(255,255,255,0.88); }
+#corpus-carousel .slide-overlay .corpus-slide-title { color: var(--amber); }
+#corpus-carousel .slide-overlay .corpus-slide-year { position: absolute; top: 1rem; right: 1.5rem; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,0.7); font-size: clamp(2rem, 4vw, 3rem); z-index: 2; margin-bottom: 0; letter-spacing: normal; text-transform: none; }
+#corpus-carousel .slide-text-top.slide-overlay .corpus-slide-year { top: auto; bottom: 1rem; }
+#corpus-carousel .corpus-slide-img { min-height: 0; width: 100%; position: relative; background-size: contain; background-color: var(--surface); }
 #corpus-carousel .corpus-slide-title { font-size: clamp(1rem, 1.5vw, 1.2rem); margin-bottom: 0.4rem; }
-#corpus-carousel .corpus-slide-desc { font-size: 0.85rem; line-height: 1.55; max-width: none; }
 .corpus-slide.text-only { grid-template-columns: 1fr; min-height: auto; }
 @media (max-width: 768px) { .corpus-slide { grid-template-columns: 1fr; min-height: auto; } }
 .corpus-slide-img { background-size: cover; background-position: center; background-repeat: no-repeat; min-height: 300px; position: relative; }
 .corpus-slide-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(22,18,15,0.3), transparent); }
-.corpus-slide-text { display: flex; flex-direction: column; justify-content: flex-start; padding: 2rem 2.5rem; }
-.text-only .corpus-slide-text { padding: 1.5rem 2rem 0.3rem; }
-#morfologia-carousel .text-only .corpus-slide-text { padding: 1.5rem 2rem 0.3rem; }
+.corpus-slide-text { display: flex; flex-direction: column; justify-content: flex-start; padding: 1rem 1.5rem 0.5rem; }
+.text-only .corpus-slide-text { padding: 1rem 1.5rem 0.5rem; }
+#morfologia-carousel .text-only .corpus-slide-text { padding: 1rem 1.5rem 0.5rem; }
 .corpus-slide-text > .sidebar-card-inline,
 .corpus-slide-text > .sidebar-card { margin-top: auto; }
 .corpus-slide-year { font-family: var(--disp); font-weight: 800; font-size: clamp(2.5rem, 5vw, 3.5rem); color: var(--accent); line-height: 1; margin-bottom: 0.5rem; }
-.corpus-slide-title { font-family: var(--body); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); line-height: 1.2; margin-bottom: 0.35rem; }
-.corpus-slide-desc { font-size: 0.92rem; line-height: 1.65; color: var(--text-dim); max-width: 50ch; }
+.corpus-slide-title { font-family: var(--body); font-size: clamp(1rem, 1.5vw, 1.2rem); text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); line-height: 1.2; margin-bottom: 0.4rem; }
+.corpus-slide-desc { font-size: 0.95rem; line-height: 1.55; color: var(--text-dim); max-width: none; }
 .corpus-slide-badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.2rem 0.5rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); margin-bottom: 0.8rem; }
 
 /* Interactive map slide — full width, no text panel */
 .mapa-full { grid-template-columns: 1fr !important; }
-.mapa-interactive { position: relative; min-height: 420px; overflow: hidden; cursor: grab; background: var(--surface-2); }
+.mapa-interactive { position: relative; min-height: 75vh; overflow: hidden; cursor: grab; background: var(--surface-2); }
 .mapa-interactive:active { cursor: grabbing; }
 .mapa-interactive img { position: absolute; top: 0; left: 0; max-width: none; max-height: none; transform-origin: 0 0; transition: none; user-select: none; -webkit-user-drag: none; }
 
@@ -341,6 +345,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 #apuntes-carousel .corpus-track { align-items: flex-start; }
 #apuntes-carousel .corpus-slide { min-height: auto; }
 #apuntes-carousel { min-height: 0; }
+#apuntes-carousel .corpus-viewport { max-height: 40vh; overflow-y: auto; }
 
 /* Corpus timeline nav */
 .corpus-timeline-nav { padding: 1.2rem 2.5rem 1.5rem; }
@@ -431,10 +436,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">Masacres en la historia argentina: estudios y morfologías</h1>
     <div style="margin-top:2rem;">
       <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
-      <a href="#casos" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">a) Casos históricos</a>
-      <a href="#morfologia" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">b) Morfología</a>
-      <a href="#apuntes" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">c) Apuntes conceptuales</a>
-      <a href="#historiografia" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; transition:color 0.2s;">d) La historiografía argentina</a>
+      <a href="#casos" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">Casos históricos</a>
+      <a href="#morfologia" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">Morfología</a>
+      <a href="#apuntes" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; transition:color 0.2s;">Apuntes conceptuales</a>
     </div>
   </div>
 </div>
@@ -443,10 +447,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 <div class="split-toc-wrap">
 <div class="split-toc">
   <nav class="toc-section" id="toc-b1">
-    <a href="#casos" class="toc-section-link active">a) Casos históricos</a>
-    <a href="#morfologia" class="toc-section-link">b) Morfología</a>
-    <a href="#apuntes" class="toc-section-link">c) Apuntes conceptuales</a>
-    <a href="#historiografia" class="toc-section-link">d) La historiografía argentina</a>
+    <a href="#casos" class="toc-section-link active">Casos históricos</a>
+    <a href="#morfologia" class="toc-section-link">Morfología</a>
+    <a href="#apuntes" class="toc-section-link">Apuntes conceptuales</a>
   </nav>
   <div class="toc-content">
 
@@ -454,7 +457,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 <section class="section" id="casos">
   <div class="section-body" style="padding-top:0;">
 
-    <div class="section-label">a) Casos históricos</div>
+    <h2 class="section-num">Casos históricos</h2>
+
+    <p>Argentina tiene una larga historia de violencias extremas cometidas contra civiles. Desde las campañas militares del siglo XIX hasta el terrorismo de Estado del siglo XX, una serie de masacres recorre el país: en los obrajes del norte, las estancias del sur, los barrios obreros de las ciudades. Estos casos no son episodios aislados sino eslabones de un mismo patrón de represión, silenciamiento e impunidad.</p>
 
     <div class="corpus-carousel" id="corpus-carousel">
       <div class="corpus-viewport">
@@ -468,10 +473,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 1. San Antonio de Obligado -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/san-antonio-obligado.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1887</div>
-            </div>
+          <div class="corpus-slide slide-overlay slide-text-top">
+            <div class="corpus-slide-img" style="background-image:url('img/san-antonio-obligado.png'); background-position:center 30%; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1887</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">San Antonio de Obligado</div>
               <div class="corpus-slide-desc">En 1884 se fundó la reducción-colonia agrícola militar para asentar comunidades moqoit y qom como mano de obra barata para los ingenios de la zona. Prometieron títulos de propiedad, pero no llegaron, a lo que se sumaba constantes maltratos del jefe militar del Regimiento. En marzo de 1887, el ejército secuestró violentamente a una niña indígena para entregársela a un general, hermano del presidente del país, provocando una rebelión armada. La respuesta fue feroz: tropas del Ejército, gendarmes y civiles desataron una cacería y masacraron a decenas de indígenas desarmados, entre ellos mujeres y niños. Sacerdotes como Fray Constanzi denunciaron los abusos.</div>
@@ -479,10 +483,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 2. San Javier -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/san-javier-1904.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1904</div>
-            </div>
+          <div class="corpus-slide slide-overlay slide-text-top">
+            <div class="corpus-slide-img" style="background-image:url('img/san-javier-1904.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1904</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">San Javier</div>
               <div class="corpus-slide-desc">El 21 de abril de 1904, familias moqoit avanzaron hacia el centro de San Javier (Santa Fe) para reclamar por el despojo de sus tierras y la explotación. La policía y vecinos armados se atrincheraron en azoteas y la torre de la iglesia e hicieron fuego cruzado. Luego se produjo una feroz cacería en los montes, con muertos y detenciones masivas. La prensa y la historiografía oficial catalogaron falsamente el hecho como «el último malón salvaje» para justificar la matanza e impunidad estatal. La represión quebró la organización comunitaria moqoit en la región, forzando la dispersión de las familias sobrevivientes. Años después, en 1917, el cineasta Alcides Greca recreó estos hechos en la histórica película El último malón junto a sus propios protagonistas.</div>
@@ -490,10 +493,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 3. Semana Trágica -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/semana-tragica.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1919</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/semana-tragica.png'); background-position:center 70%; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1919</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Semana Trágica</div>
               <div class="corpus-slide-desc">En diciembre de 1918, una huelga en los talleres metalúrgicos Vasena por deplorables condiciones laborales desató la llamada Semana Trágica en Buenos Aires. La respuesta empresarial con guardias privadas escaló el conflicto. El 7 de enero la represión policial dejó los primeros muertos. Se produjo una huelga general. Durante el masivo cortejo fúnebre, el Ejército y civiles armados atacaron a la multitud y desataron una cacería contra el presunto "complot bolchevique y judío". El saldo estimado fue de 700 muertos y miles de heridos y detenidos.</div>
@@ -501,10 +503,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 4. Fortín Yunká -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/fortin-yunka.webp'); background-size:cover; background-position:center bottom;">
-              <div class="corpus-slide-year">1919</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/fortin-yunka.webp'); background-position:center 20%; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1919</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Fortín Yunká</div>
               <div class="corpus-slide-desc">En 1919, indígenas maká atacaron el Fortín Yunká (Formosa), asesinaron al sargento, seis soldados y sus familias y huyeron hacia Paraguay. El Ejército argentino culpó al pueblo pilagá para imponer un castigo aleccionador. Las fuerzas militares masacraron a sus familias, apresaron al cacique Garcete e instalaron el mito del "último malón" para ocultar la matanza. Este crimen funcionó como un dispositivo de sometimiento para forzar la mano de obra indígena en ingenios y algodonales.</div>
@@ -512,10 +513,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 5. La Forestal -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/la-forestal.jpg'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1919&ndash;1921</div>
-            </div>
+          <div class="corpus-slide slide-overlay slide-text-top">
+            <div class="corpus-slide-img" style="background-image:url('img/la-forestal.jpg'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1921</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">La Forestal</div>
               <div class="corpus-slide-desc">Entre 1919 y 1921, los trabajadores de la británica La Forestal en el norte de Santa Fe se rebelaron en reclamo de mejoras ante jornadas de 12 horas y abusos laborales. La empresa respondió con lockout y financiando a la "Gendarmería Volante". Las protestas derivaron en una feroz cacería en los montes ejecutada por la policía y los gendarmes, bajo el mando de gerentes de la empresa, dejando viviendas incendiadas y multitud de torturados, bajo el supuesto armado de un "soviet" y acusados de sedición. La masacre dejó entre 500 y 600 trabajadores víctimas según denuncias de la época. Un informe estatal habló de cuatro muertos.</div>
@@ -523,10 +523,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 6. Patagonia Trágica -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/patagonia-tragica.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1921</div>
-            </div>
+          <div class="corpus-slide slide-overlay slide-text-top">
+            <div class="corpus-slide-img" style="background-image:url('img/patagonia-rebelde.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1922</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Patagonia Trágica / Rebelde</div>
               <div class="corpus-slide-desc">Entre 1920 y 1922, los peones rurales de Santa Cruz declararon una huelga impulsada por la Sociedad Obrera para exigir condiciones mínimas de trabajo frente a los abusos del latifundismo. Ante el incumplimiento patronal, el presidente Yrigoyen envió al teniente coronel Héctor Varela, quien impuso la ley marcial y desató una sangrienta represión militar y policial. Los huelguistas fueron engañados para desarmarse y sometidos a torturas, fosas comunes y fusilamientos sistemáticos en las estancias. La masacre se justificó como el sofocamiento de una "revolución bolchevique". Hubo unos 1.500 asesinados. Este crimen de Estado erradicó la organización gremial patagónica y reestableció de forma absoluta el control de la Sociedad Rural sobre la región.</div>
@@ -534,10 +533,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 7. Napalpí -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/napalpi-causa.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1924</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/napalpi-causa.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1924</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Napalpí</div>
               <div class="corpus-slide-desc">En julio de 1924, familias qom y moqoit de la Reducción de Napalpí (Chaco) se declararon en huelga contra la explotación laboral y la prohibición de emigrar a mejores cosechas. El gobernador Fernando Centeno respondió enviando a un centenar de policías y un avión para cercar el campamento. Los acompañaban civiles, hacendados, empresarios. El 19 de julio desataron una emboscada con armas de fuego contra hombres, mujeres y niños desarmados, ejecutando a más de doscientos indígenas. Los supervivientes fueron perseguidos, degollados y cercenados. La masacre fue encubierta por el Estado evitando su investigación parlamentaria y justificando la represión por la "sublevación", logrando disciplinar a la población para el algodón.</div>
@@ -545,21 +543,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 8. El Zapallar -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/zapallar-1933.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1933</div>
+          <div class="corpus-slide" style="grid-template-columns:1fr 1fr !important; grid-template-rows:1fr !important; min-height:75vh !important;">
+            <div class="corpus-slide-text" style="background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-right:none; margin-top:0 !important; align-self:stretch !important; justify-content:center;">
+              <div class="corpus-slide-title" style="color:var(--amber);">El Zapallar</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Más de 300 mocovíes salieron de la Reducción de Napalpí hacia colonia El Zapallar (Chaco), en actitud pacífica, empujados por el hambre y la sequía, para solicitar trabajo y asistencia. Las fuerzas policiales y vecinos armados los frenaron antes de que ingresen, con la idea de un "complot bélico" o "malón". A bordo de camiones, autos y caballos, interceptaron a la columna indefensa y detuvieron al cacique, a las mujeres y niños. De inmediato, se armó un tiroteo abierto. Las fuentes consignaron dos muertos, pero la dispersión en el monte y su movilización posterior pudo dejar un saldo indeterminado de víctimas fatales. La investigación judicial desmontó el relato policial, calificándolo de "novelesco" y confirmando que se trató de una movilización pacífica.</div>
             </div>
-            <div class="corpus-slide-text">
-              <div class="corpus-slide-title">El Zapallar</div>
-              <div class="corpus-slide-desc">Más de 300 mocovíes salieron de la Reducción de Napalpí hacia colonia El Zapallar (Chaco), en actitud pacífica, empujados por el hambre y la sequía, para solicitar trabajo y asistencia. Las fuerzas policiales y vecinos armados los frenaron antes de que ingresen, con la idea de un "complot bélico" o "malón". A bordo de camiones, autos y caballos, interceptaron a la columna indefensa y detuvieron al cacique, a las mujeres y niños. De inmediato, se armó un tiroteo abierto. Las fuentes consignaron dos muertos, pero la dispersión en el monte y su movilización posterior pudo dejar un saldo indeterminado de víctimas fatales. La investigación judicial desmontó el relato policial, calificándolo de "novelesco" y confirmando que se trató de una movilización pacífica.</div>
+            <div class="corpus-slide-img" style="background-image:url('img/zapallar-1933.png'); background-position:center; background-size:contain; background-color:var(--surface);">
             </div>
           </div>
 
           <!-- 9. Oberá -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/obera.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1936</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/obera.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1936</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Oberá</div>
               <div class="corpus-slide-desc">Colonos e inmigrantes marcharon hacia Oberá para protestar por los bajos precios de su cosecha de yerba y tabaco. Frente al cementerio local, la policía y civiles armados por compañías monopólicas los emboscaron con disparos a quemarropa. Hubo decenas de manifestantes muertos —incluyendo niños—, encarcelados y perseguidos, además de agresiones sexuales y saqueo de chacras. Las autoridades adujeron una "amenaza comunista".</div>
@@ -567,10 +563,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 10. Rincón Bomba -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/rincon-bomba.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1947</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/rincon-bomba.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1947</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Rincón Bomba</div>
               <div class="corpus-slide-desc">En octubre de 1947, familias pilagá se reunieron en Rincón Bomba (Formosa) tras ser estafadas en el ingenio El Tabacal, exigiendo alimentos y pago justo. La Gendarmería cercó el lugar, donde el desabastecimiento y raciones en mal estado provocaron epidemias y muertes por inanición. El 10 de octubre, bajo el falso pretexto de un "ataque indígena", abrieron fuego con ametralladoras sobre familias desarmadas. Por más de tres semanas le siguió una feroz cacería en el monte, fusilamientos, violaciones y fosas comunes. Los sobrevivientes fueron trasladados a reducciones estatales.</div>
@@ -578,10 +573,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 11. Bombardeo / José León Suárez -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/bombardeo-plaza-mayo.jpg'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">1955&ndash;1956</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/bombardeo-plaza-mayo.jpg'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">1955&ndash;1956</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Bombardeo a Plaza de Mayo / José León Suárez</div>
               <div class="corpus-slide-desc">El 16 de junio de 1955, la Aviación Naval e Infantería de Marina bombardearon la Plaza de Mayo para derrocar a Juan Domingo Perón y perpetrar un magnicidio, dejando un saldo de más de 300 civiles muertos. En septiembre vino el golpe de Estado. Un año después, en junio de 1956, la dictadura sofocó un levantamiento cívico-militar peronista que exigía el retorno a la democracia. La respuesta fue la aplicación ilegal e irretroactiva de la ley marcial para masacrar a los sublevados. Entre el 9 y el 12 de junio, civiles y militares fueron ejecutados clandestina y oficialmente. Una masacre se produjo en los basurales de José León Suárez: hubo 5 asesinados y 7 sobrevivientes.</div>
@@ -589,10 +583,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 12. Dictadura -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/dictadura.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">Dictadura</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/dictadura.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">Dictadura</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Trelew, Margarita Belén, Caso Ford</div>
               <div class="corpus-slide-desc">Tras la formación de una fuerza social revolucionaria que abrió una nueva época en 1969 y tras un intento fallido de las clases dominantes de darle una salida democrática a la dictadura instalada en 1966, el país se fue hundiendo en el terrorismo de Estado. Tres dimensiones de la violencia dictatorial: la masacre de Trelew (1972), la de Margarita Belén (1976) y la violencia empresarial en todo el país, con miles de trabajadores detenidos y/o desaparecidos. En las fábricas, los dueños y cuadros empresariales participaron activamente en la represión ilegal. En el Nordeste, la represión cayó sobre las ligas de colonos que luchaban contra el monopolio. Las conquistas laborales conseguidas en los años anteriores fueron arrasadas, en el inicio del nuevo régimen de acumulación financiera bajo la ideología neoliberal.</div>
@@ -600,10 +593,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 13. Post-dictadura -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/floresta-2001.png'); background-size:cover; background-position:center;">
-              <div class="corpus-slide-year">Post-dictadura</div>
-            </div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/floresta-2001.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-year">Post-dictadura</div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">La crisis de 2001, represión y la masacre de Floresta</div>
               <div class="corpus-slide-desc">La crisis estalló el 19 y 20 de diciembre de 2001 tras años de desempleo, recesión y la confiscación de ahorros del "corralito", desatando una rebelión popular que tomó las calles al grito de "que se vayan todos". El presidente Fernando de la Rúa declaró el estado de sitio, desencadenando una feroz represión militar y policial en todo el país que dejó un saldo de 39 personas asesinadas a nivel nacional (cinco de ellas en Plaza de Mayo y sus inmediaciones). En ese marco de violencia e impunidad policial, el 29 de diciembre ocurrió la Masacre de Floresta: un expolicía acribilló a tres jóvenes en una estación de servicio por festejar la televisión que mostraba las protestas.</div>
@@ -611,10 +603,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 14. Cierre del corpus -->
-          <div class="corpus-slide">
-            <div class="corpus-slide-img" style="background-image:url('img/post-dictadura.jpg'); background-size:cover; background-position:center;">
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/post-dictadura.jpg'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
               <div class="corpus-slide-year" style="color:#fff;">2003...</div>
-            </div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Desapariciones forzadas en Democracia</div>
               <div class="corpus-slide-desc">La desaparición forzada de personas persistió en democracia como una práctica de violencia institucional. Casos emblemáticos como el de Iván Torres Millacura en Chubut (2003) —que motivó una histórica condena de la CIDH e impulsó la tipificación del delito en el Código Penal—, Miguel Bru (1993), Luciano Arruga (2009) o Santiago Maldonado (2017) evidencian cómo las fuerzas de seguridad continúan recurriendo a las detenciones arbitrarias, las torturas y la ocultación de cuerpos. Estas violencias se articulan con el "gatillo fácil", el hostigamiento a sectores vulnerables y la impunidad judicial en una nueva etapa histórica. La violencia institucional expone una grieta estructural en el Estado de derecho constitucional.</div>
@@ -641,18 +632,18 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 <section class="section" id="morfologia">
   <div class="section-body" style="padding-top:2rem;">
 
-    <div class="section-label">b) Morfología: ejes para el análisis</div>
+    <h2 class="section-num">Morfología: ejes para el análisis</h2>
     <p>A cada uno de estos hechos, podemos hacerle varias preguntas: ¿Cuáles son las condiciones que han dado lugar a que ocurran, cuál es su contexto o el proceso histórico en que tienen lugar? ¿Cuáles son sus formas, sus sentidos y efectos? ¿Quiénes son las víctimas y qué actitud tenían? ¿Quiénes son los perpetradores, por qué actuaron, qué buscaban? ¿Estamos ante una masacre?</p>
 
     <div class="corpus-carousel" id="morfologia-carousel">
       <div class="corpus-viewport">
         <div class="corpus-track" id="morfologia-track">
 
-          <!-- Eje a) Régimen político -->
+                    <!-- Eje a) Régimen político -->
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Régimen político</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">¿Las masacres se producen sólo en contextos dictatoriales o autoritarios? ¿Puede ocurrir también en regímenes donde impera plenamente el estado de derecho, la constitución e incluso las reglas democráticas?</p>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">¿Las masacres se producen sólo en contextos dictatoriales o autoritarios? ¿Puede ocurrir también en regímenes donde impera plenamente el estado de derecho, la constitución e incluso las reglas democráticas?</p>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
                 <span class="badge badge-accent">República Oligárquica <span style="font-weight:400; opacity:0.7;">1887, 1904</span></span>
                 <span class="badge badge-accent">República Democrática <span style="font-weight:400; opacity:0.7;">1919, 1921, 1924</span></span>
@@ -668,11 +659,29 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             </div>
           </div>
 
-          <!-- Eje b) Población atacada -->
+          
+          <!-- Eje b) Escenario -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Escenario</div>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">Las masacres señaladas se registran a lo largo y ancho del país, en provincias y en territorios nacionales, en centros urbanos, en ámbitos rurales y en territorios empresariales tipo <em>company-town</em>.</p>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
+                <span class="tag">Rural: obrajes, reducciones, campos, colonias</span>
+                <span class="tag">Urbano: plazas, fábricas, barrios, basurales</span>
+              </div>
+              <div class="sidebar-card-inline" style="margin-top:0.8rem;">
+                <div class="sidebar-card-label">Caso Ford</div>
+                <p style="font-size:0.92rem; line-height:1.6; color:var(--muted); margin-bottom:0;">En 1976, el territorio de la compañía Ford fue utilizado para ejecutar la represión ilegal y clandestina. El quincho de la fábrica se transformó en un centro de detención y tortura.</p>
+              </div>
+            </div>
+          </div>
+
+          
+          <!-- Eje c) Población atacada -->
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Población atacada</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">Resulta importante conocer su pertenencia a grupos sociales y/o étnicos específicos, definidos por su situación de clase, edades, su adscripción política, sus definiciones ideológicas, de género o religiosas, entre otras.</p>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">Resulta importante conocer su pertenencia a grupos sociales y/o étnicos específicos, definidos por su situación de clase, edades, su adscripción política, sus definiciones ideológicas, de género o religiosas, entre otras.</p>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
                 <span class="tag">Indígenas expropiados y reducidos <span style="font-weight:400;opacity:0.7">1887, 1904, 1919, 1924, 1933, 1947</span></span>
                 <span class="tag">Clase trabajadora <span style="font-weight:400;opacity:0.7">1919, 1921, 1976</span></span>
@@ -687,47 +696,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             </div>
           </div>
 
-          <!-- Eje c) Escenario -->
-          <div class="corpus-slide text-only">
-            <div class="corpus-slide-text">
-              <div class="corpus-slide-title">Escenario</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">Las masacres señaladas se registran a lo largo y ancho del país, en provincias y en territorios nacionales, en centros urbanos, en ámbitos rurales y en territorios empresariales tipo <em>company-town</em>.</p>
-              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
-                <span class="tag">Rural: obrajes, reducciones, campos, colonias</span>
-                <span class="tag">Urbano: plazas, fábricas, barrios, basurales</span>
-              </div>
-              <div class="sidebar-card-inline" style="margin-top:0.8rem;">
-                <div class="sidebar-card-label">Caso Ford</div>
-                <p style="font-size:0.92rem; line-height:1.6; color:var(--muted); margin-bottom:0;">En 1976, el territorio de la compañía Ford fue utilizado para ejecutar la represión ilegal y clandestina. El quincho de la fábrica se transformó en un centro de detención y tortura.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Eje d) Perpetradores -->
-          <div class="corpus-slide text-only">
-            <div class="corpus-slide-text">
-              <div class="corpus-slide-title">Perpetradores</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">La combinación de actores estatales y no estatales es una constante: la violencia empresarial se ejerce con complicidad o participación directa del Estado. Si son actores estatales, fuerzas armadas o represivas, burócratas o funcionarios, para-estatales u organizaciones criminales o armadas, no cambia el hecho de que un grupo de personas sufre un ataque letal.</p>
-              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
-                <span class="tag" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Ejército</span>
-                <span class="tag" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Policías</span>
-                <span class="tag" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Gendarmerías</span>
-                <span class="tag" style="background:rgba(100,160,100,0.12); color:#64A064; border-color:rgba(100,160,100,0.2);">Colonos</span>
-                <span class="tag" style="background:rgba(100,160,100,0.12); color:#64A064; border-color:rgba(100,160,100,0.2);">Hacendados</span>
-                <span class="tag amber">Empresarios</span>
-              </div>
-              <div class="sidebar-card-inline" style="margin-top:0.8rem;">
-                <div class="sidebar-card-label">Caso La Forestal</div>
-                <p style="font-size:0.92rem; line-height:1.6; color:var(--muted); margin-bottom:0;">El modo de involucramiento del actor empresarial en las torturas y en los hechos calificados como "lesa humanidad", en un contexto donde existía la fuerza paraestatal Liga Patriótica y la organización de choque empresarial Asociación del Trabajo.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Eje e) Actitud de las víctimas -->
+          
+          <!-- Eje d) Actitud de las víctimas -->
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Actitud de las víctimas</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">El punto clave sería el de determinar que el grupo o población agredida está compuesto por civiles, no combatientes o que se encuentran en una posición de indefensión y en una relación asimétrica de fuerzas respecto de los agresores.</p>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">El punto clave sería el de determinar que el grupo o población agredida está compuesto por civiles, no combatientes o que se encuentran en una posición de indefensión y en una relación asimétrica de fuerzas respecto de los agresores.</p>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.2rem;">
                 <span class="tag amber">Protesta pacífica</span>
                 <span class="tag">Rebelión</span>
@@ -744,11 +718,33 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             </div>
           </div>
 
+          
+          <!-- Eje e) Perpetradores -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Perpetradores</div>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">La combinación de actores estatales y no estatales es una constante: la violencia empresarial se ejerce con complicidad o participación directa del Estado. Si son actores estatales, fuerzas armadas o represivas, burócratas o funcionarios, para-estatales u organizaciones criminales o armadas, no cambia el hecho de que un grupo de personas sufre un ataque letal.</p>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
+                <span class="tag" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Ejército</span>
+                <span class="tag" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Policías</span>
+                <span class="tag" style="background:rgba(90,130,180,0.12); color:#5A82B4; border-color:rgba(90,130,180,0.2);">Gendarmerías</span>
+                <span class="tag" style="background:rgba(100,160,100,0.12); color:#64A064; border-color:rgba(100,160,100,0.2);">Colonos</span>
+                <span class="tag" style="background:rgba(100,160,100,0.12); color:#64A064; border-color:rgba(100,160,100,0.2);">Hacendados</span>
+                <span class="tag amber">Empresarios</span>
+              </div>
+              <div class="sidebar-card-inline" style="margin-top:0.8rem;">
+                <div class="sidebar-card-label">Caso La Forestal</div>
+                <p style="font-size:0.92rem; line-height:1.6; color:var(--muted); margin-bottom:0;">El modo de involucramiento del actor empresarial en las torturas y en los hechos calificados como "lesa humanidad", en un contexto donde existía la fuerza paraestatal Liga Patriótica y la organización de choque empresarial Asociación del Trabajo.</p>
+              </div>
+            </div>
+          </div>
+
+          
           <!-- Eje f) Metodología del perpetrador -->
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Metodología del perpetrador</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">En cada uno de estos casos, las formas de la violencia extrema presentan distintas distancias entre agresores y agredidos, un contacto directo o menor proximidad, y distintos tipos de mediaciones y dispositivos tecnológicos.</p>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">En cada uno de estos casos, las formas de la violencia extrema presentan distintas distancias entre agresores y agredidos, un contacto directo o menor proximidad, y distintos tipos de mediaciones y dispositivos tecnológicos.</p>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
                 <span class="tag amber">Bombardeo: aviación, artillería, fuego desde distancia</span>
                 <span class="tag amber">Persecución: acoso, cerco, cacería</span>
@@ -762,11 +758,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             </div>
           </div>
 
+          
           <!-- Eje g) Actitud posterior y medio -->
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Actitud posterior y medio</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">¿Qué actitud tuvieron los instigadores y perpetradores después de los hechos? ¿Los admitieron, los negaron, los justificaron, los minimizaron, los tergiversaron? ¿A través de qué medios lo hicieron? ¿Se puso en funcionamiento el Congreso u otra institución política? ¿Actuó la sociedad civil? ¿Qué rol cumplieron los medios de comunicación?</p>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">¿Qué actitud tuvieron los instigadores y perpetradores después de los hechos? ¿Los admitieron, los negaron, los justificaron, los minimizaron, los tergiversaron? ¿A través de qué medios lo hicieron? ¿Se puso en funcionamiento el Congreso u otra institución política? ¿Actuó la sociedad civil? ¿Qué rol cumplieron los medios de comunicación?</p>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
                     <span class="tag">Negación</span>
                     <span class="tag">Justificación</span>
@@ -786,11 +783,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             </div>
           </div>
 
+          
           <!-- Eje h) Intereses, motivos y efectos -->
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Intereses, motivos y efectos de la represión</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">Las violencias en general, y las de carácter extremo como las masacres, en particular, no son violencias sólo destructivas. Son, quizás fundamentalmente, productivas, performativas y organizadoras. ¿De qué forma se interiorizan y naturalizan estas violencias? ¿Cuáles son los efectos de estos actos de terror sobre la vida cotidiana?</p>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">Las violencias en general, y las de carácter extremo como las masacres, en particular, no son violencias sólo destructivas. Son, quizás fundamentalmente, productivas, performativas y organizadoras. ¿De qué forma se interiorizan y naturalizan estas violencias? ¿Cuáles son los efectos de estos actos de terror sobre la vida cotidiana?</p>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
                     <span class="tag" style="background:rgba(123,107,165,0.12); color:#7B6BA5; border-color:rgba(123,107,165,0.2);">Estado</span>
                     <span class="tag amber">Empresarios</span>
@@ -802,7 +800,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
                     <span class="tag">Políticos</span>
                   </div>
               <div class="sidebar-card-inline" style="margin-top:0.8rem;">
-                <div class="sidebar-card-label">La Forestal</div>
+                <div class="sidebar-card-label">La Forestal
+</div>
                 <p style="font-size:0.92rem; line-height:1.6; color:var(--muted); margin-bottom:0;">La respuesta que a fines de 1922 recibió José de Soiza Reilly de uno de los tanineros de La Forestal era elocuente: <em>«¿Cómo no hemos de estar satisfechos? Al fin nuestros hijos comen.»</em> Lejos quedaban aquellos momentos de euforia y el <em>«hagan lo que quieran»</em> de los resignados superiores que había escuchado Lotito. Las conquistas alcanzadas se habían esfumado. La empresa y el gobierno les habían hecho sentir lo que costaba la desobediencia. <span style="color:var(--muted);">(Jasinski, <em>El Encanto del Tanino</em>)</span></p>
               </div>
             </div>
@@ -828,7 +827,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 <section class="section" id="apuntes">
   <div class="section-body" style="padding-top:2rem;">
 
-    <div class="section-label">c) Apuntes conceptuales</div>
+    <h2 class="section-num">Apuntes conceptuales</h2>
+
+    <p>Detrás de cada masacre hay conceptos en disputa: ¿qué define a una masacre y la distingue de otros actos de violencia? ¿Cuándo una masacre es genocidio? ¿Cómo funcionan los mecanismos de negación que permiten la impunidad? Estos apuntes recorren las categorías centrales del campo para pensar los casos con herramientas analíticas.</p>
 
     <div class="corpus-carousel" id="apuntes-carousel" style="display:flex; flex-direction:column;">
       <!-- Imagen fija arriba -->
@@ -899,7 +900,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Mecanismos</div>
-              <p style="max-width:none; margin-top:0.5rem; margin-bottom:0.5rem; font-size:0.92rem; line-height:1.6; color:var(--muted);">El historiador francés Yves Ternon estudia los genocidios a partir de los aparatos discursivos de lo que llama el aparato de la negación. Escribe que su funcionamiento puede sintetizarse en cuatro mecanismos:</p>
+              <p class="corpus-slide-desc" style="margin-top:0.5rem; margin-bottom:0.5rem;">El historiador francés Yves Ternon estudia los genocidios a partir de los aparatos discursivos de lo que llama el aparato de la negación. Escribe que su funcionamiento puede sintetizarse en cuatro mecanismos:</p>
               <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.8rem;">
                 <span class="badge badge-amber">Racionalización <span style="font-weight:400; opacity:0.7;">un aporte intelectual sobre los hechos, que implica deslegitimar o falsear las pruebas y testimonios de las víctimas</span></span>
                 <span class="badge badge-amber">Reducción <span style="font-weight:400; opacity:0.7;">busca minimizar el daño, manipular las cifras con manejos distorsivos</span></span>
@@ -939,10 +940,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Cadena</div>
               <div class="corpus-slide-desc" style="max-width:none;">
-                <p><strong>Conexión:</strong> Leer el acontecimiento en relación al proceso histórico en su conjunto y a otros acontecimientos. Ninguna masacre es un hecho aislado: cada una se inscribe en una cadena de continuidades, rupturas y transformaciones que exceden el caso particular. La masacre no se comprende en sí misma, sino en relación con el proceso que la produce y las memorias que la atraviesan.</p>
+                <p><strong>Conexión:</strong> Ninguna masacre es un hecho aislado: cada una se inscribe en una cadena de continuidades, rupturas y transformaciones que exceden el caso particular.</p>
                 <p style="margin-top:1rem;"><strong>Marco compartido:</strong> Devoto: adoptar una actitud operativa para avanzar en estos estudios, los casos dejaron de leerse de forma aislada, hacia un marco compartido en lugar de estudios de caso separados.</p>
                 <p style="margin-top:1rem;"><strong>Performativo:</strong> También hay que subrayar su carácter productivo, performativo y organizador de la sociedad (Sémelin, 2013).</p>
-                <p style="margin-top:1rem;"><strong>Acuerdo:</strong> <em>«El negacionismo propiamente dicho es radicalmente diferente de aquellas posturas que no niegan los hechos pero los interpretan o los articulan de diversa manera, o realizan una evaluación tal del concepto de genocidio que las lleva a manifestarse más prudentes en cuanto a su aplicabilidad [...] En estas posiciones, sin embargo, se asienta la búsqueda de una verdad histórica, entendida como una interpretación lo más eficaz posible para entender lo sucedido»</em> (Lenton, 2014, p. 35).</p>
+                <p style="margin-top:1rem;"><strong>Acuerdo:</strong> <em>«El negacionismo propiamente dicho es radicalmente diferente de aquellas posturas que no niegan los hechos pero los interpretan o los articulan de diversa manera, o realizan una evaluación tal del concepto de genocidio que las lleva a manifestarse más prudentes [...] En estas posiciones, sin embargo, se asienta la búsqueda de una verdad histórica»</em> (Lenton, 2014, p. 35).</p>
               </div>
             </div>
           </div>
@@ -1077,7 +1078,7 @@ document.querySelectorAll('.toc-section-link').forEach(link => {
 });
 
 // === Corpus carousel with timeline ===
-const corpusLabels = ['Mapa','1887','1904','1919','1919','19–21','1921','1924','1933','1936','1947','55–56','Dictad.','Post','2003'];
+const corpusLabels = ['Mapa','1887','1904','1919','1919','1921','1922','1924','1933','1936','1947','55–56','Dictad.','Post','2003'];
 let corpusCurrent = 0;
 const corpusTotal = 15;
 
@@ -1129,7 +1130,7 @@ document.addEventListener('keydown', function(e) {
 });
 
 // === Morfologia carousel ===
-const morfologiaLabels = ['Régimen político', 'Población atacada', 'Escenario', 'Actor ejecutante', 'Actitud víctimas', 'Metodología', 'Actitud posterior', 'Intereses y efectos'];
+const morfologiaLabels = ['Régimen político', 'Escenario', 'Población atacada', 'Actitud víctimas', 'Perpetradores', 'Metodología', 'Actitud posterior', 'Intereses y efectos'];
 let morfologiaCurrent = 0;
 const morfologiaTotal = 9;
 

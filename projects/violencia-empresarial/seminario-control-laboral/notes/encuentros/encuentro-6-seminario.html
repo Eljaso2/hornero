@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encuentro 6 — Control y Violencia Empresarial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --ground: #f0ece4;
+  --accent: #8b2c1a;
+  --muted: #6b6560;
+  --surface: #e6e0d6;
+  --highlight: #c4553a;
+  --accent-light: rgba(139,44,26,0.08);
+  --accent-mid: rgba(139,44,26,0.15);
+  --border: rgba(139,44,26,0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #e8e2d8;
+    --ground: #1c1915;
+    --accent: #d4714f;
+    --muted: #9a938b;
+    --surface: #2a2520;
+    --highlight: #e08a6a;
+    --accent-light: rgba(212,113,79,0.08);
+    --accent-mid: rgba(212,113,79,0.15);
+    --border: rgba(212,113,79,0.25);
+  }
+}
+
+:root[data-theme="dark"] {
+  --ink: #e8e2d8;
+  --ground: #1c1915;
+  --accent: #d4714f;
+  --muted: #9a938b;
+  --surface: #2a2520;
+  --highlight: #e08a6a;
+  --accent-light: rgba(212,113,79,0.08);
+  --accent-mid: rgba(212,113,79,0.15);
+  --border: rgba(212,113,79,0.25);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Source Sans 3', Georgia, serif;
+  background: var(--ground);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 1.05rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ground); }
+::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 3px; }
+
+/* ── Hero ── */
+.hero {
+  background: var(--accent);
+  color: #f0ece4;
+  padding: 3.5rem 2rem 2.8rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 4px,
+    rgba(0,0,0,0.03) 4px,
+    rgba(0,0,0,0.03) 8px
+  );
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.hero-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-bottom: 0.6rem;
+}
+.hero h1 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  text-wrap: balance;
+  margin-bottom: 0.5rem;
+}
+.hero-sub {
+  font-size: 1.05rem;
+  opacity: 0.85;
+  line-height: 1.5;
+  max-width: 680px;
+}
+.hero-meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  opacity: 0.65;
+  font-weight: 300;
+}
+
+/* ── Main container ── */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ── Section ── */
+.section {
+  padding: 2.5rem 0 1.8rem;
+  border-bottom: 1px solid var(--border);
+}
+.section:last-child { border-bottom: none; }
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.section-number {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 2.2rem;
+  color: var(--accent);
+  line-height: 1;
+  flex-shrink: 0;
+}
+.section h2 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+/* ── Sub-section ── */
+.subsection {
+  margin-top: 1.8rem;
+  margin-bottom: 1rem;
+}
+.subsection h3 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+}
+
+/* ── Content blocks ── */
+.content-block {
+  margin-bottom: 1.2rem;
+}
+
+p {
+  margin-bottom: 0.7rem;
+}
+
+/* ── Key concept callout ── */
+.key-concept {
+  background: var(--accent-light);
+  border-left: 3px solid var(--accent);
+  padding: 0.9rem 1.1rem;
+  margin: 1rem 0;
+  border-radius: 0 4px 4px 0;
+}
+.key-concept p { margin-bottom: 0.4rem; }
+.key-concept p:last-child { margin-bottom: 0; }
+.key-concept strong { color: var(--accent); }
+
+/* ── Lists ── */
+ul, ol {
+  margin: 0.5rem 0 1rem 1.4rem;
+}
+li {
+  margin-bottom: 0.35rem;
+  padding-left: 0.2rem;
+}
+li::marker {
+  color: var(--accent);
+}
+
+/* ── Nested list ── */
+ul ul, ol ol, ul ol, ol ul {
+  margin-top: 0.3rem;
+  margin-bottom: 0.4rem;
+}
+
+/* ── Emphasis ── */
+strong { color: var(--accent); font-weight: 700; }
+em { font-style: italic; }
+
+/* ── Quote block ── */
+.quote-block {
+  background: var(--surface);
+  padding: 1rem 1.2rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+  font-style: italic;
+  position: relative;
+}
+.quote-block::before {
+  content: '»';
+  position: absolute;
+  top: -0.1rem;
+  left: 0.5rem;
+  font-size: 2rem;
+  color: var(--accent);
+  opacity: 0.4;
+  font-style: normal;
+  font-family: 'DM Serif Display', Georgia, serif;
+}
+
+/* ── Comparison grid ── */
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.comparison-card {
+  background: var(--surface);
+  padding: 1rem 1.2rem;
+  border-radius: 4px;
+  border-top: 3px solid var(--accent);
+}
+.comparison-card h4 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+
+/* ── Timeline ── */
+.timeline {
+  position: relative;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+.timeline-item {
+  position: relative;
+  padding: 0.5rem 0 0.8rem 1.2rem;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -1.5rem;
+  top: 0.75rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--ground);
+}
+.timeline-year {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Carousel ── */
+.carousel {
+  position: relative;
+  margin: 1rem 0;
+}
+.carousel-viewport {
+  overflow: hidden;
+  border-radius: 0 0 4px 4px;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.35s ease;
+}
+.carousel-card {
+  flex: 0 0 100%;
+  min-width: 0;
+  background: var(--surface);
+  border-top: 3px solid var(--accent);
+  padding: 1.2rem 1.4rem;
+}
+.carousel-card h4 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+.carousel-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 0.4rem;
+}
+.carousel-card p:last-child { margin-bottom: 0; }
+.carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.7rem;
+  padding: 0 0.2rem;
+}
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--border);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s, transform 0.2s;
+}
+.carousel-dot.active {
+  background: var(--accent);
+  transform: scale(1.25);
+}
+.carousel-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 1.1rem;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, border-color 0.15s;
+  font-family: inherit;
+}
+.carousel-btn:hover {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+.carousel-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.carousel-counter {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+/* ── Tag / label ── */
+.tag {
+  display: inline-block;
+  background: var(--accent-mid);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 3px;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+
+/* ── Source footnote ── */
+.source {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.3rem;
+}
+
+/* ── Arrow connector ── */
+.arrow {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ── Reading list ── */
+.reading-list {
+  background: var(--surface);
+  border-radius: 4px;
+  padding: 1.2rem 1.4rem;
+  margin: 1.5rem 0;
+}
+.reading-list h3 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+}
+.reading-item {
+  margin-bottom: 0.7rem;
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--border);
+}
+.reading-item:last-child { margin-bottom: 0; }
+.reading-author { font-weight: 600; }
+.reading-title { font-style: italic; }
+.reading-detail { font-size: 0.9rem; color: var(--muted); }
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .hero { padding: 2.5rem 1.2rem 2rem; }
+  .container { padding: 0 1.2rem; }
+  .section-number { font-size: 1.8rem; }
+  .comparison-grid { grid-template-columns: 1fr; }
+  .hero-meta { flex-direction: column; gap: 0.3rem; }
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════ HERO ════════════ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Seminario Procesos Sociales en América Latina</div>
+    <h1>Control laboral y violencia empresarial</h1>
+    <p class="hero-sub">Unidad 3: Casos latinoamericanos desde la crisis de 1929 al auge de la industrialización sustitutiva</p>
+    <div class="hero-meta">
+      <span>Encuentro 6</span>
+      <span>Clase 4</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ════════════ 1. LAS CRISIS ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">1</span>
+    <h2>Las crisis, qué crisis</h2>
+  </div>
+
+  <div class="content-block">
+    <p>El crack del jueves negro del 24 de octubre de 1929 dispara en América Latina varios efectos:</p>
+    <ul>
+      <li>Crisis del modelo primario exportador</li>
+      <li>Crisis de la dominación oligárquica</li>
+      <li>Crisis de la cultura liberal</li>
+    </ul>
+  </div>
+
+  <div class="key-concept">
+    <p>Combinación de crisis <span class="arrow">→</span> fundamentalmente <strong>crisis de hegemonía + crisis de dominación</strong></p>
+    <p>La clase dirigente deviene <strong>sólo dominante</strong>: ruptura entre el sistema de representación y los representados.</p>
+    <p>Crisis de autoridad: la ideología de la clase dominante pierde efectividad. El sistema político (partidos tradicionales) se vuelve anacrónico.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>¿Cómo se resuelven las crisis?</strong></p>
+    <ol>
+      <li><strong>Continuidad</strong> <span class="arrow">→</span> reconstrucción de la hegemonía con adaptación de las clases dominantes.</li>
+      <li><strong>Nueva hegemonía</strong> <span class="arrow">→</span> salidas orgánicas en favor de las clases subalternas.</li>
+      <li><strong>Empate</strong> <span class="arrow">→</span> jefe carismático o equilibrio estático.</li>
+    </ol>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Antecedentes</strong></p>
+    <ul>
+      <li><strong>Europa</strong>: la Primera Guerra y la Revolución Rusa + "crisis de Occidente" (ideológica, agotamiento del liberalismo) + Europa se "suicidaba" (J. Ingenieros)</li>
+      <li><strong>América Latina</strong>: fases democratizadoras, super conflictivas</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ════════════ 2. CAMBIO ECONÓMICO ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">2</span>
+    <h2>El cambio económico</h2>
+  </div>
+
+  <div class="subsection">
+    <h3>¿Cómo se transmite la crisis?</h3>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Deterioro de los términos del intercambio</strong> <span class="arrow">→</span> caen más los precios en dólares de los bienes primarios exportables que los bienes industriales importados</p>
+    <p><strong>Caída de precios de exportación</strong>: 1928–1932, caen <strong>44%</strong> para el conjunto. Excepción: el petróleo venezolano y el banano hondureño (bajan menos).</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Países más afectados (de más a menos):</strong></p>
+    <ol>
+      <li>Exportadores de minerales: <strong>Bolivia, Chile, México</strong>. Y Cuba.</li>
+      <li><strong>Argentina, Brasil, Ecuador, Perú</strong> y América Central.</li>
+      <li><strong>Colombia, Venezuela</strong> y Rep. Dominicana (azúcar).</li>
+    </ol>
+    <p><span class="arrow">→</span> Menor recaudación fiscal y déficit presupuestarios (pagos de deuda externa)</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Transformaciones cambiarias</strong></p>
+    <ol>
+      <li>Patrón oro (la mayoría)</li>
+      <li>Dólar (Cuba, Guatemala, otros centroamericanos)</li>
+      <li>Libra esterlina (Argentina)</li>
+    </ol>
+  </div>
+
+  <div class="subsection">
+    <h3>¿Efectos económicos?</h3>
+  </div>
+
+  <ul>
+    <li>Desocupación</li>
+    <li>Recuperación del PBI a partir de 1931 y 1932</li>
+    <li>Crecimiento industrial manufacturero: Argentina 3%, Colombia 8%, EE.UU. 0% <span class="arrow">→</span> <strong>ISI</strong>: se consolidará en los '50 y '60</li>
+    <li><strong>ASI (Agro)</strong> <span class="arrow">→</span> mercado interno para productos de exportación del agro (yerba mate, algodón, principalmente en América Central)</li>
+  </ul>
+
+  <div class="subsection">
+    <h3>¿Cómo se logra? → Política Intervencionista</h3>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Verdadero cambio</strong> (Bulmer-Thomas)</p>
+  </div>
+
+  <ul>
+    <li>Regulación de precios</li>
+    <li>Regulación de comercio de productos rurales</li>
+    <li>Regulación de tarifas de servicios públicos</li>
+    <li>Creación y fortalecimiento de organismos estatales de crédito (viviendas, obras públicas, agricultura e industria)</li>
+    <li>Inversión en infraestructura <span class="arrow">→</span> transporte automotor (vs. ffcc)</li>
+    <li>Estado como propietario de empresas básicas: <strong>ANCAP, PEMEX, YPFB, Vale do Río Doce</strong> (hierro)</li>
+  </ul>
+
+  <div class="subsection">
+    <h3>¿Qué sociedad emerge?</h3>
+  </div>
+
+  <div class="key-concept">
+    <p>Proceso de crecimiento (acumulación) <strong>sin distribución de ingresos</strong></p>
+    <p><strong>Subdesarrollo industrializado</strong> (Bresser Pereira)</p>
+    <p><strong>Víctor Testa</strong>: No aumenta la composición técnica del capital / no desarrollan industrias básicas (producción de medios de producción) ni fuentes de energía o transportes / No aumenta en gran medida la productividad del trabajo, altos costos / agricultura estancada <span class="arrow">→</span> <strong>pseudo-industrialización o industrialización sin revolución industrial</strong></p>
+  </div>
+</section>
+
+<!-- ════════════ 3. CAMBIOS SOCIALES ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">3</span>
+    <h2>Cambios sociales</h2>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Proceso de Urbanización y Modernización</strong></p>
+    <ul>
+      <li><strong>Crece la esperanza de vida</strong>. Sólo en Argentina y Uruguay había promedios como en Europa Meridional; sino era de 35 años.</li>
+      <li><strong>Urbanización</strong>: Argentina tenía un 38% y Haití 4%; promedio 17%. Ofensiva del campo sobre la ciudad <span class="arrow">→</span> transferencia cultural <span class="arrow">→</span> ¿ciudades de campesinos?</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ════════════ 4. MOVIMIENTO OBRERO ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">4</span>
+    <h2>Movimiento obrero</h2>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>El proceso sindicalizador es un dato del proceso de ciudadanización</strong>: incorporación de los sujetos en el dominio del Estado, a través del proceso laboral, defender la democracia, discutir los asuntos públicos, legislación laboral, derechos consagrados, <strong>salir del estatus de ciudadano de segunda clase</strong> (Ian Roxborough, Iñigo Carrera)</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Proceso de institucionalización</strong> (Francisco Zapata)</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Fase heroica</h4>
+      <p>Sindicalismo de clase, confrontación, modelo agro exportador. Cuestión social = solución policial represiva. Estrategia diferencial de los gobiernos.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Fase institucional</h4>
+      <p>Estado de compromiso social, populismo, sindicalismo de negociación, ISI, corporativismo, clientelismo.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Fase de exclusión</h4>
+      <p>Nuevo patrón de acumulación, políticas de desmovilización y despolitización.</p>
+    </div>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Características de la Fase Institucional</strong></p>
+    <ul>
+      <li>Creación de centrales obreras admitidas por el Estado</li>
+      <li>Movimientos sindicales negocian con el Estado de manera global <span class="arrow">→</span> <strong>sistema de relaciones industriales</strong> para el proceso de acumulación de capital</li>
+      <li>Estados cambiaron <strong>derechos por autonomía</strong></li>
+    </ul>
+    <p style="margin-top:0.7rem; font-style:italic;">* Permite ver las diferencias en la <strong>composición del sindicalismo</strong>, en los <strong>tipos de organización</strong>, en las <strong>formas del conflicto laboral</strong> y en los <strong>componentes ideológico-partidarios</strong> de la acción obrera.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Modelos sindicales por país:</strong></p>
+  </div>
+
+  <div class="carousel" id="sindicalismo-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>México — Charrismo</h4>
+          <p>Ley Federal del Trabajo de 1931. Jesús Díaz de León, alias <em>El Charro</em>, líder de los ferroviarios de la CUT (Central Única de Trabajadores, intervenida después de separarse de la CTM). Arreglo con el gobierno de Miguel Alemán.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Brasil — Peleguismo</h4>
+          <p>1943, consolidación de la Ley de Trabajo del Estado Novo. Impuesto sindical redistribuido a los sindicatos. Al mismo tiempo se creó la DOPS. <em>Peleguismo</em>: el término deriva de <em>pelega</em>, el líder sindical que mediaba entre los intereses del Estado y las reivindicaciones de los obreros.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Argentina — Personería gremial</h4>
+          <p>Decreto de octubre de 1945, legalizaba la organización sindical e instituía el reconocimiento estatal por inscripción. Distinguía las asociaciones con capacidad de acción como cualquier organización civil y las que tenían <strong>personería gremial</strong> con derecho a negociación de los convenios de trabajo, que era privativa del Estado.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Cuba — Mujalismo</h4>
+          <p>1925, CNOC. Los trabajadores del azúcar no estaban sindicalizados y represión de Machado (asesinato en México de Julio Mella y del dirigente obrero Alfredo López). Debilitamiento obrero.</p>
+          <p>1933: insurrección, rol central del movimiento obrero, sobre todo tabacaleros anarquistas. 1939, se conformó la CTC, convertida pronto en sindicato del Estado; el Ministerio de Trabajo era el interlocutor legalizador.</p>
+          <p>1944, los comunistas controlan la CTC. Ramón Grau San Martín (1944–1948) y su Partido Revolucionario Cubano Auténtico lanzan una ofensiva y logran fracturar la central. Eusebio Mujal (ex comunista y ex trotskista) se convierte en secretario general de la central oficialista. <em>Burocracia mujalista</em>: apoyo valiosísimo para la dictadura de Fulgencio Batista.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Sindicalismo de clase</h4>
+          <p>Perú, Chile y Bolivia.</p>
+          <p>1946, la <strong>Federación Sindicalista de Trabajadores Mineros de Bolivia</strong> lanza la <strong>Tesis de Pulacayo</strong>, el documento más radical emitido por un movimiento obrero latinoamericano: garantías constitucionales democráticas y revolución agraria. Dirección del bloque obrero revolucionario liderado por <strong>Juan Lechín</strong> y el diputado trotskista <strong>Guillermo Lora</strong>.</p>
+          <p>Se puede comparar con La Forestal: enclave, capital extranjero, exportación, identidad de clase.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('sindicalismo-carousel',-1)">←</button>
+      <div class="carousel-dots" id="sindicalismo-carousel-dots"></div>
+      <span class="carousel-counter" id="sindicalismo-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('sindicalismo-carousel',1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 5. GOLPES DE ESTADO ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">5</span>
+    <h2>Golpes de Estado y nuevo orden político</h2>
+  </div>
+
+  <div class="key-concept">
+    <p>No hay certezas de lo que está surgiendo <span class="arrow">→</span> no hay clara expresión de las transformaciones estructurales.</p>
+    <p><strong>1930: salvo Venezuela y México, hay cambio de gobierno en todos los países.</strong></p>
+    <p>Surgimiento político de las masas en las condiciones creadas por la crisis de dominación oligárquica y de la democracia liberal.</p>
+    <p>Búsqueda de superar la crisis liberal-oligárquica + tentativa de <strong>frenar una amenaza o real fuerza comunista</strong>.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Acción colectiva agraria</strong>: bandidismo social (Vairoletto, Segundo David Peralta, Antonio Silvino y Lampião, Zapallar y Napalpí, Padre Cícero en Juazeiro do Norte) <span class="arrow">→</span> <strong>objeto de represión estatal y/o privada</strong>.</p>
+  </div>
+
+  <div class="subsection">
+    <h3>Consolidación del militarismo</h3>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Reformistas</strong>: tenentes brasileños, los julianos ecuatorianos, los socialistas bolivianos y los revoltosos chilenos <span class="arrow">→</span> Nacionalismo + justicia social + potencia económica (y militar) + desarrollo autárquico.</p>
+    <p><strong>Conservadores o tradicionales</strong>: argentinos y centroamericanos.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>El militarismo se impone en 8 países:</strong></p>
+    <ul>
+      <li><strong>Argentina</strong>: restauración conservadora de 1930, pero no oligárquica… crisis de dominación democrática, que no alcanzó a consolidarse.</li>
+    </ul>
+
+    <div class="carousel" id="brasil-militarismo-carousel">
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+          <div class="carousel-card">
+            <h4>Brasil — Aliança Liberal</h4>
+            <p>Partido político creado en 1929. Reunió a gran parte de los opositores a la candidatura de Júlio Prestes (EEUU + café con leche) a la presidencia de la República.</p>
+          </div>
+          <div class="carousel-card">
+            <h4>Brasil — Ruptura con el PRP</h4>
+            <p>Descontentos, los políticos de Minas Gerais rompieron con el Partido Republicano Paulista (PRP) y firmaron el apoyo a la candidatura de Antônio Carlos Ribeiro de Andrada. Inseguros de su victoria, buscaron aliarse con otros estados, principalmente Río Grande del Sur. El 17 de junio de 1929, Antônio Carlos Ribeiro cedió su candidatura al gaucho <strong>Getúlio Vargas</strong>.</p>
+          </div>
+          <div class="carousel-card">
+            <h4>Brasil — Revolución de 1930</h4>
+            <p>Con la Revolución de 1930 terminaba la República Velha, y el candidato de la Aliança Liberal, <strong>Getúlio Vargas</strong>, llegaba al poder a través de vías no legales. El 10 de octubre, Vargas lanzó el manifiesto <em>"O Rio Grande de pé pelo Brasil"</em>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-nav">
+        <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('brasil-militarismo-carousel',-1)">←</button>
+        <div class="carousel-dots" id="brasil-militarismo-carousel-dots"></div>
+        <span class="carousel-counter" id="brasil-militarismo-carousel-counter"></span>
+        <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('brasil-militarismo-carousel',1)">→</button>
+      </div>
+    </div>
+
+    <ul>
+      <li><strong>Bolivia</strong>: derrota de la Guerra del Chaco 1932–1935… trienio militar de David Toro y Germán Busch (1936–1939)… se impuso La Rosca oligárquica frente a sus reformas.</li>
+      <li><strong>Perú</strong>: el gobierno de Augusto B. Leguía con retórica indigenista, parecía apoyar la organización y sindicalización campesina (en 1923, se formó la Fed. Obr. Regional Indígena). Radicalización de las organizaciones y persecuciones y proscripción. La represión a apristas y comunistas de Luis Sánchez Cerro (¿800 fusilados?).</li>
+      <li><strong>Chile</strong>: no alcanza a desarticularse el poder de la oligarquía, pese al reformismo militar. Breve socialismo de Marmaduque Grove y luego Frente Popular de radicales, socialistas y comunistas. Mantuvo el sistema de hacienda.</li>
+      <li><strong>Ecuador</strong>: 1912, asesinato de Eloy Alfaro e inicio de civilismo plutocrático. 1926, Revolución Juliana: militaristas reformistas, dictadura hasta 1929 (ilusos ni populistas). 1929, cruenta guerra civil luego de la crisis; basta crisis hegemónica: 17 presidentes en una década.</li>
+      <li><strong>Guatemala</strong>: Jorge Ubico Castañeda, 1931.</li>
+      <li><strong>El Salvador</strong>: contra la insurrección campesina, por el dictador Martínez Hernández (30 mil).</li>
+      <li><strong>Honduras</strong>: Tiburcio Carías Andino.</li>
+      <li><strong>Nicaragua</strong>: Formas sultanísticas.</li>
+      <li><strong>Haití</strong>: sucesión de gobiernos surgidos de elecciones fraudulentas o golpes de estado, controlados por EEUU.</li>
+      <li><strong>R. Dominicana</strong>: carnicería de niños, niñas y mujeres por el dictador Rafael Trujillo.</li>
+      <li><strong>Colombia</strong>: Revolución en Marcha, liberal, del presidente Alfonso López Pumarejo (1934–1938 y 1942–1945). Entre ambos períodos gobernó Eduardo Santos (1938–1942). Frenada con La Pausa, de 1936… el mismo López fue continuista de la dominación oligárquica. Oposición al gobierno: Partido Conservador, Iglesia, industriales y terratenientes. Reforma Constitucional de 1936: estado social de derecho (influencia republicana española).</li>
+      <li><strong>Cuba</strong>: insurrección popular de 1933, no generó el fin de las soluciones autoritarias.</li>
+    </ul>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Presidentes militares electos:</strong></p>
+    <ul>
+      <li><strong>México</strong>: Lázaro Cárdenas, coronación del proceso democrático. Subordinación al Estado de la Confederación Campesina de México (1931), convertida en Confederación Nacional Campesina bajo el mando del PRN (antes PNR).</li>
+      <li><strong>Venezuela</strong>: José Eleazar López Contreras (1935)</li>
+      <li><strong>Paraguay</strong>: sin dominación oligárquica típica. 1936, el coronel Rafael Franco condujo una insurrección y devino en el Partido Revolucionario Febrerista en 1951, duramente reprimido luego por el stroessnerismo.</li>
+      <li><strong>Uruguay</strong>: Baldomir (1938)</li>
+    </ul>
+      <li><strong>Uruguay</strong>: régimen autoritario como el del colorado Gabriel Terra, presidente constitucional entre 1931 y 1933 y después autogolpe.</li>
+      <li><strong>Costa Rica</strong>: orden democrático estable. Ricardo Jiménez Oreamuno, había sido dos veces presidente, pero finalmente fue elegido con una fórmula extraña, Primer Designado por el Congreso (1932–1936). Luego hubo fuertes conflictos políticos.</li>
+  </div>
+</section>
+
+<!-- ════════════ 6. LAS DERECHAS ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">6</span>
+    <h2>Las derechas</h2>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>McGee Deutsch</strong>: la derecha se consolida en reacción a las tendencias políticas igualitarias y liberadoras: <strong>autoridad, propiedad privada, tradiciones de familia, religión, patria</strong>.</p>
+  </div>
+
+  <ul>
+    <li>Fuerte clima antiliberal y antidemocrático</li>
+    <li>Nacionalismos antiimperialistas: búsqueda de una ideología nacional, de un ser nacional esencial. <strong>Caso cubano</strong>: crear la nación en el orden republicano. Fernando Ortiz y el Partido Liberal creó en 1923 la Junta Cubana de Renovación Cívica (JCRC), vs. la sofocante presión norteamericana y la corrupción política y económica que generaba la economía del azúcar. Ortiz pasó del positivismo y la escuela criminalista lombrosiana al pensamiento nacionalista, centrado en la etnia, la cultura y la historia de la cubanidad, con fuerte énfasis en la educación y el trabajo.</li>
+    <li>Fuertes vínculos con la Iglesia y las FFAA</li>
+    <li>No es una doctrina concreta (como el liberalismo o el fascismo) <span class="arrow">→</span> haz impreciso de ideas, actitudes básicas que conforman una corriente política, vinculado a los problemas concretos del momento: la aparición de las izquierdas.</li>
+    <li><strong>Chivos expiatorios</strong>: masones, judíos, anarquistas, socialistas, comunistas. <strong>El enemigo</strong>: Reforma Protestante del siglo XVI, el Renacimiento, la Revolución Francesa, la Revolución Socialista y el comunismo, hijo putativo del liberalismo.</li>
+  </ul>
+
+  <div class="subsection">
+    <h3>Derechas extremas autoritarias</h3>
+  </div>
+
+  <div class="carousel" id="derechas-extremas-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Brasil</h4>
+          <p><strong>Polo Católico</strong>: revista <em>A Ordem</em> y el Centro Dom Vital.</p>
+          <p><strong>Polo Fascista</strong>: mayor envergadura y vitalidad que en otros países. Ação Integralista Brasileira, Grupo Verde-Amarelho: debate en el interior del movimiento modernista. Lanzamiento del Manifiesto Regionalista del Nordeste de 1926, por el grupo Verde-Amarelho nacionalista y de extrema derecha, contra el cosmopolitismo. Coincide con las insurrecciones tenentistas —clase media urbana—. Columna Prestes como manifestación más clara de la crisis de la dominación oligárquica.</p>
+          <p><strong>Polo Cientificista</strong>: la realidad social como fenómeno evolutivo, regulado por leyes naturales (de raíz positivista), ni totalitario ni democrático.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Colombia</h4>
+          <p>La derecha contra la conspiración judeo-masónica y sobre todo después de 1936, reivindicaciones franquistas. La política de Laureano Gómez del Partido Conservador: abierto apoyo a Hitler. El movimiento de extrema derecha <strong>Acción Nacionalista Popular</strong> contra la política abstencionista de Laureano Gómez… campaña antimasónica contra el Partido Liberal.</p>
+          <p>1949: Gómez como candidato único a la presidencia. El PL se había retirado luego del asesinato del líder <strong>Jorge Gaitán</strong> en 1948. La violencia ya estaba en marcha; fue derrocado con su plan corporativo en 1953.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Bolivia</h4>
+          <p>En 1937, Falange Socialista Boliviana, inspirada en la Falange española de José Antonio Primo de Rivera. Nacionalismo violento creado por la guerra.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('derechas-extremas-carousel',-1)">←</button>
+      <div class="carousel-dots" id="derechas-extremas-carousel-dots"></div>
+      <span class="carousel-counter" id="derechas-extremas-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('derechas-extremas-carousel',1)">→</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Derechas moderadas</h3>
+  </div>
+  <p>Posiblemente democráticas, conservadoras o liberales, o ambas cosas en este continente.</p>
+
+  <div class="subsection">
+    <h3>Politización y ofensiva en la lucha hegemónica de la Iglesia</h3>
+  </div>
+
+  <div class="carousel" id="iglesia-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Argentina</h4>
+          <p>1931, la jerarquía eclesiástica prohíbe a los católicos afiliarse o votar candidatos a favor de reformas como separación de la iglesia y estado, laicismo escolar, divorcio legal; Julio Meinvielle, sacerdote jesuíta, calificó a judíos, masones y comunistas como agentes del diablo.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>México</h4>
+          <p>La Constitución mexicana de 1917 establecía una política que negaba la personalidad jurídica a las iglesias, prohibía la participación del clero en política, privaba a las iglesias de poseer bienes raíces e impedía el culto público fuera de los templos.</p>
+          <p>La Ley Calles fue una modificación al Código Penal en 1926 por el presidente Plutarco Elías Calles, para limitar las manifestaciones religiosas.</p>
+          <p>1928, Liga Nacional para la Defensa de la Libertad Religiosa se forma para rechazar las políticas de Calles <span class="arrow">→</span> movimiento insurreccional de los cristeros. Asesinato del ex presidente Obregón.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('iglesia-carousel',-1)">←</button>
+      <div class="carousel-dots" id="iglesia-carousel-dots"></div>
+      <span class="carousel-counter" id="iglesia-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('iglesia-carousel',1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 7. LAS IZQUIERDAS ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">7</span>
+    <h2>Las izquierdas</h2>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Los Partidos Comunistas</strong> <span class="arrow">→</span> ¿reforma o revolución?</p>
+    <p>1927 <span class="arrow">→</span> Bruselas y el Primer Congreso Antiimperialista Mundial: el Congreso Contra la Opresión Colonial y el Imperialismo que convocaba la Internacional Comunista, financiada por México y China.</p>
+    <p>Debate entre el APRA y Mariátegui y Mella. ¿Reforma o revolución? La expresión más acabada de la discusión del marxismo en América Latina.</p>
+    <ul>
+      <li><strong>Brasil</strong>: el PC se fundó en 1922. Tuvo una actuación central en 1935, con el intento insurreccional de Prestes. Estuvo proscripto hasta 1945. Tuvo sólo dos años de legalidad, y luego proscripto hasta 1985.</li>
+      <li><strong>Chile</strong>: el más importante e influyente localmente PC en América Latina. Continuación del POS de 1912 fundado por Recabarren. Ocuparon bancas parlamentarias y conformaron el gobierno de la efímera República Socialista (1932) y del Frente Popular de 1938 y 1947.</li>
+      <li><strong>El Salvador</strong>: apoyó la lucha armada</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ════════════ 8. FEMINISMOS ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">8</span>
+    <h2>Feminismos y género</h2>
+  </div>
+
+  <ul>
+    <li>Sectores urbanos de clase media, con acceso a la educación universitaria (médicas)</li>
+    <li>Mejorar a la mujer para mejorar a la nación</li>
+  </ul>
+
+  <div class="carousel" id="feminismos-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Marcos</h4>
+          <p>Primer Congreso Feminista Internacional de Buenos Aires.</p>
+          <p>Formación de partidos políticos feministas.</p>
+          <p>Ampliación de derechos, en particular el voto y reformas de los códigos civiles: Uruguay (divorcio por voluntad de la mujer del gobierno de Batlle y Ordóñez), México (las mujeres accedieron al voto en Chiapas, Yucatán y Tabasco en los años 20), Chile. <strong>Ecuador</strong>: el enunciado constitucional que indicaba que sólo los varones pueden ejercer el derecho al voto desapareció tanto en 1897 como en 1906, y esta no exclusión expresa de las mujeres permitió que en 1924, en el marco de las elecciones para diputados y senadores, <strong>Matilde Hidalgo de Procel</strong>, una médica de Machala, se acercara a registrarse en el cantón Machala y votara.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Feminismo conservador, tradicional, catolicismo</h4>
+          <p>Las mujeres y los movimientos de derecha en Argentina, Chile y Brasil. McGee Deutsch muestra cómo los movimientos de derecha tenían la suficiente adaptabilidad y pragmatismo como para incorporar a las mujeres a la lucha política, pese a sus postulados patriarcales. El movimiento argentino fue más conservador. <strong>Apropiación del feminismo</strong>.</p>
+          <p><strong>Chile</strong>: Movimiento Nacional Socialista. Las mujeres obtuvieron el voto municipal en 1934. Isabel Carrera de Reid, colaboradora de la prensa nacista, lo justificó vincularándolo con la domesticidad: "la ciudad era la prolongación del hogar y sus problemas estaban entrelazados" (McGee Deutsch, 1997).</p>
+          <p><strong>Brasil</strong>: Ação Integralista Brasileira (AIB). Al definirse como movimiento y no como partido político, los Integralistas abrían la posibilidad de activismo femenino: sostenían que si las mujeres no entraban en la política, el comunismo destruiría la familia y, con ella, el amor y el afecto, la solidaridad, el confort y toda la base de la felicidad. Los humanos revertirían a una existencia animal (McGee Deutsch, 1997).</p>
+          <p><strong>Chile</strong>: Liga de Damas Chilenas. 1917 <span class="arrow">→</span> impulsa que el Partido Conservador presente el primer proyecto de ley de sufragio femenino, respaldado por el Club de Señoras.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Feminismo reformista</h4>
+          <p>Más liberal y radical.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Feminismo anarquista</h4>
+          <p>Liberación sexual que quedó rápidamente sepultada.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Resultados</h4>
+          <p>Institucionalizó sus demandas solo parcialmente.</p>
+          <p>Reformas desde una ideología maternalista <span class="arrow">→</span> mujer ideal: la madre y esposa.</p>
+          <p style="font-style:italic; margin-top:0.5rem;">Los posicionamientos ideológicos no dan cuenta de la complejidad de los argumentos. Son consideraciones provenientes de las ciencias, del contexto internacional y del cálculo político y social local y nacional los factores relevantes para marcar posiciones.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('feminismos-carousel',-1)">←</button>
+      <div class="carousel-dots" id="feminismos-carousel-dots"></div>
+      <span class="carousel-counter" id="feminismos-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('feminismos-carousel',1)">→</button>
+    </div>
+  </div>
+
+  <div class="carousel" id="ecuador-feminismo-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Ecuador — Voto temprano</h4>
+          <p>Fue uno de los países en donde se otorgó tempranamente el voto a la mujer y pese a diversos intentos por rescindir este derecho se lo ha mantenido ininterrumpidamente desde 1924, en que el Consejo de Estado dictaminó que no existía ningún impedimento legal para que las mujeres ejercieran el derecho a votar.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Ecuador — Matilde Hidalgo de Procel</h4>
+          <p>El enunciado constitucional que indicaba que sólo los varones pueden ejercer el derecho al voto desapareció tanto en 1897 como en 1906, y esta no exclusión expresa de las mujeres permitió que en 1924, en el marco de las elecciones para diputados y senadores, <strong>Matilde Hidalgo de Procel</strong>, una médica de Machala, se acercara a registrarse en el cantón Machala y votara.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Ecuador — Asamblea Constitucional de 1928</h4>
+          <p>Después de la Revolución Juliana. Mayoría liberal. Introdujo de manera explícita que son ciudadanos los hombres y mujeres, mayores de edad, que sepan leer y escribir.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('ecuador-feminismo-carousel',-1)">←</button>
+      <div class="carousel-dots" id="ecuador-feminismo-carousel-dots"></div>
+      <span class="carousel-counter" id="ecuador-feminismo-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('ecuador-feminismo-carousel',1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 9. COMPARACIÓN OCTUBRE 1945 ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">9</span>
+    <h2>Octubre de 1945: comparación de 3 casos</h2>
+  </div>
+
+<!-- ──── BRASIL ──── -->
+<div class="subsection">
+  <h3>Brasil</h3>
+</div>
+
+  <div class="content-block">
+    <p>Brasil se democratiza a partir del golpe del 30.</p>
+    <p>1930–1945: dominados por la figura de <strong>Getúlio Vargas</strong>.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-year">1930–1934</span>
+      <p>Presidente de hecho por golpe militar. Nueva constitución de 1934. El Congreso elige a Vargas de forma indirecta como nuevo presidente.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1934–1937</span>
+      <p>Presidente constitucional. <strong>El fantasma del comunismo</strong>, 1935. Abortada campaña electoral para presidente en 1937 culminó en otro golpe de Estado. Proceso de democratización interrumpido.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1937–1945</span>
+      <p>Presidente omnímodo. Solución autoritaria. Formación del <strong>Estado Novo</strong>.</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h4>Clima de ideas</h4>
+  </div>
+  <ul>
+    <li>Notas pesimistas sobre el presente, pero acompañadas por una perspectiva optimista en relación con el futuro</li>
+    <li>Sentimiento generalizado de que la revolución de 1930 abría tiempos de cambio, con nuevo rol para la elite intelectual</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>Los partidos</h4>
+  </div>
+  <ul>
+    <li>Partidos de la República Vieja <span class="arrow">→</span> marcado proceso de declinación o disolución</li>
+    <li>Elecciones de 1937 <span class="arrow">→</span> dos candidaturas con estructura vieja o sin estructura, lleva al auto-golpe:
+      <ul>
+        <li><strong>Armando de Salles Oliveira</strong> (gobernador de Sao Paulo), apoyado por la Unión Democrática Brasileña (Partido Constitucionalista y viejo Partido Democrático)</li>
+        <li><strong>José Américo</strong>, oficial y apoyada por elites estaduales del nordeste y de Minas Gerais, sin estructura política</li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="subsection">
+    <h4>Nuevos fenómenos</h4>
+  </div>
+  <ul>
+    <li><strong>Nacionalismo brasileño</strong>: centralización política bastante eficaz. La Ação Integralista Brasileira con estrategias bastante definidas y más autoritarias que totalitarias.</li>
+    <li><strong>Izquierda</strong> prácticamente inexistente (un Partido Socialista como el argentino): expansión del PC <span class="arrow">→</span> tuvo más espacio y más capaz de armar articulaciones frentepopulares <span class="arrow">→</span> la <strong>Alianza Nacional Libertadora</strong>, prohibida por la ley de Seguridad Nacional de 1935, de prédica más social (mejoras sociales) que política (discurso antifascista) <span class="arrow">→</span> aventura insurreccional de noviembre de 1935 alentada por Moscú <span class="arrow">→</span> desastre.</li>
+    <li><strong>Fuerzas armadas</strong>: 1937, búsqueda de fortalecimiento de la institución y del Estado, pero sin ocupar el poder + fuerte articulación con los poderes regionales <span class="arrow">→</span> <strong>oficialidad joven vs. jerarquías</strong>. Sostén del gobierno de Vargas.</li>
+    <li><strong>Fuerte presencia del clero</strong> <span class="arrow">→</span> Acción Católica <span class="arrow">→</span> búsqueda de reinstalar la enseñanza religiosa en las escuelas.</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>La economía</h4>
+  </div>
+  <ul>
+    <li>Fuerte caída inicial del PBI seguida de una recuperación</li>
+    <li>Cuestión clave: administración de las escasas divisas</li>
+    <li>¿Mantener o abandonar la convertibilidad de la moneda? Brasil intentó una esquemática política liberal, aboliendo el control de cambios <span class="arrow">→</span> drenaje muy fuerte de divisas que dejó al gobierno en 1931 sin reservas y fuerte devaluación (55%)</li>
+    <li>Vargas reintroduce el monopolio del cambio y suspende el pago de los servicios de la deuda externa</li>
+    <li>Caída del precio del café <span class="arrow">→</span> política del gobierno federal que quema producción entre 1931 y 1944. Creación del Consejo Nacional del Café en 1931 y del Instituto del Azúcar y del Alcohol en 1933</li>
+    <li>Mayor diversificación de exportaciones y crecimiento de PBI que alcanza a la Argentina</li>
+    <li>Fuerte aumento del gasto público, más que en Argentina</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>Centralización del poder político → hacia el Estado Novo</h4>
+  </div>
+  <ul>
+    <li>Inicialmente el apoyo de algunas elites regionales (norte y nordeste) buscaba limitar la influencia predominante del Estado más rico, San Pablo</li>
+    <li>Giro tecnocrático de Vargas en 1931. 1932, revolución paulista con participación de casi todas las fuerzas políticas y sociales (con excepción de la pequeña clase obrera organizada)</li>
+    <li>Imposibilidad para los estados de contraer empréstitos externos y el debilitamiento de las policías estaduales</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>Relaciones laborales</h4>
+  </div>
+  <ul>
+    <li>Creación del <strong>Ministerio de Trabajo, Industria y Comercio</strong></li>
+    <li>Ley de sindicalización de 1931 <span class="arrow">→</span> sindicatos bajo la órbita del Estado. Son beneficiarios de la abundante legislación de trabajo los sindicalistas reconocidos: convenciones colectivas o las juntas de conciliación.</li>
+    <li>Constitución de 1934 <span class="arrow">→</span> creaba la Justicia de Trabajo y daba al gobierno federal la posibilidad de fijar salarios mínimos</li>
+    <li>1940 <span class="arrow">→</span> casi completo dominio sobre el mundo obrero <span class="arrow">→</span> <strong>nueva ley de trabajo</strong> (inspirada en el fascismo): unidad sindical ya existente en la práctica, verticalidad de las asociaciones, prohibía las huelgas y creaba una tasa obligatoria a los asalariados para financiar el sindicato. <em>Pelegos</em>.</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>El Estado Novo → 1937</h4>
+  </div>
+  <ul>
+    <li>Pasaje al autoritarismo (invención de un plan conspirativo, el <strong>Plan Cohen</strong>)</li>
+    <li>Antecedente: ley de Seguridad Nacional de 1935 y reestructuración de las jerarquías militares con personas de confianza. No totalitario.</li>
+    <li>La policía militar cerró el Congreso</li>
+    <li><strong>Constitución de 1937</strong>: nuevo ropaje institucional, fuertemente presidencialista, modelo corporativista. Nunca entró plenamente en vigor porque no se ratificó por plebiscito.</li>
+    <li>No se optó por la movilización de las bases como en Europa <span class="arrow">→</span> no hubo pasaje de religión cívica a religión política. Culto impersonal al estado-nación.</li>
+    <li>Ejército apoyando un golpe civil (diferencia de Argentina)</li>
+    <li>Apelación creciente a los "trabajadores de Brasil" contra el "egoísmo" de los poderosos, incentivo a la afiliación masiva en los sindicatos, congelamiento de precios y alquileres, fijación de máximos a algunos productos básicos, aumento del salario mínimo</li>
+    <li><strong>Fin del coronelismo</strong>: sistema histórico de transacción de votos y poder local. Regresa en 1945 con el PSD, pero ya destruyéndose debido a los problemas de la tierra.</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>Golpe de 1945</h4>
+  </div>
+  <ul>
+    <li>1943 <span class="arrow">→</span> normalización de la política</li>
+    <li>Signos crecientes y frecuentes de descontento hacia el régimen: políticos, intelectuales, estudiantes y prensa</li>
+    <li>Proceso "queremista" (queremos a Vargas) + organización del Partido Trabalhista Brasileira (PTB) + ley antitrust + legalización del Partido Comunista</li>
+    <li>3 de octubre de 1945 <span class="arrow">→</span> mayor concentración de partidarios oficialistas + incluso el PCB apoyaba la continuidad de Vargas (con el Movimiento Unificador de los Trabajadores – MUT)</li>
+    <li>El ejército no lo apoya a Vargas <span class="arrow">→</span> debe renunciar. Salida incruenta. Ni siquiera será proscripto.</li>
+    <li>El poder pasa al Tribunal Superior de Justicia.</li>
+  </ul>
+
+  <div class="content-block">
+    <p><strong>Elecciones del 2 de diciembre de 1945</strong> <span class="arrow">→</span> primeros comicios verdaderamente democráticos y directos:</p>
+    <ul>
+      <li><strong>General Eurico Gaspar Dutra</strong>, heredero del régimen <span class="arrow">→</span> Partido Social Democrático (PSD) <span class="arrow">→</span> <strong>54%</strong>. Construido en buena parte desde el Estado como el PTB.</li>
+      <li><strong>Brigadier Eduardo Gomes</strong>, antiguo tenentista <span class="arrow">→</span> Unión Democrática Nacional (UDN) <span class="arrow">→</span> 25%</li>
+      <li><strong>PCB</strong> <span class="arrow">→</span> 17%</li>
+    </ul>
+  </div>
+
+  <div class="key-concept">
+    <p>Como en Argentina, triunfa la fuerza política oficialista: <strong>Varguismo sin Vargas</strong>, sin el componente trabalhista e izquierdizante. En Argentina, reforzándolo.</p>
+  </div>
+
+<!-- ──── VENEZUELA ──── -->
+<div class="subsection">
+  <h3>Venezuela</h3>
+</div>
+
+  <div class="content-block">
+    <p>Sistema atípico de dominación oligárquica. Dictadura desde 1908 a 1936. La política se modernizó tras la muerte del dictador <strong>Juan Vicente Gómez</strong> <span class="arrow">→</span> <strong>democracia liberal de masas</strong>.</p>
+  </div>
+
+  <div class="subsection">
+    <h4>La economía</h4>
+  </div>
+  <ul>
+    <li><strong>Café, cacao</strong> durante la colonia y las primeras décadas independientes. Fuerza de trabajo principalmente esclava (el tráfico se prohibió en 1820 y la esclavitud en 1854) y ranchos ganaderos en las llanuras del río Orinoco, explotada con los llaneros.</li>
+    <li><strong>El petróleo</strong> <span class="arrow">→</span> 1928, el primer exportador de crudo del mundo.</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>La política</h4>
+  </div>
+  <ul>
+    <li><strong>Gobierno del Partido Liberal</strong> (liberal y federalista)</li>
+    <li><strong>Revolución legalista de 1892</strong> del Partido Liberal Restaurador: contra la reforma constitucional y la continuidad presidencial. Reforma constitucional de 1893.</li>
+    <li>Elecciones fraudulentas del PL en 1897 <span class="arrow">→</span> presidente Ignacio Andrade <span class="arrow">→</span> <strong>Revolución Liberal Restauradora: triunfo de las oligarquías cafeteras de Táchira</strong>.</li>
+    <li>1901–1903: intentos de recuperar el poder por el PL.</li>
+    <li>1908: especie de autogolpe. Fin del Partido Liberal Restaurador.</li>
+    <li><strong>Orden oligárquico: dictadura de Juan Vicente Gómez (1908–1935)</strong> = CAFÉ + PETRÓLEO (capital extranjero)</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>El petróleo y la dictadura</h4>
+  </div>
+  <ul>
+    <li>Producción y refinación sin eslabones de desarrollo <span class="arrow">→</span> importación de bienes de capital + refinación en las islas holandesas de Aruba y Curacao</li>
+    <li>Distribución: compañías extranjeras, mercado interno y exportación</li>
+    <li>Sin tributación interna</li>
+    <li>Importación de bienes de consumo</li>
+    <li><strong>Salarios reales bajos</strong> (salvo para las gerencias y cuello azul). 1927: pero muy superiores a los jornaleros agrícolas <span class="arrow">→</span> <strong>grandes procesos de migraciones internas</strong>.</li>
+    <li><strong>Proceso de Urbanización de Caracas</strong> <span class="arrow">→</span> por el creciente volumen de comercio exterior y burocracia ligada al petróleo</li>
+    <li><strong>Problemas agrícolas</strong>: caída de la exportación de café y cacao + caída de la agricultura (aumento de salarios para retener la mano de obra o cambio de inversión). 1950: solo cubre ⅕ del consumo interno.</li>
+    <li>Proceso inverso <span class="arrow">→</span> Importación por Sustitución de Importación</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>La formación de la clase obrera petrolera</h4>
+  </div>
+
+  <div class="key-concept">
+    <p>Las fuerzas generadas por el crecimiento económico basado en el petróleo socavaron el legado de la dictadura de Gómez y luego encaminaron el país hacia un desarrollo económico liberal y político democrático único en América Latina.</p>
+  </div>
+
+  <ul>
+    <li><strong>Origen de la industria petrolera</strong>: costa oriental de Maracaibo.</li>
+    <li>Inversiones de capital y <strong>movilización de mano de obra</strong>: obreros no calificados y semicalificados para la construcción de carreteras, oleoductos y campos y talleres de máquina y perforación.</li>
+    <li><strong>Organización social del espacio</strong>: por regiones (los andinos, los agraristas de Zulia, los margariteños) + proceso de identificación nacional vs. maifrenes.</li>
+    <li>Condiciones de trabajo y de vida segmentadas <span class="arrow">→</span> hacia la <strong>primera huelga de los margariteños de 1925</strong>.</li>
+    <li>Los trabajadores de cuadrillas: los más beneficiados.</li>
+  </ul>
+
+  <div class="key-concept">
+    <p><strong>Crisis de 1930</strong> <span class="arrow">→</span> crisis de la industria del petróleo <span class="arrow">→</span> "venezuelanización" de la fuerza de trabajo incluso la calificada. Muy relacionada con el surgimiento del proletariado y la poderosa fuerza democratizadora.</p>
+    <p><strong>La sociabilidad y la protesta</strong>: ciudades como Lagunillas y Cabimas (tocaron Gardel y Lamarque).</p>
+  </div>
+
+  <div class="subsection">
+    <h4>El proceso político</h4>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Creciente oposición a la dictadura</strong></p>
+    <ul>
+      <li>1919: los conspiradores de un golpe militar</li>
+      <li>1928: los estudiantes caraqueños</li>
+      <li>1929: invasión de viejos caudillos regionales</li>
+      <li>1931: el embrionario PC</li>
+    </ul>
+  </div>
+
+  <div class="subsection">
+    <h4>La huelga de 1936</h4>
+  </div>
+  <ul>
+    <li>1936 <span class="arrow">→</span> fallece Gómez. <strong>José Eleazar López Contreras</strong> (hasta 1941)</li>
+    <li>Crisis social en el petróleo <span class="arrow">→</span> ataques espontáneos y organizados contra las empresas y funcionarios en Maracaibo</li>
+    <li>Huelgas de junio de 1936</li>
+    <li>Gran represión de julio de 1936</li>
+  </ul>
+
+  <div class="content-block">
+    <p><strong>Ley laboral del 16 de julio de 1936</strong>: muy progresistas.</p>
+    <ul>
+      <li>Oficina de trabajo y derechos sindicales + control</li>
+      <li>Rechazo de las empresas: critican la inspiración mexicana anticapitalista</li>
+      <li>Desconfianza de las organizaciones obreras</li>
+      <li><strong>Luchas por su interpretación y aplicación</strong></li>
+    </ul>
+  </div>
+
+  <div class="subsection">
+    <h4>La huelga insurreccional de 1936/37</h4>
+  </div>
+
+  <div class="key-concept">
+    <p>De los campos petroleros al país. <strong>Huelga de 42 días</strong> <span class="arrow">→</span> <strong>FIN DEL LEGADO GOMECISTA Y PRESAGIO DE LA NUEVA ERA</strong>.</p>
+    <p><strong>Bloque Nacional Democrático</strong>: marxistas comunistas + socialistas democráticos.</p>
+    <p>Abrumador apoyo a la huelga en todo el país.</p>
+    <p>Confederación Sindical Obrera de Venezuela de 1936.</p>
+    <p>Final de la huelga por decreto: aplicación de la ley de trabajo. Sólo brindan un aumento salarial ++ <strong>feroz represión sobre los dirigentes obreros y la izquierda de Zulia</strong>.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Efectos de la huelga</strong></p>
+    <ul>
+      <li>Contexto de nuevo crecimiento exportador</li>
+      <li>Importantes concesiones de las compañías</li>
+      <li>Cooptación y burocratización</li>
+      <li>Mermó el atractivo de las izquierdas</li>
+    </ul>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Gobiernos posteriores</strong></p>
+    <ul>
+      <li><strong>José Eleazar López Contreras</strong>: moderó el autoritarismo y abrió una transición política.</li>
+      <li><strong>Isaías Medina Angarita</strong> (1941–1945): alianza con el PCV en el marco de la guerra mundial y los aliados. Promueve la paz laboral en los campos petroleros + política de beneficios. Los socialistas democráticos y liberales sostienen su oposición. Represión contra el comunismo (división interna).</li>
+    </ul>
+  </div>
+
+  <div class="subsection">
+    <h4>Golpe del 18 de octubre de 1945</h4>
+  </div>
+  <ul>
+    <li>Oficiales medios del ejército y Acción Democrática.</li>
+    <li><strong>Rómulo Betancourt</strong>: presidente de Venezuela de facto (1945 a 1948).</li>
+    <li>Transición hacia elecciones libres.</li>
+    <li>Sobreviene cuando el PCV empieza a virar hacia posiciones rupturistas vs. empresas yanquis + huelga petrolera.</li>
+    <li>Ideología del desarrollo capitalista y la modernización.</li>
+  </ul>
+
+  <div class="content-block">
+    <p><strong>Gobierno de Rómulo Gallegos</strong>: 8 meses. Derrocado en noviembre de 1948.</p>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Tres años que sentaron las bases ideológicas, políticas e institucionales del edificio liberal</strong>. Se termina de construir a partir de 1958.</p>
+    <p><strong>1936–1948</strong>: se formó el país liberal en un proceso donde <strong>la clase obrera, especialmente la fracción petrolera, tuvo un rol central</strong>.</p>
+  </div>
+
+<!-- ──── ARGENTINA ──── -->
+<div class="subsection">
+  <h3>Argentina</h3>
+</div>
+
+  <div class="content-block">
+    <p>El fraude era el único mecanismo que tenía la coalición de conservadores y otros grupos menores (entre los cuales se contaban los radicales antipersonalistas y socialistas independientes) para vencer a los radicales.</p>
+  </div>
+
+  <div class="key-concept">
+    <p>Cuando Vargas está saliendo por vía no de golpe pero sí en medio de una fuerte presión y tensión social, y queda un régimen constitucional moderado, cuando la burguesía en pleno recupera terreno, <strong>Argentina está empezando a recorrer un camino similar</strong>, con características sin embargo muy diferentes.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>¿Dónde podemos buscar las diferencias?</strong></p>
+    <ul>
+      <li>Características del liderazgo</li>
+      <li>Relaciones internacionales (Estados Unidos, la 2da Guerra)</li>
+      <li>Economía y producción</li>
+      <li>Sistema de partidos</li>
+      <li>Movimiento Obrero</li>
+    </ul>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>1930: punto de partida</h4>
+      <p><strong>Brasil</strong>: ruptura interna oligárquica + proceso de democratización.</p>
+      <p><strong>Argentina</strong>: interrumpe el proceso democratizador.</p>
+      <p><strong>Argentina 1945</strong>: quiebre interno → hacia una democratización.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Ideas</h4>
+      <p>Argentina: visiones pesimistas con tono decadentista sobre el fracaso modernizador y el regreso de la barbarie y plebeya (la chusma).</p>
+    </div>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Partidos</h4>
+      <ul>
+        <li>Un Partido Radical de carácter nacional y bastante cohesionado</li>
+        <li>No había un Partido Conservador nacional (PDP, laico, modernista, reformista)</li>
+        <li>Había una fuerza partidaria de izquierda (socialista) considerable</li>
+        <li>Nacionalismo dividido en muchos grupos y lejos de posiciones de gobierno</li>
+      </ul>
+    </div>
+    <div class="comparison-card">
+      <h4>Ejército</h4>
+      <p>Muy fragmentado, crecientemente politizado <span class="arrow">→</span> cada vez más autoritario y con extensiones paramilitares (<strong>Legión Cívica</strong>). Similar en Brasil.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Obreros</h4>
+      <ul>
+        <li>Experiencia insurreccional muy fuerte una década atrás</li>
+        <li>Momento de debilidad y mucha fragmentación sindical</li>
+        <li>Huelga nacional de 1936 y luchas democráticas en Santa Fe</li>
+        <li>Política social y laboral del conservador Fresco en Buenos Aires (también agraria)</li>
+        <li>Creciente intervención del Dep. Nacional del Trabajo</li>
+      </ul>
+    </div>
+    <div class="comparison-card">
+      <h4>Economía</h4>
+      <ul>
+        <li>Exportación: más diversificada (aunque con predominio fuerte de un solo importador)</li>
+        <li>Industria: más avanzada</li>
+        <li>Mantuvo la inconvertibilidad de 1929 y continuó pagando la deuda externa + control de cambios + creación del Banco Central + Juntas Reguladoras</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Centralización</strong>: menor que en Brasil, aunque no dejó de usar el mecanismo de la intervención federal (caso Santa Fe).</p>
+  </div>
+
+  <div class="subsection">
+    <h4>Proceso político argentino</h4>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-year">1938</span>
+      <p>Renovación interna de la Concordancia: <strong>Roberto Ortíz</strong>, radical conservador. Proyecto de normalización institucional. Enfermedad y muerte.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1942</span>
+      <p>Asume su vicepresidente, conservador, <strong>Ramón Castillo</strong>. Mantiene la neutralidad. Problema de divisas. Presiones aliadófilas: escándalos e inmoralidad a través de la prensa.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1943</span>
+      <p><strong>Golpe de Estado de junio</strong>. GOU: germanófilos y autoritarios. Medidas represivas contra comunistas. Política social y laboral desde la Secretaría de Trabajo y Previsión. Discurso de Perón: pueblo vs. oligarquía.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1944</span>
+      <p>Ruptura de relaciones con Alemania. Cambio en el gobierno: Farrell por Ramírez. Reagrupamiento de la Argentina conservadora y liberal. Presiones de EEUU: Acta de Chapultepec y declaración de guerra al eje (marzo 1945).</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Sep. 1945</span>
+      <p>El ejército no se pliega por completo a la política de la alianza conservadora-liberal-democrática. <strong>Marcha por la Constitución y la Libertad</strong>. No hay solución a la brasileña. <strong>Hay un actor central que es el movimiento obrero: "queremismo" argentino exitoso</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Dic. 1945 – Feb. 1946</span>
+      <p><strong>Decreto de diciembre de 1945</strong>. <strong>Lockout de enero de 1946</strong>. <strong>Elecciones de febrero de 1946</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 10. INSURGENCIAS ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">10</span>
+    <h2>Insurgencias y contrainsurgencias</h2>
+  </div>
+
+<!-- ──── MÉXICO ──── -->
+<div class="subsection">
+  <h3>México</h3>
+</div>
+
+  <div class="content-block">
+    <p>Desde 1940 a 1960, el movimiento campesino vive un profundo reflujo.</p>
+    <p>El milagro corresponde al cardenismo <span class="arrow">→</span> <strong>CONTRAREFORMA AGRARIA</strong>.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Por el drástico reparto agrario de los 30</strong>: 20 millones de hectáreas entre 775 mil ejidatarios. Por la legitimidad adquirida por el estado. Por el monopolio de la organización campesina por la <strong>CNC</strong>.</p>
+    <p>Ávila Camacho y Alemán cumplen lo que el Jefe Máximo (Calles) no logró, gracias a Cárdenas.</p>
+  </div>
+
+  <ul>
+    <li>Con Ávila Camacho que ordena frenar el reparto, se multiplican las tomas de tierras: 276 ocupaciones en 1942 y en 1943, 33 y siguen bajando. Incluso intenta revertir repartos. <strong>El arma más efectiva para desalentar la presión sobre la tierra es la utilización de los trámites agrarios</strong>. Bartra habla de la intrincada maquinaria antiagrarista del Departamento de Asuntos Agrarios y Colonización.</li>
+    <li><strong>Alemán llega a modificar el Art. 27</strong>: amplía la pequeña propiedad.</li>
+    <li>Paulatina involución de la lucha por la tierra. Drástica reducción del reparto agrario en cantidad y calidad. No provoca estallidos.</li>
+    <li><strong>CNC</strong> como central agraria única y brazo campesino del PRM-PRI desde 1938, contiene la movilización (casi desde su nacimiento al final de Cárdenas).</li>
+  </ul>
+
+  <div class="content-block">
+    <p><strong>Desprendimientos de la CNC</strong></p>
+    <ul>
+      <li>Portavoces de la reforma agraria: Partido Popular en 1947 y Unión General de Obreros y Campesinos Mexicanos de 1949 (UGOCM), que termina siendo más campesina que obrera.</li>
+      <li>En 1951, la Federación de Partidos del Pueblo Mexicano (FPPM), impulsada por el General Henríquez Guzmán con apoyo en la Unión de Federaciones Campesinas. Agrarismo y cardenismo.</li>
+    </ul>
+  </div>
+
+  <div class="subsection">
+    <h4>El Sinarquismo</h4>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Gran movimiento rural antiagrarista</strong>, de 1937. Unión Nacional Sinarquista, fomentado por la Iglesia para disputar a Cárdenas (pos-cristeros).</p>
+    <p>Tienen consignas zapatistas <em>sui géneris</em>: no critica el reparto agrario, sino la subordinación, y lo llama "tendencia comunizante". <strong>Neozapatismo clerical y de derecha</strong>, que incluso se opone a las contrarreformas de Ávila Camacho.</p>
+    <p>Es una alternativa individualista, contra la propiedad social: no todos proletarios, sino todos propietarios, aunque se muestran respetuosos de las formas comunitarias, por eso ganan adeptos.</p>
+    <p><strong>Éxito organizativo extraordinario</strong> (frente a la propuesta armada de los cristeros). En 1943: 560 mil adherentes y 600 comités municipales. Disciplinado y bien estructurado en escuadrones, centurias y compañías.</p>
+  </div>
+
+  <div class="content-block">
+    <p>Ávila Camacho decreta el parcelamiento de los ejidos, busca colocar nuevas bases jurídicas para desmantelar la propiedad comunal. Crea el <strong>"Patrimonio Familiar"</strong>. Busca que el ejidatario termine siendo un pequeño propietario.</p>
+    <p><strong>El desarrollismo antiejidal y la campaña descampenizante pone en apuros a la CNC</strong>: suma la apuesta y se convierte en 1947 en la primera en defender el desarrollo capitalista y la proletarización.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Luchas desvirtuadas y poco conocidas</strong> que desembocan en movimientos armados:</p>
+    <ul>
+      <li>Las guerrillas que se forman contra las levas por la Segunda Guerra Mundial, con características diferentes en cada estado (algunos derechistas y otros izquierdistas).</li>
+      <li>En 1946, contra el "rifle sagitario", por la fiebre aftosa y el sacrificio de animales a pedido de EEUU (crítica anticapitalista).</li>
+    </ul>
+  </div>
+
+  <div class="subsection">
+    <h4>Vertiente campesina del cardenismo contra la integración vertical por el capital</h4>
+  </div>
+
+  <div class="content-block">
+    <p>En tierras de alto potencial agrícola y organizado de forma colectiva, que con las reformas de Cárdenas adquirió un marcado carácter mercantil, que ya dependen del ingreso monetario de sus ventas de cosechas: contra las compañías trasnacionales agroexportadoras, las agroindustrias, los bancos privados, etc. vs. la expoliación.</p>
+  </div>
+
+  <div class="subsection">
+    <h4>El cardenismo y la formación de los ejidos</h4>
+  </div>
+  <ul>
+    <li><strong>Zonas cañeras y henequeneras</strong>: no hay competencia por los productores privados y no buscan arrebatarles los medios de producción. El capital controla las cosechas y el proceso laboral.</li>
+    <li><strong>Distritos de riego</strong>: lucha por el agua y la tierra. El capital opera en la circulación y busca arrebatarles los medios de producción.</li>
+    <li><strong>Lugares con organización previa</strong> que impulsan los ejidos. Lucha por la autogestión.</li>
+    <li><strong>Yucatán</strong>: a la larga la lucha es salarial. El Estado impulsa el ejido.</li>
+    <li><strong>Puebla, ingenio Atencingo</strong>: Jenkins se autotransforma para controlar el ejido. Lo promueve él.</li>
+    <li>Luchas políticas por los ejidos (la CNC anticolectivista también).</li>
+    <li>Lucha por la tierra, el crédito y la comercialización.</li>
+    <li>Problemas en la democracia y la participación autogestiva de la base: en la práctica, coartadas por el caudillismo y formas despóticas o paternalistas.</li>
+  </ul>
+
+<!-- ──── BOLIVIA ──── -->
+<div class="subsection">
+  <h3>Bolivia</h3>
+</div>
+  <ul>
+    <li>Proceso revolucionario de abajo.</li>
+    <li>Movimiento reformista liderado por los oficiales del ejército: socialismo militar.</li>
+    <li>Proceso de sindicalización, amparado por el estado.</li>
+    <li>Primer Congreso Nacional Indígena en mayo de 1945, bajo el gobierno de Villarroel, el primero en cuestionar seriamente el sistema de propiedad de la tierra.</li>
+  </ul>
+
+<!-- ──── EL SALVADOR ──── -->
+<div class="subsection">
+  <h3>El Salvador</h3>
+</div>
+
+  <div class="key-concept">
+    <p><strong>30 mil víctimas</strong>. Punto más alto de la conflictividad rural latinoamericana en aquel entonces.</p>
+    <p>No había economía de enclave bananero ni intervención yanqui. <strong>Predominio de haciendas cafetaleras con terratenientes nacionales</strong>.</p>
+    <p><strong>Gobierno de las 14 familias cafetaleras</strong>.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-year">1922</span>
+      <p>Primeras organizaciones obreras: Fed. Regional de Trabajadores Salvadoreños.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1925</span>
+      <p>Fundación de un pequeño y clandestino PC, que dependía del PC guatemalteco y luego desde el Secretariado de El Caribe con sede en Nueva York.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1930</span>
+      <p>Se constituye formalmente el PCEL, vinculado rápidamente a la Conf. Sind. Latinoamericana y la Internacional Sindical Roja. Marchan 80 mil comunistas y buscan participar de las elecciones presidenciales.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1927–1931</span>
+      <p>Presidente <strong>Pío Romero Bosque</strong> con orientación laborista, reprimió al movimiento obrero radical y comunista. <strong>"Terror Blanco"</strong>. Resultó preso, entre otros, <strong>Farabundo Martí</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1931</span>
+      <p>Los comunistas apoyaron en las elecciones a <strong>Arturo Araujo</strong>, con fuertes vínculos con el Partido Laborista inglés. Era el "buen terrateniente" opuesto a los oligárquicos. Creó el Partido Laborista de ES. Ganó las elecciones por amplio margen. Pero tenía escaso margen para hacer cumplir un programa muy radical y enseguida sintió la presión del movimiento campesino e indígena, por una reforma agraria. Se produjeron huelgas parciales.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Dic. 1931</span>
+      <p>El Ministerio de guerra y Vicepresidente <strong>Hernández Martínez</strong> encabezó la sangrienta represión. <strong>Golpe de estado</strong>. <strong>Insurrección de 1932</strong>: en la represión es fusilado <strong>Farabundo Martí</strong> (que había sido secretario de Augusto César Sandino en Nicaragua). La violencia campesina causa cerca de un centenar de muertes (hacendados y funcionarios). La insurrección fue un producto autóctono, con fuerte sentimiento racial.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Ene. 1932</span>
+      <p><strong>Histeria de las clases dominantes</strong>. El 25 de enero estaba derrotada y se inició la masacre de los soldados y guardias cívicos. El gobierno admitió más de 2000 muertos. Se quemaron todos los archivos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ LECTURAS ════════════ -->
+<section class="section">
+  <div class="reading-list">
+    <h3>Lecturas del Encuentro 6</h3>
+
+    <div class="reading-item">
+      <p><span class="reading-author">Jasinski, Alejandro.</span> <span class="reading-title">El encanto del tanino. La Forestal, la violencia empresarial y las luchas sociales en la Argentina del siglo XX.</span> Buenos Aires: Prometeo, 2023.</p>
+      <p class="reading-detail">Caps. 2 (pp. 49–64), 3 (pp. 65–73), 4 (pp. 85–123) y 6 (pp. 157–188).</p>
+    </div>
+
+    <div class="reading-item">
+      <p><span class="reading-author">Granding, Greg.</span> <span class="reading-title">Forlandia. Auge y caída de la olvidada ciudad selva de Henry Ford.</span> Buenos Aires: Prometeo, 2025.</p>
+      <p class="reading-detail">Caps. 5 (pp. 95–104), 6 (pp. 105–116), 11 (pp. 171–187), 13 (pp. 205–226), 15 (pp. 245–260) y 361 (pp. 361–370).</p>
+    </div>
+
+    <div class="reading-item">
+      <p><span class="reading-author">Pereira, Juan Carlos Matos.</span> <span class="reading-title">'Cidade Na Floresta: Belterra, a Experiência Da Plantation de Seringa de Henry Ford Na Amazônia Brasileira (1934–1945).'</span> Avances Del Cesor, no. 10, 2013, pp. 129–50.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<script>
+function carouselInit(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const track = el.querySelector('.carousel-track');
+  const cards = track.querySelectorAll('.carousel-card');
+  const dotsEl = document.getElementById(id + '-dots');
+  const counterEl = document.getElementById(id + '-counter');
+  let current = 0;
+  const total = cards.length;
+
+  // Build dots
+  for (let i = 0; i < total; i++) {
+    const dot = document.createElement('button');
+    dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Ir a ' + (i + 1));
+    dot.addEventListener('click', () => goTo(i));
+    dotsEl.appendChild(dot);
+  }
+
+  function goTo(idx) {
+    current = ((idx % total) + total) % total;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dotsEl.querySelectorAll('.carousel-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+    });
+    if (counterEl) counterEl.textContent = (current + 1) + '/' + total;
+    // Keep shared state in sync
+    state.current = current;
+  }
+
+  // Expose move for button onclick
+  el.dataset.current = 0;
+  const state = { current: 0, total, goTo };
+  window['carouselState_' + id] = state;
+
+  goTo(0);
+}
+
+function carouselMove(id, dir) {
+  const state = window['carouselState_' + id];
+  if (!state) return;
+  state.goTo(state.current + dir);
+}
+
+// Init all carousels
+document.addEventListener('DOMContentLoaded', () => {
+  carouselInit('sindicalismo-carousel');
+  carouselInit('brasil-militarismo-carousel');
+  carouselInit('derechas-extremas-carousel');
+  carouselInit('iglesia-carousel');
+  carouselInit('feminismos-carousel');
+  carouselInit('ecuador-feminismo-carousel');
+});
+</script>
+</body>
+</html>

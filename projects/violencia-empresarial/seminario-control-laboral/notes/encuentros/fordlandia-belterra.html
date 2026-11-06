@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fordlândia y Belterra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --ground: #f0ece4;
+  --accent: #2d5a3d;
+  --accent-warm: #8b2c1a;
+  --muted: #6b6560;
+  --surface: #e6e0d6;
+  --accent-light: rgba(45,90,61,0.07);
+  --accent-mid: rgba(45,90,61,0.14);
+  --border: rgba(45,90,61,0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #e8e2d8;
+    --ground: #1c1915;
+    --accent: #6ab87a;
+    --accent-warm: #d4714f;
+    --muted: #9a938b;
+    --surface: #2a2520;
+    --accent-light: rgba(106,184,122,0.08);
+    --accent-mid: rgba(106,184,122,0.15);
+    --border: rgba(106,184,122,0.25);
+  }
+}
+
+:root[data-theme="dark"] {
+  --ink: #e8e2d8;
+  --ground: #1c1915;
+  --accent: #6ab87a;
+  --accent-warm: #d4714f;
+  --muted: #9a938b;
+  --surface: #2a2520;
+  --accent-light: rgba(106,184,122,0.08);
+  --accent-mid: rgba(106,184,122,0.15);
+  --border: rgba(106,184,122,0.25);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Source Sans 3', Georgia, serif;
+  background: var(--ground);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 1.05rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Hero ── */
+.hero {
+  background: var(--accent);
+  color: #f0ece4;
+  padding: 3.5rem 2rem 2.8rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 6px,
+    rgba(255,255,255,0.03) 6px,
+    rgba(255,255,255,0.03) 12px
+  );
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.hero-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-bottom: 0.6rem;
+}
+.hero h1 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  text-wrap: balance;
+  margin-bottom: 0.5rem;
+}
+.hero-sub {
+  font-size: 1.05rem;
+  opacity: 0.85;
+  line-height: 1.5;
+  max-width: 680px;
+}
+
+/* ── Container ── */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ── Section ── */
+.section {
+  padding: 2.5rem 0 1.8rem;
+  border-bottom: 1px solid var(--border);
+}
+.section:last-child { border-bottom: none; }
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.section-number {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 2.2rem;
+  color: var(--accent);
+  line-height: 1;
+  flex-shrink: 0;
+}
+.section h2 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+.subsection {
+  margin-top: 1.8rem;
+  margin-bottom: 1rem;
+}
+.subsection h3 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+}
+
+/* ── Content blocks ── */
+.content-block {
+  margin-bottom: 1.2rem;
+}
+p { margin-bottom: 0.7rem; }
+
+/* ── Key concept callout ── */
+.key-concept {
+  background: var(--accent-light);
+  border-left: 3px solid var(--accent);
+  padding: 0.9rem 1.1rem;
+  margin: 1rem 0;
+  border-radius: 0 4px 4px 0;
+}
+.key-concept p { margin-bottom: 0.4rem; }
+.key-concept p:last-child { margin-bottom: 0; }
+.key-concept strong { color: var(--accent); }
+
+/* ── Lists ── */
+ul, ol {
+  margin: 0.5rem 0 1rem 1.4rem;
+}
+li {
+  margin-bottom: 0.35rem;
+  padding-left: 0.2rem;
+}
+li::marker { color: var(--accent); }
+
+ul ul, ol ol, ul ol, ol ul {
+  margin-top: 0.3rem;
+  margin-bottom: 0.4rem;
+}
+
+strong { color: var(--accent); font-weight: 700; }
+em { font-style: italic; }
+
+/* ── Arrow connector ── */
+.arrow { color: var(--accent); font-weight: 700; }
+
+/* ── Timeline ── */
+.timeline {
+  position: relative;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+.timeline-item {
+  position: relative;
+  padding: 0.5rem 0 0.8rem 1.2rem;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -1.5rem;
+  top: 0.75rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--ground);
+}
+.timeline-year {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Carousel ── */
+.carousel {
+  position: relative;
+  margin: 1rem 0;
+}
+.carousel-viewport {
+  overflow: hidden;
+  border-radius: 0 0 4px 4px;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.35s ease;
+}
+.carousel-card {
+  flex: 0 0 100%;
+  min-width: 0;
+  background: var(--surface);
+  border-top: 3px solid var(--accent);
+  padding: 1.2rem 1.4rem;
+}
+.carousel-card h4 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+.carousel-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 0.4rem;
+}
+.carousel-card p:last-child { margin-bottom: 0; }
+.carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.7rem;
+  padding: 0 0.2rem;
+}
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--border);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s, transform 0.2s;
+}
+.carousel-dot.active {
+  background: var(--accent);
+  transform: scale(1.25);
+}
+.carousel-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 1.1rem;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, border-color 0.15s;
+  font-family: inherit;
+}
+.carousel-btn:hover {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+.carousel-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.carousel-counter {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+/* ── Concept card (non-carousel) ── */
+.concept-card {
+  background: var(--surface);
+  border-top: 3px solid var(--accent);
+  padding: 1rem 1.2rem;
+  margin: 0.8rem 0;
+  border-radius: 0 0 4px 4px;
+}
+.concept-card h4 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.05rem;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+.concept-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 0.3rem;
+}
+.concept-card p:last-child { margin-bottom: 0; }
+
+/* ── Source list ── */
+.source-item {
+  margin-bottom: 0.7rem;
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--border);
+}
+.source-item:last-child { margin-bottom: 0; }
+.source-category {
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 0.92rem;
+  margin-bottom: 0.3rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .hero { padding: 2.5rem 1.2rem 2rem; }
+  .container { padding: 0 1.2rem; }
+  .section-number { font-size: 1.8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════ HERO ════════════ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Control laboral y violencia empresarial</div>
+    <h1>Fordlândia y Belterra</h1>
+    <p class="hero-sub">La ciudad-empresa de Henry Ford en la Amazonía brasileña: disciplinamiento, fracaso ambiental y resistencia (1927–1945)</p>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ════════════ 1. CRONOLOGÍA ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">1</span>
+    <h2>Cronología</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-year">1910 – mediados de 1940</span>
+      <p>Período de estancamiento económico en la Amazonía tras el colapso del boom del caucho, provocado por la competencia de las plantaciones asiáticas controladas por potencias europeas.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1927 — 21 de julio</span>
+      <p>Tras el auge de la industria automotriz estadounidense, el Gobierno del Estado de Pará y el Gobierno Federal brasileño firman un contrato con la <strong>Companhia Ford Industrial do Brasil (CFIB)</strong>, concediendo 1 millón de hectáreas y exención de impuestos por 50 años.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1928</span>
+      <p>Llegan a Boa Vista (renombrada <strong>Fordlândia</strong>) los primeros barcos (<em>Lake Ormoc</em>) con maquinaria y equipamiento traídos desde Detroit para edificar la ciudad-empresa.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1930 — 22 de diciembre</span>
+      <p>Estalla el motín obrero conocido como <strong>"Quebra-Panela"</strong> en Fordlândia, motivado por el descontento ante las precarias condiciones de alimentación, imposición de dietas ajenas a la región y el rígido control disciplinario.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1931</span>
+      <p>Tras tres años de operaciones, la empresa solo logra plantar 400 hectáreas (frente a la meta proyectada de 3.000 ha anuales) y reclutar 3.100 trabajadores.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1934</span>
+      <p>Se reconoce el fracaso de Fordlândia debido a plagas del guayabo/caucho (<em>mal das folhas</em>), relieve accidentado y aislamiento en época de sequía. Se traslada el proyecto a <strong>Belterra</strong>, un terreno más plano, con puerto de aguas profundas y más cercano a Santarém.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1938–1942</span>
+      <p>En Belterra se aplican técnicas de doble injerto para contrarrestar plagas, pero la producción decae; para 1942 se paralizan los desmontes y la fuerza laboral se reduce a 2.184 personas.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1943–1945</span>
+      <p>Tras la muerte de Edsel Ford (1943), su hijo Henry Ford II decide cerrar las operaciones. El <strong>5 de noviembre de 1945</strong> traspasa las tierras de Fordlândia y Belterra al Gobierno brasileño por 244.200 dólares, cerrando el proyecto con <strong>pérdidas superiores a 9 millones de dólares</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 2. HIPÓTESIS ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">2</span>
+    <h2>Principales hipótesis</h2>
+  </div>
+
+  <div class="carousel" id="hipotesis-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>La "Fala do Desenvolvimento" y el "vacío demográfico"</h4>
+          <p>El proyecto se legitimó ideológicamente mediante un discurso del desarrollo que construyó la noción de la Amazonía como un espacio demográfico y sociocultural <strong>"vacío"</strong>, habitado por poblaciones supuestamente incapaces de generar riqueza, justificando la intervención del capital transnacional para "industrializar la selva".</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Sustitución del aviamento por el trabajo asalariado fordista</h4>
+          <p>A diferencia del primer boom del caucho basado en el sistema de <strong>aviamento</strong> (relación de endeudamiento y servidumbre entre el seringueiro y el seringalista), la experiencia de Ford introdujo relaciones salariales formales, división del trabajo en cuadrículas y disciplina fabril industrial.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Urbanización por verticalidad y "modernização pelo alto"</h4>
+          <p>Fordlândia y Belterra no surgieron como ciudades ribereñas integradas regionalmente, sino como <strong>"cidades na floresta"</strong> (enclaves urbanos artificiales), fruto de una alianza entre el gran capital norteamericano, el Estado nacional brasileño (bajo Getúlio Vargas) y las oligarquías locales para conectar la selva con las redes globales del mercado.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Mecanismos de disciplinamiento frente a la resistencia y fallo ambiental</h4>
+          <p>El fordismo buscó moldear un "nuevo tipo humano" combinando <strong>coacción</strong> (control estricto de horarios mediante sirenas, placas numeradas en el pecho, prohibición de alcohol/juegos y policía interna "mata-cachorros") y <strong>consentimiento</strong> (oferta de salario fijo, vivienda, atención médica y educación). No obstante, las plagas biológicas y las resistencias culturales causaron el colapso del modelo.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('hipotesis-carousel',-1)">←</button>
+      <div class="carousel-dots" id="hipotesis-carousel-dots"></div>
+      <span class="carousel-counter" id="hipotesis-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('hipotesis-carousel',1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 3. CONCEPTOS ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">3</span>
+    <h2>Conceptos utilizados</h2>
+  </div>
+
+  <div class="carousel" id="conceptos-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Fala do Desenvolvimento / Discurso del Desarrollo</h4>
+          <p>Dispositivo ideológico que asocia la Amazonía a la naturaleza salvaje y al atraso para validar proyectos de modernización capitalista.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Vazio Demográfico</h4>
+          <p>Construcción social que invisibiliza a las comunidades preexistentes (poblaciones indígenas y ribereñas tradicionales).</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Cidade-Empresa (Company Town)</h4>
+          <p>Enclave urbano planificado y controlado por una corporación para garantizar la reproducción del capital, el alojamiento y la sujeción de la fuerza de trabajo.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Cidades na Floresta vs. Cidades da Floresta</h4>
+          <p>Tipología de Trindade Jr. que distingue las ciudades nacidas del entorno sociocultural ribereño (<em>da floresta</em>) de las construcciones artificiales ligadas a exigencias de mercados externos (<em>na floresta</em>).</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Espaço Usado y Verticalidades</h4>
+          <p>Conceptos de Milton Santos sobre la imposición de funcionalidades espaciales ajenas al territorio local pero conectadas a circuitos de acumulación global.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Fordismo (Coacción y Consentimiento)</h4>
+          <p>Categoría gramsciana y harveyana aplicada a la formación de hábitos industriales, horarios fijos y control de la vida privada de los obreros.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Establecidos vs. Outsiders</h4>
+          <p>Inversión del concepto de Norbert Elias: los gerentes extranjeros se posicionan como el grupo dominante (establecidos), relegando a los pobladores locales a la periferia sociourbana (outsiders).</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Sustitución del Valor de Uso por Valor de Cambio</h4>
+          <p>Transformación de las economías locales de subsistencia (caza, pesca, cultivo de mandioca) en relaciones reguladas estrictamente por el dinero y el trabajo asalariado.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('conceptos-carousel',-1)">←</button>
+      <div class="carousel-dots" id="conceptos-carousel-dots"></div>
+      <span class="carousel-counter" id="conceptos-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('conceptos-carousel',1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ 4. FUENTES ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">4</span>
+    <h2>Fuentes de investigación</h2>
+  </div>
+
+  <div class="carousel" id="fuentes-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Documentación oficial y contractual (CFIB)</h4>
+          <p>Contrato de concesión firmado en 1927 con el Gobierno de Pará y la Ley nº 2.292.</p>
+          <p>Estatutos de la Companhia Ford Industrial do Brasil publicados en el <em>Diário Oficial do Estado do Pará</em>.</p>
+          <p>Registros de empleados, listas sociofuncionales y reportes gerenciales internos (como los informes del director general Archibald Johnston).</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Hemerografía y prensa de la época</h4>
+          <p>Reportajes de periódicos internacionales y locales, como el <em>New York Times</em> y el <em>Jornal de Santarém</em>.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Fuentes orales y testimonios de campo</h4>
+          <p>Entrevistas cualitativas en profundidad realizadas a ex-seringueiros, trabajadores, amas de casa y descendientes de las familias tradicionales asentadas en Belterra y Fordlândia (Sr. Tica, Sr. Pedro Batista, Sr. Erasmo Moura, Dona Inocência, Socorro).</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Registros fotográficos e iconográficos</h4>
+          <p>Colección fotográfica personal de Osvaldo Teixeira Góes (ingeniero de la compañía en la década de 1940) y archivos fotográficos históricos del IBGE.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Estudios historiográficos y teóricos previos</h4>
+          <p>Greg Grandin (<em>Fordlândia</em>), Francisco de Assis Costa, Milton Santos, Antonio Gramsci, David Harvey, Pierre Bourdieu y Norbert Elias.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('fuentes-carousel',-1)">←</button>
+      <div class="carousel-dots" id="fuentes-carousel-dots"></div>
+      <span class="carousel-counter" id="fuentes-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('fuentes-carousel',1)">→</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+function carouselInit(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const track = el.querySelector('.carousel-track');
+  const cards = track.querySelectorAll('.carousel-card');
+  const dotsEl = document.getElementById(id + '-dots');
+  const counterEl = document.getElementById(id + '-counter');
+  let current = 0;
+  const total = cards.length;
+
+  for (let i = 0; i < total; i++) {
+    const dot = document.createElement('button');
+    dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Ir a ' + (i + 1));
+    dot.addEventListener('click', () => goTo(i));
+    dotsEl.appendChild(dot);
+  }
+
+  function goTo(idx) {
+    current = ((idx % total) + total) % total;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dotsEl.querySelectorAll('.carousel-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+    });
+    if (counterEl) counterEl.textContent = (current + 1) + '/' + total;
+    state.current = current;
+  }
+
+  el.dataset.current = 0;
+  const state = { current: 0, total, goTo };
+  window['carouselState_' + id] = state;
+
+  goTo(0);
+}
+
+function carouselMove(id, dir) {
+  const state = window['carouselState_' + id];
+  if (!state) return;
+  state.goTo(state.current + dir);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  carouselInit('hipotesis-carousel');
+  carouselInit('conceptos-carousel');
+  carouselInit('fuentes-carousel');
+});
+</script>
+</body>
+</html>

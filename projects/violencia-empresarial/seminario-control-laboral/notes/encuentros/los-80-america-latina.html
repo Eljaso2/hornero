@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los 80 en América Latina — Control Laboral y Violencia Empresarial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --ground: #f0ece4;
+  --accent: #8b2c1a;
+  --muted: #6b6560;
+  --surface: #e6e0d6;
+  --highlight: #c4553a;
+  --accent-light: rgba(139,44,26,0.08);
+  --accent-mid: rgba(139,44,26,0.15);
+  --border: rgba(139,44,26,0.2);
+  --brasil: #009739;
+  --colombia: #FCD116;
+  --chile: #D52B1E;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #e8e2d8;
+    --ground: #1c1915;
+    --accent: #d4714f;
+    --muted: #9a938b;
+    --surface: #2a2520;
+    --highlight: #e08a6a;
+    --accent-light: rgba(212,113,79,0.08);
+    --accent-mid: rgba(212,113,79,0.15);
+    --border: rgba(212,113,79,0.25);
+  }
+}
+
+:root[data-theme="dark"] {
+  --ink: #e8e2d8;
+  --ground: #1c1915;
+  --accent: #d4714f;
+  --muted: #9a938b;
+  --surface: #2a2520;
+  --highlight: #e08a6a;
+  --accent-light: rgba(212,113,79,0.08);
+  --accent-mid: rgba(212,113,79,0.15);
+  --border: rgba(212,113,79,0.25);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Source Sans 3', Georgia, serif;
+  background: var(--ground);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 1.05rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ground); }
+::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 3px; }
+
+/* ── Hero ── */
+.hero {
+  background: var(--accent);
+  color: #f0ece4;
+  padding: 3.5rem 2rem 2.8rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 4px,
+    rgba(0,0,0,0.03) 4px,
+    rgba(0,0,0,0.03) 8px
+  );
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.hero-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-bottom: 0.6rem;
+}
+.hero h1 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  text-wrap: balance;
+  margin-bottom: 0.5rem;
+}
+.hero-sub {
+  font-size: 1.05rem;
+  opacity: 0.85;
+  line-height: 1.5;
+  max-width: 680px;
+}
+.hero-meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  opacity: 0.65;
+  font-weight: 300;
+}
+
+/* ── Main container ── */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ── Section ── */
+.section {
+  padding: 2.5rem 0 1.8rem;
+  border-bottom: 1px solid var(--border);
+}
+.section:last-child { border-bottom: none; }
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.section-number {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 2.2rem;
+  color: var(--accent);
+  line-height: 1;
+  flex-shrink: 0;
+}
+.section h2 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+/* ── Sub-section ── */
+.subsection {
+  margin-top: 1.8rem;
+  margin-bottom: 1rem;
+}
+.subsection h3 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+}
+
+/* ── Content blocks ── */
+.content-block {
+  margin-bottom: 1.2rem;
+}
+
+p {
+  margin-bottom: 0.7rem;
+}
+
+/* ── Key concept callout ── */
+.key-concept {
+  background: var(--accent-light);
+  border-left: 3px solid var(--accent);
+  padding: 0.9rem 1.1rem;
+  margin: 1rem 0;
+  border-radius: 0 4px 4px 0;
+}
+.key-concept p { margin-bottom: 0.4rem; }
+.key-concept p:last-child { margin-bottom: 0; }
+.key-concept strong { color: var(--accent); }
+
+/* ── Lists ── */
+ul, ol {
+  margin: 0.5rem 0 1rem 1.4rem;
+}
+li {
+  margin-bottom: 0.35rem;
+  padding-left: 0.2rem;
+}
+li::marker {
+  color: var(--accent);
+}
+
+/* ── Nested list ── */
+ul ul, ol ol, ul ol, ol ul {
+  margin-top: 0.3rem;
+  margin-bottom: 0.4rem;
+}
+
+/* ── Emphasis ── */
+strong { color: var(--accent); font-weight: 700; }
+em { font-style: italic; }
+
+/* ── Quote block ── */
+.quote-block {
+  background: var(--surface);
+  padding: 1rem 1.2rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+  font-style: italic;
+  position: relative;
+}
+.quote-block::before {
+  content: '\00BB';
+  position: absolute;
+  top: -0.1rem;
+  left: 0.5rem;
+  font-size: 2rem;
+  color: var(--accent);
+  opacity: 0.4;
+  font-style: normal;
+  font-family: 'DM Serif Display', Georgia, serif;
+}
+
+/* ── Comparison grid ── */
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.comparison-card {
+  background: var(--surface);
+  padding: 1rem 1.2rem;
+  border-radius: 4px;
+  border-top: 3px solid var(--accent);
+}
+.comparison-card h4 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+
+/* ── Timeline ── */
+.timeline {
+  position: relative;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+.timeline-item {
+  position: relative;
+  padding: 0.5rem 0 0.8rem 1.2rem;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -1.5rem;
+  top: 0.75rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--ground);
+}
+.timeline-year {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Carousel ── */
+.carousel {
+  position: relative;
+  margin: 1rem 0;
+}
+.carousel-viewport {
+  overflow: hidden;
+  border-radius: 0 0 4px 4px;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.35s ease;
+}
+.carousel-card {
+  flex: 0 0 100%;
+  min-width: 0;
+  background: var(--surface);
+  border-top: 3px solid var(--accent);
+  padding: 1.2rem 1.4rem;
+}
+.carousel-card h4 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+.carousel-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-bottom: 0.4rem;
+}
+.carousel-card p:last-child { margin-bottom: 0; }
+.carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.7rem;
+  padding: 0 0.2rem;
+}
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--border);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s, transform 0.2s;
+}
+.carousel-dot.active {
+  background: var(--accent);
+  transform: scale(1.25);
+}
+.carousel-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 1.1rem;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, border-color 0.15s;
+  font-family: inherit;
+}
+.carousel-btn:hover {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+.carousel-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.carousel-counter {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+/* ── Tag / label ── */
+.tag {
+  display: inline-block;
+  background: var(--accent-mid);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 3px;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+
+/* ── Country tag ── */
+.country-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.6rem;
+  border-radius: 3px;
+  margin-bottom: 0.6rem;
+}
+.country-tag.brasil {
+  background: rgba(0,151,57,0.1);
+  color: var(--brasil);
+  border: 1px solid rgba(0,151,57,0.25);
+}
+.country-tag.colombia {
+  background: rgba(252,209,22,0.12);
+  color: #9A8200;
+  border: 1px solid rgba(252,209,22,0.3);
+}
+.country-tag.chile {
+  background: rgba(213,43,30,0.1);
+  color: var(--chile);
+  border: 1px solid rgba(213,43,30,0.25);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .country-tag.brasil {
+    background: rgba(0,151,57,0.15);
+    color: #4ACA70;
+    border-color: rgba(0,151,57,0.3);
+  }
+  :root:not([data-theme="light"]) .country-tag.colombia {
+    background: rgba(252,209,22,0.12);
+    color: #E0C040;
+    border-color: rgba(252,209,22,0.3);
+  }
+}
+:root[data-theme="dark"] .country-tag.brasil {
+  background: rgba(0,151,57,0.15);
+  color: #4ACA70;
+  border-color: rgba(0,151,57,0.3);
+}
+:root[data-theme="dark"] .country-tag.colombia {
+  background: rgba(252,209,22,0.12);
+  color: #E0C040;
+  border-color: rgba(252,209,22,0.3);
+}
+
+/* ── Source footnote ── */
+.source {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.3rem;
+}
+
+/* ── Arrow connector ── */
+.arrow {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ── Reading list ── */
+.reading-list {
+  background: var(--surface);
+  border-radius: 4px;
+  padding: 1.2rem 1.4rem;
+  margin: 1.5rem 0;
+}
+.reading-list h3 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+}
+.reading-item {
+  margin-bottom: 0.7rem;
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--border);
+}
+.reading-item:last-child { margin-bottom: 0; }
+.reading-author { font-weight: 600; }
+.reading-title { font-style: italic; }
+.reading-detail { font-size: 0.9rem; color: var(--muted); }
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .hero { padding: 2.5rem 1.2rem 2rem; }
+  .container { padding: 0 1.2rem; }
+  .section-number { font-size: 1.8rem; }
+  .comparison-grid { grid-template-columns: 1fr; }
+  .hero-meta { flex-direction: column; gap: 0.3rem; }
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════ HERO ════════════ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Seminario Control Laboral y Violencia Empresarial</div>
+    <h1>Los 80 en Am&eacute;rica Latina</h1>
+    <p class="hero-sub">Brasil (esclavismo), Colombia (paramilitares), Chile (neoliberalismo y represi&oacute;n en la industria de la madera)</p>
+    <div class="hero-meta">
+      <span>Clase ?</span>
+      <span>26 de octubre de 2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ════════════ 1. PANORAMA GENERAL ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">1</span>
+    <h2>Panorama: los 80 en Am&eacute;rica Latina</h2>
+  </div>
+
+  <div class="subsection">
+    <h3>El pasaje hacia la &laquo;historia reciente&raquo;</h3>
+    <p>El an&aacute;lisis de los a&ntilde;os ochenta estuvo hist&oacute;ricamente <strong>hegemonizado por la ciencia pol&iacute;tica, la econom&iacute;a y la sociolog&iacute;a</strong>. Pero hay que abordar esta etapa desde la <strong>historia reciente</strong>, un &aacute;rea acad&eacute;mica consolidada por transformaciones institucionales, epistemol&oacute;gicas y por el impulso de organismos de derechos humanos e investigaciones judiciales para esclarecer responsabilidades durante las dictaduras.</p>
+  </div>
+
+  <div class="subsection">
+    <h3>De sociedades de masas a sociedades en reestructuraci&oacute;n</h3>
+    <p>En <em>Am&eacute;rica Latina. La construcci&oacute;n del orden</em>, <strong>Waldo Ansaldi y Ver&oacute;nica Giordano</strong> abordan los a&ntilde;os ochenta desde la <strong>sociolog&iacute;a hist&oacute;rica de larga duraci&oacute;n</strong>, caracterizando el per&iacute;odo como el pasaje de las &laquo;sociedades de masas&raquo; a las <strong>&laquo;sociedades en procesos de reestructuraci&oacute;n&raquo;</strong>. Los ochenta no son una mera &laquo;p&eacute;rdida&raquo; ni una &laquo;transici&oacute;n formal a las urnas&raquo;: son el <strong>momento bisagra en que el capital reestructur&oacute; las bases econ&oacute;micas y pol&iacute;ticas del orden social</strong>, adaptando las instituciones democr&aacute;ticas a las exigencias del nuevo modelo neoliberal de acumulaci&oacute;n.</p>
+  </div>
+
+  <div class="subsection">
+    <h3>La doble dimensi&oacute;n del per&iacute;odo</h3>
+    <p>Los a&ntilde;os ochenta est&aacute;n definidos por la <strong>confluencia e interdependencia</strong> de dos grandes procesos:</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Plano pol&iacute;tico: las transiciones a la democracia</h4>
+      <p>El fin de las dictaduras institucionales de las Fuerzas Armadas en el <strong>Cono Sur</strong> (Argentina, Brasil, Uruguay, Chile, Bolivia) y los complejos procesos de apertura o conflicto en <strong>Centroam&eacute;rica</strong> y la <strong>regi&oacute;n andina</strong>.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Plano econ&oacute;mico: crisis de la deuda e implantaci&oacute;n del neoliberalismo</h4>
+      <p>El colapso definitivo del modelo de <strong>ISI</strong>, la asfixia por la crisis de la deuda externa y la progresiva implantaci&oacute;n de un nuevo modelo econ&oacute;mico basado en el libre mercado, las privatizaciones y la desregulaci&oacute;n estatal.</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Cr&iacute;tica a las dos representaciones tradicionales</h3>
+    <p>Pongamos en discusi&oacute;n las dos grandes nociones que se consolidaron hacia los a&ntilde;os noventa para caracterizar la d&eacute;cada:</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>La noci&oacute;n politol&oacute;gica de &laquo;transici&oacute;n&raquo;</h4>
+      <p>Formulada por la ciencia pol&iacute;tica (Lechner, O'Donnell, Schmitter, Linz y Stepan). Centr&oacute; su atenci&oacute;n en el <strong>fin de las dictaduras</strong>, la instauraci&oacute;n de reg&iacute;menes democr&aacute;ticos y el dise&ntilde;o institucional para contener la violencia.</p>
+      <p><strong>Cr&iacute;tica</strong>: se enfoc&oacute; casi de manera exclusiva en la &laquo;alta pol&iacute;tica&raquo;, los <strong>pactos entre &eacute;lites</strong> y el dise&ntilde;o de instituciones formales, invisibilizando las <strong>contradicciones de clase</strong>, la continuidad de las estructuras de dominaci&oacute;n, la diversidad regional (la prolongada guerra civil en Centroam&eacute;rica) y desconociendo la <strong>continuidad de las luchas populares</strong> y el papel de los sectores subalternos.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>La noci&oacute;n econ&oacute;mica de &laquo;d&eacute;cada perdida&raquo;</h4>
+      <p>Promovida por economistas y organismos t&eacute;cnicos como la CEPAL. Caracteriz&oacute; los a&ntilde;os ochenta a partir del <strong>estancamiento productivo</strong>, la crisis del endeudamiento externo, la hiperinflaci&oacute;n y el aumento de la pobreza.</p>
+      <p><strong>Cr&iacute;tica</strong>: aunque reconoce la gravedad de esta crisis socioecon&oacute;mica, cuestiona la narrativa que <strong>reduce la d&eacute;cada a un per&iacute;odo puramente pasivo</strong> o de par&aacute;lisis social e intelectual.</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Recuperaci&oacute;n de la historia social y cultural subalterna</h3>
+    <p>Frente a las visiones centradas &uacute;nicamente en la pol&iacute;tica institucional o en el colapso econ&oacute;mico, hay que <strong>rescatar la experiencia de los actores subalternos</strong>. Dar visibilidad a la reorganizaci&oacute;n, las ideas y las pr&aacute;cticas de:</p>
+    <ul>
+      <li>Trabajadores y sindicatos</li>
+      <li>Movimientos de j&oacute;venes y estudiantes</li>
+      <li>Organizaciones de mujeres y de derechos humanos</li>
+      <li>Pueblos originarios y corrientes ideol&oacute;gicas aut&oacute;nomas (indianismo, katarismo)</li>
+    </ul>
+  </div>
+
+  <div class="subsection">
+    <h3>Tensi&oacute;n sobre las periodizaciones y marcos temporales</h3>
+  </div>
+
+  <div class="key-concept">
+    <p>&iquest;Los l&iacute;mites de los a&ntilde;os ochenta deben fijarse &uacute;nicamente por <strong>cambios de r&eacute;gimen pol&iacute;tico</strong> o por <strong>indicadores financieros</strong>?</p>
+    <p>O deben comprenderse a partir de un marco m&aacute;s complejo, atravesado por la <strong>violencia</strong>, el avance del <strong>paradigma neoliberal</strong> y la <strong>reorganizaci&oacute;n de las fuerzas populares</strong>.</p>
+  </div>
+
+  <!-- ──── A) TRANSICIONES Y CONTRAINSURGENCIA ──── -->
+  <div class="subsection">
+    <h3>a) Transiciones y contrainsurgencia</h3>
+    <p>Las llamadas &laquo;transiciones a la democracia&raquo; no fueron un proceso lineal ni uniforme. En muchos casos, la salida autoritaria convivi&oacute; con pr&aacute;cticas represivas heredadas de la <strong>Doctrina de Seguridad Nacional</strong> (DSN) y la contrainsurgencia. La democracia se instal&oacute; bajo condiciones de <strong>limitaci&oacute;n y blindaje</strong>, con pactos de impunidad, constituciones autoritarias y violencia persistente.</p>
+    <p>Contra las generalizaciones homog&eacute;neas: mientras en el <strong>Cono Sur</strong> la d&eacute;cada estuvo marcada por la reconstrucci&oacute;n institucional y el repliegue militar, en <strong>Centroam&eacute;rica</strong> se defini&oacute; por la intensificaci&oacute;n de las guerras civiles y la Revoluci&oacute;n Sandinista frente a la agresi&oacute;n contrainsurgente. En la <strong>regi&oacute;n andina</strong> (Per&uacute; y Colombia), el per&iacute;odo estuvo atravesado por el recrudecimiento de la violencia pol&iacute;tica, insurgente, paramilitar y del narcotr&aacute;fico, que en el caso peruano desemboc&oacute; en el <strong>autogolpe autoritario de 1992</strong>.</p>
+    <p class="source">Recordar tabla de Guerra Fr&iacute;a en Am&eacute;rica Latina (clase anterior)</p>
+  </div>
+
+  <div class="carousel" id="transiciones-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Honduras</h4>
+          <p><strong>Transici&oacute;n democr&aacute;tica</strong>: reforma constitucional de 1982.</p>
+          <p>Elecciones: <strong>Roberto Suazo C&oacute;rdova</strong>, del Partido Liberal.</p>
+          <p>Pr&aacute;cticas represivas y autoritarias <strong>dentro y fuera de sus fronteras</strong> en el marco de la DSN: Honduras fue base operativa de la Contra nicarag&uuml;ense y de fuerzas especiales estadounidenses. El Batall&oacute;n 3-16 funcion&oacute; como escuadr&oacute;n de la muerte.</p>
+          <p><strong>Tensi&oacute;n</strong>: &iquest;democracia como ant&iacute;tesis de la dictadura o del autoritarismo? La &laquo;democracia&raquo; hondure&ntilde;a convivi&oacute; con el terrorismo de Estado.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Uruguay</h4>
+          <p><strong>Pacto del Club Naval</strong> (1984): acuerdo impl&iacute;cito entre militares y partidos pol&iacute;ticos para la salida de la dictadura (1973&ndash;1985), condicionado a <strong>no juzgar violaciones a los derechos humanos</strong>.</p>
+          <p><strong>Ley de Caducidad</strong> (1986, ratificada por refer&eacute;ndum en 1989): cerr&oacute; la posibilidad de investigar los cr&iacute;menes de la dictadura. Buscaba &laquo;cerrar la transici&oacute;n&raquo; garantizando la impunidad militar.</p>
+          <p>La transici&oacute;n uruguaya fue un caso paradigm&aacute;tico de <strong>democracia pactada bajo tutela militar</strong>.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Chile</h4>
+          <p><strong>&laquo;Democracia blindada&raquo;</strong>: la transici&oacute;n se realiz&oacute; sobre la base de la <strong>Constituci&oacute;n de 1980</strong>, dise&ntilde;ada por la dictadura de Pinochet para condicionar y limitar cualquier gobierno democr&aacute;tico futuro.</p>
+          <p>Mecanismos de blindaje: senadores designados, sistema electoral binominal, inamovilidad de los comandantes en jefe, Consejo de Seguridad Nacional con mayor&iacute;a militar.</p>
+          <p>La Concertaci&oacute;n asumi&oacute; en 1990 con <strong>las manos atadas</strong>: no pod&iacute;a reformar el modelo neoliberal ni juzgar a los militares.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Guatemala</h4>
+          <p><strong>Dictadura institucionalizada de 1982</strong>: el golpe de Efra&iacute;n R&iacute;os Montt se legitim&oacute; como oposici&oacute;n al r&eacute;gimen corrupto de los partidos militares previos.</p>
+          <p>Discurso de fundar un <strong>nuevo orden social, democr&aacute;tico y multi&eacute;tnico</strong>.</p>
+          <p>En la pr&aacute;ctica: un <strong>plan pol&iacute;tico militar</strong> que encuadr&oacute; y sistematiz&oacute; la violencia pol&iacute;tica desatada a&ntilde;os antes. Las Patrullas de Autodefensa Civil (PAC) y la pol&iacute;tica de &laquo;fusiles y frijoles&raquo; fueron el instrumento de contrainsurgencia masiva. Genocidio contra el pueblo maya.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>El Salvador</h4>
+          <p><strong>Guerra civil</strong> (1980&ndash;1992): el Frente Democr&aacute;tico Revolucionario y el <strong>Frente Farabundo Mart&iacute; para la Liberaci&oacute;n Nacional</strong> (FMLN) controlaron amplias zonas del territorio frente al ej&eacute;rcito y las fuerzas de seguridad, con intervenci&oacute;n directa de Estados Unidos.</p>
+          <p><strong>Los civiles en la represi&oacute;n de 1980</strong>: escuadrones de la muerte (Alianza Republicana Nacionalista, ARENA), asesinatos de l&iacute;deres sindicales y populares. La masacre del Mozote (1981), cometida por el Batall&oacute;n Atlacatl entrenado en la Escuela de las Am&eacute;ricas.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('transiciones-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="transiciones-carousel-dots"></div>
+      <span class="carousel-counter" id="transiciones-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('transiciones-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <!-- ──── BISAGRA: LA PARADOJA ──── -->
+  <div class="key-concept">
+    <p><strong>La paradoja entre democratizaci&oacute;n pol&iacute;tica y exclusi&oacute;n socioecon&oacute;mica</strong></p>
+    <p>Mientras se reconquistaban las libertades p&uacute;blicas y los derechos pol&iacute;ticos, el modelo de reestructuraci&oacute;n econ&oacute;mica neoliberal provoc&oacute; el <strong>desmantelamiento de los derechos sociales</strong>, el aumento exponencial de la pobreza, la precarizaci&oacute;n laboral y la p&eacute;rdida del poder de negociaci&oacute;n de la clase trabajadora.</p>
+    <p>La democracia liberal reinstaurada oper&oacute; sobre un <strong>tejido social profundamente fragmentado y regresivo</strong>. No fue solo &laquo;transici&oacute;n&raquo; ni solo &laquo;crisis&raquo;: fue la <strong>reestructuraci&oacute;n del orden social bajo la hegemon&iacute;a del capital financiero</strong>.</p>
+  </div>
+
+  <!-- ──── B) NEOLIBERALISMO ──── -->
+  <div class="subsection">
+    <h3>b) Neoliberalismo</h3>
+    <p>El neoliberalismo fue un <strong>movimiento ideol&oacute;gico como el capitalismo jam&aacute;s hab&iacute;a producido en el pasado</strong>. Se trata de un cuerpo de doctrina <strong>coherente, autoconsistente, militante</strong>, l&uacute;cidamente decidido a transformar el mundo a su imagen, en su ambici&oacute;n estructural y en su extensi&oacute;n internacional.</p>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>El combate ideol&oacute;gico y la transformaci&oacute;n econ&oacute;mica</strong></p>
+    <p>La &laquo;secta que se re&uacute;ne cada dos a&ntilde;os&raquo;: la <em>Sociedad Mont P&egrave;lerin</em>, fundada en 1947 por Friedrich Hayek, re&uacute;ne a los intelectuales del neoliberalismo mundial. De ella salieron Milton Friedman, Karl Popper, Ludwig von Mises y los arquitectos de las reformas que transformaron Am&eacute;rica Latina en los a&ntilde;os ochenta.</p>
+  </div>
+
+  <div class="subsection">
+    <h4>Pilares del programa neoliberal</h4>
+  </div>
+
+  <ul>
+    <li><strong>Estado fuerte en sus aspectos represivos</strong> <span class="arrow">&rarr;</span> quebrar a los sindicatos y disciplinar a la fuerza de trabajo.</li>
+    <li><strong>Estabilidad monetaria como meta suprema</strong> con disciplina presupuestaria fiscal <span class="arrow">&rarr;</span> disminuir los gastos p&uacute;blicos; <strong>no el pleno empleo</strong> como objetivo de la pol&iacute;tica monetaria y fiscal.</li>
+    <li><strong>Permitir la formaci&oacute;n de la &laquo;tasa natural&raquo; de desempleo</strong> por encima del 10% <span class="arrow">&rarr;</span> <strong>ej&eacute;rcito industrial de reserva</strong> estructural que disciplina a los ocupados.</li>
+    <li><strong>Anticomunismo como base pol&iacute;tica y cultural</strong> <span class="arrow">&rarr;</span> la Guerra Fr&iacute;a como legitimaci&oacute;n del programa.</li>
+  </ul>
+
+  <div class="subsection">
+    <h4>Acumulaci&oacute;n por desposesi&oacute;n y especulaci&oacute;n financiera</h4>
+  </div>
+
+  <div class="key-concept">
+    <p>Detener la inflaci&oacute;n a escala mundial <strong>no logr&oacute; generar una recuperaci&oacute;n de las ganancias</strong>. La tasa de acumulación apenas creci&oacute; en los a&ntilde;os ochenta y cay&oacute; en relaci&oacute;n a sus niveles ya medios de los a&ntilde;os setenta <span class="arrow">&rarr;</span> la inversi&oacute;n se desvi&oacute; hacia la <strong>especulaci&oacute;n financiera</strong>.</p>
+  </div>
+
+  <ul>
+    <li><strong>Aumentar el desempleo</strong></li>
+    <li><strong>Aumentar la desigualdad</strong></li>
+    <li>Inversi&oacute;n y reanimaci&oacute;n capitalista <span class="arrow">&rarr;</span> <strong>inversi&oacute;n especulativa</strong>, no productiva</li>
+  </ul>
+
+  <div class="content-block">
+    <p><strong>A&ntilde;os noventa</strong> <span class="arrow">&rarr;</span> crisis de deudas, privatizaciones, <strong>Consenso de Washington</strong> (1989), e incluso Suecia y los reformadores del Este (ex sovi&eacute;ticos). El programa neoliberal alcanza su extensi&oacute;n global.</p>
+  </div>
+
+  <div class="subsection">
+    <h4>Flexibilidad laboral</h4>
+  </div>
+
+  <div class="content-block">
+    <p>&iquest;Tecnolog&iacute;a reprogramable? &iquest;Reorganizaci&oacute;n del trabajo que deber&iacute;a superar al taylorismo-fordismo? &iquest;Precariedad en los empleos? &iquest;Reformas de los sistemas de seguridad social, de la contrataci&oacute;n colectiva y de las leyes laborales y de pactos corporativos de nivel estatal?</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>a) Neoliberales en econom&iacute;a</h4>
+      <p>La flexibilidad del trabajo ser&iacute;a una <strong>condici&oacute;n abstracta</strong> para que haya tendencia hacia el equilibrio. Entendida fundamentalmente como <strong>eliminaci&oacute;n de las trabas</strong> para que los mecanismos del mercado se encarguen de modo espont&aacute;neo de asignar el factor trabajo en cuanto a precio y empleo.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>b) La &laquo;nueva ola&raquo; del management</h4>
+      <p>La perspectiva de la <strong>calidad total</strong> y el <strong>justo a tiempo</strong> (toyotismo). Flexibilidad t&eacute;cnica y organizacional al servicio de la competitividad empresarial.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>c) Intelectuales posfordistas</h4>
+      <p>Corrientes institucionalistas y regulacionistas. Propuesta de <strong>flexibilidad negociada u ofensiva</strong>: reorganizaci&oacute;n del trabajo con participaci&oacute;n de los trabajadores, no contra ellos.</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h4>La sociedad marginada e informal</h4>
+    <p><em style="color:var(--muted);">Contenido por desarrollar.</em></p>
+  </div>
+
+  <div class="subsection">
+    <h4>El debate sobre el &laquo;neopopulismo&raquo;</h4>
+    <p>Hacia fines de los ochenta y los noventa, gobiernos como los de <strong>Carlos Menem</strong> (Argentina), <strong>Fernando Collor de Mello</strong> (Brasil) y <strong>Alberto Fujimori</strong> (Per&uacute;) aplicaron reformas neoliberales con ret&oacute;rica populista. El debate acad&eacute;mico los calific&oacute; como &laquo;neopopulismos&raquo; o &laquo;populismos de mercado&raquo;. Pero hay una <strong>distancia anal&iacute;tica sustancial</strong> entre estos liderazgos y los populismos cl&aacute;sicos:</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Populismos cl&aacute;sicos (C&aacute;rdenas, Vargas, Per&oacute;n)</h4>
+      <p>Se fundaron en la <strong>movilizaci&oacute;n de masas</strong>, la <strong>ampliaci&oacute;n de derechos sociales</strong>, la industrializaci&oacute;n y un discurso de <strong>integraci&oacute;n nacional e inclusi&oacute;n distributiva</strong>.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>&laquo;Neopopulismos&raquo; (Menem, Collor, Fujimori)</h4>
+      <p><strong>Destruyen</strong> las conquistas hist&oacute;ricas del trabajo. Aplican las recetas del <strong>Consenso de Washington</strong>. Promueven la <strong>desindustrializaci&oacute;n</strong>. Despolitizan a la sociedad mediante la <strong>fragmentaci&oacute;n y la exclusi&oacute;n social</strong>.</p>
+    </div>
+  </div>
+
+  <!-- ──── C) LA TIERRA: PANORAMA GENERAL ──── -->
+  <div class="subsection">
+    <h3>c) La tierra: panorama general</h3>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Crist&oacute;bal Kay</strong>: la estructura agraria es un <strong>cambio estructural y complejo: multidimensional</strong>. La fuerza represiva y la violencia rural no son accidentales sino <strong>constitutivas</strong> del orden agrario latinoamericano.</p>
+    <p>La <strong>institucionalizaci&oacute;n exitosa del conflicto</strong> y la solidez y permanencia de las instituciones y pr&aacute;cticas democr&aacute;ticas son condici&oacute;n de la sociedad estable. Cuando esa institucionalizaci&oacute;n falla, la <strong>sociedad rural est&aacute; en el origen de la violencia</strong>.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Claves del proceso agrario latinoamericano:</strong></p>
+    <ul>
+      <li>Los a&ntilde;os cincuenta: reformas <strong>cl&aacute;sicas, masivas, tard&iacute;as</strong></li>
+      <li><strong>Violencia rural end&eacute;mica y persistente</strong></li>
+      <li>Contrainsurgencia y &iquest;granjas familiares? &iquest;Reforma agraria, modernizaci&oacute;n y estabilidad?</li>
+      <li>Dimensi&oacute;n <strong>local</strong>: clases dominantes, insatisfacci&oacute;n campesina e ind&iacute;gena, conflicto social</li>
+      <li><strong>Procesos de Paz y Acuerdos por la Tierra</strong> <span class="arrow">&rarr;</span> la sociedad rural en los or&iacute;genes de la violencia</li>
+    </ul>
+    <p class="source">Kay, C. (2003). Estructura agraria y violencia rural en Am&eacute;rica Latina. <em>Sociolog&iacute;as</em>, 5(10), 220&ndash;248.</p>
+  </div>
+
+  <div class="carousel" id="tierra-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+
+        <div class="carousel-card">
+          <h4>Brasil</h4>
+          <p><strong>Sin reforma agraria</strong>. Colonizaci&oacute;n de Amazonia como v&aacute;lvula de escape. La tierra como <strong>problema estructural</strong>.</p>
+          <p>La violencia en el campo es expresi&oacute;n de la lucha por la tierra y la supervivencia de los pobres rurales. El <strong>Movimento dos Trabalhadores Rurais Sem Terra (MST)</strong>, la organizaci&oacute;n campesina m&aacute;s importante, ha liderado m&aacute;s de mil invasiones.</p>
+          <p>La violencia emana de los <strong>terratenientes y la represi&oacute;n estatal/paramilitar</strong>.</p>
+        </div>
+
+        <div class="carousel-card">
+          <h4>Colombia</h4>
+          <p><strong>Ley 200 (1936)</strong>, <strong>Ley 100 (1944)</strong>, <strong>Ley 135 (1961)</strong>: la Ley de Tierras de 1961 busc&oacute; reducir conflictos con reformas m&iacute;nimas y localizadas, repartiendo tierras federales a colonos e invasores. Las demandas campesinas de reforma agraria fueron <strong>ignoradas</strong>.</p>
+          <p>La violencia evolucion&oacute; a una contienda pol&iacute;tica entre los partidos Conservador y Liberal, a menudo en el plano regional. El <strong>bandolerismo pol&iacute;tico</strong> se hizo com&uacute;n. Grupos guerrilleros surgieron del campesinado. El problema de la tierra se complejiz&oacute; por la violencia de los <strong>narcotraficantes</strong>.</p>
+          <p><strong>Acuerdos de Paz (2016)</strong>.</p>
+        </div>
+
+        <div class="carousel-card">
+          <h4>Per&uacute;</h4>
+          <p><strong>Ley de Reforma Agraria (1969)</strong>: <strong>radical</strong>. Destruy&oacute; relaciones de tipo feudal. El 70% de la tierra se puso en manos de peque&ntilde;os productores de hasta 10 ha.</p>
+          <p><strong>Movilizaci&oacute;n desde el Estado</strong>: SINAMOS. Unidades: <strong>CAP</strong> (Cooperativas Agrarias de Producci&oacute;n) y <strong>SAIS</strong> (Sociedades Agr&iacute;colas de Inter&eacute;s Social). Traspaso de bienes de la Sociedad Nacional Agraria a la Confederaci&oacute;n Nacional Agraria.</p>
+          <p>Inicialmente percibida como esperanza, pero <strong>excluyente</strong>, especialmente para comunidades ind&iacute;genas, creando un vac&iacute;o de orden. La insatisfacci&oacute;n del campesinado marginado fue explotada por <strong>Sendero Luminoso</strong>. Se estima que la violencia caus&oacute; <strong>70.000 v&iacute;ctimas</strong>. Las comunidades campesinas fueron v&iacute;ctimas de SL inicialmente, pero luego se organizaron en <strong>Comit&eacute;s de Autodefensa Civil</strong> para combatirlo, clave para su derrota.</p>
+        </div>
+
+        <div class="carousel-card">
+          <h4>Chile</h4>
+          <p><strong>Reforma modernizante (Frei) y socialista (Allende)</strong>. Durante el per&iacute;odo de reforma, las muertes violentas eran bajas (solo unas pocas docenas).</p>
+          <p>Tras el <strong>golpe de 1973</strong>, las muertes violentas en el campo se dispararon a varios miles. Campesinos activistas, l&iacute;deres sindicales e ind&iacute;genas fueron las principales v&iacute;ctimas de la represi&oacute;n.</p>
+          <p>Actualmente, el conflicto persiste debido a las <strong>demandas ind&iacute;genas por tierras ancestrales</strong>.</p>
+        </div>
+
+        <div class="carousel-card">
+          <h4>Nicaragua</h4>
+          <p><strong>Reforma Agraria Radical (1979)</strong>: la Revoluci&oacute;n Sandinista expropi&oacute; casi la mitad de la tierra agr&iacute;cola, inicialmente con &eacute;nfasis en el colectivismo y granjas estatales. Posteriormente, la pol&iacute;tica cambi&oacute; a la <strong>entrega de propiedad individual</strong> (1985&ndash;1988).</p>
+          <p>El car&aacute;cter estatista/colectivista de la reforma <strong>alien&oacute; a muchos campesinos</strong>, quienes pasaron a formar parte de las fuerzas Contras. La guerra civil de 12 a&ntilde;os cost&oacute; entre <strong>200.000 y 300.000 vidas</strong>.</p>
+          <p>El conflicto post-1990 surgi&oacute; de la necesidad de repartir tierras a ex-combatientes de ambos bandos y las demandas de los terratenientes expropiados.</p>
+        </div>
+
+        <div class="carousel-card">
+          <h4>El Salvador</h4>
+          <p><strong>Reforma Agraria Limitada (1980)</strong>: insuficiente. Doce a&ntilde;os de guerra civil se originaron, en parte, por el <strong>problema no resuelto de la tierra</strong>.</p>
+          <p>Los campesinos fueron las principales v&iacute;ctimas de la violencia del Estado y los paramilitares.</p>
+          <p>Los <strong>Acuerdos de Paz de 1992</strong> hicieron la tierra un ingrediente central para desmovilizar a los combatientes. La violencia ha persistido debido a la <strong>expansi&oacute;n de cultivos de exportaci&oacute;n</strong> y la incapacidad de resolver completamente el problema agrario.</p>
+        </div>
+
+        <div class="carousel-card">
+          <h4>M&eacute;xico</h4>
+          <p><strong>Revoluci&oacute;n (1917, 1936)</strong>: la reforma agraria m&aacute;s antigua y amplia del continente. Result&oacute; en una <strong>estabilidad pol&iacute;tica de varias d&eacute;cadas</strong>.</p>
+          <p>Generalmente con un nivel de violencia rural inferior a otros pa&iacute;ses, pero la <strong>represi&oacute;n violenta de movimientos campesinos independientes</strong> fue crucial para mantener el r&eacute;gimen.</p>
+          <p><strong>Ataque al ejido</strong> con las reformas neoliberales. La <strong>Rebeli&oacute;n Zapatista de Chiapas (1994)</strong> resurgi&oacute; debido a la exclusi&oacute;n del campesinado y las pol&iacute;ticas neoliberales, convirti&eacute;ndose en s&iacute;mbolo del nuevo car&aacute;cter de los movimientos sociales rurales.</p>
+        </div>
+
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('tierra-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="tierra-carousel-dots"></div>
+      <span class="carousel-counter" id="tierra-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('tierra-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <!-- ──── D) MÉXICO POST-REVOLUCIONARIO ──── -->
+  <div class="subsection">
+    <h3>d) M&eacute;xico post-revolucionario</h3>
+    <p>La experiencia mexicana recorre un arco que va de la revoluci&oacute;n agraria al neoliberalismo: de la <strong>4ta transformaci&oacute;n cardenista</strong> al <strong>orden posrevolucionario y Desarrollo Estabilizador (1940&ndash;1970)</strong>, las sucesiones y la consolidaci&oacute;n del PRI, hasta la crisis final de los a&ntilde;os ochenta.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-year">C&aacute;rdenas (1936&ndash;1940)</span>
+      <p>El <strong>PRM</strong> con cuatro sectores: sindical (CTM), campesino (CNC), militar y popular. Estructura <strong>corporativista</strong> que hizo fuerte al Estado posrevolucionario.</p>
+      <p>2da oleada revolucionaria: consignas radicales y socialistas. <strong>Reforma agraria</strong>: ejidos colectivos. Banco Nacional de Cr&eacute;dito Ejidal (1935). Reconocimiento de la huelga como instrumento leg&iacute;timo de lucha.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">&Aacute;vila Camacho (1940&ndash;1946)</span>
+      <p><strong>La pausa</strong>. Contradicci&oacute;n entre reformas y unidad. Candidatura opositora del general <strong>Juan Andreu Almaz&aacute;n</strong> (empresario, apoyado por empresarios, Iglesia, derecha pol&iacute;tica y sinarquismo milenarista), contra las reformas y la nacionalizaci&oacute;n petrolera.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Alem&aacute;n (1946&ndash;1952)</span>
+      <p>Primer presidente civil de una nueva generaci&oacute;n que <strong>no luch&oacute; en la revoluci&oacute;n</strong>. El PRM se renombr&oacute; <strong>PRI</strong>. Se suprimi&oacute; la rama militar del partido, consolidando al ej&eacute;rcito como fuerza subordinada al poder pol&iacute;tico.</p>
+      <p><strong>&laquo;&Eacute;pica futurista del desarrollo econ&oacute;mico&raquo;</strong>. Nacional Financiera: fomento industrializador, proteccionismo, ingreso sistem&aacute;tico de inversi&oacute;n industrial extranjera. Expansi&oacute;n dram&aacute;tica de gastos en obras p&uacute;blicas. Industrializaci&oacute;n y urbanizaci&oacute;n: problemas de <strong>inflaci&oacute;n y corrupci&oacute;n</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Ruiz Cortines (1952&ndash;1958)</span>
+      <p><strong>Desarrollo Estabilizador</strong>: la &eacute;lite gobernante <strong>sacrific&oacute; sistem&aacute;ticamente los objetivos sociales de la Revoluci&oacute;n</strong>. Devaluaci&oacute;n dr&aacute;stica, que fij&oacute; el valor internacional del peso por veinte a&ntilde;os, favoreciendo la inversi&oacute;n extranjera.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">L&oacute;pez Mateos (1958&ndash;1964)</span>
+      <p>Reimpulso a la reforma agraria: las tierras entregadas a los ejidatarios en el M&eacute;xico central sirvieron para mantenerlos al nivel de subsistencia y sostener la expansi&oacute;n urbana e industrial a bajos costos <span class="arrow">&rarr;</span> mecanismo de <strong>&laquo;acumulaci&oacute;n primitiva permanente&raquo;</strong>.</p>
+      <p>Control y represi&oacute;n del sector sindical y popular: asesinato de <strong>Rub&eacute;n Jaramillo y su familia</strong> (1962), Guadalupe Rodr&iacute;guez, Primo Tapia.</p>
+      <p><strong>Huelga ferroviaria</strong>: inaugur&oacute; nueva etapa de acci&oacute;n sindical espont&aacute;nea, reprimida con <strong>sever&iacute;simas sentencias</strong>. Partidos de izquierda (PPS cooptado, PCM marginal) no construyeron alternativa viable al PRI.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">D&iacute;az Ord&aacute;z (1964&ndash;1970)</span>
+      <p>Apertura pol&iacute;tica limitada. Reformas constitucionales.</p>
+      <p><strong>Masacre de Tlatelolco (1968)</strong>: represi&oacute;n del movimiento estudiantil, d&iacute;as antes de los Juegos Ol&iacute;mpicos. Punto de inflexi&oacute;n del r&eacute;gimen.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Echeverr&iacute;a (1970&ndash;1976)</span>
+      <p>Anterior Secretario de Gobernaci&oacute;n y <strong>responsable directo de Tlatelolco</strong>. Busc&oacute; distanciarse de su predecesor, prometiendo purificaci&oacute;n del legado revolucionario, inspir&aacute;ndose en las fuentes cardenistas.</p>
+      <p>Pero el Desarrollo Estabilizador estaba <strong>agotado</strong>: crecimiento industrial se ralentizaba, agricultura ya no lograba autosuficiencia alimentaria. Cr&eacute;dito externo <span class="arrow">&rarr;</span> deuda. Inflaci&oacute;n y sobrevaluaci&oacute;n.</p>
+      <p>Guerrillas rurales en Guerrero, eliminadas con <strong>brutal eficacia</strong> por el ej&eacute;rcito. Inestabilidad <span class="arrow">&rarr;</span> devaluaciones (60% y 40%) e ingente <strong>fuga de capitales</strong>. Campesinos del Norte ocuparon tierras en Sonora. <strong>Rumores de golpe</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">L&oacute;pez Portillo (1976&ndash;1982)</span>
+      <p>Ministro de Hacienda de Echeverr&iacute;a. Sucesi&oacute;n vivida como <strong>&laquo;cambio de r&eacute;gimen&raquo;</strong>. Rectific&oacute; a Echeverr&iacute;a.</p>
+      <p><strong>&laquo;Divina sorpresa&raquo;</strong>: la bonanza petrolera le devolvi&oacute; el cr&eacute;dito internacional, permiti&oacute; expandir el gasto sin enfrentar los problemas estructurales. Reforma pol&iacute;tica: apertura parlamentaria al PAN y las izquierdas.</p>
+      <p><strong>Crisis final</strong>: euforia financiera hasta 1981 con altas tasas de inter&eacute;s y ca&iacute;da del petr&oacute;leo. 1982: nueva devaluaci&oacute;n y fuga de capitales. <strong>Nacionalizaci&oacute;n de la banca privada</strong> como gesto de nacionalismo econ&oacute;mico.</p>
+    </div>
+  </div>
+
+  <!-- ──── E) GUATEMALA: DE LA REVOLUCIÓN AL GENOCIDIO ──── -->
+  <div class="subsection">
+    <h3>e) Guatemala: de la revoluci&oacute;n al genocidio</h3>
+    <p>De la Reforma Agraria de &Aacute;rbenz al genocidio maya: treinta a&ntilde;os de contrainsurgencia, despojo territorial y violencia extrema, con la tierra como eje estructural del conflicto.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-year">Castillo Armas (1954&ndash;1957)</span>
+      <p><strong>Estado contrainsurgente</strong>. <strong>Decreto 559</strong> (Estatuto Agrario): revirti&oacute; las medidas expropiatorias y redistributivas de la Reforma Agraria de &Aacute;rbenz, <strong>devolviendo fincas a sus antiguos propietarios</strong>. Se crearon &laquo;zonas agrarias&raquo; y se impulsaron transferencias en microparcelas, parcelas, lotificaciones y comunidades agrarias.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Yd&iacute;goras Fuentes (1958&ndash;1963)</span>
+      <p>Guerrilla rural. <strong>Alianza para el Progreso</strong>: programas de colonizaci&oacute;n e institucionalidad agraria dentro de las l&iacute;neas marcadas por el plan de Kennedy.</p>
+      <p><strong>FYDEP</strong> (Fomento y Desarrollo del Pet&eacute;n): intensific&oacute; la <strong>colonizaci&oacute;n del Pet&eacute;n</strong> desde 1960.</p>
+      <p><strong>Decreto 1551</strong> o Ley de Transformaci&oacute;n Agraria (1962): tres principios &mdash;defensa de la propiedad privada, acceso campesino solo por apertura de tierras nacionales (colonizaci&oacute;n), fomento del mercado de tierras&mdash;. Cre&oacute; la figura del <strong>Patrimonio Agrario Colectivo (PAC)</strong>. Impuls&oacute; la colonizaci&oacute;n de la <strong>Franja Transversal del Norte (FTN)</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Golpe de 1963: Peralta Azurdia</span>
+      <p>Temor a que <strong>Juan Jos&eacute; Ar&eacute;valo</strong> (expresidente de la Revoluci&oacute;n de Octubre) pudiera presentarse como candidato. Seg&uacute;n documentos desclasificados de EEUU, esto &laquo;aumentar&iacute;a las posibilidades de que los comunistas tomaran el poder&raquo;.</p>
+      <p><strong>Inicio del Conflicto Armado Interno</strong> (1962&ndash;1996): principios de seguridad, desarrollo e integraci&oacute;n.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">M&eacute;ndez Montenegro (1966&ndash;1970)</span>
+      <p>Elecciones y <strong>Pacto Anticomunista</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Arana Osorio (1970&ndash;1974)</span>
+      <p><strong>Terrorismo de Estado selectivo</strong>. <strong>Decreto 60-70</strong> o Ley de Zonas de Desarrollo Agrario (1970).</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Romeo Lucas Garc&iacute;a (1978&ndash;1982)</span>
+      <p><strong>Unidad Revolucionaria Nacional Guatemalteca (URNG)</strong>. Incumplimiento legal agrario y m&aacute;xima violencia.</p>
+      <p><strong>Mayo 1978</strong>: Masacre de Panz&oacute;s en Alta Verapaz.</p>
+      <p><strong>1978&ndash;1984</strong>: el 95% de las 626 masacres registradas se efectuaron en estos a&ntilde;os. <strong>1981&ndash;1982</strong>: concentraci&oacute;n m&aacute;xima &mdash;64% de las masacres en 18 meses&mdash;. <strong>Genocidio contra grupos &eacute;tnicos maya</strong> (Ixil, Achi', K'iche', Chuj y Q'anjob'al).</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Golpe de 1982: R&iacute;os Montt &rarr; Mej&iacute;a V&iacute;ctores</span>
+      <p>R&iacute;os Montt: ferviente converso al protestantismo evang&eacute;lico. Hizo cesar el terrorismo oficioso contra la oposici&oacute;n urbana para <strong>concentrar la represi&oacute;n en las zonas rurales</strong> disputadas por la guerrilla.</p>
+      <p><strong>Plan Nacional de Seguridad y Desarrollo (PNSD)</strong> y la estrategia de <strong>&laquo;fusiles y frijoles&raquo;</strong>.</p>
+      <p><strong>&laquo;Campa&ntilde;a de tierra arrasada&raquo;</strong> en extensas zonas ind&iacute;genas. <strong>Operaci&oacute;n Sof&iacute;a</strong> (julio&ndash;agosto 1982) en el &aacute;rea Ixil para &laquo;exterminar a los elementos subversivos&raquo;.</p>
+      <p>Las mutilaciones, la coprofag&iacute;a, la antropofagia, las crucifixiones, las estacas en los cad&aacute;veres, las formas de asesinato de beb&eacute;s, ni&ntilde;os y embarazadas fueron sufridas <strong>especialmente por la poblaci&oacute;n ind&iacute;gena</strong>.</p>
+    </div>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Balance del Conflicto Armado Interno (1962&ndash;1996)</strong></p>
+    <p>Estimaci&oacute;n de <strong>200.000 muertes y desapariciones</strong>. El 83% fueron ind&iacute;genas.</p>
+    <p>Cerca de <strong>un mill&oacute;n de personas desplazadas</strong> (casi el 13% de la poblaci&oacute;n rural).</p>
+    <p>Entre 1982 y 1996, tanto la transferencia de tierras como los procesos administrativos para la titulaci&oacute;n quedaron <strong>paralizados</strong>.</p>
+  </div>
+
+  <div class="carousel" id="guatemala-paz-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Hacia la paz</h4>
+          <p><strong>1985</strong>: transici&oacute;n a la democracia.</p>
+          <p><strong>1987</strong>: Acuerdo Esquipulas II (Acuerdos de Paz Centroamericanos), reinicio de conversaciones entre URNG y gobierno.</p>
+          <p><strong>1989&ndash;1990</strong>: se extiende la ofensiva contra la poblaci&oacute;n desplazada.</p>
+          <p><strong>Marzo 1990</strong>: Acuerdo Oslo (b&uacute;squeda de la paz por medios pol&iacute;ticos).</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Los acuerdos</h4>
+          <p><strong>Enero 1994</strong>: Acuerdo Marco para la Reanudaci&oacute;n del Proceso de Negociaci&oacute;n.</p>
+          <p><strong>Junio 1994</strong>: Acuerdo sobre el establecimiento de la <strong>Comisi&oacute;n para el Esclarecimiento Hist&oacute;rico (CEH)</strong>.</p>
+          <p><strong>1995</strong>: Acuerdo sobre Identidad y Derechos de los Pueblos Ind&iacute;genas entre la URNG y el Estado.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Paz y tierra</h4>
+          <p><strong>Diciembre 1996</strong>: Acuerdo de Paz Firme y Duradera. Acuerdo sobre Aspectos Socioecon&oacute;micos y Situaci&oacute;n Agraria.</p>
+          <p><strong>1999</strong>: Informe <em>Guatemala: Memoria del Silencio</em> de la CEH.</p>
+          <p>Creaci&oacute;n del <strong>Fondo de Tierras (FONTIERRAS)</strong>: compra de fincas v&iacute;a cr&eacute;dito, legalizaci&oacute;n de procesos inconclusos del FYDEP e INTA, reconocimiento de ocupaciones de tierras nacionales. Objetivo: &laquo;<strong>dinamizar el mercado de tierras</strong>&raquo;.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Legado y despojo</h4>
+          <p><strong>FYDEP (1959&ndash;1987)</strong>: dej&oacute; 29.500 expedientes &laquo;en tr&aacute;mite&raquo; inconcluso. De los 4.000 t&iacute;tulos entregados, unos 1.600 fueron cancelados administrativamente despu&eacute;s.</p>
+          <p><strong>Vulnerabilidad del PAC</strong>: la regularizaci&oacute;n post-2002 gener&oacute; expectativas de &laquo;certeza jur&iacute;dica&raquo;, pero el proceso de <strong>despojo campesino y apropiaci&oacute;n privada por empresas agroindustriales</strong> (palma africana) se aceler&oacute; al levantarse la &laquo;tutela del Estado&raquo;.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('guatemala-paz-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="guatemala-paz-carousel-dots"></div>
+      <span class="carousel-counter" id="guatemala-paz-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('guatemala-paz-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════ 2. BRASIL ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">2</span>
+    <h2>Brasil: el continuo coercitivo &mdash; de la f&aacute;brica a la esclavitud</h2>
+  </div>
+
+  <span class="country-tag brasil">Brasil</span>
+
+  <p>Durante las d&eacute;cadas de 1970 y 1980, bajo la dictadura civil-militar (1964&ndash;1985) y el inicio de la transici&oacute;n, el caso brasilero muestra un <strong>continuo coercitivo</strong> que conecta dos dimensiones: la <strong>represi&oacute;n fabril-sindical en los centros urbanos</strong> y el <strong>trabajo esclavo junto a la violencia por la tierra en la Amazon&iacute;a</strong>. Ambas son caras de una misma estrategia de acumulaci&oacute;n.</p>
+
+  <div class="subsection">
+    <h3>A) Represi&oacute;n fabril y alianza dictatorial-empresarial</h3>
+    <p>El caso <strong>Volkswagen</strong> permite ver c&oacute;mo la empresa multinacional se integr&oacute; en el aparato represivo del Estado dictatorial como un <strong>&laquo;agente patronal&raquo;</strong>, conformando una alianza empresarial-policial-militar que instaur&oacute; un nuevo r&eacute;gimen fabril basado en la fuerza bruta y la disciplina militarizada.</p>
+  </div>
+
+  <div class="carousel" id="brasil-vw-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Aparato de inteligencia propio: la DSI</h4>
+          <p>Volkswagen estructur&oacute; su <strong>Divisi&oacute;n de Seguridad Industrial (DSI)</strong>, dirigida por militares y exoficiales &mdash;incluido el agente nazi <strong>Franz Paul Stangl</strong> y el coronel <strong>Adhemar Rudge</strong>&mdash;.</p>
+          <p>La DSI fichaba a los trabajadores, armaba <strong>listas negras</strong> y coordinaba directamente con la polic&iacute;a pol&iacute;tica (DEOPS) y con la <strong>Operaci&oacute;n Bandeirante (OBAN)</strong>, financiando y proveyendo infraestructura a los &oacute;rganos represivos del Estado.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Secuestros y torturas dentro de las plantas</h4>
+          <p>Se documentan <strong>detenciones e interrogatorios clandestinos</strong> ejecutados dentro de la propia f&aacute;brica. Caso emblem&aacute;tico: en 1972, el obrero metal&uacute;rgico y militante comunista <strong>L&uacute;cio Bellentani</strong> fue secuestrado y torturado dentro de la planta de Volkswagen en S&atilde;o Bernardo do Campo.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Despotismo fabril y tortura psicol&oacute;gica</h4>
+          <p><strong>&laquo;Paternalismo industrial autoritario&raquo;</strong>: h&iacute;per-explotaci&oacute;n, ocultaci&oacute;n masiva de accidentes de trabajo (Brasil se convirti&oacute; en <strong>&laquo;campe&oacute;n mundial de accidentes laborales&raquo;</strong>).</p>
+          <p>El <strong>&laquo;Ch&aacute; de Banco&raquo;</strong>: confinamiento en un cub&iacute;culo para forzar la renuncia de operarios. Tortura psicol&oacute;gica como herramienta de gesti&oacute;n laboral.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('brasil-vw-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="brasil-vw-carousel-dots"></div>
+      <span class="carousel-counter" id="brasil-vw-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('brasil-vw-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>B) Trabajo esclavo contempor&aacute;neo y violencia por la tierra en la Amazon&iacute;a</h3>
+    <p>El caso de la <strong>Fazenda Vale do Rio Cristalino</strong> muestra la otra cara del continuo coercitivo: la empresa que recurre al <strong>trabajo esclavo</strong> (<em>trabalho escravo</em>) en la frontera amaz&oacute;nica, con el respaldo del Estado dictatorial.</p>
+  </div>
+
+  <div class="carousel" id="brasil-amazonia-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>El proyecto agropecuario en la Amazon&iacute;a</h4>
+          <p>En la d&eacute;cada de 1970, apoyada por <strong>subsidios e incentivos del Estado dictatorial</strong>, Volkswagen adquiri&oacute; una gigantesca propiedad de <strong>140.000 hect&aacute;reas</strong> en la Amazon&iacute;a (la Fazenda Vale do Rio Cristalino) para la cr&iacute;a de ganado de exportaci&oacute;n.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Explotaci&oacute;n de trabajo esclavo (<em>trabalho escravo</em>)</h4>
+          <p>Entre 1973/1977 y 1985, la empresa recurri&oacute; al reclutamiento de peones a trav&eacute;s de contratistas (<strong><em>gatos</em></strong>) para labores de deforestaci&oacute;n y preparaci&oacute;n de pastizales.</p>
+          <p><strong>Condiciones de extrema coerci&oacute;n y servidumbre</strong>: servidumbre por deudas, retenci&oacute;n de salarios, torturas, violencia sexual contra mujeres, falta de atenci&oacute;n m&eacute;dica, prohibici&oacute;n absoluta de abandonar el predio bajo amenaza de <strong>guardias armados</strong>.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Denuncia e hito judicial</h4>
+          <p>A pesar de que la empresa deslind&oacute; durante <strong>cuatro d&eacute;cadas</strong> su responsabilidad atribuy&eacute;ndola a los contratistas, las denuncias iniciadas en <strong>1983</strong> por la <strong>Comisi&oacute;n Pastoral de la Tierra (CPT)</strong> y el padre Ricardo Rezende Figueira derivaron en un juicio hist&oacute;rico.</p>
+          <p><strong>2025</strong>: un tribunal federal del trabajo conden&oacute; a Volkswagen por <strong>esclavitud contempor&aacute;nea</strong> al pago de <strong>165 millones de reais</strong> en da&ntilde;os morales colectivos. Estableci&oacute; que la prohibici&oacute;n de la esclavitud es una norma imperativa e imprescriptible de Derecho Internacional (<strong><em>Jus Cogens</em></strong>).</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('brasil-amazonia-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="brasil-amazonia-carousel-dots"></div>
+      <span class="carousel-counter" id="brasil-amazonia-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('brasil-amazonia-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>El marco socioagrario: Crist&oacute;bal Kay</h3>
+    <p>El trabajo de <strong>Crist&oacute;bal Kay</strong> (<em>Estructura agraria y violencia rural en Am&eacute;rica Latina</em>, 2003) complementa el an&aacute;lisis con un marco macroestructural:</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Concentraci&oacute;n de la tierra como causa estructural</h4>
+      <p>La violencia rural en Brasil no es un hecho fortuito: es consecuencia de una estructura agraria hist&oacute;ricamente desigual basada en la <strong>alta concentraci&oacute;n de la propiedad</strong> y la <strong>falta de reforma agraria redistributiva</strong>.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Modernizaci&oacute;n conservadora y frontera agr&iacute;cola</h4>
+      <p>La dictadura promovi&oacute; una modernizaci&oacute;n agr&iacute;cola orientada a la <strong>agroexportaci&oacute;n</strong> y la ocupaci&oacute;n de la Amazon&iacute;a. Capitaliz&oacute; a grandes terratenientes y agroindustrias a expensas de comunidades campesinas e ind&iacute;genas, desencadenando la <strong>expulsi&oacute;n forzada</strong> de pobladores rurales.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Violencia latifundista e impunidad</h4>
+      <p>Alt&iacute;sima tasa de homicidios en el campo: <strong><em>pistoleiros</em></strong> contratados por terratenientes con complicidad o tolerancia de las autoridades locales y estatales para aplastar las demandas de campesinos y asalariados agr&iacute;colas.</p>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <p>Como respuesta directa al despojo, a la violencia rural y al fracaso de las pol&iacute;ticas agrarias estatales, durante los a&ntilde;os ochenta se consolid&oacute; la reorganizaci&oacute;n de los trabajadores rurales: el <strong>Movimento dos Trabalhadores Rurais Sem Terra (MST)</strong>.</p>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>S&iacute;ntesis articulada</strong></p>
+    <p>Mientras el caso Volkswagen demuestra c&oacute;mo el <strong>capital corporativo multinacional</strong> utiliz&oacute; la coerci&oacute;n, el terrorismo de Estado en las f&aacute;bricas y el trabajo esclavo en la Amazon&iacute;a como una <strong>estrategia de rentabilidad y acumulaci&oacute;n</strong>, Kay aporta el marco sociohist&oacute;rico que explica c&oacute;mo la <strong>concentraci&oacute;n de la tierra y la modernizaci&oacute;n agraria dictatorial</strong> crearon el terreno propicio para la proliferaci&oacute;n de esa violencia rural.</p>
+    <p>La f&aacute;brica y la fazenda no son mundos separados: son <strong>dos expresiones del mismo continuo coercitivo</strong> que la dictadura puso al servicio del capital.</p>
+  </div>
+
+  <div class="subsection">
+    <h3>&iquest;Qu&eacute; es el trabajo esclavo contempor&aacute;neo?</h3>
+    <p>A partir de los an&aacute;lisis de <strong>Jos&eacute; de Souza Martins</strong>, <strong>Benjamin Buclet</strong> y <strong>Alejandro Jasinski</strong>, la discusi&oacute;n sobre el trabajo esclavo contempor&aacute;neo se aborda no como una anomal&iacute;a arcaica, sino como una <strong>forma moderna de coerci&oacute;n laboral generada por el propio desarrollo del capitalismo</strong>.</p>
+  </div>
+
+  <div class="key-concept">
+    <p>Para <strong>Jos&eacute; de Souza Martins</strong>, la definici&oacute;n anal&iacute;tica central es la <strong>esclavitud por deuda o peonaje</strong> (<em>peonagem por d&iacute;vida</em>): una variaci&oacute;n extrema del trabajo asalariado en condiciones de <strong>superexplotaci&oacute;n</strong>, que se configura cuando el capital lleva la exacci&oacute;n de trabajo al l&iacute;mite de <strong>comprometer la propia supervivencia f&iacute;sica del trabajador y de su familia</strong>.</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Mecanismo de endeudamiento forzado (<em>aviamento</em>)</h4>
+      <p>El pe&oacute;n es reclutado por intermediarios (<strong><em>gatos</em></strong> o contratistas) mediante enga&ntilde;os o peque&ntilde;os anticipos. Al llegar al lugar de trabajo, se le cobra por transporte, comida, alojamiento y herramientas, acumulando una &laquo;deuda&raquo; impagable en el almac&eacute;n de la empresa que <strong>devora &iacute;ntegramente su salario</strong>.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Coerci&oacute;n f&iacute;sica y privaci&oacute;n de libertad</h4>
+      <p>El cautiverio se hace evidente cuando el trabajador intenta marcharse o enferma: se le <strong>proh&iacute;be abandonar el predio</strong> mediante guardias armados (<em>pistoleiros</em>), torturas, golpizas y el <strong>asesinato sumario</strong> de quienes intentan huir.</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>&iquest;Met&aacute;fora o realidad objetiva?</h3>
+  </div>
+
+  <div class="key-concept">
+    <p>Referirse a &laquo;trabajo esclavo&raquo; <strong>no es una mera met&aacute;fora ret&oacute;rica</strong> para dramatizar malas condiciones de trabajo. Designa una <strong>situaci&oacute;n objetiva de privaci&oacute;n de la libertad personal y sometimiento corporal</strong>. El patrono asume un <strong>poder de vida y muerte</strong> sobre el cuerpo del trabajador.</p>
+    <p>En la teor&iacute;a econ&oacute;mica liberal o marxista est&aacute;ndar, el capitalismo presupone un trabajador jur&iacute;dicamente libre que vende su fuerza de trabajo. Hablar de &laquo;trabajo esclavo&raquo; describe la <strong>quiebra f&aacute;ctica de esa libertad contractual</strong>: una forma de <strong>trabajo no libre (<em>unfree labour</em>)</strong> basada en la coerci&oacute;n directa.</p>
+  </div>
+
+  <div class="subsection">
+    <h3>Esclavitud antigua vs. esclavitud moderna</h3>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Esclavitud antigua o cl&aacute;sica (colonial, hasta s. XIX)</h4>
+      <p><strong>Instituci&oacute;n jur&iacute;dica y legal</strong>. El esclavo era legalmente una mercanc&iacute;a y propiedad de por vida del amo. Integrada de forma permanente y estamental en la estructura institucional del Estado.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Esclavitud moderna o contempor&aacute;nea (peonaje por deuda)</h4>
+      <p><strong>No es una instituci&oacute;n legal</strong>; de hecho, es formalmente ilegal. El trabajador ingresa como &laquo;ciudadano contratado&raquo; o &laquo;libre&raquo;, pero es despojado de su libertad en la pr&aacute;ctica mediante coerci&oacute;n y enga&ntilde;o.</p>
+      <p><strong>Funcional y temporal</strong> (Martins): la peonaje no se utiliza para producci&oacute;n permanente, sino para la fase de <strong>formaci&oacute;n de la infraestructura</strong> (<em>desmatamento</em>). Una vez desmontada la selva, los peones son <strong>descartados</strong> y la empresa pasa a operar con un m&iacute;nimo de asalariados fijos.</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Tres aportes integrados</h3>
+  </div>
+
+  <div class="carousel" id="brasil-teoria-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Jos&eacute; de Souza Martins &mdash; Tesis te&oacute;rica</h4>
+          <p>El capitalismo no solo es compatible con el trabajo no libre: en ciertas situaciones <strong>lo prefiere</strong>. La peonaje es una forma de <strong>&laquo;producci&oacute;n no capitalista de capital&raquo;</strong>. Las grandes empresas utilizan mecanismos propios de la <strong>acumulaci&oacute;n primitiva</strong> (violencia, expropiaci&oacute;n, superexplotaci&oacute;n) e incorporan ese excedente extra&iacute;do brutalmente dentro del proceso de reproducci&oacute;n ampliada del capital moderno.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Benjamin Buclet &mdash; Caso emp&iacute;rico (Volkswagen)</h4>
+          <p>Ilustra la tesis de Martins al examinar la <strong>Fazenda Vale do Rio Cristalino</strong>. Evidencia la <strong>paradoja entre la hipermodernidad tecnol&oacute;gica/financiera</strong> (subsidios estatales de la SUDAM, est&aacute;ndares de calidad, gesti&oacute;n corporativa global) y la <strong>explotaci&oacute;n b&aacute;rbara de peones sometidos a esclavitud por deuda</strong> mediante contratistas (<em>gatos</em>) para talar la selva amaz&oacute;nica.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Alejandro Jasinski &mdash; Violencia y disciplina corporativa</h4>
+          <p>Aporta la mirada sobre la <strong>violencia empresarial y el terrorismo de Estado</strong>: el capital &mdash;ya sea en las grandes plantas industriales urbanas o en las fronteras agr&iacute;colas&mdash; utiliza la <strong>coerci&oacute;n f&iacute;sica, la complicidad policial-militar y el terror</strong> para disciplinar a la fuerza de trabajo, suprimir sus derechos y maximizar la tasa de ganancia.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('brasil-teoria-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="brasil-teoria-carousel-dots"></div>
+      <span class="carousel-counter" id="brasil-teoria-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('brasil-teoria-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="key-concept">
+    <p>En conjunto, estos autores demuestran que la esclavitud contempor&aacute;nea en Am&eacute;rica Latina no es un <strong>residuo del pasado feudal</strong>, sino un <strong>dispositivo coercitivo moderno</strong> mediante el cual el gran capital reduce sus costos de inversi&oacute;n inicial a expensas de la vida y la libertad de los trabajadores m&aacute;s vulnerables.</p>
+  </div>
+
+  <div class="subsection">
+    <h3>An&aacute;lisis del texto</h3>
+    <p><em style="color:var(--muted);">Contenido por desarrollar.</em></p>
+  </div>
+</section>
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">3</span>
+    <h2>Colombia: &iquest;la guerra contra las drogas o por la tierra?</h2>
+  </div>
+
+  <span class="country-tag colombia">Colombia</span>
+
+  <p>La pregunta que organiza esta secci&oacute;n es si la violencia colombiana fue una &laquo;guerra contra las drogas&raquo; o una <strong>guerra por la tierra</strong>. El hilo conductor recorre desde las reformas agrarias frustradas hasta la configuraci&oacute;n del paramilitarismo, el narcotr&aacute;fico y la persistencia del conflicto.</p>
+
+  <div class="subsection">
+    <h3>Antecedentes: tierra y violencia</h3>
+  </div>
+
+  <div class="carousel" id="colombia-antecedentes-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>L&oacute;pez Pumarejo y la Revoluci&oacute;n en Marcha</h4>
+          <p><strong>Ley 200</strong> (Ley de Tierras): funci&oacute;n social de la propiedad. Extinci&oacute;n en 10 a&ntilde;os del bald&iacute;o. Legalizaci&oacute;n de posesi&oacute;n y comodidad para arrendatarios.</p>
+          <p>Pero: <strong>conservaci&oacute;n de latifundios y formas atrasadas</strong> de explotaci&oacute;n de mano de obra.</p>
+          <p><strong>Ley 100</strong> (1944): <strong>contrarreforma</strong>.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>El Bogotazo y La Violencia (1948&ndash;1958)</h4>
+          <p>El asesinato de <strong>Jorge Eli&eacute;cer Gait&aacute;n</strong> (9 de abril de 1948) desata el Bogotazo y abre el per&iacute;odo de <strong>La Violencia</strong>: contienda pol&iacute;tica entre los partidos Conservador y Liberal, a menudo en el plano regional, utilizando la violencia como medio. El <strong>bandolerismo pol&iacute;tico</strong> se hizo com&uacute;n.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Rojas Pinilla (1953&ndash;1957)</h4>
+          <p><strong>Bombas de napalm y guerra contra el campesinado</strong> en el Tolima.</p>
+          <p>La Caja Agraria impuls&oacute; programas de <strong>colonizaci&oacute;n dirigida</strong> (Caquet&aacute; 1 y 2).</p>
+          <p>Regiones como Villarrica, El Pato, Guayabero y Ariari son calificadas como <strong>&laquo;rep&uacute;blicas independientes&raquo;</strong>. Se producen bombardeos y ametrallamientos a&eacute;reos contra campesinos: <strong>momento fundacional de las FARC</strong>.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>El Frente Nacional (1958&ndash;1974)</h4>
+          <p><strong>Pacto liberal-conservador</strong>: alternancia en la presidencia, paridad en los cargos p&uacute;blicos. <strong>Voto femenino (1954)</strong>.</p>
+          <p>Lo que el pacto excluy&oacute;: toda expresi&oacute;n pol&iacute;tica fuera del bipartidismo. La &laquo;Ficci&oacute;n Democr&aacute;tica&raquo; cerr&oacute; la representaci&oacute;n a las fuerzas populares.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('colombia-antecedentes-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="colombia-antecedentes-carousel-dots"></div>
+      <span class="carousel-counter" id="colombia-antecedentes-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('colombia-antecedentes-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Reforma agraria frustrada y contrainsurgencia</h3>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-year">Lleras Camargo (1958&ndash;1962)</span>
+      <p>1&deg; presidente de la <strong>Ficci&oacute;n Democr&aacute;tica</strong>. <strong>Sanci&oacute;n Legal (1959)</strong>: represi&oacute;n contra el PC y las guerrillas.</p>
+      <p><strong>Ley 135 de Reforma Social Agraria (1961)</strong> e <strong>INCORA</strong> (Instituto Colombiano de la Reforma Agraria): incipiente implementaci&oacute;n. La Caja Agraria abandon&oacute; programas de colonizaci&oacute;n. Las demandas campesinas de reforma agraria fueron <strong>ignoradas</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">1964&ndash;1969: lectura del &laquo;enemigo interno&raquo;</span>
+      <p><strong>Plan Lazo (1964)</strong> y <strong>Plan Andes (1968)</strong> &mdash;tres etapas en la guerra contraguerrillera&mdash;: influencia directa de EEUU.</p>
+      <p><strong>1964</strong>: bombardeos contra campesinos en Villarrica, El Pato, Guayabero y Ariari (<strong>&laquo;rep&uacute;blicas independientes&raquo;</strong>) &mdash;momento fundacional de las FARC&mdash;.</p>
+      <p><strong>1965&ndash;1968</strong>: se institucionaliza la lectura del <strong>&laquo;enemigo interno&raquo;</strong> en la doctrina militar (Estatuto Org&aacute;nico de la Defensa Nacional).</p>
+      <p><strong>1969</strong>: el Reglamento de Combate Contraguerrilla <strong>estigmatiza a la poblaci&oacute;n civil</strong>, especialmente al campesinado, visto como unido a grupos insurgentes.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Lleras Restrepo (1966&ndash;1970)</span>
+      <p>Reformista dentro del Partido Liberal. <strong>Modificaciones a la Ley 135 (1968)</strong>: extinci&oacute;n de dominio de tierras inadecuadamente explotadas, entrega de tierra a aparceros, institucionalizaci&oacute;n del di&aacute;logo entre Estado y campesinos por la <strong>ANUC</strong> (Asociaci&oacute;n Nacional de Usuarios Campesinos). Influencia de la <strong>CEPAL</strong>.</p>
+      <p><strong>&laquo;Usuarios&raquo;</strong>: el concepto proven&iacute;a de la caracterizaci&oacute;n estatal del campesinado como <strong>beneficiario de los servicios p&uacute;blicos y programas agrarios</strong> (cr&eacute;dito, asistencia t&eacute;cnica, adjudicaci&oacute;n de tierras). Pero la ANUC se <strong>radicaliz&oacute;</strong> ante los incumplimientos estatales.</p>
+      <p><strong>1971</strong>: oleada de <strong>tomas masivas de tierras</strong> por la ANUC. <strong>Violencia latifundista</strong> persistente.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">Pastrana (1970&ndash;1974): el freno</span>
+      <p><strong>Pacto de Chicoral o &laquo;Chicoralazo&raquo; (1972)</strong> y <strong>Ley 4 de 1973</strong>: freno a la reforma agraria. Se prioriz&oacute; la <strong>distribuci&oacute;n de tierras improductivas</strong> en lugar de la expropiaci&oacute;n de latifundios.</p>
+      <p>El Pacto de Chicoral <strong>rompi&oacute; un posible pacto democr&aacute;tico con el campesinado</strong>, que pas&oacute; a ser visto como <strong>enemigo del Estado</strong>. La ANUC sufri&oacute; un proceso violento y sostenido de <strong>persecuci&oacute;n</strong>.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">L&oacute;pez Michelsen (1974&ndash;1978): el narcotr&aacute;fico</span>
+      <p>La <strong>&laquo;ventanilla siniestra&raquo;</strong>: lavado de dinero del narcotr&aacute;fico a trav&eacute;s del sistema financiero. El problema de la tierra se complejiza por la violencia de los <strong>narcotraficantes</strong>.</p>
+      <p><strong>1977</strong>: <strong>Estatuto de Seguridad</strong>. Desalojos de tierras por terratenientes en colaboraci&oacute;n con la fuerza p&uacute;blica en Cesar.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="timeline-year">A&ntilde;os ochenta: narcotr&aacute;fico, fuego cruzado y resistencia</span>
+      <p><strong>Expansi&oacute;n de las econom&iacute;as de la coca</strong> en zonas de frontera agr&iacute;cola. Los grupos armados se fortalecieron gracias a las econom&iacute;as del narcotr&aacute;fico.</p>
+      <p>El Estado inici&oacute; un proceso de <strong>descentralizaci&oacute;n</strong> que contribuy&oacute; a la expansi&oacute;n del conflicto armado.</p>
+      <p>Pero tambi&eacute;n: <strong>resurgimiento de la movilizaci&oacute;n campesina</strong>. La ANUC encontr&oacute; nuevas formas de articulaci&oacute;n. <strong>1985</strong>: pico de acciones contenciosas campesinas. <strong>1987</strong>: pico m&aacute;s alto.</p>
+      <p><strong>1986</strong>: la <strong>Uni&oacute;n Patri&oacute;tica</strong> logr&oacute; alta votaci&oacute;n en Urab&aacute;. Proyecto pol&iacute;tico de las FARC dentro de la institucionalidad, que ser&iacute;a <strong>aniquilado por el paramilitarismo</strong>.</p>
+      <p><strong>1985&ndash;1990</strong>: <strong>30.783 v&iacute;ctimas campesinas</strong>, cerca de la mitad v&iacute;ctimas de asesinato selectivo.</p>
+      <p><strong>Finales de los 80</strong>: Manual de Reglamento de Combate Contraguerrilla (vigente hasta 2009) inclu&iacute;a la <strong>eliminaci&oacute;n del enemigo interno</strong>. Se perfila un nuevo modelo de desarrollo agrario impulsado por la globalizaci&oacute;n y la apertura econ&oacute;mica.</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Siete patrones de violencia sociopol&iacute;tica contra el campesinado</h3>
+    <p>El informe <em>Guerra contra el campesinado</em> sistematiza <strong>siete patrones estructurales</strong> de discriminaci&oacute;n y violencia:</p>
+  </div>
+
+  <div class="carousel" id="colombia-patrones-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>1. Silenciamiento de demandas pol&iacute;ticas</h4>
+          <p>Las demandas hist&oacute;ricas de reforma agraria y las organizaciones campesinas fueron <strong>perseguidas, estigmatizadas e invisibilizadas</strong>. El campesinado nunca fue interlocutor v&aacute;lido en el debate democr&aacute;tico.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>2. Desterritorializaci&oacute;n y despojo</h4>
+          <p><strong>4,6 millones de campesinos desplazados forzosamente</strong> (63,6% del total de v&iacute;ctimas de desplazamiento). El despojo de tierras como estrategia de guerra y acumulaci&oacute;n.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>3. Instauraci&oacute;n violenta de un modelo agropecuario adverso</h4>
+          <p>La violencia sirvi&oacute; para imponer un modelo de <strong>agroexportaci&oacute;n y latifundio</strong> contrario a la econom&iacute;a campesina. Las reformas agrarias fueron frenadas o revertidas por la fuerza.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>4. Estigmatizaci&oacute;n</h4>
+          <p>El campesinado fue construido como <strong>&laquo;enemigo interno&raquo;</strong>, &laquo;auxiliador de la guerrilla&raquo;, &laquo;deforestador&raquo; o &laquo;ecocida&raquo;. La estigmatizaci&oacute;n precedi&oacute; y justific&oacute; la violencia.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>5. Impactos de la guerra contra las drogas</h4>
+          <p>Las pol&iacute;ticas de erradicaci&oacute;n y fumigaci&oacute;n afectaron <strong>desproporcionadamente al campesinado</strong>, criminalizando econom&iacute;as de subsistencia y profundizando la pobreza rural.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>6. Violencia de g&eacute;nero y patriarcal</h4>
+          <p>Las mujeres campesinas sufrieron formas espec&iacute;ficas de violencia sexual, despojo y exclusi&oacute;n, en articulaci&oacute;n con las estructuras patriarcales del conflicto.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>7. Victimizaci&oacute;n de j&oacute;venes campesinos</h4>
+          <p>Los j&oacute;venes rurales fueron <strong>reclutados forzosamente</strong> por todos los actores armados, privados de opciones de vida y expulsados del campo.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('colombia-patrones-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="colombia-patrones-carousel-dots"></div>
+      <span class="carousel-counter" id="colombia-patrones-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('colombia-patrones-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>El campesinado como sujeto: conceptualizaci&oacute;n</h3>
+    <p>El informe <em>Guerra contra el campesinado</em> &mdash;cuya autora principal es <strong>Ana Jimena Bautista Revelo</strong>&mdash; conceptualiza al campesinado m&aacute;s all&aacute; de un simple actor econ&oacute;mico, reconoci&eacute;ndolo como un <strong>sujeto colectivo, intercultural, pol&iacute;tico y socialmente relevante</strong>.</p>
+  </div>
+
+  <div class="carousel" id="colombia-campesinado-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Dimensi&oacute;n territorial</h4>
+          <p>Sus territorios no se restringen a delimitaciones pol&iacute;tico-administrativas. Incluye v&iacute;nculos, tenencia y uso de la tierra, relaci&oacute;n con el medio ambiente, relaciones urbano-rurales. El territorio es <strong>m&aacute;s que su funci&oacute;n productiva</strong>: incluye relaci&oacute;n con la naturaleza y tradici&oacute;n cultural.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Dimensi&oacute;n cultural</h4>
+          <p>Sujeto colectivo de car&aacute;cter <strong>intercultural</strong> en su configuraci&oacute;n hist&oacute;rica. Pr&aacute;cticas y formas de expresi&oacute;n asociadas con memorias, tradiciones y formas de identificaci&oacute;n colectivas que reproducen la memoria y generan cohesi&oacute;n social.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Dimensi&oacute;n productiva</h4>
+          <p>Sujeto <strong>multiactivo</strong>: estrecha vinculaci&oacute;n con la tierra a trav&eacute;s de actividades agropecuarias, pero tambi&eacute;n otras actividades rurales. L&oacute;gica econ&oacute;mica centrada en la <strong>subsistencia (autoconsumo)</strong> y generaci&oacute;n de excedentes para el mantenimiento de la familia y red de apoyo.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Dimensi&oacute;n organizativa</h4>
+          <p>Modos de relacionamiento social de larga data que posibilitan vidas colectivas. <strong>Redes de relaciones familiares y extrafamiliares</strong> para asegurar la supervivencia y el acceso a recursos. Desde juntas de acci&oacute;n comunal hasta plataformas organizativas (ANUC, ANZORC, CNA, FENSUAGRO, MUA).</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('colombia-campesinado-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="colombia-campesinado-carousel-dots"></div>
+      <span class="carousel-counter" id="colombia-campesinado-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('colombia-campesinado-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="key-concept">
+    <p>La lucha del campesinado ha sido hist&oacute;ricamente la de <strong>aparecer en las estad&iacute;sticas del Estado como tales</strong>, un logro que solo se concret&oacute; a partir de <strong>2019</strong>, cuando el DANE incluy&oacute; el enfoque diferencial campesino y la autoidentificaci&oacute;n subjetiva en las encuestas nacionales (fallo de tutela STP2028-2018 de la Corte Suprema de Justicia).</p>
+  </div>
+
+  <div class="subsection">
+    <h3>Hacia la reparaci&oacute;n: ZRC y Acto Legislativo 01 de 2023</h3>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Zonas de Reserva Campesina (ZRC)</h4>
+      <p>Creadas por la <strong>Ley 160 de 1994</strong>. Figura territorial del movimiento campesino para delimitar la propiedad, evitar concentraci&oacute;n latifundista, detener la frontera agr&iacute;cola y proteger la econom&iacute;a campesina.</p>
+      <p>Durante m&aacute;s de dos d&eacute;cadas (especialmente bajo Seguridad Democr&aacute;tica), las ZRC estuvieron <strong>congeladas y criminalizadas</strong> como &laquo;santuarios de la guerrilla&raquo; o &laquo;caguanes&raquo;.</p>
+      <p>Su reactivaci&oacute;n (2021): acciones judiciales, <em>Amicus Curiae</em> y sentencia del Tribunal Permanente de los Pueblos sobre <strong>genocidio pol&iacute;tico contra el campesinado</strong>. Cumplimiento del Punto 1 del Acuerdo Final de Paz: Reforma Rural Integral.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Acto Legislativo 01 de 2023</h4>
+      <p>Reforma que modific&oacute; el Art&iacute;culo 64 de la Constituci&oacute;n:</p>
+      <ul>
+        <li><strong>Reconoce al campesinado como sujeto de derechos</strong> y de especial protecci&oacute;n constitucional.</li>
+        <li>Salda la deuda de 1991: la Constituci&oacute;n hab&iacute;a reconocido derechos a ind&iacute;genas y afrodescendientes, pero mantuvo al campesinado como mero actor <strong>econ&oacute;mico/productivo</strong>.</li>
+        <li>Garantiza el <strong>derecho a la tierra y la territorialidad</strong> (individual y colectiva), fomento de ZRC, soberan&iacute;a alimentaria.</li>
+        <li>Obliga al Estado a <strong>concertar con las organizaciones campesinas</strong> las pol&iacute;ticas agrarias y ambientales.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>An&aacute;lisis del texto</h3>
+    <p><strong>Guerra contra el campesinado (1958&ndash;2019). Tomo II: Patrones de violencia sociopol&iacute;tica</strong>. Informe tem&aacute;tico para la <strong>Comisi&oacute;n para el Esclarecimiento de la Verdad (CEV)</strong>.</p>
+    <p>Tesis central: el conflicto armado fue esencialmente una <strong>guerra rural cuya principal v&iacute;ctima fue el campesinado</strong> &mdash;el <strong>58%</strong> de las v&iacute;ctimas sociopol&iacute;ticas (251.988 de 432.493) y el <strong>63,6%</strong> de los desplazados forzosos (m&aacute;s de 4,6 millones)&mdash;.</p>
+    <p><strong>Investigaci&oacute;n participativa y colectiva</strong>: articula plataformas del movimiento social campesino (ANUC, ANZORC, CNA, FENSUAGRO, MUA, Mesa Campesina del Cauca) con centros acad&eacute;micos (<strong>Dejusticia</strong>, Instituto de Estudios Interculturales de la Universidad Javeriana de Cali). Primera edici&oacute;n: Editorial Dejusticia, octubre 2022.</p>
+  </div>
+</section>
+
+<!-- ════════════ 4. CHILE ════════════ -->
+<section class="section">
+  <div class="section-header">
+    <span class="section-number">4</span>
+    <h2>Chile: dictadura, desposesi&oacute;n y desplazamientos forzosos</h2>
+  </div>
+
+  <span class="country-tag chile">Chile</span>
+
+  <p>El caso chileno muestra c&oacute;mo la dictadura de Pinochet combin&oacute; <strong>terror de Estado</strong> con <strong>acumulaci&oacute;n por desposesi&oacute;n</strong>: la colectivizaci&oacute;n de la tierra (1967&ndash;1973) fue revertida por la fuerza, los trabajadores desplazados y las tierras privatizadas. El caso del <strong>Complejo maderero Panguipulli (COFOMAP)</strong> permite ver este proceso en detalle.</p>
+
+  <div class="subsection">
+    <h3>De Ib&aacute;&ntilde;ez al golpe</h3>
+  </div>
+
+  <div class="carousel" id="chile-antes-golpe-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>El populismo de Ib&aacute;&ntilde;ez (1952&ndash;1958)</h4>
+          <p>Creaci&oacute;n de la <strong>CUT</strong> (Central &Uacute;nica de Trabajadores), de car&aacute;cter clasista.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Alessandri (h) (1958&ndash;1964)</h4>
+          <p><strong>Estancamiento econ&oacute;mico</strong> y desarrollismo. El lento ascenso del FRAP y de Allende.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Frei Montalva: la &laquo;Revoluci&oacute;n en Libertad&raquo; (1964&ndash;1970)</h4>
+          <p>La DC, formaci&oacute;n relativamente nueva, se posicion&oacute; como expresi&oacute;n dominante de las <strong>clases medias</strong>, combinando promesas de cambio con garant&iacute;as conservadoras. Su victoria fue respaldada por partidos de derecha que lo consideraban mejor opci&oacute;n para <strong>bloquear el avance del socialismo</strong>.</p>
+          <p><strong>Asistencia de EEUU</strong>: cr&eacute;ditos y subsidios para premiar a su firme aliado. Ampliaci&oacute;n del aparato burocr&aacute;tico del Estado e incorporaci&oacute;n de cuadros t&eacute;cnicos.</p>
+          <p><strong>Chilenizaci&oacute;n del Cobre</strong>: el Estado se asoci&oacute; con las compa&ntilde;&iacute;as norteamericanas concesionarias, apropi&aacute;ndose gradualmente del 51% de las acciones.</p>
+          <p><strong>Reforma agraria y sindicalizaci&oacute;n controlada (1967)</strong>: fin del latifundio tradicional. Las expropiaciones y la sindicalizaci&oacute;n se centraron en los <strong>inquilinos</strong> (arrendatarios de las haciendas). <em>Estancamiento</em>.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Allende: la V&iacute;a Chilena al Socialismo (1970&ndash;1973)</h4>
+          <p>La <strong>Unidad Popular</strong>: populismo &laquo;tard&iacute;o&raquo; o movimiento nacional-popular de ideolog&iacute;a socialista.</p>
+          <p>Desaf&iacute;o del Congreso. La tensi&oacute;n pol&iacute;tica se evidenci&oacute; en el asesinato del Comandante en Jefe del Ej&eacute;rcito, <strong>General Ren&eacute; Schneider</strong>.</p>
+          <p>Inestabilidad, ca&iacute;da del cobre, crisis y <strong>fuga de capitales</strong>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('chile-antes-golpe-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="chile-antes-golpe-carousel-dots"></div>
+      <span class="carousel-counter" id="chile-antes-golpe-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('chile-antes-golpe-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>El golpe y la dictadura</h3>
+  </div>
+
+  <div class="key-concept">
+    <p>El <strong>Decreto-Ley N&deg; 1</strong> (11 de septiembre de 1973) declar&oacute; el prop&oacute;sito de &laquo;restaurar la chilenidad, la justicia y la institucionalidad quebrantada&raquo;.</p>
+    <p>Dos documentos fijaron el rumbo: la <strong>&laquo;Declaraci&oacute;n de principios&raquo;</strong> y el <strong>&laquo;Objetivo nacional&raquo;</strong> (11 de marzo de 1974). El primero: suspensi&oacute;n de la Constituci&oacute;n de 1925, estado de sitio, toque de queda, intervenci&oacute;n de la prensa y universidades, persecuci&oacute;n de funcionarios de la UP, <strong>prohibici&oacute;n de cualquier manifestaci&oacute;n social y de la actividad sindical</strong>, mantenci&oacute;n del exilio. El segundo: el <strong>neoliberalismo impulsado por los Chicago boys</strong>.</p>
+  </div>
+
+  <div class="content-block">
+    <p><strong>Poder personalizado</strong>: Pinochet concentr&oacute; las funciones de Presidente de la Rep&uacute;blica y Comandante en Jefe del Ej&eacute;rcito (hasta 1980, tambi&eacute;n presidente de la Junta de Gobierno). El r&eacute;gimen, burocr&aacute;tico-autoritario, se distingui&oacute; por la <strong>vocaci&oacute;n vitalicia</strong>.</p>
+    <p><strong>Plan C&oacute;ndor</strong>: la DINA mantuvo estrechas relaciones con los servicios de inteligencia y grupos represivos argentinos, profundizados con el golpe de 1976. Terror en el extranjero: atentados contra el <strong>General Prats en Buenos Aires</strong> y <strong>Orlando Letelier en Washington</strong> (1976).</p>
+    <p><strong>La dictadura no modific&oacute; directamente la Reforma Agraria de Frei</strong>: esperaba que el libre juego de las fuerzas de mercado modificara las decenas de miles de unidades productivas familiares creadas.</p>
+  </div>
+
+  <div class="subsection">
+    <h3>Democracia autoritaria y Constituci&oacute;n de 1980</h3>
+  </div>
+
+  <ul>
+    <li>La dictadura busc&oacute; institucionalizar su poder y establecer una <strong>&laquo;democracia protegida y autoritaria&raquo;</strong> con componentes corporativistas (del franquismo espa&ntilde;ol).</li>
+    <li><strong>1978</strong>: plebiscito &mdash;&iquest;apoya a Pinochet y la &laquo;dignidad nacional&raquo; o una &laquo;innominada alternativa&raquo; simbolizada por una bandera negra?&mdash;. Resultado positivo anim&oacute; a reiterar.</li>
+    <li><strong>1980</strong>: nueva Constituci&oacute;n <strong>&laquo;desembozadamente autoritaria&raquo;</strong>. Garantizaba la permanencia de Pinochet en la presidencia hasta 1989.</li>
+  </ul>
+
+  <div class="subsection">
+    <h3>Neoliberalismo: doctrina de shock</h3>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Chicago Boys, doctrina de shock</strong>: monetarismo, austeridad, privatizaci&oacute;n. Control de recursos. Democracia autoritaria y Constituci&oacute;n de 1980.</p>
+  </div>
+
+  <ul>
+    <li><strong>Crisis de 1982/83</strong>: erosiona el apoyo al r&eacute;gimen.</li>
+    <li><strong>Oposici&oacute;n pol&iacute;tica</strong>: DC y PS en la resistencia civil.</li>
+    <li><strong>Oposici&oacute;n armada</strong>: PC y MIR.</li>
+    <li><strong>Plebiscito de 1988</strong> y transici&oacute;n: la &laquo;democracia blindada&raquo; (ver secci&oacute;n 1a).</li>
+  </ul>
+
+  <div class="subsection">
+    <h3>El caso COFOMAP: despojo neoliberal en la industria de la madera</h3>
+    <p>El <strong>Complejo maderero Panguipulli</strong> &mdash;COFOMAP&mdash; permite ver en escala micro el proceso de <strong>acumulaci&oacute;n por desposesi&oacute;n</strong> que la dictadura despleg&oacute; en el sur chileno:</p>
+  </div>
+
+  <div class="carousel" id="cofomap-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Colectivizaci&oacute;n y cogesti&oacute;n (1967&ndash;1973)</h4>
+          <p>Tras la movilizaci&oacute;n de los trabajadores madereros, que ocuparon los predios privados tras el triunfo de Allende (1970), el Estado expropi&oacute; las tierras y fund&oacute; en 1971 una <strong>empresa p&uacute;blica de cogesti&oacute;n</strong> con <strong>representaci&oacute;n democr&aacute;tica mayoritaria de los obreros</strong> en su Consejo Directivo.</p>
+          <p>Este modelo trajo <strong>infraestructura, caminos, viviendas, escuelas, ligas deportivas</strong> y un proyecto de desarrollo comunitario. <strong>Habitar colectivo</strong>: formas de vida, territorialidad y sociabilidad campesino-maderera en torno al trabajo y la cogesti&oacute;n de la tierra.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Ocupaci&oacute;n militar y represi&oacute;n (1973&ndash;1978)</h4>
+          <p>Las Fuerzas Armadas ocuparon militarmente el Complejo, suspendieron las actividades y <strong>disolvieron el Consejo Directivo</strong>. Persecuci&oacute;n de trabajadores: detenciones, ejecuciones, desapariciones forzadas y <strong>torturas en centros clandestinos</strong> (la antigua hoster&iacute;a de Pirihueico, comisar&iacute;as locales).</p>
+          <p>Se desarticul&oacute; la gesti&oacute;n obrera: el Consejo de mayor&iacute;a trabajadora fue reemplazado por <strong>consejeros civiles y militares colaboracionistas</strong>.</p>
+          <p>Designaci&oacute;n de <strong>Julio Ponce Lerou</strong> (yerno de Pinochet) como delegado provisorio en 1976 y posterior presidente del Consejo Directivo de COFOMAP.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Desplazamiento forzado de las comunidades</h4>
+          <p>Pol&iacute;tica intencional para <strong>despoblar los fundos</strong>: se desarmaron de forma repentina las viviendas campesinas, se empaquetaron los enseres en camiones, se expuls&oacute; a las familias hacia los l&iacute;mites de las propiedades y se <strong>quem&oacute; lo que quedaba atr&aacute;s</strong> para impedir su regreso.</p>
+          <p>M&aacute;s de <strong>3.000 familias madereras</strong> desplazadas. No por razones t&eacute;cnicas ni crisis econ&oacute;mica: objetivo deliberado de evitar que la population fuera un &laquo;foco de agitaci&oacute;n pol&iacute;tica&raquo; y dejar el terreno despejado para la <strong>especulaci&oacute;n de tierras</strong>.</p>
+          <p>Se prohibi&oacute; la crianza de animales de subsistencia. Se desmantelaron <strong>poblados enteros</strong>.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Privatizaci&oacute;n y &laquo;capitalismo popular&raquo; (1978&ndash;1988)</h4>
+          <p>Traspaso de los fundos a <strong>CORFO</strong>, descapitalizaci&oacute;n deliberada de la empresa para justificar su venta fraccionada en licitaciones. Informes de descapitalizaci&oacute;n, circulares firmadas por Pinochet, actas del Consejo controlado por Ponce Lerou.</p>
+          <p><strong>&laquo;Capitalismo popular&raquo;</strong>: venta inicial de acciones a obreros &mdash;ret&oacute;rica de acceso a la propiedad&mdash;, pero las tierras terminaron <strong>concentradas por grandes grupos econ&oacute;micos privados</strong> (como la familia Paulmann).</p>
+          <p><strong>Terciarizaci&oacute;n</strong>: subcontrataci&oacute;n de faenas a empresas privadas, transferencia de obreros a CONAF bajo contratos a trato peores remunerados, <strong>PEM</strong> (Programa de Empleo M&iacute;nimo) en la crisis de 1982. Desarme de relaciones laborales y precarizaci&oacute;n.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('cofomap-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="cofomap-carousel-dots"></div>
+      <span class="carousel-counter" id="cofomap-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('cofomap-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Tesis del autor: la dictadura civil-militar-empresarial</h3>
+  </div>
+
+  <div class="key-concept">
+    <p><strong>Robinson Silva Hidalgo</strong> (2024): <em>La transformaci&oacute;n de lo local. La empresa estatal COFOMAP bajo la dictadura civil-militar-empresarial (Los R&iacute;os, Chile, 1977&ndash;1988)</em>.</p>
+    <p>El r&eacute;gimen de Pinochet no oper&oacute; &uacute;nicamente desde la represi&oacute;n militar, sino a trav&eacute;s de un <strong>pacto refundacional con &eacute;lites econ&oacute;micas</strong> para transferir recursos y tierras p&uacute;blicas al sector privado.</p>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Represi&oacute;n pol&iacute;tica y reestructuraci&oacute;n econ&oacute;mica: dos caras de una misma estrategia</h4>
+      <p>La <strong>violencia f&iacute;sica</strong> (detenciones, torturas, asesinatos) y la <strong>violencia socioecon&oacute;mica</strong> (despidos, desahucios, precarizaci&oacute;n) no fueron hechos aislados, sino dos caras de la misma estrategia para anular cualquier resistencia e imponer el modelo neoliberal.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Desplazamiento forzado como herramienta deliberada de desposesimiento</h4>
+      <p>La expulsi&oacute;n de m&aacute;s de 3.000 familias no se debi&oacute; a razones t&eacute;cnicas ni a la crisis econ&oacute;mica, sino al objetivo deliberado de <strong>evitar focos de agitaci&oacute;n pol&iacute;tica</strong> y dejar el terreno despejado para la <strong>especulaci&oacute;n de tierras</strong>. Concepto: <em>Internal Displacement</em> (Principios Rectores de la ONU).</p>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Tres dimensiones anal&iacute;ticas</h3>
+    <p>Silva Hidalgo estructura su argumento en tres dimensiones:</p>
+  </div>
+
+  <div class="carousel" id="chile-dimensiones-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>1. La propiedad de la empresa</h4>
+          <p>Muestra documentalmente c&oacute;mo se desmont&oacute; el dominio p&uacute;blico de las <strong>400.000 hect&aacute;reas</strong> mediante informes de descapitalizaci&oacute;n, circulares firmadas por Pinochet y actas del Consejo Directivo controlado por Ponce Lerou.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>2. El habitar de las comunidades</h4>
+          <p>Contrasta la &eacute;poca desarrollista (que constru&iacute;a <strong>escuelas y centros de salud</strong>) con la dictatorial, que prohibi&oacute; la crianza de animales de subsistencia y <strong>desmantel&oacute; poblados enteros</strong> mediante la expulsi&oacute;n forzada.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>3. Las formas del trabajo</h4>
+          <p>Detalla el deterioro de las condiciones laborales: transferencia de obreros a <strong>CONAF</strong> bajo contratos a trato peores remunerados, imposici&oacute;n del <strong>PEM</strong> en la crisis de 1982, y <strong>subcontrataci&oacute;n de faenas a empresas privadas</strong>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('chile-dimensiones-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="chile-dimensiones-carousel-dots"></div>
+      <span class="carousel-counter" id="chile-dimensiones-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('chile-dimensiones-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Conceptos te&oacute;ricos clave</h3>
+  </div>
+
+  <div class="carousel" id="chile-conceptos-carousel">
+    <div class="carousel-viewport">
+      <div class="carousel-track">
+        <div class="carousel-card">
+          <h4>Dictadura civil-militar-empresarial</h4>
+          <p>Enfatiza la <strong>complicidad y el rol activo de actores civiles y corporativos</strong> en el terrorismo de Estado y la privatizaci&oacute;n de bienes p&uacute;blicos. No fue solo un r&eacute;gimen militar: fue un pacto entre militares y &eacute;lites econ&oacute;micas.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Desarrollismo vs. Neoliberalismo</h4>
+          <p>Paso violento de una <strong>econom&iacute;a social con intervenci&oacute;n estatal modernizadora</strong> a una econom&iacute;a de libre mercado donde el Estado asume un rol puramente subsidiario.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Habitar colectivo / habitar comunitario</h4>
+          <p>Formas de vida, territorialidad y sociabilidad campesino-maderera gestadas en torno al trabajo y la cogesti&oacute;n de la tierra. La dictadura <strong>destruy&oacute; sistem&aacute;ticamente</strong> estas formas de habitar.</p>
+        </div>
+        <div class="carousel-card">
+          <h4>Capitalismo popular</h4>
+          <p>Mecanismo ideol&oacute;gico de privatizaci&oacute;n: se vendieron acciones a los empleados para luego ser <strong>absorbidas y concentradas por grandes grupos econ&oacute;micos privados</strong>. La ret&oacute;rica de acceso a la propiedad ocult&oacute; el despojo.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn" aria-label="Anterior" onclick="carouselMove('chile-conceptos-carousel',-1)">&larr;</button>
+      <div class="carousel-dots" id="chile-conceptos-carousel-dots"></div>
+      <span class="carousel-counter" id="chile-conceptos-carousel-counter"></span>
+      <button class="carousel-btn" aria-label="Siguiente" onclick="carouselMove('chile-conceptos-carousel',1)">&rarr;</button>
+    </div>
+  </div>
+
+  <div class="subsection">
+    <h3>Fuentes del texto</h3>
+  </div>
+
+  <div class="comparison-grid">
+    <div class="comparison-card">
+      <h4>Fuentes documentales oficiales</h4>
+      <p><strong>Archivo Nacional de la Administraci&oacute;n P&uacute;blica (ARNAD)</strong>, Fondo CORFO-COFOMAP (FCC): actas del Consejo Directivo, correspondencia de la Presidencia de la Rep&uacute;blica, informes de gesti&oacute;n, balances y memorias explicativas.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Fuentes orales y de derechos humanos</h4>
+      <p>Entrevistas en profundidad a <strong>ex trabajadores, vecinos, profesores y pobladores</strong> (anonimizados por &eacute;tica). Comisi&oacute;n Valech, informes del CODEPU, documentaci&oacute;n de causas judiciales.</p>
+    </div>
+    <div class="comparison-card">
+      <h4>Prensa y bibliograf&iacute;a</h4>
+      <p><em>Diario Austral de Valdivia</em>, <em>El Correo de Valdivia</em>. Bibliograf&iacute;a: Klubock, Bengoa, Bize, Alfaro, G&aacute;rate, Harvey, Cofr&eacute;.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ LECTURAS ════════════ -->
+<section class="section">
+  <div class="reading-list">
+    <h3>Lecturas de la clase</h3>
+
+    <div class="reading-item">
+      <p><span class="reading-author">Texto sobre Brasil (esclavismo)</span></p>
+      <p class="reading-detail">Por agregar</p>
+    </div>
+
+    <div class="reading-item">
+      <p><span class="reading-author">Texto sobre Colombia (paramilitares)</span></p>
+      <p class="reading-detail">Por agregar</p>
+    </div>
+
+    <div class="reading-item">
+      <p><span class="reading-author">Texto sobre Chile (neoliberalismo y represi&oacute;n en la industria de la madera)</span></p>
+      <p class="reading-detail">Por agregar</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+function carouselInit(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const track = el.querySelector('.carousel-track');
+  const cards = track.querySelectorAll('.carousel-card');
+  const dotsEl = document.getElementById(id + '-dots');
+  const counterEl = document.getElementById(id + '-counter');
+  let current = 0;
+  const total = cards.length;
+
+  for (let i = 0; i < total; i++) {
+    const dot = document.createElement('button');
+    dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Ir a ' + (i + 1));
+    dot.addEventListener('click', () => goTo(i));
+    dotsEl.appendChild(dot);
+  }
+
+  function goTo(idx) {
+    current = ((idx % total) + total) % total;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dotsEl.querySelectorAll('.carousel-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === current);
+    });
+    if (counterEl) counterEl.textContent = (current + 1) + '/' + total;
+    state.current = current;
+  }
+
+  el.dataset.current = 0;
+  const state = { current: 0, total, goTo };
+  window['carouselState_' + id] = state;
+  goTo(0);
+}
+
+function carouselMove(id, dir) {
+  const state = window['carouselState_' + id];
+  if (!state) return;
+  state.goTo(state.current + dir);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  carouselInit('transiciones-carousel');
+  carouselInit('tierra-carousel');
+  carouselInit('guatemala-paz-carousel');
+  carouselInit('colombia-antecedentes-carousel');
+  carouselInit('colombia-patrones-carousel');
+  carouselInit('colombia-campesinado-carousel');
+  carouselInit('chile-antes-golpe-carousel');
+  carouselInit('cofomap-carousel');
+  carouselInit('chile-dimensiones-carousel');
+  carouselInit('chile-conceptos-carousel');
+  carouselInit('brasil-vw-carousel');
+  carouselInit('brasil-amazonia-carousel');
+  carouselInit('brasil-teoria-carousel');
+});
+</script>
+
+</body>
+</html>

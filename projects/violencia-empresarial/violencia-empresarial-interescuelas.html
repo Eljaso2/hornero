@@ -1,0 +1,557 @@
+<title>Violencia Empresarial y Reparación</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --paper: #f0ebe3;
+    --stone: #6b6356;
+    --oxide: #8b3a2a;
+    --clay: #c4b5a4;
+    --night: #1c1917;
+    --pale: #e8e0d4;
+    --bg: var(--paper);
+    --fg: var(--ink);
+    --muted: var(--stone);
+    --accent: var(--oxide);
+    --border: var(--clay);
+    --surface: var(--pale);
+    --card-bg: #fffaf4;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171411;
+      --fg: #e8e0d4;
+      --muted: #a89d8f;
+      --accent: #c45a3c;
+      --border: #3d352c;
+      --surface: #221e1a;
+      --card-bg: #1f1b17;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171411;
+    --fg: #e8e0d4;
+    --muted: #a89d8f;
+    --accent: #c45a3c;
+    --border: #3d352c;
+    --surface: #221e1a;
+    --card-bg: #1f1b17;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { font-size: 17px; scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  /* ---- HERO ---- */
+  header {
+    padding: 5rem 0 3rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  header .eyebrow {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.2rem;
+  }
+
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 2.4rem;
+    line-height: 1.15;
+    text-wrap: balance;
+    color: var(--fg);
+    margin-bottom: 1.5rem;
+  }
+
+  header .subtitle {
+    font-size: 1.1rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+
+  header .author-block {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  header .author-block strong {
+    color: var(--fg);
+    font-weight: 600;
+  }
+
+  /* ---- SECTIONS ---- */
+  section {
+    padding: 3rem 0 2.5rem;
+  }
+
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+
+  .section-number {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.6rem;
+    display: block;
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.55rem;
+    line-height: 1.25;
+    text-wrap: balance;
+    margin-bottom: 1.5rem;
+    color: var(--fg);
+  }
+
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    margin-bottom: 0.8rem;
+    color: var(--fg);
+  }
+
+  p {
+    margin-bottom: 1rem;
+    font-weight: 300;
+    max-width: 62ch;
+  }
+
+  p strong {
+    font-weight: 600;
+  }
+
+  p em {
+    font-style: italic;
+  }
+
+  /* ---- QUOTE ---- */
+  blockquote {
+    border-left: 3px solid var(--accent);
+    padding: 0.8rem 0 0.8rem 1.2rem;
+    margin: 1.5rem 0;
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  blockquote cite {
+    display: block;
+    font-style: normal;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-top: 0.4rem;
+    letter-spacing: 0.03em;
+  }
+
+  /* ---- CASE CARDS ---- */
+  .case-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    padding: 1.5rem 1.5rem 1.2rem;
+    margin: 1.5rem 0;
+    border-radius: 2px;
+  }
+
+  .case-card .case-tag {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+
+  .case-card h3 {
+    margin-bottom: 0.6rem;
+  }
+
+  .case-card p {
+    font-size: 0.92rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .case-card .outcome {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.6;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--border);
+    margin-top: 0.3rem;
+  }
+
+  /* ---- MOVEMENTS ---- */
+  .movement {
+    padding: 1.2rem 0;
+    margin-bottom: 0.3rem;
+  }
+
+  .movement-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.35rem;
+  }
+
+  .movement h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .movement p {
+    font-size: 0.94rem;
+  }
+
+  .arrow-flow {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 1.2rem 0 1.6rem;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.7rem;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+
+  .arrow-flow span {
+    white-space: nowrap;
+  }
+
+  .arrow-flow .arrow-line {
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+    position: relative;
+  }
+
+  .arrow-flow .arrow-line::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: -3px;
+    border: 3px solid transparent;
+    border-left: 5px solid var(--border);
+  }
+
+  /* ---- CONDITIONS GRID ---- */
+  .conditions-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+
+  .condition {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    padding: 1.2rem;
+    border-radius: 2px;
+  }
+
+  .condition-num {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    margin-bottom: 0.4rem;
+  }
+
+  .condition h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    margin-bottom: 0.35rem;
+    color: var(--fg);
+  }
+
+  .condition p {
+    font-size: 0.82rem;
+    margin-bottom: 0;
+    color: var(--muted);
+  }
+
+  /* ---- KEY DATA ---- */
+  .data-strip {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+    padding: 1.2rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .datum {
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .datum-value {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 1.6rem;
+    color: var(--accent);
+    line-height: 1.1;
+    margin-bottom: 0.2rem;
+  }
+
+  .datum-label {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.72rem;
+    color: var(--muted);
+    line-height: 1.4;
+  }
+
+  /* ---- CLOSING ---- */
+  .closing {
+    padding: 2.5rem 0 4rem;
+  }
+
+  .closing p {
+    font-size: 1rem;
+    font-weight: 400;
+  }
+
+  .closing p:last-child {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--muted);
+  }
+
+  /* ---- RESPONSIVE ---- */
+  @media (max-width: 600px) {
+    html { font-size: 15px; }
+    header h1 { font-size: 1.9rem; }
+    .conditions-grid { grid-template-columns: 1fr; }
+    .data-strip { flex-direction: column; gap: 1rem; }
+  }
+</style>
+
+<body>
+  <div class="container">
+
+    <header>
+      <div class="eyebrow">Interescuelas 2026</div>
+      <h1>Violencia empresarial en América Latina en el siglo XX: entre la memoria, la historia y la justicia</h1>
+      <p class="subtitle">Casos de Argentina, Brasil y Colombia</p>
+      <div class="author-block">
+        <strong>Dr. Alejandro Jasinski</strong><br>
+        Universidad de Buenos Aires · Facultad de Filosofía y Letras<br>
+        Instituto de Estudios de América Latina (INDEAL)
+      </div>
+    </header>
+
+    <!-- I. INTRODUCCIÓN -->
+    <section>
+      <span class="section-number">I</span>
+      <h2>Introducción</h2>
+
+      <div class="data-strip">
+        <div class="datum">
+          <div class="datum-value">50M+</div>
+          <div class="datum-label">Personas en esclavitud moderna en el mundo (OIT, 2022)</div>
+        </div>
+        <div class="datum">
+          <div class="datum-value">5M+</div>
+          <div class="datum-label">Víctimas en América Latina</div>
+        </div>
+        <div class="datum">
+          <div class="datum-value">US$15K</div>
+          <div class="datum-label">Beneficio anual por víctima (OIT, 2024)</div>
+        </div>
+      </div>
+
+      <p>En 2025, más de dos mil personas fueron rescatadas en Brasil de condiciones análogas a la esclavitud. En el norte argentino, la policía federal liberó a veintiún jóvenes sin contrato en una plantación de olivos. En Colombia, el Ministerio de Trabajo clausuró buques atuneros por indicios de trabajo forzado. <strong>No se trata sólo de trabajo forzoso, sino de distintas violencias ejercidas por empresas contra trabajadores, la comunidad y su medio social.</strong></p>
+
+      <p>Paralelamente, jóvenes indígenas en Perú exigen una Comisión de la Verdad por los crímenes de la «era del caucho»; un tribunal federal brasileño condenó a Volkswagen por trabajo esclavo; directivos de Chiquita Brands fueron sentenciados por financiar paramilitares; y el presidente Petro anunció reparación colectiva para el movimiento sindical por la masacre de la UFCo en 1928.</p>
+
+      <blockquote>
+        Esta simultaneidad no es una coincidencia, sino el corazón del problema: la «violencia empresarial». Un fenómeno que no es cosa del pasado, así como la justicia o la reparación no se limitan al presente.
+      </blockquote>
+
+      <p>Mientras la violencia se reproduce y actualiza, las demandas de rendición de cuentas hurgan cada vez más lejos en el pasado. ¿Existe un umbral temporal como límite? ¿Qué hace posible que violencias silenciadas se conviertan en objeto de justicia, verdad y reparación?</p>
+
+      <p>Para las y los historiadores: si la investigación histórica es una de las condiciones necesarias para cruzar el umbral, <strong>el rol del investigador no es neutral.</strong></p>
+    </section>
+
+    <!-- II. TRES MOVIMIENTOS -->
+    <section>
+      <span class="section-number">II</span>
+      <h2>Tres movimientos: filantropía, derechos humanos y justicia transicional</h2>
+
+      <p>Pensar la «violencia empresarial» como objeto de investigación y reparación no fue siempre posible. No existe un campo como tal, sino múltiples enfoques y trayectorias que se fueron construyendo de manera progresiva.</p>
+
+      <div class="arrow-flow">
+        <span>1. RSE / Filantropía</span>
+        <div class="arrow-line"></div>
+        <span>2. BHR / DDHH</span>
+        <div class="arrow-line"></div>
+        <span>3. Justicia transicional</span>
+      </div>
+
+      <div class="movement">
+        <div class="movement-label">Primer movimiento</div>
+        <h3>Responsabilidad Social Empresarial (RSE / CSR)</h3>
+        <p>Aparece a fines del XIX y comienzos del XX con las primeras campañas contra el trabajo esclavo y la filantropía empresarial. Se debate entre iniciativas voluntarias y regulación estatal. El campo se amplió con la <strong>Responsabilidad Social Empresarial Histórica (HCSR)</strong>: empresas como actores morales inter-generacionales. Lo que comenzó como filantropía terminó en disputas por la memoria y la reputación en archivos y tribunales.</p>
+      </div>
+
+      <div class="movement">
+        <div class="movement-label">Segundo movimiento</div>
+        <h3>Empresas y Derechos Humanos (BHR)</h3>
+        <p>En la medida en que la RSE se mantuvo dentro de la voluntariedad, surgió BHR como respuesta crítica: <strong>la responsabilidad es inherentemente pública</strong>, con obligatoriedad y rendición de cuentas. Instrumentos clave: Pacto Global (2000), Principios Rectores de Naciones Unidas (2011). La novedad fue pasar de la filantropía al <strong>remedio como reparación</strong>. Las preocupaciones del presente se trasladaron al pasado, escrutando compromisos empresariales con dictaduras y conflictos armados.</p>
+      </div>
+
+      <div class="movement">
+        <div class="movement-label">Tercer movimiento</div>
+        <h3>Mecanismos de justicia transicional</h3>
+        <p>Recupera las bases de CSR y BHR y la experiencia de movimientos de DDHH en juicios por crímenes de lesa humanidad. Grupos de víctimas, redes de abogados y organizaciones civiles presionaron <strong>desde abajo</strong> para establecer rendición de cuentas corporativa. Comisiones por la verdad con resultados interesantes aunque limitados para comprender el daño empresarial. Propuestas emergentes: <strong>Justicia Transicional Corporativa</strong> (Saad-Diniz, 2020), derecho penal económico internacional, doctrina de responsabilidad de mando corporativa.</p>
+      </div>
+    </section>
+
+    <!-- III. CASOS RECIENTES -->
+    <section>
+      <span class="section-number">III</span>
+      <h2>Tres casos de historia reciente con condena</h2>
+
+      <div class="case-card">
+        <div class="case-tag">Argentina · Dictadura 1976-1983</div>
+        <h3>Ford Motor Argentina</h3>
+        <p>Tras el golpe de 1976, al menos <strong>24 trabajadores fueron secuestrados</strong> con clara responsabilidad empresarial. En la planta de General Pacheco funcionó un <strong>espacio de detención clandestina</strong>. La dirección agradeció la lucha contra los «terroristas» y reconoció efectos productivos de la represión. El gerente de Seguridad, un oficial militar, participó de interrogatorios y torturas.</p>
+        <p>La «Causa Ford» tardó más de quince años en llegar a juicio. En 2018, <strong>pedro Müller y Héctor Sibilla fueron condenados a 12 años</strong> de prisión: primera condena penal a ejecutivos de una empresa privada por crímenes de la dictadura. En 2021 se alcanzó un acuerdo de reparación. En 2022 la Cámara confirmó la condena. En 2023, el gobierno de extrema derecha frenó las medidas de disculpa empresarial y apertura de archivos. Para entonces, 13 de los 24 demandantes habían fallecido.</p>
+        <div class="outcome">Primera condena penal a ejecutivos corporativos por crímenes de lesa humanidad · Sentencia confirmada · Medidas reparadoras parcialmente frenadas</div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-tag">Brasil · Dictadura 1964-1985</div>
+        <h3>Volkswagen do Brasil</h3>
+        <p>Desde 1964, colaboró activamente con la represión: su Departamento de Seguridad entregaba listas de trabajadores «subversivos» y colaboró con secuestro y tortura dentro de la fábrica. En la Amazonía, su <strong>Fazenda Vale do Rio Cristalino</strong> sometió trabajadores a endeudamiento forzado, vigilancia armada e imposibilidad de abandonar el predio, expandiendo la deforestación.</p>
+        <p>La Ley de Amnistía de 1979 blindó la responsabilidad corporativa. El punto de inflexión fue la <strong>Comisión Nacional de la Verdad (2011-2015)</strong>. En 2020, un acuerdo con el MPF: VW aceptó responsabilidad histórica (no jurídica) y penas millonarias. En 2022, el <strong>MPT imputó a la empresa por trabajo esclavo</strong> generalizado. En agosto de 2025, condena: 165 millones de reales en daños colectivos y disculpa pública formal. La empresa apeló.</p>
+        <div class="outcome">Condena por trabajo esclavo contemporáneo · 165M reales en daños colectivos · Empresa apeló · Ex trabajadores iniciaron acciones individuales</div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-tag">Colombia · Paramilitarismo 1997-2004</div>
+        <h3>Chiquita Brands</h3>
+        <p>Entre 1997 y 2004, Chiquita realizó pagos sistemáticos a las AUC por al menos <strong>1,7 millones de dólares</strong>. Los paramilitares disciplinaron la fuerza de trabajo con asesinato sistemático de dirigentes sindicales y apropiación de tierras bajo amenaza. En 2007, Chiquita se declaró culpable ante un tribunal federal de Washington y pagó 25M de dólares al gobierno estadounidense. <strong>Las víctimas no recibieron compensación.</strong></p>
+        <p>En junio de 2024, un jurado de Florida condenó a Chiquita a pagar <strong>38,3 millones de dólares</strong>: primera condena civil de una corporación estadounidense por financiamiento de paramilitares. En julio de 2025, la Fiscalía colombiana logró condenar a <strong>7 ex directivos con penas de hasta 13 años</strong>. Ambas condenas fueron apeladas.</p>
+        <div class="outcome">Primera condena civil en EE.UU. por financiamiento paramilitar · 7 ex directivos condenados en Colombia · Forjando Futuros denunció transferencia de 4000 ha para sustraerlas de restitución</div>
+      </div>
+    </section>
+
+    <!-- IV. CASOS PASADO LEJANO -->
+    <section>
+      <span class="section-number">IV</span>
+      <h2>Tres casos de violencia como «potencia económica» en el pasado lejano</h2>
+
+      <div class="case-card">
+        <div class="case-tag">Argentina · 1924</div>
+        <h3>Masacre de Napalpí</h3>
+        <p>El 19 de julio de 1924, fuerzas policiales abrieron fuego contra indígenas Qom y Moqoit en la Reducción de Napalpí, matando a centenares. La represión respondió a la protesta contra el <strong>sistema de trabajo forzado</strong> y la prohibición de abandonar el territorio. Las empresas algodoneras y forestales se beneficiaban del trabajo indígena semi-esclavo. La ocupación militar del Chaco fue descrita como el momento de la <strong>«violencia como potencia económica»</strong> (Iñigo Carrera, 1988).</p>
+        <p>La memoria sobrevivió por generaciones en las comunidades. Juan Chico, historiador Qom, inició la recuperación sistemática de testimonios en los años noventa. En 2022, el <strong>Juicio por la Verdad</strong> condenó al Estado argentino: la masacre fue reconocida como <strong>crimen de lesa humanidad en el marco de un proceso de genocidio</strong>. Primer reconocimiento judicial de una masacre estatal ocurrida un siglo atrás. La sentencia también condenó la reducción a condiciones «análogas a la esclavitud».</p>
+        <div class="outcome">Primera condena judicial por masacre centenaria · Crimen de lesa humanidad + genocidio · Reparación en curso con supervisión judicial · Efecto contagio: múltiples causas abiertas</div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-tag">Argentina · 1921</div>
+        <h3>La Forestal</h3>
+        <p>En 1921, la <strong>Gendarmería Volante</strong> —policía militarizada creada por el gobierno a pedido y financiada por la empresa— reprimió a los trabajadores. Los crímenes fueron denunciados en la legislatura como «crimen de lesa humanidad». La empresa desplegó un <strong>«paternalismo despótico»</strong> en su enclave del Chaco santafesino, combinado con una estrategia de doble cara: «La Forestal benefactora» vs. la represión —lo que Jasinski interpreta como <strong>«el encanto del tanino»</strong>.</p>
+        <p>Con los recursos extraídos, La Forestal desarrolló una industria competidora en África, llevando a la ruina a la industria taninera argentina. Walsh caracterizó los ex pueblos forestales como «ciudades fantasmas». Las disputas por la memoria persisten: en el centenario (2021), mientras se erigía un monumento a un obrero asesinado, otros actores reclamaban agradecer a la empresa. Recientemente, un hallazgo de balas de la Gendarmería Volante reabrió la contienda de memorias. <strong>La justicia no aparece como camino posible.</strong></p>
+        <div class="outcome">Sin causa judicial · Disputa de memorias activa · Hallazgo arqueológico de balas (2025) · La memoria y la verdad no alcanzaron el umbral judicial</div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-tag">Colombia · 1928</div>
+        <h3>United Fruit Company</h3>
+        <p>En diciembre de 1928, tropas del ejército abrieron fuego contra miles de obreros bananeros en huelga en Ciénaga, Magdalena. La UFCo reclamó la intervención militar, se negó a negociar y acusó a los trabajadores de formar «pandillas de soviets». El congresista Jorge Eliécer Gaitán viajó a la región y calificó los hechos como «crímenes contra la patria».</p>
+        <p>En los años sesenta, la masacre saltó a la ficción con <em>Cien años de soledad</em> (García Márquez, 1967), garantizando su ingreso a la conciencia global. En 2008, la conmemoración por los 80 años —«¿Tienes la memoria chiquita?»— conectó la violencia del pasado con la del presente. En 2025, el presidente <strong>Petro anunció un plan de reparación colectiva para el movimiento sindical</strong> y un proyecto de ley para conmemorar la masacre:</p>
+        <blockquote>
+          La United Fruit Company hoy se llama Chiquita Brands, y ha seguido matando a trabajadores en Colombia.
+          <cite>Gustavo Petro, Ciénaga, diciembre 2025</cite>
+        </blockquote>
+        <div class="outcome">Reparación colectiva anunciada · Proyecto de ley de conmemoración · Conexión directa UFCo → Chiquita · Ventana política abierta con gobierno del Pacto Histórico</div>
+      </div>
+    </section>
+
+    <!-- V. CONCLUSIONES -->
+    <section>
+      <span class="section-number">V</span>
+      <h2>Conclusiones: las cuatro condiciones para cruzar el umbral</h2>
+
+      <p>El cruce del umbral —de la memoria brumosa a la búsqueda de reparación— <strong>no es el resultado automático de la evidencia histórica disponible</strong>, sino de la convergencia de cuatro condiciones:</p>
+
+      <div class="conditions-grid">
+        <div class="condition">
+          <div class="condition-num">Condición 1</div>
+          <h4>Memoria organizada como recurso político</h4>
+          <p>Emprendedores de memoria: víctimas, descendientes, comunidades. Sin sujeto que representar, las demás condiciones naufragan.</p>
+        </div>
+        <div class="condition">
+          <div class="condition-num">Condición 2</div>
+          <h4>Investigación traducible en evidencia judicial</h4>
+          <p>La diferencia entre producir conocimiento y producir evidencia no es trivial: exige formatos, legitimidad institucional, articulación con actores jurídicos.</p>
+        </div>
+        <div class="condition">
+          <div class="condition-num">Condición 3</div>
+          <h4>Activismo de innovadores jurídicos</h4>
+          <p>Abogados, fiscales u organizaciones con estrategias creativas. Sin ellos: hay memoria, hay investigación, pero no hay procedimiento.</p>
+        </div>
+        <div class="condition">
+          <div class="condition-num">Condición 4</div>
+          <h4>Ventana política favorable</h4>
+          <p>Más que un gobierno afín: un proceso político. Ford sobrevivió un giro conservador; Petro abrió una oportunidad sin precedentes; la extrema derecha puede frenar lo avanzado.</p>
+        </div>
+      </div>
+
+      <p>El caso de <strong>La Forestal</strong> muestra que las cuatro condiciones no siempre convergen: hay memoria, investigación y actores, pero la destrucción del tejido social, la deslocalización de la empresa y la falta de un sujeto político consolidado impiden el cruce judicial.</p>
+
+      <p>Los paisajes jurídicos son variables: Argentina abrió la imprescriptibilidad por crímenes de lesa humanidad; Brasil resolvió ante tribunales laborales; Colombia enfrenta plazos de prescripción. <strong>Napalpí demuestra que el umbral puede cruzarse incluso a un siglo de distancia.</strong></p>
+    </section>
+
+    <div class="closing">
+      <p>En un continente donde la violencia empresarial sigue operando y las deudas del pasado se acumulan, <strong>el cruce del umbral de la memoria sigue siendo, ante todo, una empresa colectiva y la historia, una de sus herramientas.</strong></p>
+      <p>¿Qué significa investigar historias cubiertas de violencias cometidas por actores poderosos que han moldeado el pasado y perforan el presente?</p>
+    </div>
+
+  </div>
+</body>

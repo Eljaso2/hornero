@@ -322,6 +322,35 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 /* Morfologia carousel — fixed frame, content aligned top */
 #morfologia-carousel .corpus-track { align-items: flex-start; }
 
+/* Experiencias carousel — text-only, compact */
+#experiencias-carousel .corpus-track { align-items: flex-start; }
+#experiencias-carousel .corpus-slide { min-height: auto; }
+#experiencias-carousel { min-height: 0; }
+#experiencias-carousel .corpus-slide-text { padding: 1.5rem 2.5rem; }
+#experiencias-carousel .corpus-slide-title { font-family: var(--body); font-size: clamp(1rem, 1.5vw, 1.2rem); text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); line-height: 1.2; margin-bottom: 0.8rem; }
+#experiencias-carousel .corpus-slide-desc { font-size: 0.95rem; line-height: 1.65; color: var(--text-dim); max-width: none; }
+
+#juez-carousel .corpus-track { align-items: flex-start; }
+#juez-carousel .corpus-slide { min-height: auto; }
+#juez-carousel { min-height: 0; }
+#juez-carousel .corpus-slide-text { padding: 1.5rem 2.5rem; }
+#juez-carousel .corpus-slide-title { font-family: var(--body); font-size: clamp(1rem, 1.5vw, 1.2rem); text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); line-height: 1.2; margin-bottom: 0.8rem; }
+#juez-carousel .corpus-slide-desc { font-size: 0.95rem; line-height: 1.65; color: var(--text-dim); max-width: none; }
+
+#arg-carousel .corpus-track { align-items: flex-start; }
+#arg-carousel .corpus-slide { min-height: auto; }
+#arg-carousel { min-height: 0; }
+#arg-carousel .corpus-slide-text { padding: 1.5rem 2.5rem; }
+#arg-carousel .corpus-slide-title { font-family: var(--body); font-size: clamp(1rem, 1.5vw, 1.2rem); text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); line-height: 1.2; margin-bottom: 0.8rem; }
+#arg-carousel .corpus-slide-desc { font-size: 0.95rem; line-height: 1.65; color: var(--text-dim); max-width: none; }
+
+#reflexiones-carousel .corpus-track { align-items: flex-start; }
+#reflexiones-carousel .corpus-slide { min-height: auto; }
+#reflexiones-carousel { min-height: 0; }
+#reflexiones-carousel .corpus-slide-text { padding: 1.5rem 2.5rem; }
+#reflexiones-carousel .corpus-slide-title { font-family: var(--body); font-size: clamp(1rem, 1.5vw, 1.2rem); text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); line-height: 1.2; margin-bottom: 0.8rem; }
+#reflexiones-carousel .corpus-slide-desc { font-size: 0.95rem; line-height: 1.65; color: var(--text-dim); max-width: none; }
+
 /* Corpus timeline nav */
 .corpus-timeline-nav { padding: 1.2rem 2.5rem 1.5rem; }
 .corpus-timeline-rail { position: relative; display: flex; align-items: center; margin: 0 auto; max-width: 90%; }
@@ -400,18 +429,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 </nav>
 
 <div class="section-cover" id="bloque3" style="padding-top:0 !important; margin-top:0; border-top:none; scroll-margin-top:0;">
-  <div class="section-cover-bg" style="background-image:url('img/bloque3-bg.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-bg" style="background-image:url('img/bloque3-cover.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
   <div class="section-cover-inner" style="padding-top:30vh;">
     <span class="tag" style="margin-bottom:1rem;">Bloque 3</span>
-    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">&iquest;Qui&eacute;n es el juez?</h1>
-    <p class="section-intro" style="max-width:60ch;">Reflexi&oacute;n a partir de la experiencia como perito en distintos casos.</p>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">&iquest;Qui&eacute;n es el juez? Juicio penal, juicio hist&oacute;rico y juicio pol&iacute;tico</h1>
     <div style="margin-top:2rem;">
       <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
-      <a href="#peritaje-1" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Caso Ford &middot; Caso Napalp&iacute;</a>
-      <a href="#peritaje-2" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Caso San Antonio Obligado &middot; Caso Patagonia Tr&aacute;gica</a>
-      <a href="#peritaje-3" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Caso Iv&aacute;n Torres Miliacura &middot; Caso El Zapallar</a>
-      <a href="#peritaje-4" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">Resp. empresarial vs. violencia empresarial</a>
-      <a href="#cierre" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0;">Pregunta de cierre</a>
+      <a href="#traduccion-locus" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">La "traducción" como locus</a>
+      <a href="#juez-section" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">¿Manía compulsiva de juzgar?</a>
+      <a href="#reflexiones" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0;">El juicio de los justos</a>
     </div>
   </div>
 </div>
@@ -420,111 +446,372 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 <div class="split-toc-wrap">
 <div class="split-toc">
   <nav class="toc-section" id="toc-b3">
-    <a href="#juez" class="toc-section-link active">¿Quién es el juez?</a>
-    <a href="#peritaje-1" class="toc-section-link">Ford &middot; Napalpí</a>
-    <a href="#peritaje-2" class="toc-section-link">San Antonio &middot; Patagonia</a>
-    <a href="#peritaje-3" class="toc-section-link">Iván Torres &middot; Zapallar</a>
-    <a href="#peritaje-4" class="toc-section-link">Resp. vs. violencia empresarial</a>
-    <a href="#cierre" class="toc-section-link">Pregunta de cierre</a>
+    <a href="#traduccion-locus" class="toc-section-link active">La "traducción" como locus</a>
+    <a href="#juez-section" class="toc-section-link">¿Manía compulsiva de juzgar?</a>
+    <a href="#reflexiones" class="toc-section-link">El juicio de los justos</a>
   </nav>
   <div class="toc-content">
 
-<section class="section" id="juez" style="min-height:60vh; display:flex; align-items:center;">
-  <div class="section-body" style="text-align:center;">
-    <div class="section-label">Bloque 3 &middot; Cierre reflexivo</div>
-    <div class="cierre-question">¿Quién es el juez?</div>
-    <p style="max-width:60ch; margin:0 auto; color:var(--text-dim);">Reflexión a partir de la experiencia como perito en distintos casos.</p>
-    <p style="max-width:72ch; margin:1.5rem auto 0; color:var(--text-dim); font-size:0.95rem; line-height:1.7;">¿Contamos con mecanismos para evitarlas? Estas preguntas interpelan directamente a todos los actores sociales, pues, si cabe una primera definición, toda masacre es, antes que nada, un ataque contra la condición humana. Interpelan, sin embargo, con sentidos muy precisos, a los y las investigadores sociales: ¿cómo se estudian las masacres?, ¿existe un propósito para involucrarse en una indagación de este tipo más allá de la construcción de un campo de conocimiento?, ¿existe una demanda social?</p>
-  </div>
-</section>
-
-<!-- SLIDE 10 — Ejemplos periciales 1 -->
-<section class="section" id="peritaje-1">
+<!-- 1. La "traducción" como locus -->
+<section class="section" id="traduccion-locus">
   <div class="section-body">
 
-    <div class="section-label">Experiencia pericial (1/4)</div>
+    <h2 class="section-num">La "traducción" como locus</h2>
 
-    <div class="two-col">
-      <div class="peritaje-card fade-in">
-        <h3>Caso Ford</h3>
-        <p>Parte del alegato de la querella redactado por el autor quedó plasmado tal cual en la sentencia judicial.</p>
+    <h3 style="font-family:var(--body); font-size:1.1rem; font-weight:700; color:var(--amber); text-transform:uppercase; letter-spacing:0.15em; margin:1.5rem 0 0.8rem;">Experiencias desde la academia</h3>
+
+    <div class="corpus-carousel" id="arg-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="arg-track">
+
+          <!-- 1. Campo reflexivo -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El campo reflexivo</div>
+              <div class="corpus-slide-desc" style="max-width:none;">A poco de comenzar esta novedosa interacción entre ciencias humanas y sociales y justicia, comienza el campo reflexivo sobre la propia actividad, que se remonta a viejísimos debates, aunque no todos son retomados: las querellas por el método de fines de siglo XIX, las reflexiones sobre el quehacer del historiador de Marc Bloch en el desarrollo de la primera etapa de la escuela de los Annales o el clásico trabajo de Carlo Ginzburg.</div>
+            </div>
+          </div>
+
+          <!-- 2. Historia y justicia -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Advertencia</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Las reflexiones giraron en torno a comparar el rol de la historia y la justicia en torno a las lógicas de reconstrucción de la prueba y los criterios de verdad, cuál es el rol de los cientistas cuando son convocados por la justicia (tanto como peritos que ponen en juego un saber técnico como testigos que se atienen al régimen de verdad del testimonio), la valoración de los archivos y acervos documentales y de memoria, las transformaciones de y entre ambos campos. En 2010, G. Águila advirtió que debíamos estar atentos a la posibilidad de que nuestras investigaciones fueran llevadas al escenario judicial.</div>
+            </div>
+          </div>
+
+          <!-- 3. Emilio Crenzel -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Emilio Crenzel</div>
+              <div class="corpus-slide-desc" style="max-width:none;">1) Tesis sobre la identidad política de las víctimas (plasmada en el alegato final del primer Juicio ESMA), distancia del uso de "grupo nacional" y la categoría de genocidio. 2) Debate jurídico por la "obediencia debida" y "error de prohibición" (desconocimiento).</div>
+            </div>
+          </div>
+
+          <!-- 4. Ana B. Zapata -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Ana B. Zapata</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Problema de la interpretación de la prueba por unos y otros. Caso La Nueva Provincia: los historiadores contextualizan y pueden problematizar la linealidad, los jueces pueden arbitrariamente aplicar el "no a lugar" o limitar, distorsionar o descontextualizar la prueba o el testimonio.</div>
+            </div>
+          </div>
+
+          <!-- 5. D. Feierstein -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Daniel Feierstein</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Tesis del genocidio y cooperación (no asistencia) con la justicia. Cuestiona el régimen de verdad judicial, porque no busca comprender sus condiciones de producción. Derecho y verdad se separan (hegemonía positivista), en lugar de buscar el derecho a la verdad. La verdad más allá de los sujetos y sus imaginarios propios.</div>
+            </div>
+          </div>
+
+          <!-- 6. Ivonne Barragán -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Ivonne Barragán</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Plantea las distancias en la cooperación según la búsqueda específica de los actores judiciales. Su investigación fue utilizada de forma segmentada: sanción por genocidio y políticas de reparación aplicando el concepto legal de "interrupción del proyecto de vida" y "cobertura judicial de clase".</div>
+            </div>
+          </div>
+
+          <!-- 7. P. Scatizza -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">P. Scatizza</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Lucha de querellas a través de testigos de concepto que son llamados a declarar en sentidos opuestos; "testigos de segunda", que por sus trayectorias, ubicaciones sociales, posiciones de clase, no son validados sus testimonios.</div>
+            </div>
+          </div>
+
+          <!-- 8. Abattista, Barletta, Lenci -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Abattista, Barletta, Lenci</div>
+              <div class="corpus-slide-desc" style="max-width:none;">El historiador lleva el contexto y el proceso al estrado, y que allí la lucha es por conectar y no fragmentar los hechos, lo que busca la defensa.</div>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <div class="peritaje-card fade-in" style="transition-delay:0.1s;">
-        <h3>Caso Napalpí</h3>
-        <p>La jueza y el secretario del juzgado consultan en privado para profundizar en la reconstrucción histórica de lo acontecido.</p>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="arg-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="arg-timeline-nodes"></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family:var(--body); font-size:1.1rem; font-weight:700; color:var(--amber); text-transform:uppercase; letter-spacing:0.15em; margin:2rem 0 0.8rem;">El espacio de la "traducción"</h3>
+    <p style="color:var(--text-dim); font-size:0.95rem; line-height:1.65; max-width:72ch;">La heterogeneidad de la experiencia y el presente reactualizado merece una nueva reflexión. Es un nuevo pasado el que se presentifica y politiza, un pasado no reciente, sino lejano.</p>
+
+    <div class="corpus-carousel" id="experiencias-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="experiencias-track">
+
+          <!-- 1. Caso Ford -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Caso Ford</div>
+              <div class="corpus-slide-desc" style="max-width:none;">El equipo de la querella y los investigadores lograron explicar a nivel histórico y sociológico cómo funcionan las relaciones de poder dentro de la fábrica y cuál es el significado del territorio empresarial como propiedad privada, de manera que se logró explicar los niveles de responsabilidad y conocimiento que tenían los directivos de lo que sucedía en el momento represivo. Personalmente presenté los argumentos estructurantes de la violencia empresarial, que fueron trasladados a los fundamentos de la sentencia con las mismas palabras.</div>
+            </div>
+          </div>
+
+          <!-- 2. Caso Napalpí -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Caso Napalpí</div>
+              <div class="corpus-slide-desc" style="max-width:none;">El secretario de la jueza necesitaba conocer en detalle los hechos históricos porque desconocían absolutamente qué era lo que había ocurrido. Por otro lado, la jueza había dado 15 minutos de exposición para los testigos de contexto; en la jornada que declaré se explayaron algunos demasiado, y cuando me tocó a mí solamente tuve 10 minutos. Yo había preparado especialmente la reconstrucción de lo que había ocurrido con el expediente policial y judicial del caso y cómo había actuado los funcionarios. Antes de la sentencia, la jueza me convocó para que me explayara sobre esos hechos.</div>
+            </div>
+          </div>
+
+          <!-- 3. Caso San Antonio Obligado -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Caso San Antonio Obligado</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Se presentó otra cuestión relacionada con la preocupación del fiscal por el tipo de investigación del caso histórico que se estaba enfrentando, señalándonos que tenía muy poca estructura para realizar por cuenta propia la investigación, más allá del interés. Y dedicado a otros casos de crimen federal, como el narcotráfico, no podía involucrarse de lleno. Pero su decisión permitió la acción del Equipo Argentino de Antropología Forense.</div>
+            </div>
+          </div>
+
+          <!-- 4. Caso Patagonia Trágica -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Caso Patagonia Trágica</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Lo interesante no solo es el hecho de que participaran las Mesas de las Huelgas Patagónicas, que son equipos de investigación ad hoc, equipos de relevamiento arqueológico histórico, y la demanda particular de nietos de huelguistas que abren los casos particulares de la causa. El fiscal precisamente lo que dijo es: "no me pueden traer a Bayer", lo que implicaba una necesidad de reconstrucción de la prueba documental que había utilizado Bayer en su investigación.</div>
+            </div>
+          </div>
+
+          <!-- 5. Caso Iván Torres Millacura -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Caso Iván Torres Millacura</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Requirió una pericia muy especial y un trabajo y una vocación de examen documental muy grande. La investigación funcionó como reparación en sí misma, a pedido de la familia a través de un fallo de la Comisión Interamericana de Derechos Humanos. Implicó no solo reconstruir policialmente un expediente monumental, sino ofrecer al fiscal y la jueza medidas de acción concreta para su búsqueda.</div>
+            </div>
+          </div>
+
+          <!-- 6. Caso El Zapallar -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Caso El Zapallar</div>
+              <div class="corpus-slide-desc" style="max-width:none;">El problema radica en cómo balancear, cómo medir o contrastar la evidencia o las pruebas documentales encontradas con las memorias a lo largo del tiempo, sobre todo en relación al tipo y número de víctimas del hecho.</div>
+            </div>
+          </div>
+
+          <!-- 7. Responsabilidad vs. violencia empresarial -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Responsabilidad vs. violencia empresarial</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Con respecto a las investigaciones sobre responsabilidad empresarial, es interesante constatar cómo desde el informe nos distanciamos del concepto de complicidad, abonando la idea de responsabilidad en una triple dimensión histórica, penal y política, pero que también trae sus complicaciones, invitándonos al corrimiento hacia otro concepto de carácter más histórico, no menos ambiguo, como el de violencia empresarial.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="experiencias-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="experiencias-timeline-nodes"></div>
+        </div>
       </div>
     </div>
 
   </div>
 </section>
 
-<!-- SLIDE 11 — Ejemplos periciales 2 -->
-<section class="section" id="peritaje-2">
+<!-- 3. ¿Manía compulsiva de juzgar? -->
+<section class="section" id="juez-section">
   <div class="section-body">
 
-    <div class="section-label">Experiencia pericial (2/4)</div>
+    <h2 class="section-num">¿Manía compulsiva de juzgar?</h2>
 
-    <div class="two-col">
-      <div class="peritaje-card fade-in">
-        <h3>Caso San Antonio Obligado</h3>
-        <p>Un fiscal federal plantea que la investigación debe armarla el propio historiador y presentarla ya construida, dada la escasa estructura y financiamiento de la fiscalía, volcada a delitos federales actuales como el narcotráfico.</p>
+    <div class="corpus-carousel" id="juez-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="juez-track">
+
+          <!-- 1. Punto de partida -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Punto de partida</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Quiere reivindicar el rol activo del historiador en relación a la justicia, sobre todo porque la primera experiencia de investigación (el caso de La Forestal, su libro <em>Revuelta obrera y masacre en La Forestal</em>) no nace por un motivo de justicia sino por una decisión académica. Ese caso termina derivando hacia la justicia, y ahí el historiador se encuentra con un rol que no había buscado ni planificado de entrada.</div>
+            </div>
+          </div>
+
+          <!-- 2. Tensiones del rol -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Tensiones del rol</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Ir al juicio y participar en serio genera satisfacciones pero también preocupaciones. Como perito, el informe que entrega va a tener repercusiones dentro y fuera del juicio. Como testigo, debe atenerse a la verdad y jurar decir lo verdadero. Todo esto genera tensiones y expectativas: qué ponen las víctimas sobre el historiador, qué ponen los actores judiciales, qué se espera que plantee, diga o demuestre, y cómo puede colaborar. Esto repercute incluso en el momento de la sentencia, un momento donde los roles —el del juez en el momento de la pena, el del historiador— se separan claramente.</div>
+            </div>
+          </div>
+
+          <!-- 3. El momento de la pena -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El momento de la pena</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Ese es el momento de mayor distancia entre el rol del juez y el del historiador. En los juicios por crímenes de Estado en Argentina, el historiador puede sentirse conforme porque su rol contribuyó a que se alcance una pena y se satisfaga cierta expectativa de reparación de las víctimas, sus descendientes y los actores judiciales.</div>
+            </div>
+          </div>
+
+          <!-- 4. Cómo debe intervenir el historiador -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">¿Cómo debe intervenir el historiador?</div>
+              <div class="corpus-slide-desc" style="max-width:none;">La pregunta que se abre a partir de esa expectativa previa, de ese compromiso con las causas justas o con la justeza, es cómo debe intervenir el historiador en este tipo de causas: cuál es la ética, cuál es la función, cuál es la técnica que se pone en juego, y —un punto que le parece muy importante— cuál es la definición política que está en juego en estos juicios.</div>
+            </div>
+          </div>
+
+          <!-- 5. Juicios clásicos vs. históricos nuevos -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Juicios clásicos vs. históricos nuevos</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Hay preguntas que remiten a una experiencia compartida con los juicios clásicos de lesa humanidad, y otras que se distancian de esa experiencia clásica por la especificidad de estos juicios históricos nuevos: juicios que llevan muy atrás en el tiempo, fuera del plazo del juicio clásico de lesa humanidad, hacia 70, 80, 90, 100 o 150 años atrás.</div>
+            </div>
+          </div>
+
+          <!-- 6. Legitimidad temporal y comunitaria -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Legitimidad temporal y comunitaria</div>
+              <div class="corpus-slide-desc" style="max-width:none;">¿Qué tipo de distancia temporal se considera legítima y viable para llevar a cabo un juicio que investigue un crimen de tiempos tan remotos? No está mal hacerse este planteo. El eje central para responder tiene que ver con pensar si existe una comunidad, una víctima, descendientes o un sujeto que acredite una relación legítima y más o menos directa con las víctimas de aquel momento. Esa noción de legitimidad también es cuestionable: ¿alcanza con ser descendiente? ¿Un nieto, un hijo? En Napalpí incluso atestiguaron víctimas directas, pero en otros casos solo hay nietos; en el caso del Zapallar, es la comunidad indígena la que reclama. ¿Qué tipo real de vínculo existe con hechos y víctimas de hace 150 años? Tampoco está mal hacerse esta pregunta cuando se trata de obreros: ¿puede un sindicato actual establecer algún tipo de legitimidad para abrir una demanda judicial por hechos pasados? En definitiva, hay un punto en el que es una definición política la que termina habilitando este tipo de acreditación de legitimidad.</div>
+            </div>
+          </div>
+
+          <!-- 7. Memoria e historia en hechos distantes -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Memoria e historia en hechos distantes</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Ya fue sumamente conflictivo lograr que el testigo víctima se constituyera en una prueba clave para los juicios clásicos de lesa humanidad. La pregunta que se abre es cómo pensar esa relación entre memoria e historia frente a sucesos mucho más lejanos en el tiempo, donde la memoria llega a través de una segunda, tercera o hasta cuarta generación o más: ya no se trata de testimonio directo sino de memorias colectivas, memorias transformadas y reelaboradas. Hay que advertir cómo la problematización de las memorias colectivas e individuales puede derivar en usos arbitrarios de los estudios académicos por parte de las instancias judiciales, tal como le ocurrió a Ludmila da Silva Catela. Con Pollak y Schelling: la memoria y quien testimonia incluyen a quien escucha, y se contienen en su contexto. Ese contexto es más extendido y libre en el testimonio histórico que cuando el testimonio se constriñe a reconstruir una verdad específica dentro de un ámbito judicial.</div>
+            </div>
+          </div>
+
+          <!-- 8. El rol de la fuente documental -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El rol de la fuente documental</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Frente a esa memoria reelaborada a través de generaciones, es importante darle fuerza a la tarea de la fuente documental. En qué medida las fuentes documentales llegan a tener un rol tanto o más importante que para otros períodos vinculados a la historia reciente. A diferencia de los juicios clásicos, para el pasado más remoto no existen los llamados archivos de la represión: ese acervo que se abrió para los años setenta y que dio una cantidad de herramientas, fuentes y pruebas para los juicios de lesa humanidad. Para el pasado más lejano no hay un reservorio único y concreto, aunque la experiencia de los archivos de los setenta da algunas pautas de dónde buscar y qué tipo de pruebas se necesitan: un expediente judicial, fichas policiales, partes diarios del ejército, informes políticos de los gobiernos, entre otras fuentes repartidas que pueden ayudar a reconstruir un evento de tiempos más lejanos.</div>
+            </div>
+          </div>
+
+          <!-- 9. ¿Hay un punto final? -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">¿Hay un punto final?</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Uno de los problemas centrales es pensar cuál es la frontera, el límite hacia dónde se puede ir hacia atrás en el tiempo. La sentencia de Napalpí es un hecho trascendental: logró abrir esta puerta hacia 1924, pero la argumentación que avala esa causa, retomando una argumentación de lesa humanidad y una definición de la Corte Suprema de Justicia, permitiría considerar y tratar judicialmente crímenes de hasta por lo menos 1853. Y si existieran equipos con la habilidad para hacerlo —cree que existen equipos importantes que podrían estarlo pensando— incluso podría romperse esa puerta de 1853, que es el año de la Constitución Nacional y del reconocimiento del derecho de gentes: un derecho plenamente reconocido hacia atrás en el tiempo, que ordenaba el comportamiento de las autoridades políticas y judiciales de los primeros años de la República e incluso de la vida colonial. Entonces, dado que hay suficientes crímenes hacia atrás en la historia de esta tierra, la pregunta que queda planteada es si existe un punto final para este tipo de hechos que se pueda establecer con criterio.</div>
+            </div>
+          </div>
+
+          <!-- 10. El juez y el historiador según Ginzburg -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El juez y el historiador según Ginzburg</div>
+              <div class="corpus-slide-desc" style="max-width:none;">El juez y el historiador trabajan en campos distintos, aunque tienen puntos en común. Al juez no le ocupa comprender el pasado, al historiador no le ocupa juzgarlo. Pero ambos se remiten a argumentos, a pruebas, a documentos. Y los efectos de las sentencias de uno y otro, su construcción de verdades, sus regímenes de verdad, son distintos. El campo del derecho es el único que puede producir pruebas, es performativo, y eso es relevante. Otro punto de distancia es que el juez tiene que establecer una pena, lo que lo involucra en una dinámica de intereses, poderes y tensiones distinta a la del historiador. Enzo Traverso plantea que la verdad del historiador es provisoria y problemática, porque busca descubrir la estructura que subyace a los acontecimientos, las relaciones y motivaciones de los actos humanos, formulando hipótesis e investigando causas de manera no determinista.</div>
+            </div>
+          </div>
+
+          <!-- 11. La provocación de Bensaïd -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">La provocación de Bensaïd</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Lo que quiere retomar de Bensaïd es su provocación: la idea de que los historiadores, sobre todo pensando en juicios de lesa humanidad y violaciones a los derechos humanos, tienen una manía de juzgar. Bensaïd dice que el juicio suena falso, habla de la manía compulsiva de juzgar, y que todo el mundo parece querer juzgar a todo el mundo. Yendo al punto de la manía de juzgar criticada por Bensaïd, le parece importante preguntarse si, tal como planteó Gabriela Águila sobre los crímenes clásicos del terrorismo de Estado —donde la academia estaba por detrás de la justicia y de las víctimas—, esa relación no se invirtió ahora. La pregunta es si ante tantos hechos y crímenes impunes, la ambición o la inquietud del propio investigador no lleva a los académicos a estar todo el tiempo buscando, sin mucho sentido, correr ese arco hacia el campo de la justicia.</div>
+            </div>
+          </div>
+
+          <!-- 12. Ideas de Bensaïd a recuperar -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Ideas de Bensaïd a recuperar</div>
+              <div class="corpus-slide-desc" style="max-width:none;">La crítica al rol del historiador interviniendo más allá de sus atribuciones en el campo jurídico: El juicio suena falso; hay una manía compulsiva de juzgar. Esta dinámica está provocada por la irrupción de la pericia histórica en la escena penal, que produce una laicización del derecho. Al historiador se le termina dando una función moral y penal. Existe el riesgo de que el historiador sobrepase los límites de su oficio bajo gratificaciones narcisistas, y de que el juez se arrogue el poder de zanjar la validez de la investigación histórica. El historiador es convocado como testigo y no como experto, lo que genera un problema entre el rol del perito, el del experto y el del testigo. El testimonio del historiador se inviste de una capacidad probatoria que no tiene, porque no se refiere a lo individual sino a lo colectivo, al contexto. Con Marc Bloch, en la diferenciación entre juzgar y comprender: el historiador tiene el derecho a detectar un problema donde el juez dicta un sobreseimiento. Bensaïd problematiza también la relación de la historia con la verdad: tiende hacia el relativismo absoluto, pero se frena antes de llegar a los planteos de Hayden White, señalando que el historiador tiene una estrategia explicativa.</div>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <div class="peritaje-card fade-in" style="transition-delay:0.1s;">
-        <h3>Caso Patagonia Trágica</h3>
-        <p>El fiscal reclama explícitamente no un libro de investigación, sino acceso directo a los documentos.</p>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="juez-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="juez-timeline-nodes"></div>
+        </div>
       </div>
     </div>
 
   </div>
 </section>
 
-<!-- SLIDE 12 — Ejemplos periciales 3 -->
-<section class="section" id="peritaje-3">
+<!-- 4. El juicio de los justos -->
+<section class="section" id="reflexiones">
   <div class="section-body">
 
-    <div class="section-label">Experiencia pericial (3/4)</div>
+    <h2 class="section-num">El juicio de los justos</h2>
 
-    <div class="two-col">
-      <div class="peritaje-card fade-in">
-        <h3>Caso Iván Torres Miliacura</h3>
-        <p>La producción de un informe por parte de una Secretaría de Estado funciona como una forma de reparación en sí misma.</p>
+    <div class="corpus-carousel" id="reflexiones-carousel">
+      <div class="corpus-viewport">
+        <div class="corpus-track" id="reflexiones-track">
+
+          <!-- 1. El coraje de juzgar -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El coraje de juzgar</div>
+              <div class="corpus-slide-desc" style="max-width:none;">A partir de la crítica de Bensaïd, empieza a abogar por una política de animarse a juzgar. La sentencia histórica nunca va a ser cerrada en sí misma, mientras que la decisión judicial aporta una solución y transforma una situación indeterminada en una situación determinada. Hay que tener el coraje de juzgar: la audacia del juicio es más necesaria que nunca, porque el sentido común ya no ordena con sus reglas nuestra vida diaria. Ese animarse a juzgar debe estar precedido por la recuperación de la política, por el sentido de la acción que precede al juicio histórico.</div>
+            </div>
+          </div>
+
+          <!-- 2. La tríada de juicios -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">La tríada de juicios</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Bensaïd quiere llegar a la idea del juicio de los justos: no es el juicio de la Historia con mayúscula, ni es el juicio jurídico. El juicio judicial es el más claro, pero el más pobre. El juicio histórico es el más rico, pero no logra concluir. El juicio político es el más incierto y el más inquietante, pero también el más honesto. Es necesario que esa tríada de juicios —judicial, histórico y político— se reúna y se respalde mutuamente, a riesgo incluso de contradecirse y reñir.</div>
+            </div>
+          </div>
+
+          <!-- 3. Responsabilidad histórica, penal y política -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Responsabilidad histórica, penal y política</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Recuperar lo potente de haber señalado, en el informe sobre responsabilidad empresarial en crímenes de lesa humanidad, que buscaban definir una responsabilidad histórica, penal si la justicia lo consideraba, pero fundamentalmente política.</div>
+            </div>
+          </div>
+
+          <!-- 4. La concepción victimaria -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">La concepción victimaria</div>
+              <div class="corpus-slide-desc" style="max-width:none;">Esa idea del juicio de los justos, de recuperar lo político en el juicio, implica salir de la concepción victimaria del hombre, ilustrada por el discurso humanitario: si solo estudiamos masacres en términos de víctimas, no estamos hablando de otro tipo de sujetos. Estudiar e investigar masacres siempre lleva a hablar de las víctimas si se las toma desde un punto de vista jurídico, donde el hecho —la masacre— es el punto final desde el cual se tiran los hilos hacia atrás para comprender lo que se quiere juzgar. Pero ese no es el punto final. Lo político es definir que allí donde se juega una estética de la derrota, donde no hay discusión de la historia en el momento judicial, es ahí mismo donde el juicio de los justos reclama discutir los efectos de la masacre.</div>
+            </div>
+          </div>
+
+          <!-- 5. El efecto político de las masacres -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">El efecto político de las masacres</div>
+              <div class="corpus-slide-desc" style="max-width:none;">El problema es que el fallo judicial no va a resolver, con una pena, ese efecto; eso es un problema político. En el caso Ford, la sentencia condenó a dos gerentes, pero no resolvió el problema político de los trabajadores. En Napalpí, en el Zapallar, en La Forestal, o incluso en José León Suárez, el juzgamiento no resolvió el efecto de los hechos. Ese efecto solo se puede resolver y trabajar políticamente si el momento del juicio logra transformarse en una instancia de discusión política. El efecto del Zapallar no es la masacre en sí, sino la comunidad mocoví regresada en situación de disciplinamiento a Napalpí. En La Forestal, el punto de partida del estudio no es la masacre, sino el trabajador que le confiesa a un periodista, después de la masacre, que están contentos porque por fin sus hijos vuelven a tener qué comer, aun cuando volvían a trabajar sin ninguno de los derechos que habían conquistado con las huelgas anteriores.</div>
+            </div>
+          </div>
+
+          <!-- 6. Cierre conceptual -->
+          <div class="corpus-slide text-only">
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-title">Cierre conceptual</div>
+              <div class="corpus-slide-desc" style="max-width:none;">La historia debe ayudarnos a volver más conflictivo el elemento del juicio: debe lograr romper la causalidad mecánica —la causa es el culpable, la víctima es el efecto— y encontrar otras lógicas que repongan que lo propio del acontecimiento sucedido es que podría no haberse producido. Hay que permitir que la historización, en el marco del juicio, reabra las heridas de la interpretación conflictiva, mientras disponemos de una agenda estratégica de investigación según las propias reglas de nuestro gremio. Como dice Crenzel: una agenda académica como decisión estratégica para entender la sociogénesis y psicogénesis del proceso de violencia y colaborar con la justicia. En definitiva, para este tipo de juicios la pregunta no es solo, ni principalmente, por los culpables, sino por cómo pudo haberse producido exactamente el hecho que se estudia, y por qué. La definición final de un juicio por la verdad, tal como se lo está estudiando aquí, es que ese mismo juicio no es la toma de posesión de una verdad, sino la expresión de una relación social.</div>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <div class="peritaje-card fade-in" style="transition-delay:0.1s;">
-        <h3>Caso El Zapallar</h3>
-        <p>La disputa por la cifra de muertos: si la fuente oficial no reconocía más de dos, ¿se podía sostener judicialmente un juicio por la verdad de una masacre?</p>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="reflexiones-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="reflexiones-timeline-nodes"></div>
+        </div>
       </div>
     </div>
-
-  </div>
-</section>
-
-<!-- SLIDE 13 — Ejemplo pericial 4 -->
-<section class="section" id="peritaje-4">
-  <div class="section-body" style="max-width:72ch;">
-
-    <div class="section-label">Experiencia pericial (4/4)</div>
-
-    <div class="peritaje-card fade-in">
-      <h3>La distinción entre Responsabilidad Empresarial y Violencia Empresarial</h3>
-      <p>La categoría de responsabilidad empresarial (Corporate Responsibility) supone un marco normativo que la empresa acepta o rechaza. La categoría de violencia empresarial nombra lo que la empresa hizo: no lo que debió hacer, sino lo que hizo. Desplazar el eje de la responsabilidad a la violencia cambia la pregunta jurídica: ya no es si la empresa incumplió una norma, sino si ejerció violencia.</p>
-    </div>
-
-  </div>
-</section>
-
-<!-- SLIDE 13 — Pregunta de cierre -->
-<section class="section" id="cierre" style="min-height:80vh; display:flex; align-items:center;">
-  <div class="section-body" style="max-width:72ch;">
-
-    <div class="section-label">Pregunta de cierre</div>
-
-    <p>A partir de San Antonio de Obligado: <strong>¿hasta dónde puede extenderse una relación virtuosa entre justicia y producción histórica?</strong></p>
-
-    <div class="cita" style="margin:2rem 0; border-left-color:var(--accent);">
-      <p>La pregunta encierra la demanda contemporánea: ¿en el contexto específico de cada masacre esos hechos fueron vistos ya como inhumanos, y se reclamó entonces alguna forma de justicia y reparación contemporánea al hecho mismo?</p>
-    </div>
-
-    <p>Es esa <strong>continuidad de la demanda</strong> la que habilita, hoy, seguir formulando la pregunta por la justicia retroactiva.</p>
 
   </div>
 </section>
@@ -640,6 +927,193 @@ document.querySelectorAll('.toc-section-link').forEach(link => {
     const target = document.getElementById(href.slice(1));
     if (target) target.scrollIntoView({ behavior: 'smooth' });
   });
+});
+// === ¿Quién es el juez? carousel ===
+const juezLabels = ['Partida', 'Tensiones', 'La pena', 'Intervención', 'Clásicos vs. nuevos', 'Legitimidad', 'Memoria', 'Fuentes', '¿Punto final?', 'Ginzburg', 'Bensaïd', 'Ideas Bensaïd'];
+let juezCurrent = 0;
+const juezTotal = 12;
+
+function juezGo(dir) {
+  juezCurrent = ((juezCurrent + dir) % juezTotal + juezTotal) % juezTotal;
+  juezUpdate();
+}
+
+function juezUpdate() {
+  const track = document.getElementById('juez-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (juezCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#juez-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === juezCurrent);
+    node.classList.toggle('visited', i < juezCurrent);
+  });
+  const progressLine = document.getElementById('juez-progress-line');
+  if (progressLine) {
+    const pct = juezTotal > 1 ? (juezCurrent / (juezTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('juez-timeline-nodes');
+  if (!container) return;
+  juezLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { juezCurrent = i; juezUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('juez-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); juezGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); juezGo(1); }
+});
+
+// === Experiencias desde la academia carousel ===
+const argLabels = ['Campo reflexivo', 'Advertencia', 'Crenzel', 'Zapata', 'Feierstein', 'Barragán', 'Scatizza', 'Abattista et al.'];
+let argCurrent = 0;
+const argTotal = 8;
+
+function argGo(dir) {
+  argCurrent = ((argCurrent + dir) % argTotal + argTotal) % argTotal;
+  argUpdate();
+}
+
+function argUpdate() {
+  const track = document.getElementById('arg-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (argCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#arg-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === argCurrent);
+    node.classList.toggle('visited', i < argCurrent);
+  });
+  const progressLine = document.getElementById('arg-progress-line');
+  if (progressLine) {
+    const pct = argTotal > 1 ? (argCurrent / (argTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('arg-timeline-nodes');
+  if (!container) return;
+  argLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { argCurrent = i; argUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('arg-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); argGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); argGo(1); }
+});
+
+// === Reflexiones finales carousel ===
+const refLabels = ['Coraje', 'Tríada', 'Responsabilidad', 'Victimaria', 'Efecto político', 'Cierre'];
+let refCurrent = 0;
+const refTotal = 6;
+
+function refGo(dir) {
+  refCurrent = ((refCurrent + dir) % refTotal + refTotal) % refTotal;
+  refUpdate();
+}
+
+function refUpdate() {
+  const track = document.getElementById('reflexiones-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (refCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#reflexiones-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === refCurrent);
+    node.classList.toggle('visited', i < refCurrent);
+  });
+  const progressLine = document.getElementById('reflexiones-progress-line');
+  if (progressLine) {
+    const pct = refTotal > 1 ? (refCurrent / (refTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('reflexiones-timeline-nodes');
+  if (!container) return;
+  refLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { refCurrent = i; refUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('reflexiones-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); refGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); refGo(1); }
+});
+
+// === Experiencias carousel (7 slides with timeline) ===
+const expLabels = ['Ford', 'Napalpí', 'S. A. Obligado', 'Patagonia', 'Iván Torres', 'El Zapallar', 'Resp. vs. violencia'];
+let expCurrent = 0;
+const expTotal = 7;
+
+function expGo(dir) {
+  expCurrent = ((expCurrent + dir) % expTotal + expTotal) % expTotal;
+  expUpdate();
+}
+
+function expUpdate() {
+  const track = document.getElementById('experiencias-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (expCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#experiencias-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === expCurrent);
+    node.classList.toggle('visited', i < expCurrent);
+  });
+  const progressLine = document.getElementById('experiencias-progress-line');
+  if (progressLine) {
+    const pct = expTotal > 1 ? (expCurrent / (expTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('experiencias-timeline-nodes');
+  if (!container) return;
+  expLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { expCurrent = i; expUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('experiencias-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); expGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); expGo(1); }
 });
 </script>
 

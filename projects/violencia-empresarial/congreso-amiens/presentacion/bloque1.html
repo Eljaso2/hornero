@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="es" class="spoke-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloque 1 — La empiria</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   SHARED STYLES
+   ============================================ */
+
+:root {
+  --ground: #16120F;
+  --surface: #221D19;
+  --surface-2: #2D2722;
+  --text: #DDD5C8;
+  --text-dim: #A89B8A;
+  --muted: #6E6256;
+  --accent: #A8412B;
+  --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A;
+  --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D;
+  --rule-light: rgba(58, 51, 45, 0.5);
+  --disp: 'Archivo Expanded', 'Archivo', sans-serif;
+  --body: 'Archivo', -apple-system, sans-serif;
+  --sans: 'Archivo', -apple-system, sans-serif;
+  --max-w: 1100px;
+  --pad-x: clamp(1.5rem, 4vw, 3rem);
+  --nav-h: 5rem;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+    --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+    --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+    --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+    --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+  --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+  --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+}
+:root[data-theme="light"] {
+  --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+  --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+  --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+  --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+  --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html.spoke-page body { min-height: 100vh; overflow-y: auto; }
+body {
+  font-family: var(--body); font-size: 1.04rem; line-height: 1.78;
+  color: var(--text); background: var(--ground);
+  -webkit-font-smoothing: antialiased; margin: 0; border: 0;
+}
+::selection { background: var(--accent); color: #fff; }
+
+.progress { position: fixed; top: 0; left: 0; height: 3px; z-index: 100; background: var(--accent); width: 0%; transition: width 0.1s linear; }
+
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; background: rgba(22,18,15,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: background 0.3s ease, backdrop-filter 0.3s ease; }
+.nav.over-home { background: transparent; backdrop-filter: none; }
+.nav.over-section { background: transparent; backdrop-filter: none; }
+.nav.over-section .nav-links a, .nav.over-section .nav-brand, .nav.over-section .nav-mark, .nav.over-section .nav-t1, .nav.over-section .nav-t2 { color: #fff; }
+.nav.over-section .nav-mark { border-color: rgba(255,255,255,0.5); }
+.nav.over-section .nav-links a::before { color: rgba(255,255,255,0.3); }
+.nav.over-section .theme-toggle { color: #fff; }
+@media (prefers-color-scheme: light) { .nav { background: rgba(245,240,232,0.9); } .nav.over-home, .nav.over-section { background: transparent; backdrop-filter: none; } }
+:root[data-theme="light"] .nav { background: rgba(245,240,232,0.9); }
+:root[data-theme="light"] .nav.over-home, :root[data-theme="light"] .nav.over-section { background: transparent; backdrop-filter: none; }
+:root[data-theme="dark"] .nav { background: rgba(22,18,15,0.85); }
+:root[data-theme="dark"] .nav.over-home, :root[data-theme="dark"] .nav.over-section { background: transparent; backdrop-filter: none; }
+
+.nav-inner { margin: 0 auto; padding: 0.6rem var(--pad-x); display: flex; justify-content: space-between; align-items: center; }
+.nav-brand { color: var(--text); text-decoration: none; flex-shrink: 0; display: flex; align-items: center; gap: 0.65rem; }
+.nav-mark { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1.5px solid #5a5a5a; font-family: var(--disp); font-weight: 800; font-size: 0.7rem; letter-spacing: -0.5px; color: #3a3a3a; line-height: 1; flex: none; }
+.nav-label { display: flex; flex-direction: column; gap: 0.1rem; }
+.nav-t1 { font-family: var(--disp); font-weight: 800; font-size: 15px; letter-spacing: 0.01em; line-height: 1; color: #3a3a3a; }
+.nav-t2 { font-size: 11px; letter-spacing: 0.08em; font-weight: 700; color: #4a4a4a; line-height: 1; margin-top: 5px; }
+.nav-links { display: flex; align-items: center; gap: 0; }
+.nav-links a { font-family: var(--body); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; color: #3a3a3a; text-decoration: none; padding: 0.4rem 0; transition: color 0.2s; white-space: nowrap; }
+.nav-links a + a::before { content: '|'; margin-right: 1rem; margin-left: 0.5rem; color: var(--rule); }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+.nav-right { display: flex; align-items: center; gap: 0.8rem; flex-shrink: 0; }
+.theme-toggle { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--text-dim); cursor: pointer; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1; font-family: var(--body); flex-shrink: 0; }
+.theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+
+.grain-overlay { position: fixed; inset: 0; z-index: 999; pointer-events: none; opacity: 0.05; mix-blend-mode: overlay; }
+.grain-overlay svg { width: 100%; height: 100%; }
+
+.section-cover { position: relative; height: 100vh; display: flex; padding-top: var(--nav-h); margin-bottom: 0; overflow: hidden; border: none; }
+.section-cover-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.section-cover-bg::after { content: ''; position: absolute; inset: 0; background: transparent; }
+.section-cover-inner { position: relative; z-index: 1; padding-top: 30vh; padding-bottom: 2rem; padding-left: var(--pad-x); padding-right: var(--pad-x); max-width: var(--max-w); margin: 0 auto; width: 100%; }
+.section-cover .section-num { margin-bottom: 0; color: #fff; font-size: clamp(2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -0.02em; }
+.section-intro { font-size: clamp(1.05rem, 1.8vw, 1.4rem); line-height: 1.6; color: rgba(255,255,255,0.85); max-width: none; margin-top: 1.5rem; }
+
+.section { padding: 0; min-height: 100vh; scroll-margin-top: 5rem; padding-top: 4rem; }
+.section-cover + .section { border-top: 2px solid var(--rule); margin-top: 0; }
+.section-body { padding: 3rem var(--pad-x) 5rem; max-width: var(--max-w); margin: 0 auto; }
+.section-label { font-family: var(--disp); font-size: 15px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 800; color: var(--accent); margin-bottom: 0.5rem; }
+.section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(2.4rem, 4vw, 3.4rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
+.section h3 { font-family: var(--disp); font-weight: 700; font-size: 1.28rem; color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
+.section p { max-width: 80ch; margin-bottom: 1.2rem; }
+
+.sidebar-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.4rem; margin: 2rem 0; }
+.sidebar-card-label { font-family: var(--body); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
+.sidebar-card p { font-size: 13px; line-height: 1.62; color: var(--text-dim); }
+
+.cita { border-left: 3px solid var(--amber); padding: 0.8rem 1.4rem; margin: 1.5rem 0; background: rgba(180,140,60,0.06); border-radius: 0 4px 4px 0; }
+.cita p { font-family: var(--body); font-weight: 500; font-size: 0.95rem; line-height: 1.55; color: var(--text); }
+.cita cite { display: block; margin-top: 0.5rem; font-family: var(--body); font-size: 0.8rem; color: var(--muted); font-weight: 600; font-style: normal; }
+
+.pull { border-left: 3px solid var(--accent); padding-left: 1.4rem; margin: 2.5rem 0; max-width: 44ch; }
+.pull p { font-family: var(--disp); font-weight: 700; font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.32; color: var(--text); letter-spacing: -0.012em; }
+.pull cite { display: block; margin-top: 0.6rem; font-family: var(--body); font-size: 10.5px; letter-spacing: 0.22em; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+
+.quote-card { margin: 2rem 0; padding: 1.8rem 2rem; border-left: 4px solid var(--amber); background: var(--surface); border-radius: 0 8px 8px 0; }
+.quote-card-label { font-family: var(--sans); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber); margin-bottom: 0.8rem; font-weight: 700; }
+.quote-card blockquote { margin: 0; padding: 0; border: none; font-style: normal; }
+.quote-card blockquote p { font-size: clamp(1.05rem, 1.8vw, 1.25rem); font-weight: 600; line-height: 1.65; color: var(--text); }
+.quote-card .source { font-size: 0.72rem; color: var(--muted); margin-top: 0.5rem; }
+
+.tag { display: inline-block; font-family: var(--body); font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 3px; background: var(--accent-glow); color: var(--accent); border: 1px solid rgba(168,65,43,0.2); }
+.tag.amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
+
+.badge { display: inline-block; font-family: var(--body); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 3px; border: 1px solid transparent; }
+.badge-accent { background: var(--accent-glow); color: var(--accent); border-color: rgba(168,65,43,0.2); }
+.badge-amber { background: var(--amber-dim); color: var(--amber); border-color: rgba(196,138,58,0.2); }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+@media (max-width: 768px) { .two-col { grid-template-columns: 1fr; } }
+
+.section-img { margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
+.section-img img { width: 100%; height: auto; display: block; object-fit: cover; max-height: 60vh; }
+.section-img figcaption { padding: 0.6rem 1rem; font-family: var(--body); font-size: 0.75rem; color: var(--muted); background: var(--surface); border-top: 1px solid var(--rule); }
+
+html.spoke-page ::-webkit-scrollbar { width: 6px; }
+html.spoke-page ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+html.spoke-page ::-webkit-scrollbar-track { background: transparent; }
+
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { .fade-in { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+@media (max-width: 600px) {
+  .section-body { padding: 2rem 1.2rem 3rem; }
+  .nav-links { display: none; }
+}
+
+/* ============ PRESENTATION-SPECIFIC ============ */
+
+/* Split TOC */
+#bloque1 { padding-top: 0 !important; margin-top: -4px !important; border-top: none !important; position: relative; z-index: 1; }
+#bloque1 .section-cover-bg { top: -4px !important; bottom: -4px !important; }
+.section-cover + .section-cover { margin-top: 0; border-top: none; }
+.section-cover + * { background: var(--ground); }
+.section-cover + .split-toc, .section-cover + * > .split-toc:first-child { background: transparent; }
+.split-toc-wrap { background: var(--ground); padding: 6rem 0 0; }
+.split-toc { display: grid; gap: 2.5rem; grid-template-columns: 180px 1fr; align-items: start; max-width: calc(var(--max-w) + 200px); margin: 0 auto; padding: 0 var(--pad-x); }
+.toc-section { position: sticky; top: 6rem; border-right: 1px solid var(--rule); padding-right: 1.2rem; z-index: 2; background: var(--ground); }
+.toc-section-link { display: block; font-family: var(--body); font-size: 0.88rem; color: var(--muted); text-decoration: none; padding: 0.4rem 0 0.4rem 0.8rem; border-left: 2px solid transparent; margin-left: -1px; transition: color 0.2s, border-color 0.2s; line-height: 1.4; }
+.toc-section-link:hover { color: var(--text); }
+.toc-section-link.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
+.toc-content { min-width: 0; }
+.toc-content p { max-width: none; }
+.toc-content .section { padding-top: 2rem; min-height: auto; }
+.toc-content .section-body { padding-top: 1rem; }
+@media (max-width: 900px) { .split-toc { grid-template-columns: 1fr; } .toc-section { display: none; } }
+
+/* Violence type cards — replaced by carousel */
+/* Carousel */
+.violence-carousel { position: relative; margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); background: var(--surface); }
+.violence-viewport { overflow: hidden; }
+.violence-track { display: flex; width: 100%; transition: transform 0.5s ease; }
+.violence-slide { flex: 0 0 100%; padding: 3rem 4.5rem; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; min-height: 380px; }
+.violence-slide-tag { font-family: var(--disp); font-weight: 800; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.8rem; }
+.violence-slide h4 { font-family: var(--disp); font-weight: 700; font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
+.violence-slide p { font-size: 1.1rem; line-height: 1.7; color: var(--text-dim); max-width: 55ch; }
+.violence-nav-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.2rem; height: 2.2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; z-index: 5; backdrop-filter: blur(4px); transition: background 0.2s; }
+.violence-nav-btn:hover { background: var(--accent); }
+.violence-nav-btn.prev { left: 0.6rem; }
+.violence-nav-btn.next { right: 0.6rem; }
+.violence-timeline-nav { padding: 1rem 2.5rem 1.2rem; border-top: 1px solid var(--rule); }
+.violence-timeline-rail { position: relative; display: flex; align-items: center; margin: 0 auto; max-width: 90%; }
+.violence-timeline-line { position: absolute; top: 50%; left: 0; right: 0; height: 2px; background: var(--rule); transform: translateY(-50%); z-index: 0; }
+.violence-timeline-progress { position: absolute; top: 50%; left: 0; height: 2px; background: var(--accent); transform: translateY(-50%); z-index: 1; transition: width 0.4s ease; }
+.violence-timeline-nodes { display: flex; justify-content: space-between; width: 100%; position: relative; z-index: 2; }
+.violence-timeline-node { display: flex; flex-direction: column; align-items: center; cursor: pointer; flex: 1; transition: transform 0.2s; }
+.violence-timeline-node:hover { transform: scale(1.1); }
+.violence-timeline-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--rule); background: var(--ground); transition: all 0.3s; flex-shrink: 0; }
+.violence-timeline-node.active .violence-timeline-dot { border-color: var(--accent); background: var(--accent); box-shadow: 0 0 8px var(--accent-glow); }
+.violence-timeline-node.visited .violence-timeline-dot { border-color: var(--accent); background: var(--accent); opacity: 0.5; }
+.violence-timeline-label { font-family: var(--body); font-size: 0.65rem; color: var(--muted); margin-top: 0.4rem; letter-spacing: 0.04em; transition: color 0.3s; text-align: center; line-height: 1.2; }
+.violence-timeline-node.active .violence-timeline-label { color: var(--accent); font-weight: 700; }
+
+/* Image carousel (same framework, with image + text) */
+.img-carousel-card { position: relative; margin: 2rem 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); background: var(--surface); }
+.img-carousel-card .carousel-header { padding: 1.2rem 1.6rem; border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 1rem; }
+.img-carousel-card .carousel-header-title { font-family: var(--disp); font-weight: 700; font-size: 1.15rem; color: var(--text); line-height: 1.2; }
+.img-carousel-card .carousel-header-tag { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; color: var(--amber); }
+.img-carousel-viewport { overflow: hidden; }
+.img-carousel-track { display: flex; width: 100%; transition: transform 0.5s ease; }
+.img-carousel-slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr 1fr; min-height: 380px; }
+@media (max-width: 768px) { .img-carousel-slide { grid-template-columns: 1fr; min-height: auto; } }
+.img-carousel-slide-img { background-size: cover; background-position: center; background-repeat: no-repeat; min-height: 280px; position: relative; }
+.img-carousel-slide-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(22,18,15,0.2), transparent); }
+.img-carousel-slide-text { display: flex; flex-direction: column; justify-content: center; padding: 2rem 2.5rem; }
+.img-carousel-slide-tag { font-family: var(--disp); font-weight: 800; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 0.7rem; }
+.img-carousel-slide h4 { font-family: var(--disp); font-weight: 700; font-size: clamp(1.2rem, 2vw, 1.5rem); color: var(--text); margin-bottom: 0.8rem; line-height: 1.2; }
+.img-carousel-slide p { font-size: 0.95rem; line-height: 1.65; color: var(--text-dim); }
+.img-carousel-slide strong { color: var(--text); font-weight: 600; }
+.img-carousel-nav-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(22,18,15,0.7); color: var(--text); border: none; border-radius: 50%; width: 2.2rem; height: 2.2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; z-index: 5; backdrop-filter: blur(4px); transition: background 0.2s; }
+.img-carousel-nav-btn:hover { background: var(--accent); }
+.img-carousel-nav-btn.prev { left: 0.6rem; }
+.img-carousel-nav-btn.next { right: 0.6rem; }
+.img-carousel-dots { display: flex; gap: 0.4rem; margin-top: 0.5rem; justify-content: center; }
+.img-carousel-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rule); border: none; cursor: pointer; transition: background 0.2s, transform 0.2s; padding: 0; }
+.img-carousel-dot.active { background: var(--accent); transform: scale(1.4); }
+.img-carousel-footer { padding: 0.8rem 1.6rem; border-top: 1px solid var(--rule); text-align: center; }
+.img-carousel-hito { margin-top: 1rem; padding: 0.8rem 1rem; background: var(--accent-glow); border-radius: 6px; border: 1px solid rgba(168,65,43,0.2); }
+.img-carousel-hito .hito-label { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; color: var(--accent); margin-bottom: 0.3rem; }
+.img-carousel-hito p { font-size: 0.88rem; line-height: 1.55; color: var(--text-dim); margin-bottom: 0; }
+
+/* Case study cards */
+.case-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 1.6rem; margin: 2rem 0; }
+.case-card-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
+.case-card-year { font-family: var(--disp); font-weight: 800; font-size: 2.2rem; color: var(--accent); line-height: 1; }
+.case-card-title { font-family: var(--disp); font-weight: 700; font-size: 1.3rem; color: var(--text); line-height: 1.2; }
+.case-card-bullets { list-style: none; padding: 0; margin: 0; }
+.case-card-bullets li { padding: 0.5rem 0 0.5rem 1.4rem; border-bottom: 1px solid var(--rule-light); font-size: 0.92rem; line-height: 1.6; color: var(--text-dim); position: relative; }
+.case-card-bullets li:last-child { border-bottom: none; }
+.case-card-bullets li::before { content: ''; position: absolute; left: 0; top: 0.9rem; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.case-card-bullets li strong { color: var(--text); font-weight: 600; }
+.case-card-hito { margin-top: 1rem; padding: 0.8rem 1rem; background: var(--accent-glow); border-radius: 6px; border: 1px solid rgba(168,65,43,0.2); }
+.case-card-hito .hito-label { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 700; color: var(--accent); margin-bottom: 0.3rem; }
+.case-card-hito p { font-size: 0.88rem; line-height: 1.55; color: var(--text-dim); margin-bottom: 0; }
+
+/* Typology grid */
+.typology-grid { display: grid; gap: 1.5rem; margin: 2rem 0; }
+.typology-item { display: grid; grid-template-columns: auto 1fr; gap: 1rem 1.2rem; align-items: start; padding: 1.2rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; }
+.typology-num { font-family: var(--disp); font-weight: 800; font-size: 1.6rem; color: var(--accent); line-height: 1; }
+.typology-title { font-family: var(--disp); font-weight: 700; font-size: 1.05rem; color: var(--text); margin-bottom: 0.3rem; line-height: 1.2; }
+.typology-desc { font-size: 0.9rem; line-height: 1.6; color: var(--text-dim); grid-column: 2; }
+.typology-sub { font-size: 0.82rem; line-height: 1.55; color: var(--text-dim); font-style: italic; margin-top: 0.4rem; grid-column: 2; }
+
+/* Paradoja box */
+.paradoja-box { margin: 2.5rem 0; padding: 2rem; background: var(--surface); border: 2px solid var(--accent); border-radius: 8px; position: relative; }
+.paradoja-box::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--accent); border-radius: 8px 8px 0 0; }
+.paradoja-label { font-family: var(--disp); font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent); margin-bottom: 0.8rem; }
+.paradoja-box p { font-size: 1rem; line-height: 1.7; color: var(--text); max-width: none; }
+</style>
+</head>
+<body>
+
+<div class="grain-overlay" aria-hidden="true">
+  <svg><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <span class="nav-mark">VE</span>
+      <span class="nav-label">
+        <span class="nav-t1">Violencia Empresarial</span>
+        <span class="nav-t2">Amiens · 21–22 de octubre</span>
+      </span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="bloque1.html" class="active">La empiria</a>
+        <a href="bloque2.html">El concepto</a>
+        <a href="bloque3.html">Conclusiones</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Cambiar tema">&#9728;</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== BLOQUE 1 — COVER ==================== -->
+<div class="section-cover" id="bloque1" style="padding-top:0 !important; margin-top:-4px !important; border-top:none;">
+  <div class="section-cover-bg" style="background-image:url('img/clase4.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:auto; padding-bottom:3rem; display:flex; flex-direction:column; justify-content:flex-end; min-height:calc(100vh - var(--nav-h));">
+    <span class="tag" style="margin-bottom:1rem;">Bloque 1</span>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">La empiria</h1>
+    <p class="section-intro" style="max-width:60ch;">El origen empírico del concepto: La Forestal (1919–1921), la dictadura (1976–1983), otras formas de la violencia, recorrido latinoamericano</p>
+    <div style="margin-top:2rem;">
+      <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
+      <a href="#forestal" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">El origen empírico: La Forestal (1919–1921)</a>
+      <a href="#dictadura" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">La dictadura y los casos Ford y Dálmine</a>
+      <a href="#sistematizacion" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:color 0.2s;">Regreso a La Forestal</a>
+      <a href="#recorrido-latam" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; transition:color 0.2s;">Recorrido latinoamericano</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SPLIT TOC ==================== -->
+<div class="split-toc-wrap">
+<div class="split-toc">
+  <nav class="toc-section" id="toc-b1">
+    <a href="#forestal" class="toc-section-link active">La Forestal<br><span style="font-size:0.72rem; color:var(--muted);">1919–1921</span></a>
+    <a href="#dictadura" class="toc-section-link">La dictadura<br><span style="font-size:0.72rem; color:var(--muted);">1976–1983</span></a>
+    <a href="#sistematizacion" class="toc-section-link">Otras formas<br><span style="font-size:0.72rem; color:var(--muted);">Pos-masacre</span></a>
+    <a href="#recorrido-latam" class="toc-section-link">Recorrido<br><span style="font-size:0.72rem; color:var(--muted);">Latinoamericano</span></a>
+  </nav>
+  <div class="toc-content">
+
+<!-- ============================================================ -->
+<!-- 1.1 LA FORESTAL 1919–1921                                    -->
+<!-- ============================================================ -->
+<section class="section" id="forestal">
+  <div class="section-body" style="padding-top:0;">
+
+    <h2 class="section-num">El origen empírico: La Forestal (1919–1921)</h2>
+
+    <p>El concepto de «violencia empresarial» no surgió de una especulación teórica previa, sino de un problema historiográfico profundamente empírico. El punto de partida se ubica en el norte de la provincia de Santa Fe, en los territorios dominados por <strong>The Forestal Land, Timber and Railways Company</strong>, la gran compañía británica del tanino.</p>
+
+    <p>Al analizar el gran ciclo de protesta social y huelgas obreras ocurrido entre 1919 y 1921, lo que emergió no fue simplemente un episodio de represión estatal, sino un despliegue multiforme de violencias en las que la empresa tuvo un papel organizador, ejecutivo y financiero central.</p>
+
+    <div class="violence-carousel" id="violence-carousel">
+      <div class="violence-viewport">
+        <div class="violence-track" id="violence-track">
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Explotación</div>
+            <h4>Explotación laboral estructural</h4>
+            <p>Condiciones extremas de trabajo, jornadas extenuantes, pago mediante vales y la subordinación absoluta al monopolio de abastecimiento de los almacenes de provisión y economatos de la compañía.</p>
+          </div>
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Coerción</div>
+            <h4>Lockout empresarial</h4>
+            <p>El cierre sistemático de fábricas y tanineras como medida de asfixia económica y castigo colectivo hacia los trabajadores y sus familias.</p>
+          </div>
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Coordinación patronal</div>
+            <h4>La Asociación del Trabajo</h4>
+            <p>Entidad corporativa patronal como gran centralizadora de la estrategia represiva: reclutamiento de rompehuelgas, contingentes de choque, presión sistemática sobre los poderes públicos y articulación logística con La Forestal.</p>
+          </div>
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Fuerza parapolicial</div>
+            <h4>La Gendarmería Volante</h4>
+            <p>Creación, armamento y financiamiento de un cuerpo armado especializado, fuerza parapolicial sostenida directamente por las arcas de La Forestal para patrullar los pueblos y tanineras. Investigación oficial (Informe Cervera) y admisión de la iniciativa privada (Of. Patrón Risso).</p>
+          </div>
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Tortura</div>
+            <h4>Torturas bajo presencia de los patrones</h4>
+            <p>Aplicación de tormentos físicos e interrogatorios a trabajadores y huelguistas ejecutados en presencia y bajo la mirada directiva de gerentes de la compañía.</p>
+          </div>
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Desalojo</div>
+            <h4>Quema de viviendas</h4>
+            <p>Destrucción e incendio sistemático de los ranchos obreros para forzar el desalojo y el abandono de los poblados tanineros.</p>
+          </div>
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Discurso</div>
+            <h4>Declaraciones de referentes empresariales</h4>
+            <p>En declaraciones públicas, la empresa denunció la existencia de «soviets» y definió a los huelguistas como «enemigos de La Forestal», alineando la acción armada con la defensa de la propiedad.</p>
+          </div>
+
+          <div class="violence-slide">
+            <div class="violence-slide-tag">Denuncia</div>
+            <h4>Prensa: crímenes contra la humanidad</h4>
+            <p>Cobertura de medios periodísticos que denunciaron tempranamente la magnitud de las atrocidades, calificándolas explícitamente como masacres e iniquidades contra la humanidad.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <button class="violence-nav-btn prev" onclick="violenceGo(-1)" aria-label="Anterior">&#8592;</button>
+      <button class="violence-nav-btn next" onclick="violenceGo(1)" aria-label="Siguiente">&#8594;</button>
+
+      <div class="violence-timeline-nav">
+        <div class="violence-timeline-rail">
+          <div class="violence-timeline-line"></div>
+          <div class="violence-timeline-progress" id="violence-progress"></div>
+          <div class="violence-timeline-nodes" id="violence-nodes"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cita">
+      <p>En aquel primer trabajo sobre La Forestal, el libro llevó como subtítulo «Violencia empresarial», donde esta estuvo ampliamente descrita en sus manifestaciones empíricas, pero no aún formalmente conceptualizada.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 1.2 LA DICTADURA: 4 CARRUSELES                               -->
+<!-- ============================================================ -->
+<section class="section" id="dictadura">
+  <div class="section-body">
+
+    <h2 class="section-num">Los empresarios en la última dictadura</h2>
+
+    <p>El salto en la formulación categorial se produjo al ingresar a la Secretaría de Derechos Humanos de la Nación para coordinar el área de investigación sobre responsabilidad empresarial en delitos de lesa humanidad. El resultado fue la publicación en 2015 del informe institucional «Responsabilidad empresarial en delitos de lesa humanidad», un estudio sistemático sobre 25 empresas de todo el país, y la colaboración activa en querellas y causas judiciales históricas. A continuación, cuatro núcleos de análisis:</p>
+
+    <!-- ========== 1. FORD ========== -->
+    <div class="img-carousel-card" id="carousel-ford">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">1976</span>
+        <span class="carousel-header-title">Ford Motor Argentina (General Pacheco)</span>
+        <span class="tag amber" style="margin-left:auto;">Industria automotriz</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="ford-track">
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ford-delegados.jpeg');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Organización de base</div>
+              <h4>Desarticulación del cuerpo de delegados</h4>
+              <p>Foco represivo sobre el cuerpo de delegados: <strong>24 trabajadores y delegados secuestrados</strong> en la planta de General Pacheco; 37 víctimas registradas en total.</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Compañeros del comedor de Ford.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dictadura.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Centro clandestino</div>
+              <h4>El quincho: centro de detención en la fábrica</h4>
+              <p>El quincho del centro recreativo de la empresa, dentro del predio fabril, funcionó como <strong>lugar de cautiverio, interrogatorio y tortura</strong>.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ford-fichas-ejecutivos.jpg'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Involucramiento directivo</div>
+              <h4>Participación de altos ejecutivos</h4>
+              <p>Participación directa de <strong>Pedro Muller, Héctor Francisco Sibilla, Guillermo Galárraga, Nicolás Courard</strong> en la planificación y ejecución de los secuestros.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ford-lista-hoja.jpg'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Aportes logísticos</div>
+              <h4>Listas, camionetas y raciones</h4>
+              <p>Entrega de <strong>listas con fotografías, legajos y domicilios</strong>; provisión de camionetas F-100 de la firma para los secuestros; financiamiento de las raciones diarias del personal militar de Campo de Mayo instalado en la planta.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/telegrama-ford.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Despido-secuestro</div>
+              <h4>Telegramas de despido a secuestrados</h4>
+              <p>Envío de telegramas de despido alegando «abandono de trabajo» a obreros que se encontraban <strong>secuestrados en centros clandestinos</strong>.</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Primer telegrama recibido por la mamá de Digiusti, firmado por la empresa, donde se intima al trabajador secuestrado y torturado presentarse a trabajar.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="img-carousel-nav-btn prev" onclick="carouselGo('ford',-1)" aria-label="Anterior">&#8592;</button>
+      <button class="img-carousel-nav-btn next" onclick="carouselGo('ford',1)" aria-label="Siguiente">&#8594;</button>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="ford-dots"></div>
+      </div>
+      <div class="img-carousel-hito" style="margin:0; border-radius:0 0 8px 8px;">
+        <div class="hito-label">Hito judicial</div>
+        <p>Condena penal histórica en 2018 a los exdirectivos Muller y Sibilla como partícipes necesarios de crímenes contra la humanidad; acuerdo reparatorio ante la CIDH en 2021.</p>
+      </div>
+    </div>
+
+    <!-- ========== 2. DÁLMINE-SIDERCA ========== -->
+    <div class="img-carousel-card" id="carousel-dalmine">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">1976</span>
+        <span class="carousel-header-title">Dálmine-Siderca (Grupo Techint, Campana)</span>
+        <span class="tag amber" style="margin-left:auto;">Siderurgia pesada</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="dalmine-track">
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-golpes.jpg'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Represión sistemática</div>
+              <h4>Golpes recurrentes sobre comisiones internas</h4>
+              <p>Marzo y diciembre de 1975, la <strong>«Noche de los Tubos»</strong> en septiembre de 1976, mediados de 1977 y octubre de 1979.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-club.jpg'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Lugar de detención</div>
+              <h4>El Club Dálmine: centro clandestino</h4>
+              <p>Predio deportivo de la empresa utilizado como <strong>lugar clandestino de cautiverio e interrogatorio</strong> tras el golpe.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-vigilancia.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Inteligencia privada</div>
+              <h4>La vigilancia privada en la fábrica I</h4>
+              <p>El jefe de seguridad <strong>Roberto Paulino Nicolini</strong> articuló un servicio de inteligencia propio, confeccionó fichas secretas y mantenía enlace directo con la DIPBA y el Área militar 400.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-vigilancia-2.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Inteligencia privada</div>
+              <h4>La vigilancia privada en la fábrica II</h4>
+              <p>Como empleado directo y como servicio de agencia de seguridad privada organizó un <strong>servicio de espionaje con órdenes de intervención</strong>.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-vigilancia-3.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Inteligencia privada</div>
+              <h4>La vigilancia privada en la fábrica III</h4>
+              <p>El servicio de información privado se expandió a <strong>otras fábricas, a toda la comunidad</strong> y se mantuvo activo en la transición democrática.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-salida-fabrica.jpeg'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Presencia directiva</div>
+              <h4>Jefes supervisando los secuestros</h4>
+              <p>El jefe de Relaciones Laborales (<strong>Mauriño</strong>) supervisó físicamente los secuestros en portería.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-comisaria-campana.jpg'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Financiamiento estatal</div>
+              <h4>La empresa pagó los calabozos</h4>
+              <p>La empresa financió las <strong>obras de remodelación de los calabozos</strong> de la Comisaría de Campana, que funcionó como centro clandestino de detención.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/dalmine-05.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Aprovechamiento económico</div>
+              <h4>Producción duplicada, plantel reducido a la mitad</h4>
+              <p>Tras erradicar las conquistas de insalubridad y la resistencia sindical, la empresa <strong>duplicó su producción y triplicó su productividad</strong> reduciendo el plantel obrero a la mitad.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="img-carousel-nav-btn prev" onclick="carouselGo('dalmine',-1)" aria-label="Anterior">&#8592;</button>
+      <button class="img-carousel-nav-btn next" onclick="carouselGo('dalmine',1)" aria-label="Siguiente">&#8594;</button>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="dalmine-dots"></div>
+      </div>
+    </div>
+
+    <!-- ========== 3. DIRECTIVA 504/77 ========== -->
+    <div class="img-carousel-card" id="carousel-directiva">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">1977</span>
+        <span class="carousel-header-title">Directiva del Ejército 504/77 — Anexo 3: «Operaciones en el ámbito industrial»</span>
+        <span class="tag" style="margin-left:auto;">Normativa militar</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="directiva-track">
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-01.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Directiva 504/77, Anexo III</div>
+              <h4>Las fábricas como frente de la «Lucha Contra la Subversión»</h4>
+              <p>Emitida en abril de 1977 por el Estado Mayor del Ejército (firmada por <strong>Viola y Videla</strong>), declaró la represión en las plantas fabriles como prioridad táctica de la «Lucha Contra la Subversión».</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-02.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Fuerzas amigas</div>
+              <h4>Empresarios consustanciados como fuente de inteligencia</h4>
+              <p>Caracterizó como <strong>«fuerzas amigas»</strong> indispensables para proveer inteligencia a las estructuras ministeriales, sindicatos intervenidos y empresarios consustanciados colaborando con el accionar represivo.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-03.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Tipología empresarial</div>
+              <h4>Colaboradores y no colaboradores</h4>
+              <p>La Directiva distingue <strong>distintas figuras empresariales</strong>: colaboradoras y no colaboradoras, estableciendo un gradiente de compromiso con el dispositivo represivo.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-04.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Inteligencia</div>
+              <h4>Selección de territorios, información productiva y extra-laboral</h4>
+              <p>La Directiva dispone la <strong>selección de territorios</strong> y la reunión de información productiva y extra-laboral como herramienta clave del dispositivo represivo en el ámbito industrial.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-10.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Registro zonal</div>
+              <h4>Lista negra de despedidos por «antecedentes subversivos»</h4>
+              <p>Dispuso la creación de un <strong>registro zonal de personas despedidas por «antecedentes subversivos»</strong>, estableciendo la obligación empresarial de consultar a las autoridades militares antes de incorporar a cualquier operario.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-10.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Modus operandi</div>
+              <h4>Detenciones veladas fuera de las plantas</h4>
+              <p>Ordenó reemplazar los secuestros vistosos dentro de las fábricas por <strong>detenciones simultáneas y veladas fuera de las plantas</strong> (en los trayectos o en los domicilios) para no alterar el ritmo productivo.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-text" style="padding-bottom:0.5rem;">
+              <div class="img-carousel-slide-tag">Normalización</div>
+              <h4>Canales de representación y comunicación</h4>
+              <p>La Directiva trata sobre la <strong>normalización</strong> y la necesidad de la dictadura de tener canales de representación y comunicación dentro de las fábricas.</p>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:0.5rem; padding:0 2.5rem 1.5rem;">
+              <img src="img/informe-ejercito-05.png" style="width:100%; object-fit:contain; background:var(--surface-2); border-radius:4px; border:1px solid var(--rule);" alt="Informe Ejército 05">
+              <img src="img/informe-ejercito-06.png" style="width:100%; object-fit:contain; background:var(--surface-2); border-radius:4px; border:1px solid var(--rule);" alt="Informe Ejército 06">
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-07.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Depuración</div>
+              <h4>Una depuración amplia, no limitada a las guerrillas</h4>
+              <p>Se buscaba una <strong>depuración amplia</strong>, no limitada a la presencia de organizaciones armadas o guerrillas, sino extendida a toda forma de organización y resistencia obrera.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-08.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Inteligencia</div>
+              <h4>Cuidado en la reunión de información entre sindicalistas y empresarios</h4>
+              <p>La Directiva prescribe <strong>extremar el cuidado</strong> en la reunión de información entre sindicalistas y empresarios, regulando los canales de intelligence dentro del ámbito fabril.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/informe-ejercito-11.png'); background-size:contain; background-color:var(--surface-2);"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Marco legal</div>
+              <h4>La Directiva completa anteriores e instrumentos de limitación de derechos</h4>
+              <p>La Directiva 504/77 venía a <strong>completar otras directivas anteriores</strong> y se articulaba con los instrumentos legales de limitación de derechos implementados por la dictadura.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="img-carousel-nav-btn prev" onclick="carouselGo('directiva',-1)" aria-label="Anterior">&#8592;</button>
+      <button class="img-carousel-nav-btn next" onclick="carouselGo('directiva',1)" aria-label="Siguiente">&#8594;</button>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="directiva-dots"></div>
+      </div>
+    </div>
+
+    <!-- ========== 4. MINISTERIO DE TRABAJO ========== -->
+    <div class="img-carousel-card" id="carousel-ministerio">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">Archivo AGN</span>
+        <span class="carousel-header-title">Ministerio de Trabajo: expedientes generales (1974–1976)</span>
+        <span class="tag" style="margin-left:auto;">~1000 expedientes relevados</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="ministerio-track">
+
+          <!-- Slide 1: Presentación del archivo -->
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ministerio-12-octubre.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">La fuente</div>
+              <h4>Los Expedientes Generales del Ministerio de Trabajo</h4>
+              <p>El Archivo Intermedio del AGN conserva casi <strong>1000 expedientes generales</strong> del Ministerio de Trabajo, organizados en cajas numeradas. Cada expediente registra denuncias, audiencias de conciliación, intimaciones y resoluciones. Las empresas denunciaban paros; los sindicatos denunciaban despidos, persecución y condiciones; los trabajadores reclamaban individualmente.</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Portada de expediente, Caja 14.</p>
+            </div>
+          </div>
+
+          <!-- Slide 2: Estructura del Ministerio -->
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ministerio-bedial.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Estructura</div>
+              <h4>Las direcciones que recibían las denuncias</h4>
+              <p>Las denuncias se canalizaban por la <strong>Dirección Nacional de Relaciones del Trabajo</strong>, con Departamentos numerados de Relaciones Laborales; la <strong>Dirección Nacional de Policía del Trabajo</strong>; la <strong>Dirección Nacional de Asociaciones Profesionales</strong>; y las <strong>Delegaciones Regionales</strong>. Esta estructura era la que articulaba norma y represión.</p>
+            </div>
+          </div>
+
+          <!-- Slide 3: Denuncia empresarial de paro -->
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ministerio-ford-expediente.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Denuncia patronal</div>
+              <h4>Empresas denunciando «paros ilegales»</h4>
+              <p><strong>Empresas automotrices</strong> (Expte. 611920, 1976): Ford, Chrysler, Citroën y GM denuncian conjuntamente la situación de conflictividad laboral. <strong>Chrysler Fevre Argentina</strong> (Expte. 602779, oct. 1975): denuncia que un delegado paró un sector cinco minutos y «agredió de palabra a un superior», pidiendo archivo sin presencia obrera. <strong>Guerreño SA</strong> (Expte. 604998, dic. 1975): denuncia «acción directa» de supervisores, se cierra porque el gerente afirma que «la situación es absolutamente normal».</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Expediente empresas automotrices, Caja 35.</p>
+            </div>
+          </div>
+
+          <!-- Slide 4: Despidos masivos y persecución -->
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ministerio-epsilon.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Persecución gremial</div>
+              <h4>Despidos masivos y persecución dentro de la planta</h4>
+              <p><strong>CIBA-Geigy</strong> (Expte. 595767, ago. 1975): despido masivo de 50 compañeros, calificado por el sindicato como actitud «conducente a crear el caos social». <strong>PIMASA</strong> (Expte. 600213, 1975): la empresa denuncia un paro, pero hay <strong>persecución gremial dentro de la planta</strong>. <strong>UADE</strong> (Expte. 604659, dic. 1975): despido del delegado Rosa, la rectoría pide declarar ilegal el paro y aplicar la ley 14.786.</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Expediente Epsilon, Caja 15.</p>
+            </div>
+          </div>
+
+          <!-- Slide 5: Empresas cuestionando elecciones de delegados post-golpe -->
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ministerio-cunnington.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Post-golpe</div>
+              <h4>«¿Hicimos bien en impedir las elecciones?»</h4>
+              <p>En <strong>abril de 1976</strong>, semanas después del golpe, <strong>Cunnington Sigisa</strong> (Expte. 611807) y <strong>Soda Montero</strong> (Expte. 611806) consultan al Ministerio si «hicieron bien en no permitir la elección de delegados a razón del Decreto 9 de la Junta Militar». El Ministerio <strong>responde que hicieron mal</strong>: las elecciones deben realizarse. Estas consultas documentan la <strong>iniciativa empresarial</strong> para coartar la representación gremial.</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Expediente Cunnington Sigisa, Caja 48.</p>
+            </div>
+          </div>
+
+          <!-- Slide 6: Amenazas, intimidación, violencia -->
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ministerio-ceramista-amenaza.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Amenazas</div>
+              <h4>Amenazas de muerte y bandas armadas</h4>
+              <p><strong>Sindicato Ceramista</strong> (Expte. 601141): denuncia amenaza de muerte al secretario general. <strong>ACA</strong> (Expte. 1975): César Carman denuncia <strong>hechos intimidatorios por bandas armadas</strong>. <strong>FADep</strong> (Caja 107, Tigre): trabajadores denuncian violencia empresarial con intervención policial. <strong>Choferes</strong> (Expte. 603357): amenazas de personal extraño que pone en peligro la integridad física.</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Expediente Sindicato Ceramista, Caja 72.</p>
+            </div>
+          </div>
+
+          <!-- Slide 7: Arresto de delegados y archivamiento post-golpe -->
+          <div class="img-carousel-slide">
+            <div class="img-carousel-slide-img" style="background-image:url('img/ministerio-fadep-tigre.png');"></div>
+            <div class="img-carousel-slide-text">
+              <div class="img-carousel-slide-tag">Legalidad represiva</div>
+              <h4>De las audiencias al silencio forzado</h4>
+              <p><strong>Epsilon</strong> (Caja 14, 1974): la empresa denuncia delegados ante la policía; son arrestados por la seccional 40, la UTA para hasta su liberación. <strong>Astilleros Río Santiago</strong> (Expte. 140429, nov. 1975): asamblea extraordinaria por el secuestro de Méndez Paz, De Charras y Marotte. Tras el golpe, <strong>ATE denuncia convenios de YCF e IME</strong>, pero se archivan en virtud del <strong>Decreto 13 del 26 de marzo de 1976</strong>: la nueva legalidad cierra hasta la possibility de reclamar.</p>
+              <p style="font-size:0.78rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Expediente FADep, Caja 107 (Tigre).</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="img-carousel-nav-btn prev" onclick="carouselGo('ministerio',-1)" aria-label="Anterior">&#8592;</button>
+      <button class="img-carousel-nav-btn next" onclick="carouselGo('ministerio',1)" aria-label="Siguiente">&#8594;</button>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="ministerio-dots"></div>
+      </div>
+      <div class="img-carousel-hito" style="margin:0; border-radius:0 0 8px 8px;">
+        <div class="hito-label">Valor historiográfico</div>
+        <p>Los expedientes del Ministerio de Trabajo constituyen un archivo serial de la conflictividad laboral que permite reconstruir la <strong>articulación entre queja patronal, normativa laboral y respuesta represiva</strong>, antes, durante y después del golpe de 1976.</p>
+      </div>
+    </div>
+
+    <!-- PARADOJA -->
+    <div class="paradoja-box">
+      <div class="paradoja-label">Un campo limitado</div>
+      <div class="img-carousel-card" id="carousel-paradoja" style="margin-top:1.5rem;">
+        <div class="img-carousel-viewport">
+          <div class="img-carousel-track" id="paradoja-track">
+
+            <div class="img-carousel-slide">
+              <div class="img-carousel-slide-img" style="background-image:url('img/informe-tomo-ii.png'); background-size:contain; background-color:var(--surface-2);"></div>
+              <div class="img-carousel-slide-text">
+                <div class="img-carousel-slide-tag">Evidencia empírica</div>
+                <h4>Actores empresariales con autonomía e iniciativa</h4>
+                <p>Al examinar el período dictatorial, resultaba innegable el papel destacado de los actores empresariales, quienes actuaron con notable autonomía e iniciativa propia o en estrecha sinergia con el aparato estatal represivo. El golpe de 1976 tuvo objetivos económicos y laborales de primer orden. La clase trabajadora argentina —«esa anomalía argentina», al decir de Adolfo Gilly— constituía uno de los objetivos prioritarios del dispositivo represivo.</p>
+                <p style="margin-top:1rem;">Sin embargo, esta densa evidencia empírica no hizo de esta dimensión de la acción empresarial un problema analítico particular. A lo sumo se llegó a formular la caracterización de la dictadura como «cívico-militar», etiqueta desestimada sin mayor discusión.</p>
+              </div>
+            </div>
+
+            <div class="img-carousel-slide">
+              <div class="img-carousel-slide-img" style="background-image:url('img/informe-tomo-ii.png'); background-size:contain; background-color:var(--surface-2);"></div>
+              <div class="img-carousel-slide-text">
+                <div class="img-carousel-slide-tag">La paradoja</div>
+                <h4>Un vacío conceptual</h4>
+                <p style="font-weight:600; color:var(--text);">Paradójicamente, mientras la historiografía multiplicaba sus herramientas para estudiar la violencia en sus más diversas manifestaciones —violencia política, represiva, guerrillera, estatal, de abajo, de izquierda, de derecha, paraestatal—, una conceptualización para dar cuenta de esta forma de proceder de los empresarios resultaba esquiva.</p>
+                <p style="margin-top:1rem;">En el informe <em>Responsabilidad Empresarial en Delitos de Lesa Humanidad</em> avanzamos con dos nociones: <strong style="color:var(--accent);">«Responsabilidad»</strong> en lugar de «Complicidad» y <strong style="color:var(--accent);">«Prácticas empresariales represivas»</strong>.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <button class="img-carousel-nav-btn prev" onclick="carouselGo('paradoja',-1)" aria-label="Anterior">&#8592;</button>
+        <button class="img-carousel-nav-btn next" onclick="carouselGo('paradoja',1)" aria-label="Siguiente">&#8594;</button>
+        <div class="img-carousel-footer">
+          <div class="img-carousel-dots" id="paradoja-dots"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 1.3 SISTEMATIZACIÓN POS-MASACRE                              -->
+<!-- ============================================================ -->
+<section class="section" id="sistematizacion">
+  <div class="section-body">
+
+    <h2 class="section-num">Regreso a La Forestal: otras formas de la violencia</h2>
+
+    <p>Al regresar al estudio de La Forestal para analizar el período posterior a la masacre de 1921, el concepto de violencia empresarial se amplió significativamente. En esta etapa, La Forestal desplegó su «programa de reformas» bajo la lógica del <strong>paternalismo industrial</strong> (<em>in loco parentis</em>), pretendiendo erigirse como un «padre proveedor» e instalando la imagen hegemónica de una «obra de civilización y cultura».</p>
+
+    <div style="display:flex; gap:1rem; margin:1.5rem 0;">
+      <img src="img/forestal-prometeo-03.jpg" style="width:50%; border-radius:6px; border:1px solid var(--rule); object-fit:cover;" alt="La Forestal - Paternalismo industrial">
+      <img src="img/forestal-978987816561.JPG" style="width:50%; border-radius:6px; border:1px solid var(--rule); object-fit:cover;" alt="La Forestal - Obra de civilización">
+    </div>
+
+    <p>Detrás de este fenómeno paternalista se identificó un abanico complejo de formas de violencia empresarial que actuaban de manera continua y articulada:</p>
+
+    <div class="img-carousel-card" id="carousel-forestal-tipos" style="margin:1.5rem 0;">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">Pos-masacre</span>
+        <span class="carousel-header-title">Otras formas de la violencia empresarial</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="forestal-tipos-track">
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-img" style="background-image:url('img/forestal-actas2.png'); background-size:contain; background-color:var(--surface-2); min-height:320px;"></div>
+            <div class="img-carousel-slide-text" style="padding:0.8rem 1.2rem;">
+              <div class="img-carousel-slide-tag">1 — Del trabajo</div>
+              <h4 style="font-size:1.1rem; margin-bottom:0.4rem;">Violencia laboral</h4>
+              <p style="font-size:0.82rem; line-height:1.45; margin:0;">El desgaste sistemático y desmesurado de los cuerpos obreros en obrajes y fábricas. Insalubridad extrema en secciones como aserrineras y evaporación (polvo de aserrín, tuberculosis, anemia, anquilostomiasis). Extensión de jornadas, aceleración de ritmos y accidentes laborales recurrentes.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-img" style="background-image:url('img/forestal-violencia-represiva.png'); background-size:contain; background-color:var(--surface-2); min-height:320px;"></div>
+            <div class="img-carousel-slide-text" style="padding:0.8rem 1.2rem;">
+              <div class="img-carousel-slide-tag">2 — Coerción</div>
+              <h4 style="font-size:1.1rem; margin-bottom:0.4rem;">Violencia represiva</h4>
+              <p style="font-size:0.82rem; line-height:1.45; margin:0;">Uso permanente de coerción física e intimidación directa: espionaje privado, agresiones, persecución antisindical y represión policial/parapolicial. Matanza en el club social de Villa Ana (1928), resistencia armada patronal frente a la refundación sindical comunista de 1936 y asesinato del líder radical Rogelio Lamazón (1940). «Listas negras» y boicot empresarial como sentencia de <strong>muerte civil</strong>.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-img" style="background-image:url('img/forestal-violencia-silente.png'); background-size:contain; background-color:var(--surface-2); min-height:320px;"></div>
+            <div class="img-carousel-slide-text" style="padding:0.8rem 1.2rem;">
+              <div class="img-carousel-slide-tag">3 — Invisible</div>
+              <h4 style="font-size:1.1rem; margin-bottom:0.4rem;">Violencia silente</h4>
+              <p style="font-size:0.82rem; line-height:1.45; margin:0;">«Delito de cuello blanco» (Sutherland) y «delito económico-político» (Naucke): evasiones fiscales masivas, fraudes y violaciones a la legalidad. Política de <strong>«tierra arrasada»</strong> al momento de la deslocalización/salida a África (décadas de 1950 y 1960): levantamiento de vías férreas, corte de agua potable, demolición de casillas. <strong>Violencia ecológica/ambiental</strong>: devastación del bosque nativo de quebracho colorado, incluyendo el «degüello» de árboles jóvenes.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-img" style="background-image:url('img/forestal-africa.png'); background-size:contain; background-color:var(--surface-2); min-height:320px;"></div>
+            <div class="img-carousel-slide-text" style="padding:0.8rem 1.2rem;">
+              <div class="img-carousel-slide-tag">4 — Estructural</div>
+              <h4 style="font-size:1.1rem; margin-bottom:0.4rem;">Dominio latifundista y monopolio</h4>
+              <p style="font-size:0.82rem; line-height:1.45; margin:0;">Dominio latifundista sobre más de dos millones de hectáreas («vandalismo económico») y monopolio territorial que bloqueó el desarrollo agrícola-ganadero autónomo. Monopolio del mercado de trabajo y abastecimiento mediante fichas, vales y economatos que ataban la subsistencia obrera al enclave corporativo.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-img" style="background-image:url('img/forestal-violencia-cultural.png'); background-size:contain; background-color:var(--surface-2); min-height:320px;"></div>
+            <div class="img-carousel-slide-text" style="padding:0.8rem 1.2rem;">
+              <div class="img-carousel-slide-tag">5 — Normalización</div>
+              <h4 style="font-size:1.1rem; margin-bottom:0.4rem;">Violencia cultural</h4>
+              <p style="font-size:0.82rem; line-height:1.45; margin:0;">Proceso de interiorización del miedo a la desocupación, trazado de fronteras sociales/laborales, estigmatización e inculcación de un pensamiento unidimensional. La dialéctica del consentimiento: forzoso (coacción económica / resignación) vs activo (no violencia).</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="img-carousel-nav-btn prev" onclick="carouselGo('forestal-tipos',-1)" aria-label="Anterior">&#8592;</button>
+      <button class="img-carousel-nav-btn next" onclick="carouselGo('forestal-tipos',1)" aria-label="Siguiente">&#8594;</button>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="forestal-tipos-dots"></div>
+      </div>
+    </div>
+
+    <div class="pull">
+      <p>La violencia empresarial se reveló como un fenómeno que excede la represión física directa, abarcando modulaciones laborales, silentes, ecológicas y estructurales inseparables del proceso de acumulación y control social.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 1.4 RECORRIDO LATINOAMERICANO                                -->
+<!-- ============================================================ -->
+<section class="section" id="recorrido-latam">
+  <div class="section-body">
+
+    <h2 class="section-num">Recorrido latinoamericano</h2>
+
+    <p>Esta exploración de la violencia empresarial la estamos realizando a través de casos latinoamericanos ya estudiados a lo largo del siglo XX.</p>
+
+    <div style="display:flex; gap:1rem; margin:1.5rem 0; align-items:flex-start;">
+      <div style="flex:1; text-align:center;">
+        <img src="img/putumayo.png" style="width:100%; height:280px; border-radius:6px; border:1px solid var(--rule); object-fit:cover;" alt="Putumayo">
+        <p style="font-size:0.75rem; color:var(--muted); margin-top:0.4rem;">Putumayo, Perú. Plantaciones del caucho, 1900</p>
+      </div>
+      <div style="flex:1; text-align:center;">
+        <img src="img/amazonas.png" style="width:100%; height:280px; border-radius:6px; border:1px solid var(--rule); object-fit:cover;" alt="Amazonas">
+        <p style="font-size:0.75rem; color:var(--muted); margin-top:0.4rem;">Pará, Brasil. Hacienda ganadera, 1970</p>
+      </div>
+      <div style="flex:1; text-align:center;">
+        <img src="img/chiquita.png" style="width:100%; height:280px; border-radius:6px; border:1px solid var(--rule); object-fit:cover;" alt="Chiquita Brands">
+        <p style="font-size:0.75rem; color:var(--muted); margin-top:0.4rem;">Urabá, Colombia. Haciendas bananeras, 1990</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  </div><!-- .toc-content -->
+</div><!-- .split-toc -->
+</div><!-- .split-toc-wrap -->
+
+<!-- ==================== SCRIPTS ==================== -->
+<script>
+// Progress bar
+const progress = document.getElementById('progress');
+function updateProgress() {
+  const scrollTop = window.scrollY;
+  const scrollHeight = document.documentElement.scrollHeight;
+  const clientHeight = window.innerHeight;
+  const pct = (scrollTop / (scrollHeight - clientHeight)) * 100;
+  progress.style.width = Math.min(pct, 100) + '%';
+}
+window.addEventListener('scroll', updateProgress, { passive: true });
+
+// Nav background
+const nav = document.getElementById('nav');
+function updateNavBg() {
+  const sectionCovers = document.querySelectorAll('.section-cover');
+  const navH = nav.offsetHeight;
+  let overSection = false;
+  sectionCovers.forEach(sc => {
+    const r = sc.getBoundingClientRect();
+    if (r.top < navH && r.bottom > 0) overSection = true;
+  });
+  nav.classList.toggle('over-section', overSection);
+}
+window.addEventListener('scroll', updateNavBg, { passive: true });
+updateNavBg();
+
+// Fade-in observer
+const fadeEls = document.querySelectorAll('.fade-in');
+if (fadeEls.length) {
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
+}
+
+// Sticky TOC active tracking
+const tocLinks = document.querySelectorAll('.toc-section-link');
+const tocSections = document.querySelectorAll('.toc-content .section');
+function updateToc() {
+  let current = '';
+  tocSections.forEach(s => {
+    const r = s.getBoundingClientRect();
+    if (r.top <= 200) current = s.id;
+  });
+  tocLinks.forEach(l => {
+    l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+  });
+}
+window.addEventListener('scroll', updateToc, { passive: true });
+updateToc();
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// Theme toggle
+function toggleTheme() {
+  const root = document.documentElement;
+  const current = root.getAttribute('data-theme');
+  const btn = document.getElementById('themeBtn');
+  if (current === 'dark') { root.removeAttribute('data-theme'); if (btn) btn.innerHTML = '&#9728;'; }
+  else if (current === 'light') { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  else {
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) { root.setAttribute('data-theme', 'light'); if (btn) btn.innerHTML = '&#9728;'; }
+    else { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  }
+  try { localStorage.setItem('theme', root.getAttribute('data-theme') || 'system'); } catch(e) {}
+}
+(function() {
+  try {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
+    else if (saved === 'light') { document.documentElement.setAttribute('data-theme', 'light'); }
+    else { document.documentElement.removeAttribute('data-theme'); }
+  } catch(e) {}
+})();
+if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+  const btn = document.getElementById('themeBtn');
+  if (btn) btn.innerHTML = '&#9790;';
+}
+
+// === Violence carousel ===
+(function() {
+  const track = document.getElementById('violence-track');
+  const nodesContainer = document.getElementById('violence-nodes');
+  const progressBar = document.getElementById('violence-progress');
+  if (!track || !nodesContainer) return;
+
+  const slides = track.querySelectorAll('.violence-slide');
+  const total = slides.length;
+  let current = 0;
+
+  // Build timeline nodes
+  const labels = ['Explotación', 'Lockout', 'Asoc. Trabajo', 'Gendarmería', 'Torturas', 'Quema', 'Discurso', 'Prensa'];
+  for (let i = 0; i < total; i++) {
+    const node = document.createElement('div');
+    node.className = 'violence-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="violence-timeline-dot"></div><div class="violence-timeline-label">' + (labels[i] || '') + '</div>';
+    node.addEventListener('click', function() { violenceGoTo(i); });
+    nodesContainer.appendChild(node);
+  }
+
+  function violenceGoTo(idx) {
+    if (idx < 0) idx = total - 1;
+    if (idx >= total) idx = 0;
+    current = idx;
+    track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+    // Update nodes
+    const nodes = nodesContainer.querySelectorAll('.violence-timeline-node');
+    nodes.forEach(function(n, i) {
+      n.classList.remove('active', 'visited');
+      if (i === idx) n.classList.add('active');
+      else if (i < idx) n.classList.add('visited');
+    });
+    // Update progress
+    progressBar.style.width = ((idx / (total - 1)) * 100) + '%';
+  }
+
+  window.violenceGo = function(dir) { violenceGoTo(current + dir); };
+  window.violenceGoTo = violenceGoTo;
+
+  // Keyboard
+  document.addEventListener('keydown', function(e) {
+    const rect = document.getElementById('violence-carousel').getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); violenceGo(-1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); violenceGo(1); }
+    }
+  });
+
+  violenceGoTo(0);
+})();
+
+// === Image carousels (Ford, Dálmine, Directiva, Ministerio) ===
+(function() {
+  const carousels = ['ford', 'dalmine', 'directiva', 'ministerio', 'paradoja', 'forestal-tipos'];
+  const state = {};
+
+  carousels.forEach(function(name) {
+    var track = document.getElementById(name + '-track');
+    var dotsContainer = document.getElementById(name + '-dots');
+    if (!track || !dotsContainer) return;
+
+    var slides = track.querySelectorAll('.img-carousel-slide');
+    var total = slides.length;
+    if (total === 0) return;
+
+    state[name] = { current: 0, total: total };
+
+    // Build dots
+    for (var i = 0; i < total; i++) {
+      var dot = document.createElement('button');
+      dot.className = 'img-carousel-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+      dot.dataset.name = name;
+      dot.dataset.idx = i;
+      dot.addEventListener('click', function() {
+        imgCarouselGo(this.dataset.name, parseInt(this.dataset.idx));
+      });
+      dotsContainer.appendChild(dot);
+    }
+  });
+
+  window.carouselGo = function(name, dir) {
+    if (!state[name]) return;
+    var idx = state[name].current + dir;
+    if (idx < 0) idx = state[name].total - 1;
+    if (idx >= state[name].total) idx = 0;
+    imgCarouselGo(name, idx);
+  };
+
+  window.imgCarouselGo = function(name, idx) {
+    if (!state[name]) return;
+    state[name].current = idx;
+    var track = document.getElementById(name + '-track');
+    var dotsContainer = document.getElementById(name + '-dots');
+    if (track) track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+    if (dotsContainer) {
+      var dots = dotsContainer.querySelectorAll('.img-carousel-dot');
+      dots.forEach(function(d, i) { d.classList.toggle('active', i === idx); });
+    }
+  };
+
+  // Keyboard navigation for visible carousel
+  document.addEventListener('keydown', function(e) {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    carousels.forEach(function(name) {
+      var el = document.getElementById('carousel-' + name);
+      if (!el) return;
+      var rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom > 0 && rect.top > -100) {
+        e.preventDefault();
+        carouselGo(name, e.key === 'ArrowLeft' ? -1 : 1);
+      }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

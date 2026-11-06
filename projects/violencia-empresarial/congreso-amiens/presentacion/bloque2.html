@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es" class="spoke-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloque 2 — El concepto</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   SHARED STYLES
+   ============================================ */
+:root {
+  --ground: #16120F; --surface: #221D19; --surface-2: #2D2722;
+  --text: #DDD5C8; --text-dim: #A89B8A; --muted: #6E6256;
+  --accent: #A8412B; --accent-glow: rgba(168, 65, 43, 0.15);
+  --amber: #C48A3A; --amber-dim: rgba(196, 138, 58, 0.12);
+  --rule: #3A332D; --rule-light: rgba(58, 51, 45, 0.5);
+  --disp: 'Archivo Expanded', 'Archivo', sans-serif;
+  --body: 'Archivo', -apple-system, sans-serif;
+  --sans: 'Archivo', -apple-system, sans-serif;
+  --max-w: 1100px; --pad-x: clamp(1.5rem, 4vw, 3rem); --nav-h: 5rem;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground: #F5F0E8; --surface: #EDE6DB; --surface-2: #E3DACE;
+    --text: #2A221A; --text-dim: #6B5E4F; --muted: #9E9080;
+    --accent: #8F3220; --accent-glow: rgba(143, 50, 32, 0.08);
+    --amber: #A06E20; --amber-dim: rgba(160, 110, 32, 0.08);
+    --rule: #D4CABB; --rule-light: rgba(212, 202, 187, 0.6);
+  }
+}
+:root[data-theme="dark"] { --ground:#16120F; --surface:#221D19; --surface-2:#2D2722; --text:#DDD5C8; --text-dim:#A89B8A; --muted:#6E6256; --accent:#A8412B; --accent-glow:rgba(168,65,43,.15); --amber:#C48A3A; --amber-dim:rgba(196,138,58,.12); --rule:#3A332D; --rule-light:rgba(58,51,45,.5); }
+:root[data-theme="light"] { --ground:#F5F0E8; --surface:#EDE6DB; --surface-2:#E3DACE; --text:#2A221A; --text-dim:#6B5E4F; --muted:#9E9080; --accent:#8F3220; --accent-glow:rgba(143,50,32,.08); --amber:#A06E20; --amber-dim:rgba(160,110,32,.08); --rule:#D4CABB; --rule-light:rgba(212,202,187,.6); }
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html.spoke-page body{min-height:100vh;overflow-y:auto}
+body{font-family:var(--body);font-size:1.04rem;line-height:1.78;color:var(--text);background:var(--ground);-webkit-font-smoothing:antialiased;margin:0;border:0}
+::selection{background:var(--accent);color:#fff}
+.progress{position:fixed;top:0;left:0;height:3px;z-index:100;background:var(--accent);width:0%;transition:width .1s linear}
+.nav{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(22,18,15,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background .3s ease,backdrop-filter .3s ease}
+.nav.over-home,.nav.over-section{background:transparent;backdrop-filter:none}
+.nav.over-section .nav-links a,.nav.over-section .nav-brand,.nav.over-section .nav-mark,.nav.over-section .nav-t1,.nav.over-section .nav-t2{color:#fff}
+.nav.over-section .nav-mark{border-color:rgba(255,255,255,.5)}
+.nav.over-section .nav-links a::before{color:rgba(255,255,255,.3)}
+.nav.over-section .theme-toggle{color:#fff}
+@media(prefers-color-scheme:light){.nav{background:rgba(245,240,232,.9)}.nav.over-home,.nav.over-section{background:transparent;backdrop-filter:none}}
+:root[data-theme="light"] .nav{background:rgba(245,240,232,.9)}:root[data-theme="light"] .nav.over-home,:root[data-theme="light"] .nav.over-section{background:transparent;backdrop-filter:none}
+:root[data-theme="dark"] .nav{background:rgba(22,18,15,.85)}:root[data-theme="dark"] .nav.over-home,:root[data-theme="dark"] .nav.over-section{background:transparent;backdrop-filter:none}
+.nav-inner{margin:0 auto;padding:.6rem var(--pad-x);display:flex;justify-content:space-between;align-items:center}
+.nav-brand{color:var(--text);text-decoration:none;flex-shrink:0;display:flex;align-items:center;gap:.65rem}
+.nav-mark{display:grid;place-items:center;width:2.8rem;height:2.8rem;border:1.5px solid #5a5a5a;font-family:var(--disp);font-weight:800;font-size:.7rem;letter-spacing:-.5px;color:#3a3a3a;line-height:1;flex:none}
+.nav-label{display:flex;flex-direction:column;gap:.1rem}
+.nav-t1{font-family:var(--disp);font-weight:800;font-size:15px;letter-spacing:.01em;line-height:1;color:#3a3a3a}
+.nav-t2{font-size:11px;letter-spacing:.08em;font-weight:700;color:#4a4a4a;line-height:1;margin-top:5px}
+.nav-links{display:flex;align-items:center;gap:0}
+.nav-links a{font-family:var(--body);font-size:12.5px;text-transform:uppercase;letter-spacing:.15em;font-weight:700;color:#3a3a3a;text-decoration:none;padding:.4rem 0;transition:color .2s;white-space:nowrap}
+.nav-links a+a::before{content:'|';margin-right:1rem;margin-left:.5rem;color:var(--rule)}
+.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+.nav-right{display:flex;align-items:center;gap:.8rem;flex-shrink:0}
+.theme-toggle{background:none;border:1px solid var(--rule);border-radius:6px;color:var(--text-dim);cursor:pointer;padding:.3rem .5rem;font-size:.85rem;line-height:1;font-family:var(--body);flex-shrink:0}
+.theme-toggle:hover{color:var(--accent);border-color:var(--accent)}
+.grain-overlay{position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.05;mix-blend-mode:overlay}
+.grain-overlay svg{width:100%;height:100%}
+.section-cover{position:relative;height:100vh;display:flex;padding-top:var(--nav-h);margin-bottom:0;overflow:hidden;border:none}
+.section-cover-bg{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat}
+.section-cover-inner{position:relative;z-index:1;padding-top:30vh;padding-bottom:2rem;padding-left:var(--pad-x);padding-right:var(--pad-x);max-width:var(--max-w);margin:0 auto;width:100%}
+.section-cover .section-num{margin-bottom:0;color:#fff;font-size:clamp(2rem,4.6vw,3.7rem);line-height:1;letter-spacing:-.02em}
+.section{padding:0;min-height:100vh;scroll-margin-top:5rem;padding-top:4rem}
+.section-cover+.section{border-top:2px solid var(--rule);margin-top:0}
+.section-body{padding:3rem var(--pad-x) 5rem;max-width:var(--max-w);margin:0 auto}
+.section-label{font-family:var(--disp);font-size:15px;text-transform:uppercase;letter-spacing:.22em;font-weight:800;color:var(--accent);margin-bottom:.5rem}
+.section-num{font-family:var(--disp);font-weight:800;font-size:clamp(2.4rem,4vw,3.4rem);letter-spacing:-.012em;line-height:1.1;color:var(--text);margin-bottom:1.5rem}
+.section-intro{font-size:clamp(1.05rem,1.8vw,1.4rem);line-height:1.6;color:rgba(255,255,255,.85);max-width:none;margin-top:1.5rem}
+.section h3{font-family:var(--disp);font-weight:700;font-size:1.28rem;color:var(--text);margin-bottom:1rem;line-height:1.2}
+.section p{max-width:80ch;margin-bottom:1.2rem}
+.sidebar-card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:1.4rem;margin:2rem 0}
+.sidebar-card-label{font-family:var(--body);font-size:10.5px;text-transform:uppercase;letter-spacing:.22em;font-weight:700;color:var(--amber);margin-bottom:.6rem}
+.sidebar-card p{font-size:13px;line-height:1.62;color:var(--text-dim)}
+.cita{border-left:3px solid var(--amber);padding:.8rem 1.4rem;margin:1.5rem 0;background:rgba(180,140,60,.06);border-radius:0 4px 4px 0}
+.cita p{font-family:var(--body);font-weight:500;font-size:.95rem;line-height:1.55;color:var(--text)}
+.cita cite{display:block;margin-top:.5rem;font-family:var(--body);font-size:.8rem;color:var(--muted);font-weight:600;font-style:normal}
+.pull{border-left:3px solid var(--accent);padding-left:1.4rem;margin:2.5rem 0;max-width:44ch}
+.pull p{font-family:var(--disp);font-weight:700;font-size:clamp(1.4rem,2.2vw,1.85rem);line-height:1.32;color:var(--text);letter-spacing:-.012em}
+.pull cite{display:block;margin-top:.6rem;font-family:var(--body);font-size:10.5px;letter-spacing:.22em;color:var(--muted);font-weight:600;text-transform:uppercase}
+.tag{display:inline-block;font-family:var(--body);font-size:10px;text-transform:uppercase;letter-spacing:.18em;font-weight:700;padding:.2rem .55rem;border-radius:3px;background:var(--accent-glow);color:var(--accent);border:1px solid rgba(168,65,43,.2)}
+.tag.amber{background:var(--amber-dim);color:var(--amber);border-color:rgba(196,138,58,.2)}
+.badge{display:inline-block;font-family:var(--body);font-size:.6rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;padding:.15rem .45rem;border-radius:3px;border:1px solid transparent}
+.badge-accent{background:var(--accent-glow);color:var(--accent);border-color:rgba(168,65,43,.2)}
+.badge-amber{background:var(--amber-dim);color:var(--amber);border-color:rgba(196,138,58,.2)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+@media(max-width:768px){.two-col{grid-template-columns:1fr}}
+html.spoke-page::-webkit-scrollbar{width:6px}
+html.spoke-page::-webkit-scrollbar-thumb{background:var(--rule);border-radius:3px}
+html.spoke-page::-webkit-scrollbar-track{background:transparent}
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.fade-in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+@media(max-width:600px){.section-body{padding:2rem 1.2rem 3rem}.nav-links{display:none}}
+
+/* ============ PRESENTATION-SPECIFIC ============ */
+#bloque2{padding-top:0!important;margin-top:-4px!important;border-top:none!important;position:relative;z-index:1}
+#bloque2 .section-cover-bg{top:-4px!important;bottom:-4px!important}
+.section-cover+.section-cover{margin-top:0;border-top:none}
+.section-cover+*{background:var(--ground)}
+.section-cover+.split-toc,.section-cover+*>.split-toc:first-child{background:transparent}
+.split-toc-wrap{background:var(--ground);padding:6rem 0 0}
+.split-toc{display:grid;gap:2.5rem;grid-template-columns:180px 1fr;align-items:start;max-width:calc(var(--max-w) + 200px);margin:0 auto;padding:0 var(--pad-x)}
+.toc-section{position:sticky;top:6rem;border-right:1px solid var(--rule);padding-right:1.2rem;z-index:2;background:var(--ground)}
+.toc-section-link{display:block;font-family:var(--body);font-size:.88rem;color:var(--muted);text-decoration:none;padding:.4rem 0 .4rem .8rem;border-left:2px solid transparent;margin-left:-1px;transition:color .2s,border-color .2s;line-height:1.4}
+.toc-section-link:hover{color:var(--text)}
+.toc-section-link.active{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+.toc-content{min-width:0}
+.toc-content p{max-width:none}
+.toc-content .section{padding-top:2rem;min-height:auto}
+.toc-content .section-body{padding-top:1rem}
+@media(max-width:900px){.split-toc{grid-template-columns:1fr}.toc-section{display:none}}
+
+/* Concept card — for the 4 approaches to violence */
+.concept-grid{display:grid;gap:1.5rem;margin:2rem 0}
+.concept-item{display:grid;grid-template-columns:40px 1fr;gap:0 1rem;padding:1.4rem;background:var(--surface);border:1px solid var(--rule);border-radius:8px;align-items:start}
+.concept-num{font-family:var(--disp);font-weight:800;font-size:1.4rem;color:var(--accent);line-height:1;text-align:center;padding-top:.2rem}
+.concept-title{font-family:var(--disp);font-weight:700;font-size:1.05rem;color:var(--text);margin-bottom:.4rem;line-height:1.2}
+.concept-desc{font-size:.9rem;line-height:1.6;color:var(--text-dim);grid-column:2}
+.concept-author{font-size:.82rem;color:var(--muted);font-weight:600;margin-top:.3rem;grid-column:2}
+
+/* Camino cards — 3 theoretical paths */
+.camino-card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:1.6rem;margin:2rem 0;position:relative;overflow:hidden}
+.camino-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--amber)}
+.camino-num{font-family:var(--disp);font-weight:800;font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--amber);margin-bottom:.6rem}
+.camino-title{font-family:var(--disp);font-weight:700;font-size:1.2rem;color:var(--text);margin-bottom:1rem;line-height:1.2}
+.camino-card h4{font-family:var(--disp);font-weight:700;font-size:.95rem;color:var(--accent);margin:1.2rem 0 .4rem;line-height:1.2}
+.camino-card p{font-size:.9rem;line-height:1.6;color:var(--text-dim);margin-bottom:.6rem}
+.camino-card .author-ref{font-size:.82rem;color:var(--muted);font-style:italic}
+
+/* Galtung triangle */
+.galtung-triangle{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0}
+.galtung-item{text-align:center;padding:1.4rem;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+.galtung-icon{font-size:1.8rem;margin-bottom:.5rem;display:block}
+.galtung-item h4{font-family:var(--disp);font-weight:700;font-size:.95rem;color:var(--text);margin-bottom:.4rem;line-height:1.2}
+.galtung-item p{font-size:.82rem;line-height:1.55;color:var(--text-dim)}
+@media(max-width:768px){.galtung-triangle{grid-template-columns:1fr}}
+
+/* Tensión box */
+.tension-box{margin:2.5rem 0;padding:2rem;background:var(--surface);border:2px solid var(--amber);border-radius:8px;position:relative}
+.tension-box::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--amber);border-radius:8px 8px 0 0}
+.tension-label{font-family:var(--disp);font-weight:800;font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--amber);margin-bottom:.8rem}
+.tension-box p{font-size:1rem;line-height:1.7;color:var(--text);max-width:none}
+.tension-box .accent-text{color:var(--accent);font-weight:600}
+
+/* Image carousel */
+.img-carousel-card{position:relative;margin:2rem 0;border-radius:8px;overflow:hidden;border:1px solid var(--rule);background:var(--surface)}
+.img-carousel-card .carousel-header{padding:1.2rem 1.6rem;border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:1rem}
+.img-carousel-card .carousel-header-title{font-family:var(--disp);font-weight:700;font-size:1.15rem;color:var(--text);line-height:1.2}
+.img-carousel-card .carousel-header-tag{font-family:var(--body);font-size:.65rem;text-transform:uppercase;letter-spacing:.15em;font-weight:700;color:var(--amber)}
+.img-carousel-viewport{overflow:hidden}
+.img-carousel-track{display:flex;width:100%;transition:transform .5s ease}
+.img-carousel-slide{flex:0 0 100%;display:grid;grid-template-columns:1fr 1fr;min-height:380px}
+@media(max-width:768px){.img-carousel-slide{grid-template-columns:1fr;min-height:auto}}
+.img-carousel-slide-img{background-size:cover;background-position:center;background-repeat:no-repeat;min-height:280px;position:relative}
+.img-carousel-slide-img::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(22,18,15,.2),transparent)}
+.img-carousel-slide-text{display:flex;flex-direction:column;justify-content:center;padding:2rem 2.5rem}
+.img-carousel-slide-tag{font-family:var(--disp);font-weight:800;font-size:.7rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);margin-bottom:.7rem}
+.img-carousel-slide h4{font-family:var(--disp);font-weight:700;font-size:clamp(1.2rem,2vw,1.5rem);color:var(--text);margin-bottom:.8rem;line-height:1.2}
+.img-carousel-slide p{font-size:.95rem;line-height:1.65;color:var(--text-dim)}
+.img-carousel-slide strong{color:var(--text);font-weight:600}
+.img-carousel-nav-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(22,18,15,.7);color:var(--text);border:none;border-radius:50%;width:2.2rem;height:2.2rem;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;z-index:5;backdrop-filter:blur(4px);transition:background .2s}
+.img-carousel-nav-btn:hover{background:var(--accent)}
+.img-carousel-nav-btn.prev{left:.6rem}
+.img-carousel-nav-btn.next{right:.6rem}
+.img-carousel-dots{display:flex;gap:.4rem;margin-top:.5rem;justify-content:center}
+.img-carousel-dot{width:6px;height:6px;border-radius:50%;background:var(--rule);border:none;cursor:pointer;transition:background .2s,transform .2s;padding:0}
+.img-carousel-dot.active{background:var(--accent);transform:scale(1.4)}
+.img-carousel-footer{padding:.8rem 1.6rem;border-top:1px solid var(--rule);text-align:center}
+</style>
+</head>
+<body>
+
+<div class="grain-overlay" aria-hidden="true">
+  <svg><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <span class="nav-mark">VE</span>
+      <span class="nav-label">
+        <span class="nav-t1">Violencia Empresarial</span>
+        <span class="nav-t2">Amiens · 21–22 de octubre</span>
+      </span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="bloque1.html">La empiria</a>
+        <a href="bloque2.html" class="active">El concepto</a>
+        <a href="bloque3.html">Conclusiones</a>
+      </div>
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Cambiar tema">&#9728;</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== BLOQUE 2 — COVER ==================== -->
+<div class="section-cover" id="bloque2" style="padding-top:0 !important; margin-top:-4px !important; border-top:none;">
+  <div class="section-cover-bg" style="background-image:url('img/conceptual.png'); background-size:cover; background-position:center;" aria-hidden="true"></div>
+  <div class="section-cover-inner" style="padding-top:auto; padding-bottom:3rem; display:flex; flex-direction:column; justify-content:flex-end; min-height:calc(100vh - var(--nav-h)); background:linear-gradient(to top, rgba(18,14,26,0.85) 0%, rgba(18,14,26,0.4) 50%, transparent 100%);">
+    <span class="tag amber" style="margin-bottom:1rem;">Bloque 2</span>
+    <h1 class="section-num" style="font-size:clamp(2rem, 4.6vw, 3.7rem);">El concepto</h1>
+    <p class="section-intro" style="max-width:60ch;">Definir la violencia, desarmar las miradas disciplinares, de la «complicidad» a la «violencia empresarial»</p>
+    <div style="margin-top:2rem;">
+      <div style="font-family:var(--body); font-size:0.65rem; text-transform:uppercase; letter-spacing:0.2em; font-weight:700; color:rgba(255,255,255,0.7); margin-bottom:0.6rem;">En este bloque</div>
+      <a href="#definir" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.08);">¿Qué es la violencia?</a>
+      <a href="#caminos" style="display:block; font-family:var(--body); font-size:1.05rem; color:rgba(255,255,255,0.8); text-decoration:none; padding:0.3rem 0;">Campos disciplinares</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SPLIT TOC ==================== -->
+<div class="split-toc-wrap">
+<div class="split-toc">
+  <nav class="toc-section" id="toc-b2">
+    <a href="#definir" class="toc-section-link active">Definir la<br>violencia</a>
+    <a href="#caminos" class="toc-section-link">Campos<br>disciplinares</a>
+  </nav>
+  <div class="toc-content">
+
+<!-- ============================================================ -->
+<!-- 2.1 DEFINIR LA VIOLENCIA                                     -->
+<!-- ============================================================ -->
+<section class="section" id="definir">
+  <div class="section-body" style="padding-top:0;">
+
+    <h2 class="section-num">El primer escollo: definir qué es la violencia</h2>
+
+    <p>Para construir una definición operativa de la «violencia empresarial», se deben enfrentar dos problemas analíticos interconectados: el primero es de carácter general —<strong>definir qué es la violencia</strong> desnaturalizándola—; el segundo es específico —<strong>pensar esa caracterización adosada al sujeto empresario</strong>.</p>
+
+    <div class="img-carousel-card" id="carousel-definir" style="margin:1.5rem 0;">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">Definición</span>
+        <span class="carousel-header-title">Desnaturalizar la violencia</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="definir-track">
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">1 — Moral</div>
+              <h4 style="font-size:1.6rem;">Desmontar los preconceptos morales y la ilusión liberal</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">Siguiendo a Hobsbawm, es preciso descartar las lecturas morales de la «no-violencia» e impugnar la visión dicotómica del pensamiento liberal que contrapone una violencia física «mala y atrasada» a una no-violencia «buena y progresista». Como señalan Ansaldi y Alberto, se deben superar los juicios axiológicos para analizar las gradaciones y finalidades históricas de la violencia.</p>
+              <p style="font-size:0.85rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Eric Hobsbawm · Waldo Ansaldi y Mariana Alberto · Barrington Moore</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">2 — Intersubjetiva</div>
+              <h4 style="font-size:1.6rem;">La perspectiva intersubjetiva</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">Desde la violentología, Caviglia advierte que la violencia desafía las categorizaciones tradicionales (puede ser racional o gratuita, legítima o ilegítima). Sin embargo, aporta un criterio ontológico central: <strong>existe violencia cuando una conducta conlleva la negación de otra subjetividad</strong>. El foco se traslada al sujeto golpeado cuya voluntad y humanidad son vulneradas.</p>
+              <p style="font-size:0.85rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Franco Caviglia</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">3 — Política</div>
+              <h4 style="font-size:1.6rem;">La dimensión política y las disputas por el sentido</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">Crettiez recuerda que la palabra «violencia» es percibida como una noción «salvaje». Por ello, el Estado y las corporaciones prefieren utilizar términos políticamente neutros como «fuerza», «autoridad» o «coerción». <strong>Nombrar un acto como «violento» no es un dato neutro, sino el resultado de luchas de poder y disputas por la legitimidad.</strong></p>
+              <p style="font-size:0.85rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Xavier Crettiez</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">4 — Galtung</div>
+              <h4 style="font-size:1.6rem;">El triángulo de la violencia y la autorrealización humana</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">Galtung define la violencia como aquello que atenta contra la autorrealización humana y las necesidades básicas (materiales y no materiales). Propone el «triángulo de la violencia»: directa (evento visible, físico/psicológico), estructural (mecanismos institucionales de explotación y exclusión) y cultural (discursos y valores que legitiman y naturalizan las otras dos).</p>
+              <p style="font-size:0.85rem; color:var(--muted); margin-top:0.8rem; font-style:italic;">Johan Galtung</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="definir-dots"></div>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 2.2 LOS 3 CAMINOS TEÓRICOS                                   -->
+<!-- ============================================================ -->
+<section class="section" id="caminos">
+  <div class="section-body">
+
+    <h2 class="section-num">Miradas disciplinares: desarmar y rearmar</h2>
+
+    <p>El segundo escollo analítico consiste en adosar el atributo de la violencia al <strong>sujeto empresario</strong>, un actor social que el pensamiento hegemónico asocia a la racionalidad económica, la modernización o el progreso. Al explorar cómo distintas disciplinas y campos del saber han abordado (o eludido) la relación entre corporaciones y violencia, encontramos tres grandes itinerarios:</p>
+
+    <!-- PUNTO 1 — Carrusel -->
+    <div class="img-carousel-card" id="carousel-punto1" style="margin:1.5rem 0;">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">Punto 1</span>
+        <span class="carousel-header-title">Admisiones y Omisiones: Administración y Business School</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="punto1-track">
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">1</div>
+              <h4 style="font-size:1.6rem;">Escuelas de Negocios y Administración</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Agustín Reyes Ponce</span> aborda el mando y la disciplina dentro de la empresa, concibiendo las sanciones y castigos como métodos que «siempre serán necesarios en último término» para mantener el orden de la propiedad, aunque bajo el ropaje de la «administración moderna».</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">2</div>
+              <h4 style="font-size:1.6rem;">RSE clásica: Responsabilidad por contraste</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">La RSE en su forma clásica parte de la premisa de la <strong>responsabilidad voluntaria</strong>. Pero pensar en términos de «responsabilidad» denuncia de hecho la <strong>irresponsabilidad</strong>: si se apela a la conducta responsable es porque existe una conducta irresponsable que se busca contrastar. Hasta la fecha, los esquemas alternativos prominentes incluyen la ciudadanía corporativa, la gestión de <em>stakeholders</em>, la sostenibilidad, la creación de valor compartido, el capitalismo consciente, la gestión responsable y los negocios con propósito.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">3</div>
+              <h4 style="font-size:1.6rem;">Historic CSR: <em>harmful behaviour</em></h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Schrempf-Stirling, Palazzo y Phillips (2016), Janssen (2013), Mena et al. (2016)</span> — La Historic CSR desplaza el foco de la conducta responsable hacia el <strong>daño corporativo histórico</strong> (<em>harmful behaviour</em>): cómo las empresas gestionan —o eluden— su memoria tras violaciones graves a los derechos humanos, contraponiendo el «olvido instrumental» a la construcción de una cultura de memoria corporativa en la «era de la apología».</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="punto1-dots"></div>
+      </div>
+    </div>
+
+    <!-- PUNTO 2 — Carrusel -->
+    <div class="img-carousel-card" id="carousel-punto2" style="margin:1.5rem 0;">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">Punto 2</span>
+        <span class="carousel-header-title">Abogacía, litigio, criminología y complicidad empresarial</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="punto2-track">
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">1</div>
+              <h4 style="font-size:1.6rem;">Antecedentes de juzgamiento histórico</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">Desde los juicios económicos de Núremberg (casos Flick, IG Farben, Krupp, Roechling) hasta el litigio transnacional mediante el <em>Alien Tort Statute</em> (casos Unocal, Ford Werke, Chiquita Brands, Drummond, Kiobel, Daimler).</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">2</div>
+              <h4 style="font-size:1.6rem;">Doctrina penal de la Complicidad Empresarial</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Ramasastry (2015), Payne et al., CIJ (2008), Nieto Martín (2020)</span> — Tres modalidades: complicidad directa (ayuda o facilitación intencional), complicidad indirecta o por beneficio (aprovechamiento económico del crimen) y complicidad por omisión/silencio.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">3</div>
+              <h4 style="font-size:1.6rem;">Business and Human Rights (BHR)</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Wettstein (2020), Deva (2020), Ramasastry (2015), Principios Rectores de Ruggie (2011)</span> — Critican la insuficiencia de la voluntariedad de la RSE y promueven marcos normativos públicos y vinculantes (<em>binding accountability</em>) frente a los abusos corporativos.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">4</div>
+              <h4 style="font-size:1.6rem;">Invisibilidad de lo económico en la Justicia Transicional</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Zinaida Miller (2008)</span> denuncia la ceguera histórica de la justicia transicional, sesgada por un legalismo enfocado casi exclusivamente en la violencia estatal. <span class="author-ref">Eduardo Saad-Diniz (2020)</span> postula la necesidad de una <strong>Justicia Transicional Corporativa</strong>.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">5</div>
+              <h4 style="font-size:1.6rem;">Redes de Abogacía Transnacional (TANs)</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Grosescu (2019), Payne et al. (2020)</span> — El dinamismo judicial más fértil no proviene del Norte Global, sino del activismo estratégico en el Sur Global (Argentina, Colombia, Brasil).</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="punto2-dots"></div>
+      </div>
+    </div>
+
+    <!-- PUNTO 3 — Carrusel -->
+    <div class="img-carousel-card" id="carousel-punto3" style="margin:1.5rem 0;">
+      <div class="carousel-header">
+        <span class="carousel-header-tag">Punto 3</span>
+        <span class="carousel-header-title">Historiografía, marxismo y sociología del trabajo y del poder</span>
+      </div>
+      <div class="img-carousel-viewport">
+        <div class="img-carousel-track" id="punto3-track">
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">1</div>
+              <h4 style="font-size:1.6rem;">Potencia económica y violencia de clase</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Barrington Moore</span> conceptualiza la violencia de los poderosos como la más antigua y persistente. <span class="author-ref">Nicolás Iñigo Carrera</span> formula la noción de <strong>«la violencia como potencia económica»</strong>, demostrando que el despojo físico opera como fuerza productiva directa para acelerar la acumulación. <span class="author-ref">David Harvey</span> aporta el concepto de <strong>«acumulación por desposesión»</strong>: mecanismos de expoliación y mercantilización forzada que remiten a formas de violencia inherentes al propio proceso de acumulación capitalista.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">2</div>
+              <h4 style="font-size:1.6rem;">Coacción económica y extra-económica</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Joachim Hirsch</span> ofrece una clave para entender por qué esta violencia resulta tan difícil de nombrar. En el capitalismo, la explotación no se apoya en la fuerza directa del empresario, sino en un intercambio de apariencia equivalente en el mercado. La coacción física se concentra en una instancia separada, el Estado, y el mercado ejerce su propia violencia silenciosa. Pero esa separación entre economía y política no es automática ni definitiva. Cuando el conflicto de clase se intensifica, las clases dominantes tienden a una <strong>reprivatización de la violencia coercitiva física</strong>.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">3</div>
+              <h4 style="font-size:1.6rem;">La tradición del despotismo</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">Con Gramsci como antecedente común, la primera tradición se concentró en el despotismo. <span class="author-ref">Adolfo Gilly</span> define la ofensiva patronal como «la puesta en libertad sin mediaciones del despotismo industrial»; <span class="author-ref">De Gaudemar</span> analiza los ciclos disciplinarios, de la fábrica-fortaleza a la fábrica-ciudad; y <span class="author-ref">Almeida, Nunes y Oliveira</span> distinguen la violencia <em>en</em> el trabajo de la <strong>violencia <em>del</em> o <em>para</em> el trabajo</strong>, organizada fuera del taller.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">4</div>
+              <h4 style="font-size:1.6rem;">La tradición de la hegemonía</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">La segunda tradición se orientó hacia la hegemonía. Desde <span class="author-ref">Zapata y Neiburg</span> hasta <span class="author-ref">Sierra Álvarez</span>, que analiza el <strong>paternalismo despótico y autoritario</strong>; <span class="author-ref">Ángela Vergara</span>, que observa las dinámicas de la violencia inherentes a estas formas de control; y <span class="author-ref">Julia Soul, Hernán Palermo</span> sobre hegemonía empresarial, privilegiaron el análisis del consentimiento antes que el de la violencia.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">5</div>
+              <h4 style="font-size:1.6rem;">La tradición del «paternalismo industrial»</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;">Los estudios de enclave industrial, <em>company towns</em> y paternalismo se orientaron a pensar las modalidades alternativas de relaciones laborales y sociales verticales, que oscilan entre observar sus formas despóticas o violentas (<span class="author-ref">Sierra Álvarez, Vergara</span>) o consensuales (<span class="author-ref">Neiburg, Vergara</span>).</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">6</div>
+              <h4 style="font-size:1.6rem;">Richard Hyman: de la violencia al consentimiento</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Richard Hyman</span>, desde la sociología industrial marxista, piensa las relaciones industriales como procesos de control. El contrato encubre una asimetría: el empresario compra capacidad de trabajo y necesita mandar para convertirla en producción. Entre ese mando y la organización obrera hay una «frontera del control», y cuando los trabajadores la empujan aparece un repertorio de respuestas patronales: listas negras, desalojos, presión sobre comerciantes, espionaje. Pero Hyman tampoco lee la calma como consentimiento libre: la ve como resultado de la coacción estructural del mercado y de mecanismos de legitimación que presentan la desigualdad como natural.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">7</div>
+              <h4 style="font-size:1.6rem;">Michael Burawoy: del consentimiento a la coerción</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto;"><span class="author-ref">Michael Burawoy</span> hace el recorrido inverso. En <em>Manufacturing Consent</em> (1979), sostiene que el consentimiento había desplazado al despotismo. En <em>The Politics of Production</em> (1985), formula el <strong>«despotismo hegemónico»</strong>, donde se consiente la coacción bajo la amenaza de la movilidad del capital. Con <span class="author-ref">Erik Olin Wright</span> (1990), discute coerción y consentimiento. Y en 2012 reconoce que había subestimado el despotismo del capitalismo competitivo. <span class="author-ref">Beverly Silver</span> sobre la «solución espacial» ayuda a pensar cómo la movilidad del capital funciona como mecanismo de disciplinamiento.</p>
+            </div>
+          </div>
+
+          <div class="img-carousel-slide" style="grid-template-columns:1fr; min-height:auto;">
+            <div class="img-carousel-slide-text" style="justify-content:center; align-items:center; text-align:center; padding:3rem 4rem;">
+              <div class="img-carousel-slide-tag">8</div>
+              <h4 style="font-size:1.6rem;">El cruce: donde ubico la violencia empresarial</h4>
+              <p style="font-size:1.15rem; line-height:1.6; max-width:60ch; margin:0 auto; font-weight:600; color:var(--text);">Uno parte de la violencia y llega al consentimiento; el otro parte del consentimiento y vuelve a la coerción. En ese cruce es donde ubico la violencia empresarial.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="img-carousel-footer">
+        <div class="img-carousel-dots" id="punto3-dots"></div>
+      </div>
+    </div>
+
+    <div class="pull">
+      <p>El desafío era acercarse a un concepto complejo de violencia, para pensar luego las maneras en que desde distintas disciplinas y campos se habían referido a este fenómeno, buscando caracterizar las estrategias y prácticas específicas de un actor, el corporativo, tanto en sus iniciativas hegemónicas (+consenso) como en la de dominio puro (coerción), pero también buscando entender que las formas de dominio puro o violencia no se limitan a la violencia física abierta o extrema.</p>
+    </div>
+
+  </div>
+</section>
+
+  </div><!-- .toc-content -->
+</div><!-- .split-toc -->
+</div><!-- .split-toc-wrap -->
+
+<!-- ==================== SCRIPTS ==================== -->
+<script>
+const progress = document.getElementById('progress');
+function updateProgress() {
+  const scrollTop = window.scrollY;
+  const scrollHeight = document.documentElement.scrollHeight;
+  const clientHeight = window.innerHeight;
+  const pct = (scrollTop / (scrollHeight - clientHeight)) * 100;
+  progress.style.width = Math.min(pct, 100) + '%';
+}
+window.addEventListener('scroll', updateProgress, { passive: true });
+
+const nav = document.getElementById('nav');
+function updateNavBg() {
+  const sectionCovers = document.querySelectorAll('.section-cover');
+  const navH = nav.offsetHeight;
+  let overSection = false;
+  sectionCovers.forEach(sc => {
+    const r = sc.getBoundingClientRect();
+    if (r.top < navH && r.bottom > 0) overSection = true;
+  });
+  nav.classList.toggle('over-section', overSection);
+}
+window.addEventListener('scroll', updateNavBg, { passive: true });
+updateNavBg();
+
+const fadeEls = document.querySelectorAll('.fade-in');
+if (fadeEls.length) {
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => fadeObserver.observe(el));
+}
+
+const tocLinks = document.querySelectorAll('.toc-section-link');
+const tocSections = document.querySelectorAll('.toc-content .section');
+function updateToc() {
+  let current = '';
+  tocSections.forEach(s => {
+    const r = s.getBoundingClientRect();
+    if (r.top <= 200) current = s.id;
+  });
+  tocLinks.forEach(l => {
+    l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+  });
+}
+window.addEventListener('scroll', updateToc, { passive: true });
+updateToc();
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+function toggleTheme() {
+  const root = document.documentElement;
+  const current = root.getAttribute('data-theme');
+  const btn = document.getElementById('themeBtn');
+  if (current === 'dark') { root.removeAttribute('data-theme'); if (btn) btn.innerHTML = '&#9728;'; }
+  else if (current === 'light') { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  else {
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) { root.setAttribute('data-theme', 'light'); if (btn) btn.innerHTML = '&#9728;'; }
+    else { root.setAttribute('data-theme', 'dark'); if (btn) btn.innerHTML = '&#9790;'; }
+  }
+  try { localStorage.setItem('theme', root.getAttribute('data-theme') || 'system'); } catch(e) {}
+}
+(function() {
+  try {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
+    else if (saved === 'light') { document.documentElement.setAttribute('data-theme', 'light'); }
+    else { document.documentElement.removeAttribute('data-theme'); }
+  } catch(e) {}
+})();
+if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+  const btn = document.getElementById('themeBtn');
+  if (btn) btn.innerHTML = '&#9790;';
+}
+
+// Carousel
+const carousels2 = ['definir', 'punto1', 'punto2', 'punto3'];
+const carouselState2 = {};
+carousels2.forEach(id => { carouselState2[id] = { current: 0, total: 0 }; });
+
+function initCarousels2() {
+  carousels2.forEach(id => {
+    const track = document.getElementById(id + '-track');
+    const dotsEl = document.getElementById(id + '-dots');
+    if (!track || !dotsEl) return;
+    const slides = track.querySelectorAll('.img-carousel-slide');
+    carouselState2[id].total = slides.length;
+    dotsEl.innerHTML = '';
+    for (let i = 0; i < slides.length; i++) {
+      const dot = document.createElement('button');
+      dot.className = 'img-carousel-dot' + (i === 0 ? ' active' : '');
+      dot.onclick = () => carouselGo2(id, i - carouselState2[id].current);
+      dotsEl.appendChild(dot);
+    }
+  });
+}
+
+function carouselGo2(id, delta) {
+  const s = carouselState2[id];
+  if (!s || s.total === 0) return;
+  s.current = (s.current + delta + s.total) % s.total;
+  const track = document.getElementById(id + '-track');
+  if (track) track.style.transform = 'translateX(-' + (s.current * 100) + '%)';
+  const dots = document.querySelectorAll('#' + id + '-dots .img-carousel-dot');
+  dots.forEach((d, i) => d.classList.toggle('active', i === s.current));
+}
+
+initCarousels2();
+</script>
+
+</body>
+</html>

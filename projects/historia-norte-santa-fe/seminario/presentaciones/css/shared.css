@@ -168,7 +168,7 @@ body {
 .section-label { font-family: var(--body); font-size: 12px; text-transform: uppercase; letter-spacing: 0.32em; font-weight: 700; color: var(--amber); margin-bottom: 0.5rem; }
 .section-num { font-family: var(--disp); font-weight: 800; font-size: clamp(1.55rem, 2.4vw, 2rem); letter-spacing: -0.012em; line-height: 1.1; color: var(--text); margin-bottom: 1.5rem; }
 .section h3 { font-family: var(--disp); font-weight: 700; font-size: 1.28rem; color: var(--text); margin-bottom: 1rem; line-height: 1.2; }
-.section p { max-width: 64ch; margin-bottom: 1.2rem; }
+.section p { max-width: 80ch; margin-bottom: 1.2rem; }
 
 /* Section hero — cover image for each section */
 .section-hero { position: relative; min-height: 100vh; display: flex; align-items: flex-end; padding-top: var(--nav-h); }
@@ -191,9 +191,9 @@ body {
 .section-intro { font-size: clamp(1.05rem, 1.8vw, 1.4rem); line-height: 1.6; color: rgba(255,255,255,0.85); max-width: none; margin-top: 1.5rem; }
 
 /* Cover TOC panel — inside section-cover / section-hero */
-.cover-toc { margin-top: 2rem; padding: 1rem 1.4rem; background: rgba(22,18,15,0.6); backdrop-filter: blur(8px); border-radius: 6px; max-width: 420px; }
+.cover-toc { margin-top: 2rem; padding: 1rem 1.4rem; background: rgba(22,18,15,0.6); backdrop-filter: blur(8px); border-radius: 6px; max-width: 680px; }
 .cover-toc-label { font-family: var(--body); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; font-weight: 700; color: var(--amber); margin-bottom: 0.6rem; }
-.cover-toc-link { display: block; font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); text-decoration: none; padding: 0.35rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s; }
+.cover-toc-link { display: block; font-family: var(--body); font-size: 0.82rem; color: var(--text-dim); text-decoration: none; padding: 0.15rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: color 0.2s; }
 .cover-toc-link:last-child { border-bottom: none; }
 .cover-toc-link:hover { color: var(--text); }
 @media (prefers-color-scheme: light) { .cover-toc { background: rgba(245,240,232,0.6); } .cover-toc-link { border-bottom-color: rgba(0,0,0,0.06); } }
@@ -353,3 +353,4 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 html.spoke-page ::-webkit-scrollbar { width: 6px; }
 html.spoke-page ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
 html.spoke-page ::-webkit-scrollbar-track { background: transparent; }
+

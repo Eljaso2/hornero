@@ -525,7 +525,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           <div class="corpus-slide slide-overlay">
             <div class="corpus-slide-img" style="background-image:url('img/causa-ford3.jpg'); background-position:center; background-size:cover; position:absolute; inset:0; width:100%; height:100%;"></div>
             <div class="corpus-slide-text" style="position:relative; z-index:2; margin-top:auto; background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-radius:0;">
-              <div class="corpus-slide-badge">Exploración</div>
+              <div class="corpus-slide-badge">Innovación</div>
               <div class="corpus-slide-title">Emprendedores de memoria</div>
               <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">El proceso trascendió su modo clásico para enfocarse en la trama cívico-militar que sostuvo la dictadura, dando cuenta de la responsabilidad de otros sectores de poder: magistrados, jerarcas eclesiásticos y directivos y dueños de empresas. Emblemática "Causa Ford". Actualmente se encuentran en curso los juicios orales vinculados a Mercedes-Benz y Molinos Río de la Plata y el ingenio azucarero La Fronterita.</div>
             </div>
@@ -552,6 +552,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   <div class="section-body">
 
     <h2 class="section-num">Primer diálogo: ciencias humanas y justicia</h2>
+    <img src="img/archivo-dippba.jpg" style="width:100%; border-radius:4px; margin-bottom:1.5rem;">
 
     <div class="corpus-carousel" id="dialogo-carousel">
       <div class="corpus-viewport">
@@ -585,7 +586,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           <div class="corpus-slide text-only">
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">El historiador como testigo</div>
-              <div class="corpus-slide-desc">En distintas causas judiciales, son incorporadas investigaciones, tesis, artículos, y sus autores son convocados a colaborar con las acusaciones y a declarar en calidad de "testigos". Reemplazan a la vieja figura de "testigo de concepto" y a los testigos no historiadores que habían comenzado a ser convocados en ese rol, como Adriana Calvo (víctima ella misma).</div>
+              <div class="corpus-slide-desc">En distintas causas judiciales, son incorporadas investigaciones, tesis, artículos, y sus autores son convocados a colaborar con las acusaciones y a declarar en calidad de "testigos" y también de peritos. Reemplazan a la vieja figura de "testigo de concepto" y a los testigos no historiadores que habían comenzado a ser convocados en ese rol, como Adriana Calvo (víctima ella misma).</div>
             </div>
           </div>
 
@@ -599,6 +600,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
         </div>
       </div>
+
+      <!-- Timeline nav -->
+      <div class="corpus-timeline-nav">
+        <div class="corpus-timeline-rail">
+          <div class="corpus-timeline-line"></div>
+          <div class="corpus-timeline-progress" id="dialogo-progress-line"></div>
+          <div class="corpus-timeline-nodes" id="dialogo-timeline-nodes"></div>
+        </div>
+      </div>
+
     </div>
 
   </div>
@@ -655,7 +666,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             <div class="corpus-slide-img" style="background-image:url('img/diversidad1.png'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
             <div class="corpus-slide-text">
               <div class="corpus-slide-title">Cuatro condiciones para cruzar el umbral</div>
-              <div class="corpus-slide-desc"><strong>1. Memoria subterránea:</strong> Comunidades qom y moqoit preservaron la memoria por transmisión oral intergeneracional, conmemoraciones rituales y testimonio colectivo que contradecía la negación oficial.<br><strong>2. Investigación académica:</strong> Antropólogos e historiadores documentaron los testimonios décadas más tarde, creando archivos alternativos.<br><strong>3. Innovación jurídica:</strong> El Juicio por la Verdad —al no buscar condenas penales individuales— permitió un reconocimiento histórico-jurídico.<br><strong>4. Voluntad política:</strong> La Secretaría de DDHH del Chaco fue admitida como querellante. La Nacional comprometió su apoyo designando el lugar como Sitio de Memoria.</div>
+              <div class="corpus-slide-desc"><strong>1. Comunidad:</strong> Comunidades qom y moqoit preservaron la memoria por transmisión oral intergeneracional, conmemoraciones rituales y testimonio colectivo que contradecía la negación oficial.<br><strong>2. Investigación académica:</strong> Antropólogos e historiadores documentaron los testimonios décadas más tarde, creando archivos alternativos.<br><strong>3. Innovación jurídica:</strong> El Juicio por la Verdad —al no buscar condenas penales individuales— permitió un reconocimiento histórico-jurídico.<br><strong>4. Voluntad y legitimidad política:</strong> La Secretaría de DDHH del Chaco fue admitida como querellante. La Nacional comprometió su apoyo designando el lugar como Sitio de Memoria.</div>
             </div>
           </div>
 
@@ -712,7 +723,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             </div>
             <div class="corpus-slide-text" style="background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-left:none; margin-top:0 !important; align-self:stretch !important; justify-content:center;">
               <div class="corpus-slide-title" style="color:var(--amber);">San Antonio de Obligado</div>
-              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Masacre de obreros italianos de La Forestal en Santa Fe. Informe pericial histórico de 211 páginas presentado en 2024. El caso extiende la frontera temporal hasta el siglo XIX y pone en primer plano la violencia empresarial.</div>
+              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">La investigación judicial por la masacre de San Antonio de Obligado de 1887 lleva varios años, con el impulso de las comunidades qom de las colonias del norte del litoral santafesino. La querella logró la medida de prospección sobre el terreno, con intervención del EAAF. En las excavaciones ya se han hallado 4 restos, uno al lado de otro, algunos posiblemente fusilados luego de ser maniatados. Los trabajos de excavación continúan.</div>
             </div>
           </div>
 
@@ -727,12 +738,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
           </div>
 
           <!-- 3. El Zapallar -->
-          <div class="corpus-slide" style="grid-template-columns:1fr 1fr !important; grid-template-rows:1fr !important; min-height:75vh !important;">
-            <div class="corpus-slide-img" style="background-image:url('img/zapallar.jpg'); background-position:center; background-size:contain; background-color:var(--surface);">
-            </div>
-            <div class="corpus-slide-text" style="background:rgba(22,18,15,0.82); backdrop-filter:blur(4px); border-left:none; margin-top:0 !important; align-self:stretch !important; justify-content:center;">
-              <div class="corpus-slide-title" style="color:var(--amber);">El Zapallar</div>
-              <div class="corpus-slide-desc" style="color:rgba(255,255,255,0.88);">Represión de población indígena mocoví en el Chaco, apenas nueve años después de Napalpí. Informe pericial presentado en 2026. Comparte con Napalpí la estructura genocida, el silenciamiento y la lucha de las comunidades por la verdad.</div>
+          <div class="corpus-slide slide-overlay">
+            <div class="corpus-slide-img" style="background-image:url('img/zapallar.jpg'); background-position:center; background-size:contain; position:absolute; inset:0; width:100%; height:100%;"></div>
+            <div class="corpus-slide-text">
+              <div class="corpus-slide-badge">1933</div>
+              <div class="corpus-slide-title">El Zapallar</div>
+              <div class="corpus-slide-desc">Represión de población indígena mocoví en el Chaco, apenas nueve años después de Napalpí. Informe pericial presentado en 2026. Comparte con Napalpí la estructura genocida, el silenciamiento y la lucha de las comunidades por la verdad.</div>
             </div>
           </div>
 
@@ -973,7 +984,7 @@ document.querySelectorAll('.toc-section-link').forEach(link => {
 });
 
 // === Memoria carousel (6 slides with timeline) ===
-const memoriaLabels = ['1983', '1985', '2004', '2003–05', 'Consolidación', 'Exploración'];
+const memoriaLabels = ['1983', '1985', '2004', '2003–05', 'Consolidación', 'Innovación'];
 let memoriaCurrent = 0;
 const memoriaTotal = 6;
 
@@ -1022,6 +1033,58 @@ document.addEventListener('keydown', function(e) {
   if (rect.top > window.innerHeight || rect.bottom < 0) return;
   if (e.key === 'ArrowLeft') { e.preventDefault(); memoriaGo(-1); }
   if (e.key === 'ArrowRight') { e.preventDefault(); memoriaGo(1); }
+});
+
+// === Diálogo carousel (5 slides with timeline) ===
+const dialogoLabels = ['Disociación', 'Historia reciente', 'Historia como prueba', 'Historiador testigo', 'Academia y Estado'];
+let dialogoCurrent = 0;
+const dialogoTotal = 5;
+
+function dialogoGo(dir) {
+  dialogoCurrent = ((dialogoCurrent + dir) % dialogoTotal + dialogoTotal) % dialogoTotal;
+  dialogoUpdate();
+}
+
+function dialogoJumpTo(n) {
+  dialogoCurrent = n;
+  dialogoUpdate();
+}
+
+function dialogoUpdate() {
+  const track = document.getElementById('dialogo-track');
+  if (!track) return;
+  track.style.transform = 'translateX(-' + (dialogoCurrent * 100) + '%)';
+  const nodes = document.querySelectorAll('#dialogo-timeline-nodes .corpus-timeline-node');
+  nodes.forEach((node, i) => {
+    node.classList.toggle('active', i === dialogoCurrent);
+    node.classList.toggle('visited', i < dialogoCurrent);
+  });
+  const progressLine = document.getElementById('dialogo-progress-line');
+  if (progressLine) {
+    const pct = dialogoTotal > 1 ? (dialogoCurrent / (dialogoTotal - 1)) * 100 : 0;
+    progressLine.style.width = pct + '%';
+  }
+}
+
+(function() {
+  const container = document.getElementById('dialogo-timeline-nodes');
+  if (!container) return;
+  dialogoLabels.forEach((label, i) => {
+    const node = document.createElement('div');
+    node.className = 'corpus-timeline-node' + (i === 0 ? ' active' : '');
+    node.innerHTML = '<div class="corpus-timeline-dot"></div><span class="corpus-timeline-label">' + label + '</span>';
+    node.addEventListener('click', () => { dialogoCurrent = i; dialogoUpdate(); });
+    container.appendChild(node);
+  });
+})();
+
+document.addEventListener('keydown', function(e) {
+  const carousel = document.getElementById('dialogo-carousel');
+  if (!carousel) return;
+  const rect = carousel.getBoundingClientRect();
+  if (rect.top > window.innerHeight || rect.bottom < 0) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); dialogoGo(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); dialogoGo(1); }
 });
 
 // === Napalpí carousel (6 slides with timeline) ===

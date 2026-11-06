@@ -9,11 +9,11 @@ import subprocess
 import os
 import sys
 
-MD_PATH = "/Users/eljaso/Workspace/projects/curriculo/reservorio/02-cv-actualizado.md"
-CSS_PATH = "/Users/eljaso/Workspace/projects/curriculo/templates/cv-style.css"
+MD_PATH = "/Users/eljaso/Workspace/projects/operativos/curriculo/reservorio/02-cv-actualizado.md"
+CSS_PATH = "/Users/eljaso/Workspace/projects/operativos/curriculo/templates/cv-style.css"
 OUTPUT_DIR = "/Users/eljaso/Documents/Currículos"
 OUTPUT_PDF = os.path.join(OUTPUT_DIR, "CV_Jasinski_2026.pdf")
-VENV_PYTHON = "/Users/eljaso/Workspace/projects/curriculo/.venv/bin/python"
+VENV_PYTHON = "/Users/eljaso/Workspace/projects/operativos/curriculo/.venv/bin/python"
 
 # ─── READ ───
 with open(MD_PATH, 'r') as f:
