@@ -14,7 +14,6 @@ Las correcciones que voy a tomar:
 - Puntos después de referencias entre paréntesis: (Zapata, 2022). / (9).
 - Concordancias: «conectaban», «sus ranchos», «familiares y»
 - Reordenamiento: «en el pueblo con las camionetas de la empresa»
-- «América del sur» en lugar de «Sudamérica»
 - «coches, armados con» (coma + con)
 - «haberse concentrado»
 - Y las eliminaciones de palabras repetidas
