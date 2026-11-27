@@ -39,6 +39,8 @@ Ahora, para que tengas en cuenta los cambios que introduje en la versión defini
 
 4. La bibliografía está ampliada con varias fuentes nuevas.
 
+Entre la primera versión que te envié y la definitiva hay poca diferencia de extensión (unos 9.900 vs. 10.100 palabras); los cambios son sobre todo de reorganización y reescritura de párrafos, no de agregado de contenido nuevo.
+
 También voy a incorporar lo que me dijiste sobre la definición de masacre de Uribe.
 
 Te adjunto la versión definitiva para que, si querés, puedas hacer las correcciones sobre esta. Si no, yo las incorporo y te la paso revisada.
