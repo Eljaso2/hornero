@@ -344,7 +344,7 @@ let PROJECTS={};
 /* ── State ── */
 let tasks=[], curMonth=NOW.getMonth(), curYear=NOW.getFullYear();
 let selectedDate=null, activeProject='all', showDone=false, editingId=null, searchQuery='';
-let modalProjects=['docencia'];
+let modalProjects=[];
 
 /* ── DOM ── */
 const $=id=>document.getElementById(id);
@@ -574,7 +574,7 @@ function openModal(task){
   editingId=task?task.id:null;
   modalTitle.textContent=task?'Editar tarea':'Nueva tarea';
   fTitle.value=task?task.title:'';
-  modalProjects=task?[...tProjects(task)]:['docencia'];
+  modalProjects=task?[...tProjects(task)]:[];
   renderProjectPicker();
   fPriority.value=task?task.priority:'normal';
   fDeadline.value=task?(task.deadline||''):(selectedDate||'');
@@ -629,7 +629,7 @@ searchClear.addEventListener('click',()=>{
 
 taskForm.addEventListener('submit',e=>{
   e.preventDefault();
-  const title=fTitle.value.trim();if(!title)return;
+  const title=fTitle.value.trim();if(!title||!modalProjects.length)return;
   if(editingId){const t=tasks.find(x=>x.id===editingId);
     if(t){t.title=title;t.projects=[...modalProjects];t.priority=fPriority.value;t.deadline=fDeadline.value||null;t.notes=fNotes.value.trim()}}
   else{tasks.push({id:nid(),title,projects:[...modalProjects],priority:fPriority.value,deadline:fDeadline.value||null,notes:fNotes.value.trim(),keyword:kw(title),status:'pending',createdAt:TODAY})}
@@ -658,7 +658,6 @@ $('fProjects').addEventListener('click',e=>{
   if(!pick||pick.classList.contains('disabled'))return;
   const proj=pick.dataset.proj;
   if(modalProjects.includes(proj)){
-    if(modalProjects.length<=1)return;
     modalProjects=modalProjects.filter(p=>p!==proj);
   }else{
     if(modalProjects.length>=3)return;
