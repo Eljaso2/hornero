@@ -352,9 +352,9 @@ const fTitle=$('fTitle'), fPriority=$('fPriority');
 const fDeadline=$('fDeadline'), fNotes=$('fNotes');
 
 /* ── Persistence ── */
-function load(){try{tasks=JSON.parse(localStorage.getItem(STORE))||[]}catch{tasks=[]}}
+function load(){try{const d=JSON.parse(localStorage.getItem(STORE));tasks=Array.isArray(d)?d:[]}catch{tasks=[]}}
 function save(){try{localStorage.setItem(STORE,JSON.stringify(tasks))}catch{}}
-function loadCats(){try{PROJECTS=JSON.parse(localStorage.getItem(STORE_CATS))}catch{}}
+function loadCats(){try{const d=JSON.parse(localStorage.getItem(STORE_CATS));PROJECTS=(d&&typeof d==='object')?d:{}}catch{PROJECTS={}}}
 function saveCats(){try{localStorage.setItem(STORE_CATS,JSON.stringify(PROJECTS))}catch{}}
 function slugify(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 
