@@ -54,19 +54,17 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .app-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 10px}
 .month-nav{display:flex;align-items:center;gap:6px;width:240px}
 .month-nav h1{font-family:var(--font-h);font-size:1rem;font-weight:700;flex:1;text-align:center}
-.nav-btn,.today-btn{background:var(--card);border:1px solid var(--border);border-radius:6px;
-  cursor:pointer;color:var(--fg);font-family:var(--font-b);font-size:.78rem;display:flex;align-items:center;justify-content:center}
-.nav-btn{width:26px;height:26px;font-size:.9rem}
-.today-btn{padding:6px 12px;font-weight:600;font-size:.75rem}
-.nav-btn:hover,.today-btn:hover{background:var(--hover)}
-.header-right{display:flex;gap:8px;align-items:center}
-.add-btn{background:var(--accent);color:#fff;border:none;border-radius:8px;padding:8px 14px;
-  font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font-b)}
-.add-btn:hover{opacity:.9}
-.stats-row{display:flex;gap:6px;margin-top:4px;flex-wrap:wrap}
-.stat-chip{font-size:.68rem;font-weight:600;padding:2px 7px;border-radius:6px;background:var(--surface);color:var(--muted)}
-.stat-chip.urgent{background:#DC262618;color:var(--overdue)}
-.stat-chip.warn{background:#D9770618;color:var(--soon)}
+.nav-btn{width:26px;height:26px;background:var(--card);border:1px solid var(--border);border-radius:6px;
+  cursor:pointer;color:var(--fg);font-family:var(--font-b);font-size:.9rem;display:flex;align-items:center;justify-content:center}
+.nav-btn:hover{background:var(--hover)}
+.header-right{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+/* Unified header buttons: stat-chips, today-btn, add-btn */
+.hdr-btn{border-radius:6px;padding:5px 11px;font-size:.75rem;font-weight:600;font-family:var(--font-b);
+  border:1px solid var(--border);background:var(--card);color:var(--fg);cursor:default;white-space:nowrap}
+.hdr-btn.urgent{border-color:#DC262650;color:var(--overdue)}
+.hdr-btn.warn{border-color:#D9770650;color:var(--soon)}
+.hdr-btn.accent{border-color:var(--accent);color:var(--accent);cursor:pointer}
+.hdr-btn.accent:hover{background:var(--accent);color:#fff}
 
 /* Body layout */
 .app-body{display:flex;gap:20px;align-items:flex-start}
@@ -128,7 +126,9 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .task-list{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .task-group-header{grid-column:1/-1;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
   color:var(--muted);padding:10px 0 3px;border-bottom:1px solid var(--border);margin-top:6px}
-.task-group-header.overdue{color:var(--overdue)}.task-group-header.soon{color:var(--soon)}
+.task-group-header.todayTask{color:var(--accent)}
+.task-group-header.overdue{color:var(--overdue)}
+.task-group-header.soon{color:var(--soon)}
 
 .empty-state{grid-column:1/-1;text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
 
@@ -138,6 +138,7 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .task-item:hover{background:var(--hover)}
 .task-item.done{opacity:.45}.task-item.done .task-title{text-decoration:line-through}
 .task-item.urgent-border{border-top-color:var(--overdue)!important}
+.task-item.today-border{border-top-color:var(--accent)!important}
 .task-item.low-opacity .task-title{color:var(--muted)}
 
 .task-top{display:flex;align-items:flex-start;gap:8px;flex:0 0 50%;padding:10px 10px 0;overflow:hidden}
@@ -154,8 +155,14 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .task-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.65rem;color:var(--muted)}
 .task-project{font-weight:600;padding:1px 4px;border-radius:3px;font-size:.6rem}
 .task-priority{font-weight:700;padding:1px 4px;border-radius:3px;font-size:.6rem}
+.task-priority.pri-today{color:var(--accent);background:#C2780322;font-weight:700}
 .task-priority.pri-urgent{color:var(--overdue);background:#DC262618}
 .task-priority.pri-low{color:var(--muted);background:var(--surface)}
+
+/* Today task toggle */
+.today-toggle{display:flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;color:var(--accent);
+  cursor:pointer;margin-top:11px;text-transform:none;letter-spacing:0}
+.today-toggle input{cursor:pointer;accent-color:var(--accent);width:15px;height:15px}
 .task-deadline{font-variant-numeric:tabular-nums}
 .task-deadline.overdue{color:var(--overdue);font-weight:600}
 .task-deadline.soon{color:var(--soon);font-weight:600}
@@ -256,8 +263,8 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
     </div>
     <div class="header-right">
       <div id="statsRow" class="stats-row"></div>
-      <button class="today-btn" id="todayBtn">Hoy</button>
-      <button class="add-btn" id="addBtn">+ Nueva</button>
+      <button class="hdr-btn" id="todayBtn">Hoy</button>
+      <button class="hdr-btn accent" id="addBtn">+ Nueva</button>
     </div>
   </header>
 
@@ -296,6 +303,7 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
         <option value="urgent">Urgente</option>
         <option value="low">Baja</option>
       </select>
+      <label class="today-toggle"><input type="checkbox" id="fToday"> Tarea del día</label>
       <label for="fDeadline">Fecha límite</label>
       <input id="fDeadline" type="date">
       <label for="fNotes">Notas</label>
@@ -357,7 +365,7 @@ const monthLabel=$('monthLabel'), calGrid=$('calGrid'), filters=$('filters');
 const selectedInfo=$('selectedInfo'), taskList=$('taskList'), statsRow=$('statsRow');
 const modal=$('modal'), modalTitle=$('modalTitle'), taskForm=$('taskForm');
 const searchInput=$('searchInput'), searchClear=$('searchClear');
-const fTitle=$('fTitle'), fPriority=$('fPriority');
+const fTitle=$('fTitle'), fPriority=$('fPriority'), fToday=$('fToday');
 const fDeadline=$('fDeadline'), fNotes=$('fNotes');
 
 /* ── Persistence ── */
@@ -488,10 +496,10 @@ function renderStats(){
   const overdue=pending.filter(t=>t.deadline&&t.deadline<TODAY).length;
   const soon=pending.filter(t=>{const u=urgency(t.deadline);return u==='today'||u==='soon'}).length;
   const total=pending.length;
-  let h='<span class="stat-chip">'+total+' pendientes</span>';
-  if(urgent)h+='<span class="stat-chip urgent">'+urgent+' urgente'+(urgent>1?'s':'')+'</span>';
-  if(overdue)h+='<span class="stat-chip urgent">'+overdue+' vencida'+(overdue>1?'s':'')+'</span>';
-  if(soon)h+='<span class="stat-chip warn">'+soon+' esta semana</span>';
+  let h='<span class="hdr-btn">'+total+' pendientes</span>';
+  if(urgent)h+='<span class="hdr-btn urgent">'+urgent+' urgente'+(urgent>1?'s':'')+'</span>';
+  if(overdue)h+='<span class="hdr-btn urgent">'+overdue+' vencida'+(overdue>1?'s':'')+'</span>';
+  if(soon)h+='<span class="hdr-btn warn">'+soon+' esta semana</span>';
   statsRow.innerHTML=h;
 }
 
@@ -523,17 +531,18 @@ function renderTasks(){
     }
     return 0;
   });
-  const groups={urgent:[],overdue:[],today:[],soon:[],later:[],nodate:[],done:[]};
-  const labels={urgent:'Urgentes',overdue:'Vencidas',today:'Hoy',soon:'Esta semana',later:'Próximas',nodate:'Sin fecha',done:'Completadas'};
+  const groups={todayTask:[],urgent:[],overdue:[],today:[],soon:[],later:[],nodate:[],done:[]};
+  const labels={todayTask:'Tarea del día',urgent:'Urgentes',overdue:'Vencidas',today:'Hoy',soon:'Esta semana',later:'Próximas',nodate:'Sin fecha',done:'Completadas'};
   f.forEach(t=>{
     if(t.status==='done'){groups.done.push(t);return}
+    if(t.todayTask){groups.todayTask.push(t);return}
     if(t.priority==='urgent'&&urgency(t.deadline)!=='overdue'){groups.urgent.push(t);return}
     groups[urgency(t.deadline)].push(t);
   });
   let h='';
   for(const[k,label]of Object.entries(labels)){
     if(!groups[k].length)continue;
-    h+='<div class="task-group-header'+(k==='urgent'||k==='overdue'?' overdue':k==='soon'||k==='today'?' soon':'')+'">'+label+'</div>';
+    h+='<div class="task-group-header'+(k==='todayTask'?' todayTask':k==='urgent'||k==='overdue'?' overdue':k==='soon'||k==='today'?' soon':'')+'">'+label+'</div>';
     groups[k].forEach(t=>{h+=renderTask(t)});
   }
   if(!f.length)h='<div class="empty-state">No hay tareas para esta vista. Agregá una con "+ Nueva".</div>';
@@ -548,24 +557,27 @@ function renderTask(t){
   const uCls=u==='overdue'?' overdue':u==='today'?' today':u==='soon'?' soon':'';
   const rel=done?fmtDate(t.deadline):relDate(t.deadline);
   const isUrgent=t.priority==='urgent'&&!done;
+  const isToday=!!t.todayTask&&!done;
   const isLow=t.priority==='low'&&!done;
   let cls='task-item';
   if(done)cls+=' done';
   if(isUrgent)cls+=' urgent-border';
+  if(isToday)cls+=' today-border';
   if(isLow)cls+=' low-opacity';
-  const borderClr=isUrgent?'var(--overdue)':pColor(tPrimary(t));
+  const borderClr=isUrgent?'var(--overdue)':isToday?'var(--accent)':pColor(tPrimary(t));
   const projChips=tProjects(t).map(p=>
     '<span class="task-project" style="background:'+pColor(p)+'1a;color:'+pColor(p)+'">'+pLabel(p)+'</span>').join('');
   const priLabel={urgent:'Urgente',normal:'Normal',low:'Baja'};
   const priCls=t.priority==='urgent'?' pri-urgent':t.priority==='low'?' pri-low':'';
   const priTag=done?'':'<span class="task-priority'+priCls+'">'+priLabel[t.priority]+'</span>';
+  const todayTag=isToday?'<span class="task-priority pri-today">Hoy</span>':'';
   return '<div class="'+cls+'" data-id="'+t.id+'" style="border-top-color:'+borderClr+'">'+
     '<div class="task-top">'+
     '<button class="task-check" data-id="'+t.id+'" aria-label="'+(done?'Desmarcar':'Completar')+'">'+(done?'✓':'')+'</button>'+
     '<div class="task-title">'+esc(t.title)+'</div>'+
     '<button class="task-delete" data-id="'+t.id+'" aria-label="Eliminar">✕</button>'+
     '</div>'+
-    '<div class="task-bottom"><div class="task-meta">'+priTag+projChips+
+    '<div class="task-bottom"><div class="task-meta">'+todayTag+priTag+projChips+
     (t.deadline?'<span class="task-deadline'+uCls+'">'+rel+'</span>':'')+
     (t.notes?'<span>'+esc(t.notes)+'</span>':'')+
     '</div></div></div>';
@@ -582,6 +594,7 @@ function openModal(task){
   modalProjects=task?[...tProjects(task)]:[];
   renderProjectPicker();
   fPriority.value=task?task.priority:'normal';
+  fToday.checked=task?!!task.todayTask:false;
   fDeadline.value=task?(task.deadline||''):(selectedDate||'');
   fNotes.value=task?(task.notes||''):'';
   modal.hidden=false;
@@ -636,8 +649,8 @@ taskForm.addEventListener('submit',e=>{
   e.preventDefault();
   const title=fTitle.value.trim();if(!title||!modalProjects.length)return;
   if(editingId){const t=tasks.find(x=>x.id===editingId);
-    if(t){t.title=title;t.projects=[...modalProjects];t.priority=fPriority.value;t.deadline=fDeadline.value||null;t.notes=fNotes.value.trim()}}
-  else{tasks.push({id:nid(),title,projects:[...modalProjects],priority:fPriority.value,deadline:fDeadline.value||null,notes:fNotes.value.trim(),keyword:kw(title),status:'pending',createdAt:TODAY})}
+    if(t){t.title=title;t.projects=[...modalProjects];t.priority=fPriority.value;t.todayTask=fToday.checked;t.deadline=fDeadline.value||null;t.notes=fNotes.value.trim()}}
+  else{tasks.push({id:nid(),title,projects:[...modalProjects],priority:fPriority.value,todayTask:fToday.checked,deadline:fDeadline.value||null,notes:fNotes.value.trim(),keyword:kw(title),status:'pending',createdAt:TODAY})}
   save();closeModal();render();
 });
 
