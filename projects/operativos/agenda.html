@@ -50,7 +50,7 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
   padding-block:20px;line-height:1.5;-webkit-font-smoothing:antialiased}
 
 /* Header */
-.app-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px}
+.app-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .month-nav{display:flex;align-items:center;gap:8px}
 .month-nav h1{font-family:var(--font-h);font-size:1.2rem;font-weight:700;min-width:170px;text-align:center}
 .nav-btn,.today-btn{background:var(--card);border:1px solid var(--border);border-radius:8px;
@@ -62,9 +62,13 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .add-btn{background:var(--accent);color:#fff;border:none;border-radius:8px;padding:8px 14px;
   font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font-b)}
 .add-btn:hover{opacity:.9}
+.stats-row{display:flex;gap:6px;margin-top:4px;flex-wrap:wrap}
+.stat-chip{font-size:.68rem;font-weight:600;padding:2px 7px;border-radius:6px;background:var(--surface);color:var(--muted)}
+.stat-chip.urgent{background:#DC262618;color:var(--overdue)}
+.stat-chip.warn{background:#D9770618;color:var(--soon)}
 
 /* Body layout */
-.app-body{display:flex;gap:20px;align-items:flex-start}
+.app-body{display:flex;gap:20px;align-items:flex-start;margin-top:12px}
 .cal-section{flex:0 0 auto;width:240px}
 .task-section{flex:1;min-width:0}
 @media(max-width:768px){
@@ -88,15 +92,15 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .day-dots{display:flex;gap:1px;height:3px}
 .dot{width:3px;height:3px;border-radius:50%;flex-shrink:0}
 
-/* Stats row */
-.stats-row{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
-.stat-chip{font-size:.7rem;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--surface);color:var(--muted)}
+/* Stats row (now in header) */
+.stats-row{display:flex;gap:6px;flex-wrap:wrap}
+.stat-chip{font-size:.68rem;font-weight:600;padding:2px 7px;border-radius:6px;background:var(--surface);color:var(--muted)}
 .stat-chip.urgent{background:#DC262618;color:var(--overdue)}
 .stat-chip.warn{background:#D9770618;color:var(--soon)}
 
 /* Filters */
-.filters{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.chip{font-size:.78rem;font-weight:600;padding:5px 12px;border-radius:20px;border:1px solid var(--border);
+.filters{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.chip{font-size:.72rem;font-weight:600;padding:3px 9px;border-radius:20px;border:1px solid var(--border);
   background:var(--card);color:var(--muted);cursor:pointer;font-family:var(--font-b);
   display:flex;align-items:center;gap:6px}
 .chip:hover{border-color:var(--muted)}.chip.active{border-color:var(--accent);color:var(--accent)}
@@ -115,7 +119,7 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 
 /* Selected date info */
 .selected-info{display:flex;align-items:center;justify-content:space-between;padding:7px 10px;
-  background:var(--surface);border-radius:8px;margin-bottom:10px;font-size:.8rem;font-weight:500}
+  background:var(--surface);border-radius:8px;margin-bottom:0;font-size:.8rem;font-weight:500}
 .selected-info button{background:none;border:none;color:var(--accent);cursor:pointer;
   font-size:.75rem;font-weight:600;font-family:var(--font-b)}
 
@@ -164,14 +168,14 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .empty-state{text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
 
 /* Search */
-.search-box{position:relative;margin-bottom:12px}
-.search-box input{width:100%;padding:8px 10px 8px 32px;border:1px solid var(--border);border-radius:8px;
-  font-size:.85rem;font-family:var(--font-b);background:var(--card);color:var(--fg)}
+.search-box{position:relative;margin-top:8px}
+.search-box input{width:100%;padding:6px 8px 6px 28px;border:1px solid var(--border);border-radius:6px;
+  font-size:.78rem;font-family:var(--font-b);background:var(--card);color:var(--fg)}
 .search-box input:focus{outline:none;border-color:var(--accent)}
 .search-box input::placeholder{color:var(--muted)}
-.search-icon{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.85rem;pointer-events:none}
-.search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;
-  color:var(--muted);cursor:pointer;font-size:.8rem;padding:2px 4px;border-radius:4px}
+.search-icon{position:absolute;left:8px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.78rem;pointer-events:none}
+.search-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;
+  color:var(--muted);cursor:pointer;font-size:.72rem;padding:2px 3px;border-radius:3px}
 .search-clear:hover{color:var(--fg)}
 
 /* Show done toggle */
@@ -250,6 +254,7 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
       <button class="nav-btn" id="nextBtn" aria-label="Mes siguiente">&#8250;</button>
     </div>
     <div class="header-right">
+      <div id="statsRow" class="stats-row"></div>
       <button class="today-btn" id="todayBtn">Hoy</button>
       <button class="add-btn" id="addBtn">+ Nueva</button>
     </div>
@@ -258,19 +263,18 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
   <div class="app-body">
     <section class="cal-section">
       <div class="cal-card"><div id="calGrid" class="cal-grid"></div></div>
-      <div class="filters-bar">
-        <div id="filters" class="filters"></div>
-        <button id="editCatsBtn" class="edit-cats-btn" title="Editar categorías">⚙</button>
-      </div>
-      <div id="wordCloud" class="word-cloud"></div>
       <div class="search-box">
         <span class="search-icon">⌕</span>
         <input id="searchInput" type="text" placeholder="Buscar tareas...">
         <button id="searchClear" class="search-clear" hidden>✕</button>
       </div>
+      <div class="filters-bar">
+        <div id="filters" class="filters"></div>
+        <button id="editCatsBtn" class="edit-cats-btn" title="Editar categorías">⚙</button>
+      </div>
+      <div id="wordCloud" class="word-cloud"></div>
     </section>
     <section class="task-section">
-      <div id="statsRow" class="stats-row"></div>
       <div id="selectedInfo" class="selected-info" hidden></div>
       <div id="taskList" class="task-list"></div>
     </section>
