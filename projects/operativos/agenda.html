@@ -518,13 +518,17 @@ function renderTasks(){
     }
     return 0;
   });
-  const groups={overdue:[],today:[],soon:[],later:[],nodate:[],done:[]};
-  const labels={overdue:'Vencidas',today:'Hoy',soon:'Esta semana',later:'Próximas',nodate:'Sin fecha',done:'Completadas'};
-  f.forEach(t=>{if(t.status==='done'){groups.done.push(t);return}groups[urgency(t.deadline)].push(t)});
+  const groups={urgent:[],overdue:[],today:[],soon:[],later:[],nodate:[],done:[]};
+  const labels={urgent:'Urgentes',overdue:'Vencidas',today:'Hoy',soon:'Esta semana',later:'Próximas',nodate:'Sin fecha',done:'Completadas'};
+  f.forEach(t=>{
+    if(t.status==='done'){groups.done.push(t);return}
+    if(t.priority==='urgent'&&urgency(t.deadline)!=='overdue'){groups.urgent.push(t);return}
+    groups[urgency(t.deadline)].push(t);
+  });
   let h='';
   for(const[k,label]of Object.entries(labels)){
     if(!groups[k].length)continue;
-    h+='<div class="task-group-header'+(k==='overdue'?' overdue':k==='soon'||k==='today'?' soon':'')+'">'+label+'</div>';
+    h+='<div class="task-group-header'+(k==='urgent'||k==='overdue'?' overdue':k==='soon'||k==='today'?' soon':'')+'">'+label+'</div>';
     groups[k].forEach(t=>{h+=renderTask(t)});
   }
   if(!f.length)h='<div class="empty-state">No hay tareas para esta vista. Agregá una con "+ Nueva".</div>';
