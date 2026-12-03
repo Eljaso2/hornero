@@ -190,6 +190,31 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .proj-pick.on{color:inherit}
 .proj-pick.disabled{opacity:.3;cursor:not-allowed}
 
+/* Filters bar with edit button */
+.filters-bar{display:flex;align-items:flex-start;gap:6px}
+.filters-bar .filters{flex:1}
+.edit-cats-btn{background:none;border:none;color:var(--muted);cursor:pointer;font-size:1rem;
+  padding:6px 8px;border-radius:6px;flex-shrink:0}
+.edit-cats-btn:hover{color:var(--fg);background:var(--hover)}
+
+/* Category editor */
+.cat-row{display:flex;align-items:center;gap:8px;padding:6px 0}
+.cat-dot{width:18px;height:18px;border-radius:50%;flex-shrink:0;cursor:pointer;border:2px solid var(--border);transition:border .12s}
+.cat-dot:hover{border-color:var(--fg)}
+.cat-name{flex:1;padding:5px 8px;border:1px solid transparent;border-radius:6px;font-size:.82rem;
+  font-family:var(--font-b);background:transparent;color:var(--fg)}
+.cat-name:focus{border-color:var(--accent);background:var(--bg);outline:none}
+.cat-del{background:none;border:none;color:var(--muted);cursor:pointer;font-size:.85rem;padding:4px 6px;border-radius:4px}
+.cat-del:hover{color:var(--overdue)}
+.cat-del.blocked{opacity:.3;cursor:not-allowed}
+.color-palette{display:flex;flex-wrap:wrap;gap:4px;padding:4px 0}
+.cswatch{width:18px;height:18px;border-radius:50%;cursor:pointer;border:2px solid transparent;transition:border .1s}
+.cswatch:hover{border-color:var(--fg)}
+.cswatch.sel{border-color:var(--fg);box-shadow:0 0 0 1px var(--bg)}
+.cat-add-area{display:flex;gap:8px;align-items:center;padding-top:12px;margin-top:8px;border-top:1px solid var(--border)}
+.cat-add-area input{flex:1;min-width:120px;padding:6px 10px;border:1px solid var(--border);border-radius:8px;font-size:.82rem;font-family:var(--font-b);background:var(--bg);color:var(--fg)}
+.cat-add-area input:focus{outline:none;border-color:var(--accent)}
+
 /* Modal */
 .modal-overlay[hidden]{display:none!important}
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;
@@ -229,7 +254,10 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
   <div class="app-body">
     <section class="cal-section">
       <div class="cal-card"><div id="calGrid" class="cal-grid"></div></div>
-      <div id="filters" class="filters"></div>
+      <div class="filters-bar">
+        <div id="filters" class="filters"></div>
+        <button id="editCatsBtn" class="edit-cats-btn" title="Editar categorías">⚙</button>
+      </div>
       <div id="wordCloud" class="word-cloud"></div>
     </section>
     <section class="task-section">
@@ -271,6 +299,21 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
   </div>
 </div>
 
+<div id="catModal" class="modal-overlay" hidden>
+  <div class="modal-box" style="max-width:440px">
+    <h2>Categorías</h2>
+    <div id="catList"></div>
+    <div class="cat-add-area">
+      <input id="catNewName" type="text" placeholder="Nueva categoría">
+      <div id="catNewPalette" class="color-palette"></div>
+      <button id="catAddBtn" class="btn-pri" style="padding:6px 12px;font-size:.78rem">Agregar</button>
+    </div>
+    <div class="modal-actions">
+      <button id="catDoneBtn" class="btn-sec">Listo</button>
+    </div>
+  </div>
+</div>
+
 <script>
 (function(){
 'use strict';
@@ -279,17 +322,20 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 const MONTHS=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
 const MONTHS_S=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
 const DAYS=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
-const PROJECTS={
-  docencia:{label:'Docencia',color:'var(--proj-doc)',hex:'#0EA5E9'},
-  investigacion:{label:'Investigación',color:'var(--proj-inv)',hex:'#0D9488'},
-  escritura:{label:'Escritura',color:'var(--proj-esc)',hex:'#8B5CF6'},
-  hornero:{label:'Hornero',color:'var(--proj-hor)',hex:'#D97706'},
-  'norte-sf':{label:'Norte Santa Fe',color:'var(--proj-nsf)',hex:'#059669'},
-  masacres:{label:'Masacres',color:'var(--proj-mas)',hex:'#E11D48'}
+const PALETTE=['#0EA5E9','#0D9488','#8B5CF6','#D97706','#059669','#E11D48','#DC2626','#2563EB','#7C3AED','#EA580C','#0891B2','#65A30D'];
+const DEFAULT_CATS={
+  docencia:{label:'Docencia',hex:'#0EA5E9'},
+  investigacion:{label:'Investigación',hex:'#0D9488'},
+  escritura:{label:'Escritura',hex:'#8B5CF6'},
+  hornero:{label:'Hornero',hex:'#D97706'},
+  'norte-sf':{label:'Norte Santa Fe',hex:'#059669'},
+  masacres:{label:'Masacres',hex:'#E11D48'}
 };
-const STORE='agenda-tasks-v2';
+const STORE='agenda-tasks-v2', STORE_CATS='agenda-cats-v1';
 const NOW=new Date();
 const TODAY=NOW.toISOString().slice(0,10);
+
+let PROJECTS={};
 
 /* ── State ── */
 let tasks=[], curMonth=NOW.getMonth(), curYear=NOW.getFullYear();
@@ -308,6 +354,9 @@ const fDeadline=$('fDeadline'), fNotes=$('fNotes');
 /* ── Persistence ── */
 function load(){try{tasks=JSON.parse(localStorage.getItem(STORE))||[]}catch{tasks=[]}}
 function save(){try{localStorage.setItem(STORE,JSON.stringify(tasks))}catch{}}
+function loadCats(){try{PROJECTS=JSON.parse(localStorage.getItem(STORE_CATS))}catch{}}
+function saveCats(){try{localStorage.setItem(STORE_CATS,JSON.stringify(PROJECTS))}catch{}}
+function slugify(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 
 /* ── Helpers ── */
 function nid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
@@ -608,7 +657,98 @@ $('fProjects').addEventListener('click',e=>{
 /* ── Migrate old tasks (project → projects) ── */
 function migrate(){tasks.forEach(t=>{if(t.project&&!t.projects){t.projects=[t.project];delete t.project}});save()}
 
+/* ── Category editor ── */
+let catNewColor=PALETTE[0];
+
+function openCatEditor(){
+  catNewColor=PALETTE[0];
+  renderCatList();
+  renderCatNewPalette();
+  $('catNewName').value='';
+  $('catModal').hidden=false;
+}
+function closeCatEditor(){$('catModal').hidden=true}
+
+function renderCatList(){
+  const el=$('catList');
+  let h='';
+  for(const[k,p]of Object.entries(PROJECTS)){
+    const usedBy=tasks.filter(t=>tProjects(t).includes(k)).length;
+    h+='<div class="cat-row" data-key="'+k+'">'+
+      '<div class="color-palette">';
+    PALETTE.forEach(c=>{
+      h+='<div class="cswatch'+(c===p.hex?' sel':'')+'" style="background:'+c+'" data-color="'+c+'" data-cat="'+k+'"></div>';
+    });
+    h+='</div>'+
+      '<input class="cat-name" value="'+esc(p.label)+'" data-key="'+k+'">'+
+      '<button class="cat-del'+(usedBy?' blocked':'')+'" data-key="'+k+'" title="'+(usedBy?'Usada por '+usedBy+' tarea'+(usedBy>1?'s':''):'Eliminar')+'">✕</button>'+
+      '</div>';
+  }
+  el.innerHTML=h;
+}
+
+function renderCatNewPalette(){
+  const el=$('catNewPalette');
+  let h='';
+  PALETTE.forEach(c=>{
+    h+='<div class="cswatch'+(c===catNewColor?' sel':'')+'" style="background:'+c+'" data-newcolor="'+c+'"></div>';
+  });
+  el.innerHTML=h;
+}
+
+$('editCatsBtn').addEventListener('click',openCatEditor);
+$('catDoneBtn').addEventListener('click',closeCatEditor);
+$('catModal').addEventListener('click',e=>{if(e.target===$('catModal'))closeCatEditor()});
+
+// Change color of existing category
+$('catList').addEventListener('click',e=>{
+  const sw=e.target.closest('.cswatch[data-cat]');
+  if(sw){PROJECTS[sw.dataset.cat].hex=sw.dataset.color;saveCats();renderCatList();render();return}
+  const del=e.target.closest('.cat-del');
+  if(del&&!del.classList.contains('blocked')){
+    const key=del.dataset.key;
+    delete PROJECTS[key];
+    // Remove from tasks
+    tasks.forEach(t=>{t.projects=(t.projects||[]).filter(p=>p!==key)});
+    saveCats();save();renderCatList();render();return;
+  }
+});
+
+// Rename category
+$('catList').addEventListener('change',e=>{
+  if(e.target.classList.contains('cat-name')){
+    const key=e.target.dataset.key;
+    const val=e.target.value.trim();
+    if(val&&PROJECTS[key]){PROJECTS[key].label=val;saveCats();render()}
+  }
+});
+
+// New category color selection
+$('catNewPalette').addEventListener('click',e=>{
+  const sw=e.target.closest('.cswatch[data-newcolor]');
+  if(sw){catNewColor=sw.dataset.newcolor;renderCatNewPalette()}
+});
+
+// Add new category
+$('catAddBtn').addEventListener('click',()=>{
+  const name=$('catNewName').value.trim();
+  if(!name)return;
+  let key=slugify(name);
+  if(!key)key='cat-'+Date.now().toString(36);
+  if(PROJECTS[key])key+='-'+Date.now().toString(36).slice(-3);
+  PROJECTS[key]={label:name,hex:catNewColor};
+  saveCats();
+  $('catNewName').value='';
+  renderCatList();render();
+});
+
+$('catNewName').addEventListener('keydown',e=>{
+  if(e.key==='Enter'){e.preventDefault();$('catAddBtn').click()}
+});
+
 /* ── Init ── */
+loadCats();
+if(!Object.keys(PROJECTS).length){PROJECTS=JSON.parse(JSON.stringify(DEFAULT_CATS));saveCats()}
 load();
 if(!tasks.length)seed(); else migrate();
 render();
