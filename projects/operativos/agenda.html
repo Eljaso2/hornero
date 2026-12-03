@@ -135,15 +135,17 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .task-item.urgent-border{border-top-color:var(--overdue)!important}
 .task-item.low-opacity .task-title{color:var(--muted)}
 
-.task-top{display:flex;align-items:flex-start;gap:8px;flex:1;padding:10px 10px 0;min-height:0}
+.task-top{display:flex;align-items:flex-start;gap:8px;flex:0 0 50%;padding:10px 10px 0;overflow:hidden}
 .task-check{width:16px;height:16px;border-radius:3px;border:2px solid var(--border);flex-shrink:0;
   cursor:pointer;display:flex;align-items:center;justify-content:center;margin-top:2px;
   background:transparent;padding:0;font-size:9px;color:transparent;transition:all .12s;line-height:1}
 .task-check:hover{border-color:var(--accent)}
 .task-item.done .task-check{border-color:var(--accent);background:var(--accent);color:#fff}
 
-.task-title{font-size:.92rem;font-weight:600;line-height:1.25;word-break:break-word;flex:1;min-width:0}
-.task-bottom{padding:6px 10px 10px;border-top:1px solid var(--border);flex-shrink:0}
+.task-title{font-size:.92rem;font-weight:600;line-height:1.25;word-break:break-word;flex:1;min-width:0;
+  overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
+.task-bottom{padding:6px 10px 10px;border-top:1px solid var(--border);flex:0 0 50%;
+  overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical}
 .task-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.65rem;color:var(--muted)}
 .task-project{font-weight:600;padding:1px 4px;border-radius:3px;font-size:.6rem}
 .task-priority{font-weight:700;padding:1px 4px;border-radius:3px;font-size:.6rem}
