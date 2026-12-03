@@ -1,0 +1,503 @@
+<title>Agenda</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* === Layout: two-column calendar+tasks, stacked mobile ===
+   Color: cool slate base, warm amber accent
+   Type: Space Grotesk headings, Inter body */
+
+:root {
+  --bg: #F5F6F8;
+  --fg: #1A1D23;
+  --muted: #6B7280;
+  --accent: #C27803;
+  --card: #FFFFFF;
+  --border: #E2E5EA;
+  --hover: #EEF0F3;
+  --surface: #E8EAEE;
+  --proj-doc: #0EA5E9;
+  --proj-inv: #0D9488;
+  --proj-esc: #8B5CF6;
+  --proj-hor: #D97706;
+  --proj-nsf: #059669;
+  --proj-mas: #E11D48;
+  --overdue: #DC2626;
+  --soon: #D97706;
+  --font-h: 'Space Grotesk', sans-serif;
+  --font-b: 'Inter', system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #18191C; --fg: #E5E7EB; --muted: #9CA3AF;
+    --accent: #E5A00D; --card: #25262B; --border: #3A3D44;
+    --hover: #2D2E34; --surface: #1F2024;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #18191C; --fg: #E5E7EB; --muted: #9CA3AF;
+  --accent: #E5A00D; --card: #25262B; --border: #3A3D44;
+  --hover: #2D2E34; --surface: #1F2024;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:20px;line-height:1.5;-webkit-font-smoothing:antialiased}
+
+/* Header */
+.app-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px}
+.month-nav{display:flex;align-items:center;gap:8px}
+.month-nav h1{font-family:var(--font-h);font-size:1.2rem;font-weight:700;min-width:170px;text-align:center}
+.nav-btn,.today-btn{background:var(--card);border:1px solid var(--border);border-radius:8px;
+  cursor:pointer;color:var(--fg);font-family:var(--font-b);font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.nav-btn{width:34px;height:34px;font-size:1.1rem}
+.today-btn{padding:6px 12px;font-weight:600;font-size:.75rem}
+.nav-btn:hover,.today-btn:hover{background:var(--hover)}
+.header-right{display:flex;gap:8px;align-items:center}
+.add-btn{background:var(--accent);color:#fff;border:none;border-radius:8px;padding:8px 14px;
+  font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font-b)}
+.add-btn:hover{opacity:.9}
+
+/* Body layout */
+.app-body{display:flex;gap:20px;align-items:flex-start}
+.cal-section{flex:0 0 auto;width:310px}
+.task-section{flex:1;min-width:0}
+@media(max-width:768px){
+  .app-body{flex-direction:column}
+  .cal-section{width:100%}
+}
+
+/* Calendar */
+.cal-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;
+  box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal-head{text-align:center;font-size:.65rem;font-weight:600;color:var(--muted);
+  text-transform:uppercase;letter-spacing:.06em;padding:4px 0 6px}
+.cal-day{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  border-radius:8px;cursor:pointer;font-size:.82rem;font-weight:500;gap:2px;position:relative}
+.cal-day:hover{background:var(--hover)}
+.cal-day.empty{cursor:default}.cal-day.empty:hover{background:transparent}
+.cal-day.today{background:var(--accent);color:#fff;font-weight:700;border-radius:8px}
+.cal-day.today:hover{opacity:.9}
+.cal-day.selected{outline:2px solid var(--accent);outline-offset:-2px}
+.day-dots{display:flex;gap:2px;height:4px}
+.dot{width:4px;height:4px;border-radius:50%;flex-shrink:0}
+
+/* Stats row */
+.stats-row{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.stat-chip{font-size:.7rem;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--surface);color:var(--muted)}
+.stat-chip.urgent{background:#DC262618;color:var(--overdue)}
+.stat-chip.warn{background:#D9770618;color:var(--soon)}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chip{font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;border:1px solid var(--border);
+  background:var(--card);color:var(--muted);cursor:pointer;font-family:var(--font-b);
+  display:flex;align-items:center;gap:5px}
+.chip:hover{border-color:var(--muted)}.chip.active{border-color:var(--accent);color:var(--accent)}
+.chip-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+
+/* Selected date info */
+.selected-info{display:flex;align-items:center;justify-content:space-between;padding:7px 10px;
+  background:var(--surface);border-radius:8px;margin-bottom:10px;font-size:.8rem;font-weight:500}
+.selected-info button{background:none;border:none;color:var(--accent);cursor:pointer;
+  font-size:.75rem;font-weight:600;font-family:var(--font-b)}
+
+/* Task list */
+.task-list{display:flex;flex-direction:column;gap:5px}
+.task-group-header{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+  color:var(--muted);padding:10px 0 3px;border-bottom:1px solid var(--border);margin-top:6px}
+.task-group-header.overdue{color:var(--overdue)}.task-group-header.soon{color:var(--soon)}
+
+.task-item{display:flex;align-items:flex-start;gap:10px;padding:9px 11px;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;border-left:3px solid transparent;cursor:pointer;
+  transition:background .12s}
+.task-item:hover{background:var(--hover)}
+.task-item.done{opacity:.45}.task-item.done .task-title{text-decoration:line-through}
+.task-item.urgent-border{border-left-color:var(--overdue)!important}
+.task-item.low-opacity .task-title{color:var(--muted)}
+
+.task-check{width:17px;height:17px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;margin-top:2px;
+  background:transparent;padding:0;font-size:9px;color:transparent;transition:all .12s;line-height:1}
+.task-check:hover{border-color:var(--accent)}
+.task-item.done .task-check{border-color:var(--accent);background:var(--accent);color:#fff}
+
+.task-body{flex:1;min-width:0}
+.task-title{font-size:.85rem;font-weight:500;line-height:1.35;word-break:break-word}
+.urgent-badge{font-size:.6rem;font-weight:700;color:var(--overdue);background:#DC262618;
+  padding:1px 5px;border-radius:3px;margin-left:6px;letter-spacing:.03em}
+.task-meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:2px;font-size:.7rem;color:var(--muted)}
+.task-project{font-weight:600;padding:1px 5px;border-radius:4px;font-size:.65rem}
+.task-deadline{font-variant-numeric:tabular-nums}
+.task-deadline.overdue{color:var(--overdue);font-weight:600}
+.task-deadline.soon{color:var(--soon);font-weight:600}
+.task-deadline.today{color:var(--accent);font-weight:600}
+
+.task-delete{background:none;border:none;color:var(--muted);cursor:pointer;font-size:.8rem;
+  padding:4px;border-radius:4px;flex-shrink:0;opacity:0;transition:opacity .12s}
+.task-item:hover .task-delete{opacity:1}
+.task-delete:hover{color:var(--overdue)}
+
+.empty-state{text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
+
+/* Show done toggle */
+.show-done-row{display:flex;align-items:center;gap:6px;font-size:.72rem;color:var(--muted);
+  cursor:pointer;margin-top:14px;padding-top:10px;border-top:1px solid var(--border)}
+.show-done-row input{cursor:pointer}
+
+/* Modal */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;
+  justify-content:center;z-index:100;padding:16px}
+.modal-box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;
+  width:100%;max-width:400px}
+.modal-box h2{font-family:var(--font-h);font-size:1.05rem;font-weight:700;margin-bottom:14px}
+.modal-box label{display:block;font-size:.7rem;font-weight:600;color:var(--muted);margin-bottom:3px;
+  margin-top:11px;text-transform:uppercase;letter-spacing:.05em}
+.modal-box input[type=text],.modal-box input[type=date],.modal-box select,.modal-box textarea{
+  width:100%;padding:7px 10px;border:1px solid var(--border);border-radius:8px;font-size:.85rem;
+  font-family:var(--font-b);background:var(--bg);color:var(--fg)}
+.modal-box textarea{resize:vertical}
+.modal-box select{cursor:pointer}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:18px}
+.btn-sec{background:var(--surface);color:var(--fg);border:1px solid var(--border);border-radius:8px;
+  padding:7px 14px;font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font-b)}
+.btn-pri{background:var(--accent);color:#fff;border:none;border-radius:8px;padding:7px 14px;
+  font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font-b)}
+.btn-pri:hover{opacity:.9}
+
+/* Mobile: always show delete */
+@media(max-width:768px){
+  .task-delete{opacity:1}
+  .cal-day{aspect-ratio:auto;min-height:34px;padding:3px 1px}
+  .cal-day .day-num{font-size:.75rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div id="app">
+  <header class="app-header">
+    <div class="month-nav">
+      <button class="nav-btn" id="prevBtn" aria-label="Mes anterior">&#8249;</button>
+      <h1 id="monthLabel"></h1>
+      <button class="nav-btn" id="nextBtn" aria-label="Mes siguiente">&#8250;</button>
+    </div>
+    <div class="header-right">
+      <button class="today-btn" id="todayBtn">Hoy</button>
+      <button class="add-btn" id="addBtn">+ Nueva</button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <section class="cal-section">
+      <div class="cal-card"><div id="calGrid" class="cal-grid"></div></div>
+    </section>
+    <section class="task-section">
+      <div id="statsRow" class="stats-row"></div>
+      <div id="filters" class="filters"></div>
+      <div id="selectedInfo" class="selected-info" hidden></div>
+      <div id="taskList" class="task-list"></div>
+    </section>
+  </div>
+</div>
+
+<div id="modal" class="modal-overlay" hidden>
+  <div class="modal-box">
+    <h2 id="modalTitle">Nueva tarea</h2>
+    <form id="taskForm">
+      <label for="fTitle">Título</label>
+      <input id="fTitle" type="text" required placeholder="¿Qué hay que hacer?">
+      <label for="fProject">Proyecto</label>
+      <select id="fProject"></select>
+      <label for="fPriority">Prioridad</label>
+      <select id="fPriority">
+        <option value="normal">Normal</option>
+        <option value="urgent">Urgente</option>
+        <option value="low">Baja</option>
+      </select>
+      <label for="fDeadline">Fecha límite</label>
+      <input id="fDeadline" type="date">
+      <label for="fNotes">Notas</label>
+      <textarea id="fNotes" rows="2" placeholder="Detalle opcional"></textarea>
+      <div class="modal-actions">
+        <button type="button" id="cancelBtn" class="btn-sec">Cancelar</button>
+        <button type="submit" class="btn-pri">Guardar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ── Constants ── */
+const MONTHS=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const MONTHS_S=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const DAYS=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
+const PROJECTS={
+  docencia:{label:'Docencia',color:'var(--proj-doc)',hex:'#0EA5E9'},
+  investigacion:{label:'Investigación',color:'var(--proj-inv)',hex:'#0D9488'},
+  escritura:{label:'Escritura',color:'var(--proj-esc)',hex:'#8B5CF6'},
+  hornero:{label:'Hornero',color:'var(--proj-hor)',hex:'#D97706'},
+  'norte-sf':{label:'Norte Santa Fe',color:'var(--proj-nsf)',hex:'#059669'},
+  masacres:{label:'Masacres',color:'var(--proj-mas)',hex:'#E11D48'}
+};
+const STORE='agenda-tasks-v2';
+const NOW=new Date();
+const TODAY=NOW.toISOString().slice(0,10);
+
+/* ── State ── */
+let tasks=[], curMonth=NOW.getMonth(), curYear=NOW.getFullYear();
+let selectedDate=null, activeProject='all', showDone=false, editingId=null;
+
+/* ── DOM ── */
+const $=id=>document.getElementById(id);
+const monthLabel=$('monthLabel'), calGrid=$('calGrid'), filters=$('filters');
+const selectedInfo=$('selectedInfo'), taskList=$('taskList'), statsRow=$('statsRow');
+const modal=$('modal'), modalTitle=$('modalTitle'), taskForm=$('taskForm');
+const fTitle=$('fTitle'), fProject=$('fProject'), fPriority=$('fPriority');
+const fDeadline=$('fDeadline'), fNotes=$('fNotes');
+
+/* ── Persistence ── */
+function load(){try{tasks=JSON.parse(localStorage.getItem(STORE))||[]}catch{tasks=[]}}
+function save(){try{localStorage.setItem(STORE,JSON.stringify(tasks))}catch{}}
+
+/* ── Helpers ── */
+function nid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
+function fmtDate(d){if(!d)return'';const[y,m,day]=d.split('-');return parseInt(day)+' '+MONTHS_S[parseInt(m)-1]+' '+y}
+function relDate(d){if(!d)return'';const t=new Date();t.setHours(0,0,0,0);const g=new Date(d+'T12:00:00');const diff=Math.round((g-t)/864e5);
+  if(diff===0)return'hoy';if(diff===1)return'mañana';if(diff===-1)return'ayer';
+  if(diff<-1)return'hace '+(-diff)+' días';if(diff<=14)return'en '+diff+' días';return fmtDate(d)}
+function urgency(d){if(!d)return'nodate';if(d<TODAY)return'overdue';if(d===TODAY)return'today';
+  const diff=(new Date(d+'T12:00:00')-new Date(TODAY+'T12:00:00'))/864e5;
+  return diff<=7?'soon':'later'}
+function pColor(p){return PROJECTS[p]?PROJECTS[p].hex:'#999'}
+function pLabel(p){return PROJECTS[p]?PROJECTS[p].label:p}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+
+/* ── Seed ── */
+function seed(){
+  const data=[
+    {title:'Coordinar encuentro Tejiendo Pedagogías Insurgentes',project:'docencia',deadline:'2026-11-21',priority:'normal',notes:'Sábado 21 de noviembre'},
+    {title:'Leer y comentar dos trabajos y tesis recibidos',project:'docencia',deadline:null,priority:'normal',notes:''},
+    {title:'Jornadas Nacionales de Historia: revisar y enviar comentarios de 4 trabajos',project:'docencia',deadline:null,priority:'normal',notes:''},
+    {title:'Escribir ensayo autobiográfico justicia e historia (Revista Ensambles)',project:'investigacion',deadline:null,priority:'urgent',notes:'URGENTE'},
+    {title:'Preparar resumen Congreso Historia Ambiental (septiembre)',project:'investigacion',deadline:'2026-11-30',priority:'normal',notes:'Resumen límite 30 de noviembre'},
+    {title:'Convertir Informe El Zapallar a libro',project:'investigacion',deadline:null,priority:'normal',notes:''},
+    {title:'Artículo Claves N°23: La Forestal e imperialismo británico',project:'investigacion',deadline:'2026-07-15',priority:'normal',notes:'Deadline original julio 2026'},
+    {title:'Revisión mayor artículo Interescuelas 2026',project:'investigacion',deadline:'2027-01-31',priority:'normal',notes:'Veredicto: revisión mayor'},
+    {title:'Dossier Chaire CREDA 2027-2028',project:'investigacion',deadline:'2027-11-15',priority:'low',notes:'Proyecto 2000 palabras + CV 5 págs'},
+    {title:'Artículo Ensamblés: formato cita Rosenkrantz',project:'investigacion',deadline:null,priority:'normal',notes:'Artículo FINAL cerrado'},
+    {title:'Cuaderno de Acceso a la Tierra N.º 5',project:'escritura',deadline:null,priority:'low',notes:''},
+    {title:'Novela sobre el violinista de Moscú',project:'escritura',deadline:null,priority:'low',notes:''},
+    {title:'Artículo académico sobre San Antonio de Obligado',project:'escritura',deadline:null,priority:'low',notes:''},
+    {title:'Desarrollar la aplicación Hornero',project:'hornero',deadline:null,priority:'normal',notes:''},
+    {title:'Hornero: auth signup + email confirmación + JWT',project:'hornero',deadline:'2026-12-20',priority:'normal',notes:'Reemplazo PILOT_USERS por Postgres'},
+    {title:'Hornero: presupuesto aceiteros',project:'hornero',deadline:'2026-12-10',priority:'normal',notes:'Setup 20 docs + tope tokens'},
+    {title:'Hornero: sistema etiquetado ICE',project:'hornero',deadline:null,priority:'normal',notes:'5 dimensiones, lente violencia cultural'},
+    {title:'Contestar correos Depto. Sociología Histórica + propuesta',project:'hornero',deadline:null,priority:'normal',notes:'Lab. IA Tricontinental'},
+    {title:'Armar centro de documentación',project:'norte-sf',deadline:null,priority:'normal',notes:'Seminario Historia Norte Santa Fe'},
+    {title:'Proyecto sitio arqueológico El Amargo',project:'norte-sf',deadline:'2026-07-31',priority:'normal',notes:'Villa Ana'},
+    {title:'Crear e integrar Laboratorio de Materiales Orales',project:'norte-sf',deadline:null,priority:'normal',notes:''},
+    {title:'Web documental Norte Santa Fe',project:'norte-sf',deadline:null,priority:'normal',notes:'Sanity + frontend propio'},
+    {title:'Preparar presentación primer conversatorio Red de Masacres',project:'masacres',deadline:null,priority:'normal',notes:'Pendiente transcripción Katrin Legrand (2 de 3 listas)'},
+    {title:'Incorporar tareas y líneas de trabajo (Historia Obrera)',project:'investigacion',deadline:null,priority:'low',notes:''}
+  ];
+  tasks=data.map(d=>({...d,id:nid(),status:'pending',createdAt:TODAY}));
+  save();
+}
+
+/* ── Render ── */
+function render(){renderHeader();renderCalendar();renderFilters();renderSelectedInfo();renderStats();renderTasks()}
+
+function renderHeader(){monthLabel.textContent=MONTHS[curMonth]+' '+curYear}
+
+function renderCalendar(){
+  const first=new Date(curYear,curMonth,1);
+  const startDow=(first.getDay()+6)%7;
+  const dim=new Date(curYear,curMonth+1,0).getDate();
+  let h=DAYS.map(d=>'<div class="cal-head">'+d+'</div>').join('');
+  for(let i=0;i<startDow;i++)h+='<div class="cal-day empty"></div>';
+  for(let d=1;d<=dim;d++){
+    const ds=curYear+'-'+String(curMonth+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+    const dt=tasks.filter(t=>t.deadline===ds&&t.status!=='done');
+    const isT=ds===TODAY, isS=ds===selectedDate;
+    let c='cal-day';if(isT)c+=' today';if(isS)c+=' selected';
+    const dots=dt.length?'<div class="day-dots">'+dt.slice(0,3).map(t=>
+      '<span class="dot" style="background:'+pColor(t.project)+'"></span>').join('')+
+      (dt.length>3?'<span class="dot" style="background:var(--muted)"></span>':'')+'</div>':'';
+    h+='<div class="'+c+'" data-date="'+ds+'"><span class="day-num">'+d+'</span>'+dots+'</div>';
+  }
+  const tot=startDow+dim;const rem=tot%7===0?0:7-(tot%7);
+  for(let i=0;i<rem;i++)h+='<div class="cal-day empty"></div>';
+  calGrid.innerHTML=h;
+}
+
+function renderFilters(){
+  let h='<button class="chip'+(activeProject==='all'?' active':'')+'" data-project="all">Todas</button>';
+  for(const[k,p]of Object.entries(PROJECTS)){
+    h+='<button class="chip'+(activeProject===k?' active':'')+'" data-project="'+k+'">'+
+      '<span class="chip-dot" style="background:'+p.hex+'"></span>'+p.label+'</button>';
+  }
+  filters.innerHTML=h;
+}
+
+function renderSelectedInfo(){
+  if(selectedDate){selectedInfo.hidden=false;
+    selectedInfo.innerHTML='<span>Tareas del '+fmtDate(selectedDate)+'</span><button id="clearSel">Ver todas</button>';
+  }else{selectedInfo.hidden=true}
+}
+
+function renderStats(){
+  const pending=tasks.filter(t=>t.status!=='done');
+  const urgent=pending.filter(t=>t.priority==='urgent').length;
+  const overdue=pending.filter(t=>t.deadline&&t.deadline<TODAY).length;
+  const soon=pending.filter(t=>{const u=urgency(t.deadline);return u==='today'||u==='soon'}).length;
+  const total=pending.length;
+  let h='<span class="stat-chip">'+total+' pendientes</span>';
+  if(urgent)h+='<span class="stat-chip urgent">'+urgent+' urgente'+(urgent>1?'s':'')+'</span>';
+  if(overdue)h+='<span class="stat-chip urgent">'+overdue+' vencida'+(overdue>1?'s':'')+'</span>';
+  if(soon)h+='<span class="stat-chip warn">'+soon+' esta semana</span>';
+  statsRow.innerHTML=h;
+}
+
+function renderTasks(){
+  let f=tasks.filter(t=>{
+    if(activeProject!=='all'&&t.project!==activeProject)return false;
+    if(selectedDate&&t.deadline!==selectedDate&&t.status!=='done')return false;
+    if(!showDone&&t.status==='done')return false;
+    return true;
+  });
+  f.sort((a,b)=>{
+    if(a.status==='done'&&b.status!=='done')return 1;
+    if(a.status!=='done'&&b.status==='done')return-1;
+    if(a.status!=='done'){
+      // Urgent first
+      const pri={urgent:0,normal:1,low:2};
+      if(pri[a.priority]!==pri[b.priority])return pri[a.priority]-pri[b.priority];
+      if(!a.deadline&&!b.deadline)return 0;
+      if(!a.deadline)return 1;if(!b.deadline)return-1;
+      return a.deadline<b.deadline?-1:a.deadline>b.deadline?1:0;
+    }
+    return 0;
+  });
+  const groups={overdue:[],today:[],soon:[],later:[],nodate:[],done:[]};
+  const labels={overdue:'Vencidas',today:'Hoy',soon:'Esta semana',later:'Próximas',nodate:'Sin fecha',done:'Completadas'};
+  f.forEach(t=>{if(t.status==='done'){groups.done.push(t);return}groups[urgency(t.deadline)].push(t)});
+  let h='';
+  for(const[k,label]of Object.entries(labels)){
+    if(!groups[k].length)continue;
+    h+='<div class="task-group-header'+(k==='overdue'?' overdue':k==='soon'||k==='today'?' soon':'')+'">'+label+'</div>';
+    groups[k].forEach(t=>{h+=renderTask(t)});
+  }
+  if(!f.length)h='<div class="empty-state">No hay tareas para esta vista. Agregá una con "+ Nueva".</div>';
+  const doneCount=tasks.filter(t=>t.status==='done').length;
+  if(doneCount>0)h+='<label class="show-done-row"><input type="checkbox" id="showDoneCb" '+(showDone?'checked':'')+'> Mostrar completadas ('+doneCount+')</label>';
+  taskList.innerHTML=h;
+}
+
+function renderTask(t){
+  const done=t.status==='done';
+  const u=done?'':urgency(t.deadline);
+  const uCls=u==='overdue'?' overdue':u==='today'?' today':u==='soon'?' soon':'';
+  const rel=done?fmtDate(t.deadline):relDate(t.deadline);
+  const isUrgent=t.priority==='urgent'&&!done;
+  const isLow=t.priority==='low'&&!done;
+  let cls='task-item';
+  if(done)cls+=' done';
+  if(isUrgent)cls+=' urgent-border';
+  if(isLow)cls+=' low-opacity';
+  const borderClr=isUrgent?'var(--overdue)':pColor(t.project);
+  return '<div class="'+cls+'" data-id="'+t.id+'" style="border-left-color:'+borderClr+'">'+
+    '<button class="task-check" data-id="'+t.id+'" aria-label="'+(done?'Desmarcar':'Completar')+'">'+(done?'✓':'')+'</button>'+
+    '<div class="task-body"><div class="task-title">'+esc(t.title)+(isUrgent?'<span class="urgent-badge">URGENTE</span>':'')+'</div>'+
+    '<div class="task-meta"><span class="task-project" style="background:'+pColor(t.project)+'1a;color:'+pColor(t.project)+'">'+pLabel(t.project)+'</span>'+
+    (t.deadline?'<span class="task-deadline'+uCls+'">'+rel+'</span>':'')+
+    (t.notes?'<span>'+esc(t.notes)+'</span>':'')+
+    '</div></div>'+
+    '<button class="task-delete" data-id="'+t.id+'" aria-label="Eliminar">✕</button></div>';
+}
+
+/* ── Actions ── */
+function toggleTask(id){const t=tasks.find(x=>x.id===id);if(t){t.status=t.status==='done'?'pending':'done';save();render()}}
+function deleteTask(id){tasks=tasks.filter(x=>x.id!==id);save();render()}
+
+function openModal(task){
+  editingId=task?task.id:null;
+  modalTitle.textContent=task?'Editar tarea':'Nueva tarea';
+  fTitle.value=task?task.title:'';
+  fProject.value=task?task.project:'docencia';
+  fPriority.value=task?task.priority:'normal';
+  fDeadline.value=task?(task.deadline||''):(selectedDate||'');
+  fNotes.value=task?(task.notes||''):'';
+  modal.hidden=false;
+  setTimeout(()=>fTitle.focus(),50);
+}
+function closeModal(){modal.hidden=true;editingId=null}
+
+/* ── Events ── */
+$('prevBtn').addEventListener('click',()=>{curMonth--;if(curMonth<0){curMonth=11;curYear--}selectedDate=null;render()});
+$('nextBtn').addEventListener('click',()=>{curMonth++;if(curMonth>11){curMonth=0;curYear++}selectedDate=null;render()});
+$('todayBtn').addEventListener('click',()=>{curMonth=NOW.getMonth();curYear=NOW.getFullYear();selectedDate=null;render()});
+$('addBtn').addEventListener('click',()=>openModal(null));
+
+calGrid.addEventListener('click',e=>{
+  const day=e.target.closest('.cal-day:not(.empty)');
+  if(day&&day.dataset.date){selectedDate=selectedDate===day.dataset.date?null:day.dataset.date;render()}
+});
+
+filters.addEventListener('click',e=>{
+  const chip=e.target.closest('.chip');
+  if(chip){activeProject=chip.dataset.project;render()}
+});
+
+taskList.addEventListener('click',e=>{
+  const check=e.target.closest('.task-check');
+  if(check){e.stopPropagation();toggleTask(check.dataset.id);return}
+  const del=e.target.closest('.task-delete');
+  if(del){e.stopPropagation();deleteTask(del.dataset.id);return}
+  const item=e.target.closest('.task-item');
+  if(item){const t=tasks.find(x=>x.id===item.dataset.id);if(t)openModal(t)}
+});
+
+taskList.addEventListener('change',e=>{
+  if(e.target.id==='showDoneCb'){showDone=e.target.checked;renderTasks()}
+});
+
+document.addEventListener('click',e=>{
+  if(e.target.id==='clearSel'){selectedDate=null;render()}
+});
+
+taskForm.addEventListener('submit',e=>{
+  e.preventDefault();
+  const title=fTitle.value.trim();if(!title)return;
+  if(editingId){const t=tasks.find(x=>x.id===editingId);
+    if(t){t.title=title;t.project=fProject.value;t.priority=fPriority.value;t.deadline=fDeadline.value||null;t.notes=fNotes.value.trim()}}
+  else{tasks.push({id:nid(),title,project:fProject.value,priority:fPriority.value,deadline:fDeadline.value||null,notes:fNotes.value.trim(),status:'pending',createdAt:TODAY})}
+  save();closeModal();render();
+});
+
+$('cancelBtn').addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)closeModal()});
+
+/* ── Populate project select ── */
+(function(){
+  const sel=$('fProject');
+  for(const[k,p]of Object.entries(PROJECTS)){
+    const o=document.createElement('option');o.value=k;o.textContent=p.label;sel.appendChild(o);
+  }
+})();
+
+/* ── Init ── */
+load();
+if(!tasks.length)seed();
+render();
+
+})();
+</script>
