@@ -182,6 +182,14 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
   .cal-day{aspect-ratio:auto;min-height:34px;padding:3px 1px}
   .cal-day .day-num{font-size:.75rem}
 }
+/* Project picker (modal) */
+.proj-picker{display:flex;flex-wrap:wrap;gap:6px}
+.proj-pick{font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:20px;border:1px solid var(--border);
+  background:var(--card);color:var(--muted);cursor:pointer;font-family:var(--font-b);
+  display:flex;align-items:center;gap:5px;transition:all .12s;user-select:none}
+.proj-pick.on{color:inherit}
+.proj-pick.disabled{opacity:.3;cursor:not-allowed}
+
 /* Modal */
 .modal-overlay[hidden]{display:none!important}
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;
@@ -243,8 +251,8 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
     <form id="taskForm">
       <label for="fTitle">Título</label>
       <input id="fTitle" type="text" required placeholder="¿Qué hay que hacer?">
-      <label for="fProject">Proyecto</label>
-      <select id="fProject"></select>
+      <label>Categorías (hasta 3)</label>
+      <div id="fProjects" class="proj-picker"></div>
       <label for="fPriority">Prioridad</label>
       <select id="fPriority">
         <option value="normal">Normal</option>
@@ -286,6 +294,7 @@ const TODAY=NOW.toISOString().slice(0,10);
 /* ── State ── */
 let tasks=[], curMonth=NOW.getMonth(), curYear=NOW.getFullYear();
 let selectedDate=null, activeProject='all', showDone=false, editingId=null, searchQuery='';
+let modalProjects=['docencia'];
 
 /* ── DOM ── */
 const $=id=>document.getElementById(id);
@@ -293,7 +302,7 @@ const monthLabel=$('monthLabel'), calGrid=$('calGrid'), filters=$('filters');
 const selectedInfo=$('selectedInfo'), taskList=$('taskList'), statsRow=$('statsRow');
 const modal=$('modal'), modalTitle=$('modalTitle'), taskForm=$('taskForm');
 const searchInput=$('searchInput'), searchClear=$('searchClear');
-const fTitle=$('fTitle'), fProject=$('fProject'), fPriority=$('fPriority');
+const fTitle=$('fTitle'), fPriority=$('fPriority');
 const fDeadline=$('fDeadline'), fNotes=$('fNotes');
 
 /* ── Persistence ── */
@@ -312,6 +321,9 @@ function urgency(d){if(!d)return'nodate';if(d<TODAY)return'overdue';if(d===TODAY
 function pColor(p){return PROJECTS[p]?PROJECTS[p].hex:'#999'}
 function pLabel(p){return PROJECTS[p]?PROJECTS[p].label:p}
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+/* Multi-project helpers */
+function tProjects(t){return t.projects||(t.project?[t.project]:[])}
+function tPrimary(t){return tProjects(t)[0]||'docencia'}
 
 /* ── Keyword extraction for word cloud ── */
 const STOP=new Set(['de','del','la','el','en','y','a','un','una','los','las','por','con','para','al','sobre','entre','sin','no','es','que','se','su','lo','más','o','e','ni','como','todo','dos','tres','cuatro','primer','n','nº','ha','han','ser','dar','hacer','tener','este','esta','muy','cada','otro','otra','también','siempre','pero','aunque','porque','si','cuando','donde','hay','fue','desde','hasta','mayor','parte','formato','artículo','escribir','preparar','convertir','desarrollar','armar','crear','integrar','incorporar','contestar','revisar','enviar','leer','comentar','coordinar','sistema','proyecto','aplicación','trabajo','líneas','tareas','pendiente']);
@@ -326,30 +338,30 @@ function kw(title){
 /* ── Seed ── */
 function seed(){
   const data=[
-    {title:'Coordinar encuentro Tejiendo Pedagogías Insurgentes',project:'docencia',deadline:'2026-11-21',priority:'normal',notes:'Sábado 21 de noviembre',keyword:'Pedagogías'},
-    {title:'Leer y comentar dos trabajos y tesis recibidos',project:'docencia',deadline:null,priority:'normal',notes:'',keyword:'Revisiones'},
-    {title:'Jornadas Nacionales de Historia: revisar y enviar comentarios de 4 trabajos',project:'docencia',deadline:null,priority:'normal',notes:'',keyword:'Jornadas'},
-    {title:'Escribir ensayo autobiográfico justicia e historia (Revista Ensambles)',project:'investigacion',deadline:null,priority:'urgent',notes:'URGENTE',keyword:'Ensambles'},
-    {title:'Preparar resumen Congreso Historia Ambiental (septiembre)',project:'investigacion',deadline:'2026-11-30',priority:'normal',notes:'Resumen límite 30 de noviembre',keyword:'Ambiental'},
-    {title:'Convertir Informe El Zapallar a libro',project:'investigacion',deadline:null,priority:'normal',notes:'',keyword:'Zapallar'},
-    {title:'Artículo Claves N°23: La Forestal e imperialismo británico',project:'investigacion',deadline:'2026-07-15',priority:'normal',notes:'Deadline original julio 2026',keyword:'Claves'},
-    {title:'Revisión mayor artículo Interescuelas 2026',project:'investigacion',deadline:'2027-01-31',priority:'normal',notes:'Veredicto: revisión mayor',keyword:'Interescuelas'},
-    {title:'Dossier Chaire CREDA 2027-2028',project:'investigacion',deadline:'2027-11-15',priority:'low',notes:'Proyecto 2000 palabras + CV 5 págs',keyword:'CREDA'},
-    {title:'Artículo Ensamblés: formato cita Rosenkrantz',project:'investigacion',deadline:null,priority:'normal',notes:'Artículo FINAL cerrado',keyword:'Rosenkrantz'},
-    {title:'Cuaderno de Acceso a la Tierra N.º 5',project:'escritura',deadline:null,priority:'low',notes:'',keyword:'Tierra'},
-    {title:'Novela sobre el violinista de Moscú',project:'escritura',deadline:null,priority:'low',notes:'',keyword:'Violinista'},
-    {title:'Artículo académico sobre San Antonio de Obligado',project:'escritura',deadline:null,priority:'low',notes:'',keyword:'Obligado'},
-    {title:'Desarrollar la aplicación Hornero',project:'hornero',deadline:null,priority:'normal',notes:'',keyword:'Hornero'},
-    {title:'Hornero: auth signup + email confirmación + JWT',project:'hornero',deadline:'2026-12-20',priority:'normal',notes:'Reemplazo PILOT_USERS por Postgres',keyword:'Auth'},
-    {title:'Hornero: presupuesto aceiteros',project:'hornero',deadline:'2026-12-10',priority:'normal',notes:'Setup 20 docs + tope tokens',keyword:'Aceiteros'},
-    {title:'Hornero: sistema etiquetado ICE',project:'hornero',deadline:null,priority:'normal',notes:'5 dimensiones, lente violencia cultural',keyword:'ICE'},
-    {title:'Contestar correos Depto. Sociología Histórica + propuesta',project:'hornero',deadline:null,priority:'normal',notes:'Lab. IA Tricontinental',keyword:'Sociología'},
-    {title:'Armar centro de documentación',project:'norte-sf',deadline:null,priority:'normal',notes:'Seminario Historia Norte Santa Fe',keyword:'Documentación'},
-    {title:'Proyecto sitio arqueológico El Amargo',project:'norte-sf',deadline:'2026-07-31',priority:'normal',notes:'Villa Ana',keyword:'Amargo'},
-    {title:'Crear e integrar Laboratorio de Materiales Orales',project:'norte-sf',deadline:null,priority:'normal',notes:'',keyword:'Orales'},
-    {title:'Web documental Norte Santa Fe',project:'norte-sf',deadline:null,priority:'normal',notes:'Sanity + frontend propio',keyword:'Norte'},
-    {title:'Preparar presentación primer conversatorio Red de Masacres',project:'masacres',deadline:null,priority:'normal',notes:'Pendiente transcripción Katrin Legrand (2 de 3 listas)',keyword:'Masacres'},
-    {title:'Incorporar tareas y líneas de trabajo (Historia Obrera)',project:'investigacion',deadline:null,priority:'low',notes:'',keyword:'Obrera'}
+    {title:'Coordinar encuentro Tejiendo Pedagogías Insurgentes',projects:['docencia'],deadline:'2026-11-21',priority:'normal',notes:'Sábado 21 de noviembre',keyword:'Pedagogías'},
+    {title:'Leer y comentar dos trabajos y tesis recibidos',projects:['docencia'],deadline:null,priority:'normal',notes:'',keyword:'Revisiones'},
+    {title:'Jornadas Nacionales de Historia: revisar y enviar comentarios de 4 trabajos',projects:['docencia'],deadline:null,priority:'normal',notes:'',keyword:'Jornadas'},
+    {title:'Escribir ensayo autobiográfico justicia e historia (Revista Ensambles)',projects:['investigacion','escritura'],deadline:null,priority:'urgent',notes:'URGENTE',keyword:'Ensambles'},
+    {title:'Preparar resumen Congreso Historia Ambiental (septiembre)',projects:['investigacion'],deadline:'2026-11-30',priority:'normal',notes:'Resumen límite 30 de noviembre',keyword:'Ambiental'},
+    {title:'Convertir Informe El Zapallar a libro',projects:['investigacion','escritura'],deadline:null,priority:'normal',notes:'',keyword:'Zapallar'},
+    {title:'Artículo Claves N°23: La Forestal e imperialismo británico',projects:['investigacion'],deadline:'2026-07-15',priority:'normal',notes:'Deadline original julio 2026',keyword:'Claves'},
+    {title:'Revisión mayor artículo Interescuelas 2026',projects:['investigacion'],deadline:'2027-01-31',priority:'normal',notes:'Veredicto: revisión mayor',keyword:'Interescuelas'},
+    {title:'Dossier Chaire CREDA 2027-2028',projects:['investigacion'],deadline:'2027-11-15',priority:'low',notes:'Proyecto 2000 palabras + CV 5 págs',keyword:'CREDA'},
+    {title:'Artículo Ensamblés: formato cita Rosenkrantz',projects:['investigacion'],deadline:null,priority:'normal',notes:'Artículo FINAL cerrado',keyword:'Rosenkrantz'},
+    {title:'Cuaderno de Acceso a la Tierra N.º 5',projects:['escritura','investigacion'],deadline:null,priority:'low',notes:'',keyword:'Tierra'},
+    {title:'Novela sobre el violinista de Moscú',projects:['escritura'],deadline:null,priority:'low',notes:'',keyword:'Violinista'},
+    {title:'Artículo académico sobre San Antonio de Obligado',projects:['escritura','investigacion'],deadline:null,priority:'low',notes:'',keyword:'Obligado'},
+    {title:'Desarrollar la aplicación Hornero',projects:['hornero'],deadline:null,priority:'normal',notes:'',keyword:'Hornero'},
+    {title:'Hornero: auth signup + email confirmación + JWT',projects:['hornero'],deadline:'2026-12-20',priority:'normal',notes:'Reemplazo PILOT_USERS por Postgres',keyword:'Auth'},
+    {title:'Hornero: presupuesto aceiteros',projects:['hornero','investigacion'],deadline:'2026-12-10',priority:'normal',notes:'Setup 20 docs + tope tokens',keyword:'Aceiteros'},
+    {title:'Hornero: sistema etiquetado ICE',projects:['hornero'],deadline:null,priority:'normal',notes:'5 dimensiones, lente violencia cultural',keyword:'ICE'},
+    {title:'Contestar correos Depto. Sociología Histórica + propuesta',projects:['hornero','investigacion'],deadline:null,priority:'normal',notes:'Lab. IA Tricontinental',keyword:'Sociología'},
+    {title:'Armar centro de documentación',projects:['norte-sf'],deadline:null,priority:'normal',notes:'Seminario Historia Norte Santa Fe',keyword:'Documentación'},
+    {title:'Proyecto sitio arqueológico El Amargo',projects:['norte-sf','investigacion'],deadline:'2026-07-31',priority:'normal',notes:'Villa Ana',keyword:'Amargo'},
+    {title:'Crear e integrar Laboratorio de Materiales Orales',projects:['norte-sf'],deadline:null,priority:'normal',notes:'',keyword:'Orales'},
+    {title:'Web documental Norte Santa Fe',projects:['norte-sf'],deadline:null,priority:'normal',notes:'Sanity + frontend propio',keyword:'Norte'},
+    {title:'Preparar presentación primer conversatorio Red de Masacres',projects:['masacres','investigacion'],deadline:null,priority:'normal',notes:'Pendiente transcripción Katrin Legrand (2 de 3 listas)',keyword:'Masacres'},
+    {title:'Incorporar tareas y líneas de trabajo (Historia Obrera)',projects:['investigacion'],deadline:null,priority:'low',notes:'',keyword:'Obrera'}
   ];
   tasks=data.map(d=>({...d,id:nid(),status:'pending',createdAt:TODAY}));
   save();
@@ -372,7 +384,7 @@ function renderCalendar(){
     const isT=ds===TODAY, isS=ds===selectedDate;
     let c='cal-day';if(isT)c+=' today';if(isS)c+=' selected';
     const dots=dt.length?'<div class="day-dots">'+dt.slice(0,3).map(t=>
-      '<span class="dot" style="background:'+pColor(t.project)+'"></span>').join('')+
+      '<span class="dot" style="background:'+pColor(tPrimary(t))+'"></span>').join('')+
       (dt.length>3?'<span class="dot" style="background:var(--muted)"></span>':'')+'</div>':'';
     h+='<div class="'+c+'" data-date="'+ds+'"><span class="day-num">'+d+'</span>'+dots+'</div>';
   }
@@ -400,7 +412,7 @@ function renderWordCloud(){
     const word=t.keyword||kw(t.title);
     const priCls=t.priority==='urgent'?'pri-urgent':t.priority==='low'?'pri-low':'pri-normal';
     const done=t.status==='done';
-    h+='<span class="wc-word '+priCls+'" style="color:'+pColor(t.project)+';'+(done?'opacity:.4;':'')+'" title="'+esc(t.title)+'">'+esc(word)+'</span>';
+    h+='<span class="wc-word '+priCls+'" style="color:'+pColor(tPrimary(t))+';'+(done?'opacity:.4;':'')+'" title="'+esc(t.title)+'">'+esc(word)+'</span>';
   });
   h+='</div>';
   $('wordCloud').innerHTML=h;
@@ -427,14 +439,15 @@ function renderStats(){
 
 function renderTasks(){
   let f=tasks.filter(t=>{
-    if(activeProject!=='all'&&t.project!==activeProject)return false;
+    if(activeProject!=='all'&&!tProjects(t).includes(activeProject))return false;
     if(selectedDate&&t.deadline!==selectedDate&&t.status!=='done')return false;
     if(!showDone&&t.status==='done')return false;
     if(searchQuery){
       const q=searchQuery.toLowerCase();
+      const projLabels=tProjects(t).map(p=>pLabel(p).toLowerCase()).join(' ');
       const match=t.title.toLowerCase().includes(q)||
         (t.notes&&t.notes.toLowerCase().includes(q))||
-        pLabel(t.project).toLowerCase().includes(q);
+        projLabels.includes(q);
       if(!match)return false;
     }
     return true;
@@ -478,11 +491,13 @@ function renderTask(t){
   if(done)cls+=' done';
   if(isUrgent)cls+=' urgent-border';
   if(isLow)cls+=' low-opacity';
-  const borderClr=isUrgent?'var(--overdue)':pColor(t.project);
+  const borderClr=isUrgent?'var(--overdue)':pColor(tPrimary(t));
+  const projChips=tProjects(t).map(p=>
+    '<span class="task-project" style="background:'+pColor(p)+'1a;color:'+pColor(p)+'">'+pLabel(p)+'</span>').join('');
   return '<div class="'+cls+'" data-id="'+t.id+'" style="border-left-color:'+borderClr+'">'+
     '<button class="task-check" data-id="'+t.id+'" aria-label="'+(done?'Desmarcar':'Completar')+'">'+(done?'✓':'')+'</button>'+
     '<div class="task-body"><div class="task-title">'+esc(t.title)+(isUrgent?'<span class="urgent-badge">URGENTE</span>':'')+'</div>'+
-    '<div class="task-meta"><span class="task-project" style="background:'+pColor(t.project)+'1a;color:'+pColor(t.project)+'">'+pLabel(t.project)+'</span>'+
+    '<div class="task-meta">'+projChips+
     (t.deadline?'<span class="task-deadline'+uCls+'">'+rel+'</span>':'')+
     (t.notes?'<span>'+esc(t.notes)+'</span>':'')+
     '</div></div>'+
@@ -497,7 +512,8 @@ function openModal(task){
   editingId=task?task.id:null;
   modalTitle.textContent=task?'Editar tarea':'Nueva tarea';
   fTitle.value=task?task.title:'';
-  fProject.value=task?task.project:'docencia';
+  modalProjects=task?[...tProjects(task)]:['docencia'];
+  renderProjectPicker();
   fPriority.value=task?task.priority:'normal';
   fDeadline.value=task?(task.deadline||''):(selectedDate||'');
   fNotes.value=task?(task.notes||''):'';
@@ -553,8 +569,8 @@ taskForm.addEventListener('submit',e=>{
   e.preventDefault();
   const title=fTitle.value.trim();if(!title)return;
   if(editingId){const t=tasks.find(x=>x.id===editingId);
-    if(t){t.title=title;t.project=fProject.value;t.priority=fPriority.value;t.deadline=fDeadline.value||null;t.notes=fNotes.value.trim()}}
-  else{tasks.push({id:nid(),title,project:fProject.value,priority:fPriority.value,deadline:fDeadline.value||null,notes:fNotes.value.trim(),keyword:kw(title),status:'pending',createdAt:TODAY})}
+    if(t){t.title=title;t.projects=[...modalProjects];t.priority=fPriority.value;t.deadline=fDeadline.value||null;t.notes=fNotes.value.trim()}}
+  else{tasks.push({id:nid(),title,projects:[...modalProjects],priority:fPriority.value,deadline:fDeadline.value||null,notes:fNotes.value.trim(),keyword:kw(title),status:'pending',createdAt:TODAY})}
   save();closeModal();render();
 });
 
@@ -562,17 +578,39 @@ $('cancelBtn').addEventListener('click',closeModal);
 modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)closeModal()});
 
-/* ── Populate project select ── */
-(function(){
-  const sel=$('fProject');
+/* ── Project picker ── */
+function renderProjectPicker(){
+  const el=$('fProjects');
+  let h='';
   for(const[k,p]of Object.entries(PROJECTS)){
-    const o=document.createElement('option');o.value=k;o.textContent=p.label;sel.appendChild(o);
+    const isOn=modalProjects.includes(k);
+    const isDisabled=!isOn&&modalProjects.length>=3;
+    const sty=isOn?'color:'+p.hex+';background:'+p.hex+'18;border-color:'+p.hex:'';
+    h+='<div class="proj-pick'+(isOn?' on':'')+(isDisabled?' disabled':'')+'" data-proj="'+k+'" style="'+sty+'">'+
+      '<span class="chip-dot" style="background:'+p.hex+'"></span>'+p.label+'</div>';
   }
-})();
+  el.innerHTML=h;
+}
+$('fProjects').addEventListener('click',e=>{
+  const pick=e.target.closest('.proj-pick');
+  if(!pick||pick.classList.contains('disabled'))return;
+  const proj=pick.dataset.proj;
+  if(modalProjects.includes(proj)){
+    if(modalProjects.length<=1)return;
+    modalProjects=modalProjects.filter(p=>p!==proj);
+  }else{
+    if(modalProjects.length>=3)return;
+    modalProjects.push(proj);
+  }
+  renderProjectPicker();
+});
+
+/* ── Migrate old tasks (project → projects) ── */
+function migrate(){tasks.forEach(t=>{if(t.project&&!t.projects){t.projects=[t.project];delete t.project}});save()}
 
 /* ── Init ── */
 load();
-if(!tasks.length)seed();
+if(!tasks.length)seed(); else migrate();
 render();
 
 })();
