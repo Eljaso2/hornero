@@ -127,7 +127,7 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 
 .empty-state{grid-column:1/-1;text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
 
-.task-item{display:flex;flex-direction:column;gap:6px;padding:10px;background:var(--card);
+.task-item{display:flex;flex-direction:column;padding:0;background:var(--card);
   border:1px solid var(--border);border-radius:6px;border-top:3px solid transparent;cursor:pointer;
   transition:background .12s;aspect-ratio:1;overflow:hidden}
 .task-item:hover{background:var(--hover)}
@@ -135,17 +135,18 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 .task-item.urgent-border{border-top-color:var(--overdue)!important}
 .task-item.low-opacity .task-title{color:var(--muted)}
 
-.task-top{display:flex;align-items:flex-start;gap:8px}
+.task-top{display:flex;align-items:flex-start;gap:8px;flex:1;padding:10px 10px 0;min-height:0}
 .task-check{width:16px;height:16px;border-radius:3px;border:2px solid var(--border);flex-shrink:0;
-  cursor:pointer;display:flex;align-items:center;justify-content:center;margin-top:1px;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;margin-top:2px;
   background:transparent;padding:0;font-size:9px;color:transparent;transition:all .12s;line-height:1}
 .task-check:hover{border-color:var(--accent)}
 .task-item.done .task-check{border-color:var(--accent);background:var(--accent);color:#fff}
 
-.task-title{font-size:.8rem;font-weight:500;line-height:1.3;word-break:break-word;flex:1;min-width:0}
+.task-title{font-size:.92rem;font-weight:600;line-height:1.25;word-break:break-word;flex:1;min-width:0}
 .urgent-badge{font-size:.55rem;font-weight:700;color:var(--overdue);background:#DC262618;
   padding:1px 4px;border-radius:2px;margin-left:4px;letter-spacing:.03em}
-.task-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:auto;font-size:.65rem;color:var(--muted)}
+.task-bottom{padding:6px 10px 10px;border-top:1px solid var(--border);flex-shrink:0}
+.task-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.65rem;color:var(--muted)}
 .task-project{font-weight:600;padding:1px 4px;border-radius:3px;font-size:.6rem}
 .task-deadline{font-variant-numeric:tabular-nums}
 .task-deadline.overdue{color:var(--overdue);font-weight:600}
@@ -549,10 +550,10 @@ function renderTask(t){
     '<div class="task-title">'+esc(t.title)+(isUrgent?'<span class="urgent-badge">URGENTE</span>':'')+'</div>'+
     '<button class="task-delete" data-id="'+t.id+'" aria-label="Eliminar">✕</button>'+
     '</div>'+
-    '<div class="task-meta">'+projChips+
+    '<div class="task-bottom"><div class="task-meta">'+projChips+
     (t.deadline?'<span class="task-deadline'+uCls+'">'+rel+'</span>':'')+
     (t.notes?'<span>'+esc(t.notes)+'</span>':'')+
-    '</div></div>';
+    '</div></div></div>';
 }
 
 /* ── Actions ── */
