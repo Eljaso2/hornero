@@ -120,40 +120,40 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
   font-size:.75rem;font-weight:600;font-family:var(--font-b)}
 
 /* Task list */
-.task-list{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.task-list{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .task-group-header{grid-column:1/-1;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
   color:var(--muted);padding:10px 0 3px;border-bottom:1px solid var(--border);margin-top:6px}
 .task-group-header.overdue{color:var(--overdue)}.task-group-header.soon{color:var(--soon)}
 
 .empty-state{grid-column:1/-1;text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
 
-.task-item{display:flex;align-items:flex-start;gap:10px;padding:9px 11px;background:var(--card);
-  border:1px solid var(--border);border-radius:10px;border-left:3px solid transparent;cursor:pointer;
-  transition:background .12s}
+.task-item{display:flex;flex-direction:column;gap:6px;padding:10px;background:var(--card);
+  border:1px solid var(--border);border-radius:6px;border-top:3px solid transparent;cursor:pointer;
+  transition:background .12s;aspect-ratio:1;overflow:hidden}
 .task-item:hover{background:var(--hover)}
 .task-item.done{opacity:.45}.task-item.done .task-title{text-decoration:line-through}
-.task-item.urgent-border{border-left-color:var(--overdue)!important}
+.task-item.urgent-border{border-top-color:var(--overdue)!important}
 .task-item.low-opacity .task-title{color:var(--muted)}
 
-.task-check{width:17px;height:17px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;
-  cursor:pointer;display:flex;align-items:center;justify-content:center;margin-top:2px;
+.task-top{display:flex;align-items:flex-start;gap:8px}
+.task-check{width:16px;height:16px;border-radius:3px;border:2px solid var(--border);flex-shrink:0;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;margin-top:1px;
   background:transparent;padding:0;font-size:9px;color:transparent;transition:all .12s;line-height:1}
 .task-check:hover{border-color:var(--accent)}
 .task-item.done .task-check{border-color:var(--accent);background:var(--accent);color:#fff}
 
-.task-body{flex:1;min-width:0}
-.task-title{font-size:.85rem;font-weight:500;line-height:1.35;word-break:break-word}
-.urgent-badge{font-size:.6rem;font-weight:700;color:var(--overdue);background:#DC262618;
-  padding:1px 5px;border-radius:3px;margin-left:6px;letter-spacing:.03em}
-.task-meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:2px;font-size:.7rem;color:var(--muted)}
-.task-project{font-weight:600;padding:1px 5px;border-radius:4px;font-size:.65rem}
+.task-title{font-size:.8rem;font-weight:500;line-height:1.3;word-break:break-word;flex:1;min-width:0}
+.urgent-badge{font-size:.55rem;font-weight:700;color:var(--overdue);background:#DC262618;
+  padding:1px 4px;border-radius:2px;margin-left:4px;letter-spacing:.03em}
+.task-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:auto;font-size:.65rem;color:var(--muted)}
+.task-project{font-weight:600;padding:1px 4px;border-radius:3px;font-size:.6rem}
 .task-deadline{font-variant-numeric:tabular-nums}
 .task-deadline.overdue{color:var(--overdue);font-weight:600}
 .task-deadline.soon{color:var(--soon);font-weight:600}
 .task-deadline.today{color:var(--accent);font-weight:600}
 
-.task-delete{background:none;border:none;color:var(--muted);cursor:pointer;font-size:.8rem;
-  padding:4px;border-radius:4px;flex-shrink:0;opacity:0;transition:opacity .12s}
+.task-delete{background:none;border:none;color:var(--muted);cursor:pointer;font-size:.75rem;
+  padding:2px 4px;border-radius:3px;flex-shrink:0;opacity:0;transition:opacity .12s;margin-left:auto}
 .task-item:hover .task-delete{opacity:1}
 .task-delete:hover{color:var(--overdue)}
 
@@ -175,9 +175,9 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
   cursor:pointer;margin-top:14px;padding-top:10px;border-top:1px solid var(--border)}
 .show-done-row input{cursor:pointer}
 
-/* Mobile: single column + always show delete */
+/* Mobile: 2 columns + always show delete */
 @media(max-width:768px){
-  .task-list{grid-template-columns:1fr}
+  .task-list{grid-template-columns:repeat(2,1fr)}
   .task-delete{opacity:1}
   .cal-day{aspect-ratio:auto;min-height:34px;padding:3px 1px}
   .cal-day .day-num{font-size:.75rem}
@@ -543,14 +543,16 @@ function renderTask(t){
   const borderClr=isUrgent?'var(--overdue)':pColor(tPrimary(t));
   const projChips=tProjects(t).map(p=>
     '<span class="task-project" style="background:'+pColor(p)+'1a;color:'+pColor(p)+'">'+pLabel(p)+'</span>').join('');
-  return '<div class="'+cls+'" data-id="'+t.id+'" style="border-left-color:'+borderClr+'">'+
+  return '<div class="'+cls+'" data-id="'+t.id+'" style="border-top-color:'+borderClr+'">'+
+    '<div class="task-top">'+
     '<button class="task-check" data-id="'+t.id+'" aria-label="'+(done?'Desmarcar':'Completar')+'">'+(done?'✓':'')+'</button>'+
-    '<div class="task-body"><div class="task-title">'+esc(t.title)+(isUrgent?'<span class="urgent-badge">URGENTE</span>':'')+'</div>'+
+    '<div class="task-title">'+esc(t.title)+(isUrgent?'<span class="urgent-badge">URGENTE</span>':'')+'</div>'+
+    '<button class="task-delete" data-id="'+t.id+'" aria-label="Eliminar">✕</button>'+
+    '</div>'+
     '<div class="task-meta">'+projChips+
     (t.deadline?'<span class="task-deadline'+uCls+'">'+rel+'</span>':'')+
     (t.notes?'<span>'+esc(t.notes)+'</span>':'')+
-    '</div></div>'+
-    '<button class="task-delete" data-id="'+t.id+'" aria-label="Eliminar">✕</button></div>';
+    '</div></div>';
 }
 
 /* ── Actions ── */
