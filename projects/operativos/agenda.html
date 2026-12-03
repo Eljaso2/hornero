@@ -356,7 +356,7 @@ let PROJECTS={};
 
 /* ── State ── */
 let tasks=[], curMonth=NOW.getMonth(), curYear=NOW.getFullYear();
-let selectedDate=null, activeProject='all', showDone=false, editingId=null, searchQuery='';
+let selectedDate=null, activeProject='all', todayOnly=false, showDone=false, editingId=null, searchQuery='';
 let modalProjects=[];
 
 /* ── DOM ── */
@@ -460,7 +460,8 @@ function renderCalendar(){
 }
 
 function renderFilters(){
-  let h='<button class="chip'+(activeProject==='all'?' active':'')+'" data-project="all">Todas</button>';
+  let h='<button class="chip'+(activeProject==='all'&&!todayOnly?' active':'')+'" data-project="all">Todas</button>';
+  h+='<button class="chip'+(todayOnly?' active':'')+'" data-project="__today__" style="color:var(--accent)"><span class="chip-dot" style="background:var(--accent)"></span>Tarea del día</button>';
   for(const[k,p]of Object.entries(PROJECTS)){
     h+='<button class="chip'+(activeProject===k?' active':'')+'" data-project="'+k+'">'+
       '<span class="chip-dot" style="background:'+p.hex+'"></span>'+p.label+'</button>';
@@ -505,6 +506,7 @@ function renderStats(){
 
 function renderTasks(){
   let f=tasks.filter(t=>{
+    if(todayOnly&&!t.todayTask)return false;
     if(activeProject!=='all'&&!tProjects(t).includes(activeProject))return false;
     if(selectedDate&&t.deadline!==selectedDate&&t.status!=='done')return false;
     if(!showDone&&t.status==='done')return false;
@@ -615,7 +617,11 @@ calGrid.addEventListener('click',e=>{
 
 filters.addEventListener('click',e=>{
   const chip=e.target.closest('.chip');
-  if(chip){activeProject=chip.dataset.project;render()}
+  if(chip){
+    if(chip.dataset.project==='__today__'){todayOnly=true;activeProject='all'}
+    else{todayOnly=false;activeProject=chip.dataset.project}
+    render();
+  }
 });
 
 taskList.addEventListener('click',e=>{
