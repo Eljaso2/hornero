@@ -145,12 +145,24 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
 
 .empty-state{text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
 
+/* Search */
+.search-box{position:relative;margin-bottom:12px}
+.search-box input{width:100%;padding:8px 10px 8px 32px;border:1px solid var(--border);border-radius:8px;
+  font-size:.85rem;font-family:var(--font-b);background:var(--card);color:var(--fg)}
+.search-box input:focus{outline:none;border-color:var(--accent)}
+.search-box input::placeholder{color:var(--muted)}
+.search-icon{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.85rem;pointer-events:none}
+.search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;
+  color:var(--muted);cursor:pointer;font-size:.8rem;padding:2px 4px;border-radius:4px}
+.search-clear:hover{color:var(--fg)}
+
 /* Show done toggle */
 .show-done-row{display:flex;align-items:center;gap:6px;font-size:.72rem;color:var(--muted);
   cursor:pointer;margin-top:14px;padding-top:10px;border-top:1px solid var(--border)}
 .show-done-row input{cursor:pointer}
 
 /* Modal */
+.modal-overlay[hidden]{display:none!important}
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;
   justify-content:center;z-index:100;padding:16px}
 .modal-box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;
@@ -199,6 +211,11 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--fg);
     <section class="task-section">
       <div id="statsRow" class="stats-row"></div>
       <div id="filters" class="filters"></div>
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="text" placeholder="Buscar tareas...">
+        <button id="searchClear" class="search-clear" hidden>✕</button>
+      </div>
       <div id="selectedInfo" class="selected-info" hidden></div>
       <div id="taskList" class="task-list"></div>
     </section>
@@ -253,13 +270,14 @@ const TODAY=NOW.toISOString().slice(0,10);
 
 /* ── State ── */
 let tasks=[], curMonth=NOW.getMonth(), curYear=NOW.getFullYear();
-let selectedDate=null, activeProject='all', showDone=false, editingId=null;
+let selectedDate=null, activeProject='all', showDone=false, editingId=null, searchQuery='';
 
 /* ── DOM ── */
 const $=id=>document.getElementById(id);
 const monthLabel=$('monthLabel'), calGrid=$('calGrid'), filters=$('filters');
 const selectedInfo=$('selectedInfo'), taskList=$('taskList'), statsRow=$('statsRow');
 const modal=$('modal'), modalTitle=$('modalTitle'), taskForm=$('taskForm');
+const searchInput=$('searchInput'), searchClear=$('searchClear');
 const fTitle=$('fTitle'), fProject=$('fProject'), fPriority=$('fPriority');
 const fDeadline=$('fDeadline'), fNotes=$('fNotes');
 
@@ -371,6 +389,13 @@ function renderTasks(){
     if(activeProject!=='all'&&t.project!==activeProject)return false;
     if(selectedDate&&t.deadline!==selectedDate&&t.status!=='done')return false;
     if(!showDone&&t.status==='done')return false;
+    if(searchQuery){
+      const q=searchQuery.toLowerCase();
+      const match=t.title.toLowerCase().includes(q)||
+        (t.notes&&t.notes.toLowerCase().includes(q))||
+        pLabel(t.project).toLowerCase().includes(q);
+      if(!match)return false;
+    }
     return true;
   });
   f.sort((a,b)=>{
@@ -471,6 +496,16 @@ taskList.addEventListener('change',e=>{
 
 document.addEventListener('click',e=>{
   if(e.target.id==='clearSel'){selectedDate=null;render()}
+});
+
+/* Search */
+searchInput.addEventListener('input',()=>{
+  searchQuery=searchInput.value.trim();
+  searchClear.hidden=!searchQuery;
+  renderTasks();
+});
+searchClear.addEventListener('click',()=>{
+  searchInput.value='';searchQuery='';searchClear.hidden=true;renderTasks();
 });
 
 taskForm.addEventListener('submit',e=>{
