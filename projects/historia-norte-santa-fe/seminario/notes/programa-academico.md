@@ -456,6 +456,8 @@ Doldán, José Gustavo. «Comisión Investigadora a La Forestal S.A.» Diario de
 
 Durland, William D. «The Quebracho Region of Argentina». The Geographical Review, New York, n.º XIV (1924): 227-41.
 
+Convenio colectivo de trabajo (1960), firmado por la Cámara Argentino-Paraguaya de Productores de Extracto de Quebracho y la Federación Argentina de Trabajadores de la Industria Taninera y Afines (FATITA).
+
 Films institucionales sobre La Forestal.
 
 Hicks, Agnes H. *The Story of the Forestal*. Londres: The Forestal Land, Timber and Railways Company, Limited, 1956.
