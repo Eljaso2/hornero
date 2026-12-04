@@ -22,6 +22,8 @@ Raina Clapés, A. (2025). Orígenes de la militancia revolucionaria de los años
 
 Sánchez, L. (2025). Rafael Yacuzzi. Un sacerdote por la liberación. Su aporte a las luchas sociales del norte santafesino (1966-2001). *Añamembuí*.
 
+Badero, C. (2025). El Concilio Vaticano II a escala local: el impacto de la renovación católica en Fortín Olmos (Santa Fe) durante los años 1960 a 1967 [Seminario Regional]. Escuela de Historia, Facultad de Humanidades y Artes, Universidad Nacional de Rosario.
+
 Momento 3 | Trabajo con fuentes
 
 Borsatti, R. (2017). El control. Espionaje político y resistencia popular en el norte santafesino. Del Autor (Selección de Fuentes)

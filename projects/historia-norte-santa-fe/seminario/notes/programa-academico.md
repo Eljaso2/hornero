@@ -528,6 +528,8 @@ Gómez Lende, S. (2020). Extractivismo y acumulación por despojo en el norte ar
 
 Griffiths, N. S. (2011). Análisis de la empresa "La Forestal" en La Cuña Boscosa Santafesina entre los años 1900 y 1963, desde una perspectiva social y técnico-forestal [Trabajo de curso]. Universidad Nacional de La Plata.
 
+Badero, C. (2025). El Concilio Vaticano II a escala local: el impacto de la renovación católica en Fortín Olmos (Santa Fe) durante los años 1960 a 1967 [Seminario Regional]. Escuela de Historia, Facultad de Humanidades y Artes, Universidad Nacional de Rosario.
+
 Hernández, G. (2022). Genocidio en Reconquista (1976/1983). Ejecución, silenciamiento y consecuencias psicosociales.
 
 Martínez, R. V. (2010). Oro rojo. Reseña histórica cronológica del Chaco santafesino. Sol Producciones.
