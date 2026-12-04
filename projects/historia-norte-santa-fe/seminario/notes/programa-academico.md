@@ -452,6 +452,8 @@ Arache, Carlos. «Justino Sosa y las luchas obreras en La Forestal». En *Cuader
 
 Baque, Santiago, y Pablo Begue. «La industria del extracto de quebracho ante los poderes públicos». Informe presentado a la Comisión Nacional del Extracto de Quebracho. Buenos Aires: Quebrachales Fusionados S.A., 1933.
 
+Costa Paz, Julio. *El norte lejano*. Casa Editora Librería Cervantes, Julio Suárez, Buenos Aires, 1937.
+
 Doldán, J. G. (1941). *Monopolio de la industria del quebracho*. Editorial de la Cámara de Diputados (selección)
 
 Doldán, José Gustavo. «Comisión Investigadora a La Forestal S.A.» Diario de Sesiones, Cámara de Diputados, 30 de mayo de 1941. Archivo de la Legislatura de la Provincia de Santa Fe.
