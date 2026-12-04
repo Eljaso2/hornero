@@ -318,6 +318,8 @@ Bialet Massé, Juan. Informe sobre el Estado de las clases obreras a comienzos d
 
 Cervera, José. «Informe con motivo de la Comisión a Villa Ana y Villa Guillermina a raíz del movimiento sedicioso ocurrido en éstas localidades» Archivo General de la Provincia de Santa Fe. Archivo de Gobierno. Expedientes. Agosto 1921. Expediente N° 20, s. f.
 
+Carta de Teófilo Lafuente o nota de Juan Giovetti en *Añamembuí*.
+
 *El último malón*, 1917. https://www.youtube.com/watch?v=dBc-aKbx9bY.
 
 Gervasoni, José. Los grandes latifundios en la Provincia de Santa Fe. Cuantiosas defraudaciones al fisco. El caso de La Forestal ante el Supremo Tribunal de Justicia. Santa Fe: Rosso y Cía. Impresores, 1923.
@@ -457,6 +459,10 @@ Doldán, José Gustavo. «Comisión Investigadora a La Forestal S.A.» Diario de
 Durland, William D. «The Quebracho Region of Argentina». The Geographical Review, New York, n.º XIV (1924): 227-41.
 
 Convenio colectivo de trabajo (1960), firmado por la Cámara Argentino-Paraguaya de Productores de Extracto de Quebracho y la Federación Argentina de Trabajadores de la Industria Taninera y Afines (FATITA).
+
+Convenio colectivo de trabajo sobre condiciones de trabajo y salario de la industria del quebracho. *Revista del Trabajo y la Salud Pública*, marzo y abril de 1947.
+
+Fontana, L. E. (s. f.). La Gallareta. Origen y evolución social. Ensayo para una historia.
 
 Films institucionales sobre La Forestal.
 
