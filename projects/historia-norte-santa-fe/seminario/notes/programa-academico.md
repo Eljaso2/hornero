@@ -254,6 +254,8 @@ Sánchez, L. (2018). Repliegue de luchas sindicales y prácticas de resistencia 
 
 Scarpin, G. (s. f.). De colonia a ciudad. Villa Ocampo. 30 de noviembre de 1878 - 12 de abril de 1962. Librería de La Paz.
 
+Suárez, P. (2024). El ingenio no fue suficiente. Los inicios de la errática aventura de la caña de azúcar en Santa Fe. 1880-1914. *Travesía*, *26*(1 y 2), 141–168.
+
 Toranzo, G. (2019). Perón, un hecho histórico. Su estadía en Villa Guillermina.
 
 Trumper, M. (1977). Efectos económicos y poblacionales de la explotación del quebracho colorado: el caso de La Forestal en el Chaco santafesino. Instituto Di Tella.
