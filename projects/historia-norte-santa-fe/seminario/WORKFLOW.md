@@ -39,6 +39,16 @@ notes/
 - Conectar historia pasada con memoria presente
 - Desarrollar pensamiento crítico sobre narrativas históricas
 
+## Protocolo de carga de nuevo material
+
+Ver instrucciones completas en `CLAUDE.md`.
+
+### Flujo
+1. Usuario pasa material → identificar Unidad + categoría (bib. específica/general/fuente/especial)
+2. Cargar en `notes/programa-academico.md` (índice central)
+3. Cargar en `notes/encuentros/encuentro-XX-*.md` (guía correspondiente)
+4. Commit: `Seminario: agregar [tipo] en U-X — [apellido autor]`
+
 ## Actualizaciones
 Revisar y actualizar este workflow según evolucione el seminario.
 
