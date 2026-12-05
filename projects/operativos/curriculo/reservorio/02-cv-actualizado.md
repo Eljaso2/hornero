@@ -196,8 +196,8 @@ Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-a
 	•	Jasinski, Alejandro (2012). "Ciclo de protestas obreras, revuelta y masacre en territorios de La Forestal (1918–1921). Dossier documental". Estudios del Trabajo, Nº 43/44, 1° y 2° semestre 2012, ASET. ISSN: 0327-5744
 	•	Jasinski, Alejandro (2012). "El Régimen Social de La Forestal en sus primeras décadas. Condiciones de vida en el chaco santafesino (1900–1920)". Folia Histórica del Nordeste, Nº 20, IIGHI-CONICET/UNNE, 2012. ISSN: 0325-8238
 
-	•	Jasinski, Alejandro (en evaluación). "La disciplina que supimos conseguir. Violencia empresarial y nostalgia de un enclave británico en el Chaco santafesino". Claves. Revista de Historia, Nº 23. [En evaluación]
-	•	Jasinski, Alejandro (en evaluación). "El historiador ante la justicia: problemas de la traducción entre evidencia histórica y prueba judicial". Ensamblés. Revista de la Universidad Nacional de General Sarmiento. [En evaluación]
+	•	Jasinski, Alejandro (en prensa). "La disciplina que supimos conseguir. «Violencia empresarial» y nostalgia del «paternalismo industrial» británico en el Chaco santafesino". Claves. Revista de Historia, Nº 23, UDELAR.
+	•	Jasinski, Alejandro (en prensa). "La «traducción», un territorio potente e inestable entre la historia y la justicia". Ensamblés. Revista de la Universidad Nacional de General Sarmiento.
 
 6.6 Informes Oficiales (selección)
 	•	Jasinski, Alejandro (2026). “Informe pericial histórico para la Justicia Federal de Resistencia. Masacre en El Zapallar (Chaco, 1933)” [Informe histórico]. 123 pp. Presentado ante el Juzgado Federal de Resistencia, Chaco. Causa "Unidad de Derechos Humanos s/ investigación de oficio sobre Masacre de El Zapallar (1933)", Expediente FF Nº 81/14 "B". https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
@@ -495,6 +495,9 @@ Ruso: A2 – Tres años cursados y aprobados en el Centro Cultural Sábato (UBA)
 18. ACTIVIDADES FUTURAS CONFIRMADAS
 	•	Coloquio Internacional de Historiadores. Lateinamerika-Institut, Freie Universität Berlin (LAI-FUB), 19 de enero de 2027.
 	•	Seminario intensivo (20 hs). Maestría en Historia, Facultad de Humanidades, Universidad de la República (UDELAR), Montevideo, Uruguay, mayo de 2027.
+	•	Panel en SOLCHA (Sociedad Latinoamericana y del Caribe de Historia Ambiental). Mendoza, septiembre de 2027.
+	•	Jasinski, Alejandro (en prensa). "La disciplina que supimos conseguir. «Violencia empresarial» y nostalgia del «paternalismo industrial» británico en el Chaco santafesino". Claves. Revista de Historia, Nº 23, UDELAR.
+	•	Jasinski, Alejandro (en prensa). "La «traducción», un territorio potente e inestable entre la historia y la justicia". Ensamblés. Revista de la Universidad Nacional de General Sarmiento.
 
 Nota: Este es el CV Maestro completo. Para presentaciones específicas (CONICET, SIGEVA, beca, concurso, perfil académico internacional), se elaboran versiones abreviadas seleccionando las secciones relevantes.
 Última actualización: Diciembre de 2026
