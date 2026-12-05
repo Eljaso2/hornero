@@ -135,7 +135,7 @@ Ayudante de Primera – Problemas de Historia Argentina
 Cátedra: Cátedra Salas, FFyL-UBA
 Período: 2011–2012
 
-Adscripto – Historia de América III
+Ayudante Adscripto – Historia de América III
 Cátedra: Cátedra Schneider, FFyL-UBA
 Período: 2010–2012
 
@@ -375,6 +375,7 @@ Actividad: Coloquio "Penser l'Amérique latine: débats transdisciplinaires. À 
 
 13.4 Jornadas Interescuelas de Historia (selección)
 	•	XIX Jornadas Interescuelas. UNR, Rosario, septiembre de 2024. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates" y expositor.
+	•	XX Jornadas Interescuelas. UNRC, Río Cuarto, 2026. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates" y expositor.
 	•	XVIII Jornadas Interescuelas. UNSE, Santiago del Estero, mayo de 2022. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates" y expositor.
 	•	XVII Jornadas Interescuelas Departamentos de Historia. UNCa, Catamarca, octubre de 2019. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates", comentarista y expositor. Comentarista en presentación del libro de Laura Ortiz: "Con los vientos del Cordobazo". Ponencia: "La Forestal: un problema inacabado. Un balance de imágenes contradictorias a un siglo de las huelgas y la masacre".
 	•	XVI Jornadas Interescuelas Departamentos de Historia. FH-UNMdP, Mar del Plata, agosto de 2017. Coordinador de la mesa "Conflicto entre capital y trabajo en Argentina y América Latina durante el siglo XX: fuentes, metodología, perspectivas y debates" y expositor.
@@ -494,7 +495,6 @@ Ruso: A2 – Tres años cursados y aprobados en el Centro Cultural Sábato (UBA)
 18. ACTIVIDADES FUTURAS CONFIRMADAS
 	•	Coloquio Internacional de Historiadores. Lateinamerika-Institut, Freie Universität Berlin (LAI-FUB), 19 de enero de 2027.
 	•	Seminario intensivo (20 hs). Maestría en Historia, Facultad de Humanidades, Universidad de la República (UDELAR), Montevideo, Uruguay, mayo de 2027.
-	•	XX Jornadas Interescuelas Departamentos de Historia. UNRC, Río Cuarto, Córdoba, 2026. Coordinador de la Mesa 16: "Conflicto capital-trabajo" y expositor.
 
 Nota: Este es el CV Maestro completo. Para presentaciones específicas (CONICET, SIGEVA, beca, concurso, perfil académico internacional), se elaboran versiones abreviadas seleccionando las secciones relevantes.
-Última actualización: Noviembre de 2026
+Última actualización: Diciembre de 2026
