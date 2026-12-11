@@ -828,8 +828,8 @@ async def register(req: RegisterRequest, request: Request):
     except psycopg.errors.UniqueViolation:
         raise HTTPException(409, "Ya existe una cuenta con ese email")
     except Exception as e:
-        logger.error(f"Registration DB error: {e}")
-        raise HTTPException(500, "Error al crear la cuenta")
+        logger.error(f"Registration DB error: {e}", exc_info=True)
+        raise HTTPException(500, f"Error al crear la cuenta: {e}")
 
     # Send confirmation email
     await _send_confirmation_email(email, req.nombre.strip(), confirmation_token)
