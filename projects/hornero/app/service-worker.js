@@ -4,7 +4,7 @@
 // This means: push changes → open app → see changes immediately, no cache clearing
 // Production: revert to stale-while-revalidate and remove { cache: 'no-cache' }
 
-var CACHE_NAME = 'hornero-v775'
+var CACHE_NAME = 'hornero-v776'
 var ASSETS = [
   './css/hornero.css',
   './js/hornero-api.js',
@@ -96,6 +96,13 @@ self.addEventListener('install', function(event) {
     })
   );
   self.skipWaiting();
+});
+
+// Listen for SKIP_WAITING message from the page (force immediate activation)
+self.addEventListener('message', function(event) {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
 });
 
 // Activate: clean old caches + claim clients FIRST + then notify
