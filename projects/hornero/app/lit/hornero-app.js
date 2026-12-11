@@ -432,22 +432,22 @@ class HorneroApp extends HoComponent {
         iniciarFullSync(session.username);
       }
     } else {
-      // No stored session — check if backend supports auth or use anonymous mode
+      // No stored session — check if backend has auth or use anonymous mode
       try {
         const baseUrl = (typeof _getChatSyncBaseUrl === 'function') ? _getChatSyncBaseUrl() :
                          (window.HorneroAPI ? window.HorneroAPI.getBackendUrl() : '');
         if (baseUrl) {
-          const res = await fetch(baseUrl + '/api/auth/me');
-          if (res.status === 401 || res.status === 403) {
-            // Backend has auth but user not logged in — show login
-            this._anonymousMode = false;
+          const res = await fetch(baseUrl + '/api/config');
+          if (res.ok) {
+            const config = await res.json();
+            this._anonymousMode = !config.authEnabled;
           } else {
-            // Backend returned something unexpected or 200 without real auth — anonymous mode
-            this._anonymousMode = true;
+            this._anonymousMode = true; // Can't reach backend — try anonymous
           }
+        } else {
+          this._anonymousMode = true;
         }
       } catch(e) {
-        // Network error — try anonymous mode
         this._anonymousMode = true;
       }
       if (this._anonymousMode) {

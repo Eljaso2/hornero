@@ -317,7 +317,7 @@ class PushNotifyRequest(BaseModel):
 @app.get("/api/config")
 async def get_config():
     """Return backend config for the app to know where to connect."""
-    return {"backendUrl": APP_BACKEND_URL, "provider": LLM_PROVIDER}
+    return {"backendUrl": APP_BACKEND_URL, "provider": LLM_PROVIDER, "authEnabled": bool(HORNERO_DB_URL)}
 
 
 @app.get("/api/config/llm")
