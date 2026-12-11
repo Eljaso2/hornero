@@ -559,7 +559,7 @@ async def _optional_auth(user: dict = Depends(current_user)) -> dict | None:
     return user
 
 
-async def chat_auth(user: dict = None = Depends(current_user)) -> dict:
+async def chat_auth(user: dict = Depends(current_user)) -> dict:
     """Auth for chat endpoints: requires auth if DB is configured, allows anonymous if not."""
     if not HORNERO_DB_URL:
         # No DB → anonymous mode, return a placeholder user
