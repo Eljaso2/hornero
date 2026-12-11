@@ -972,8 +972,14 @@ class HorneroLogin extends HoComponent {
             `No pudimos verificar tu cargo de ${claimedLabel}. Te registramos como Trabajador/a. Si esto es un error, contactá a tu sindicato.`
           );
         }
-        this._signupEmail = email;
-        this.set('view', 'confirm-pending');
+        if (data.auto_confirmed) {
+          // No email system — account is already active, go to login
+          this.set('info', 'Cuenta creada. Ingresá con tu email y contraseña.');
+          this.set('view', 'login');
+        } else {
+          this._signupEmail = email;
+          this.set('view', 'confirm-pending');
+        }
         this.set('error', '');
         this._clearSignupDraft(); // form persisted data no longer needed
       } else {

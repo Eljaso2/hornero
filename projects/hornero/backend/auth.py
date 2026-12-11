@@ -844,7 +844,10 @@ async def register(req: RegisterRequest, request: Request):
     if not verification_passed and req.cargo != "trabajador":
         await _send_verification_failed_notification(email, req.nombre.strip(), req.cargo, sindicato_info, username)
 
-    result = {"message": "Te enviamos un email de confirmación. Hacé clic en el enlace para activar tu cuenta.", "email": email}
+    if GMAIL_REFRESH_TOKEN:
+        result = {"message": "Te enviamos un email de confirmación. Hacé clic en el enlace para activar tu cuenta.", "email": email}
+    else:
+        result = {"message": "Cuenta creada. Ya podés ingresar con tu email y contraseña.", "email": email, "auto_confirmed": True}
     if not verification_passed:
         result["verification_failed"] = True
         result["claimed_cargo"] = req.cargo
