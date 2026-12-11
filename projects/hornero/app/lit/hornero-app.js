@@ -31,6 +31,7 @@ class HorneroApp extends HoComponent {
     this.userSector = 'hornero';
     this.userName = '';
     this.loggedIn = false;
+    this._anonymousMode = false; // Will be set to true if no auth backend
     this._activeSessions = {}; // Screen → { sessionId, persona } — preserves active chat per screen during session
     this._navDirection = 'lateral'; // 'forward' | 'backward' | 'lateral' — screen transition direction
     this._loginOpen = false;        // Login popup visible
@@ -429,6 +430,36 @@ class HorneroApp extends HoComponent {
       // Iniciar full sync: pull datos remotos + push datos locales + syncQueue
       if (typeof iniciarFullSync === 'function') {
         iniciarFullSync(session.username);
+      }
+    } else {
+      // No stored session — check if backend supports auth or use anonymous mode
+      try {
+        const baseUrl = (typeof _getChatSyncBaseUrl === 'function') ? _getChatSyncBaseUrl() :
+                         (window.HorneroAPI ? window.HorneroAPI.getBackendUrl() : '');
+        if (baseUrl) {
+          const res = await fetch(baseUrl + '/api/auth/me');
+          if (res.status === 401 || res.status === 403) {
+            // Backend has auth but user not logged in — show login
+            this._anonymousMode = false;
+          } else {
+            // Backend returned something unexpected or 200 without real auth — anonymous mode
+            this._anonymousMode = true;
+          }
+        }
+      } catch(e) {
+        // Network error — try anonymous mode
+        this._anonymousMode = true;
+      }
+      if (this._anonymousMode) {
+        // No auth required — create anonymous session
+        const anonSession = { username: 'anonimo', grade: 'B.a', sector: 'hornero', nombre: 'Visitante', territory: '' };
+        this.set('loggedIn', true);
+        this.set('userGrade', 'B.a');
+        this.set('userTerritory', '');
+        this.set('userSector', 'hornero');
+        this.set('userName', 'Visitante');
+        this.set('userAgremiacion', {});
+        localStorage.setItem('hornero-session', JSON.stringify(anonSession));
       }
     }
   }
@@ -2049,6 +2080,9 @@ class HorneroApp extends HoComponent {
 
   // ===== Access control — which screens require login =====
   _requiresLogin(screen) {
+    // Anonymous mode: if no real auth (no DB), allow all screens
+    // We detect this by checking if the backend supports login
+    if (this._anonymousMode) return false;
     // Screens accessible without login (clipping/infomate = outlets de Actualidad + home)
     const openScreens = ['home', 'clipping', 'infomate'];
     return !openScreens.includes(screen);
