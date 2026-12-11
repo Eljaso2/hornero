@@ -559,6 +559,18 @@ async def _optional_auth(user: dict = Depends(current_user)) -> dict | None:
     return user
 
 
+async def chat_auth(user: dict = None = Depends(current_user)) -> dict:
+    """Auth for chat endpoints: requires auth if DB is configured, allows anonymous if not."""
+    if not HORNERO_DB_URL:
+        # No DB → anonymous mode, return a placeholder user
+        return {"username": "anonimo", "grade": "B.a", "sector": "hornero", "email_confirmed": True, "active": True}
+    if not user or not user.get("active"):
+        raise HTTPException(401, "Autenticación requerida")
+    if not user.get("email_confirmed"):
+        raise HTTPException(403, "Email no confirmado")
+    return user
+
+
 # ===== Pydantic models =====
 
 class RegisterRequest(BaseModel):

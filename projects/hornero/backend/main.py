@@ -34,7 +34,7 @@ from rag_retriever import retrieve_for_query, clipping_search
 from library_service.adapter_hornero import legal_sources_text, resolve_tenant  # puente Biblioteca (feature-flag)
 from kb_data import ALL_CHUNKS, KB_CHUNKS, KB_CATEGORIES, KB_CATEGORY_META, KB_TIPOS, refresh as kb_refresh
 from push_manager import subscribe as push_subscribe, unsubscribe as push_unsubscribe, notify_all, get_vapid_public_key, get_subscription_count
-from auth import router as auth_router, init_auth, require_auth, HORNERO_DB_URL
+from auth import router as auth_router, init_auth, require_auth, chat_auth, HORNERO_DB_URL
 
 load_dotenv(override=True)
 
@@ -343,7 +343,7 @@ async def get_llm_config():
 
 
 @app.post("/api/greeting")
-async def greeting_endpoint(req: GreetingRequest, user: dict = Depends(require_auth)) -> GreetingResponse:
+async def greeting_endpoint(req: GreetingRequest, user: dict = Depends(chat_auth)) -> GreetingResponse:
     """Generate the IA's opening message when user enters a chat section.
 
     The IA greets, explains what it is, and tells what the user can consult
@@ -575,14 +575,14 @@ async def _extract_pdf_text(pdf_b64: str, pdf_name: str = "") -> dict:
 
 
 @app.post("/api/scrape")
-async def scrape_endpoint(req: ScrapeRequest, user: dict = Depends(require_auth)):
+async def scrape_endpoint(req: ScrapeRequest, user: dict = Depends(chat_auth)):
     """Scrape a URL and return its text content for chat context."""
     result = await _scrape_url_content(req.url)
     return result
 
 
 @app.post("/api/chat")
-async def chat_endpoint(req: ChatRequest, request: Request = None, user: dict = Depends(require_auth)) -> ChatResponse:
+async def chat_endpoint(req: ChatRequest, request: Request = None, user: dict = Depends(chat_auth)) -> ChatResponse:
     """Main chat endpoint — receives user message, returns structured IA response.
 
     RAG: retrieves relevant KB chunks based on user query, injects only
@@ -725,7 +725,7 @@ async def chat_endpoint(req: ChatRequest, request: Request = None, user: dict = 
 
 
 @app.post("/api/chat/stream")
-async def chat_stream_endpoint(req: ChatRequest, request: Request = None, user: dict = Depends(require_auth)):
+async def chat_stream_endpoint(req: ChatRequest, request: Request = None, user: dict = Depends(chat_auth)):
     """Streaming chat endpoint — returns SSE events with tokens as they arrive.
 
     Events emitted:
@@ -1010,7 +1010,7 @@ async def chat_stream_endpoint(req: ChatRequest, request: Request = None, user: 
 
 @app.post("/api/audio")
 async def audio_chat_endpoint(
-    user: dict = Depends(require_auth),
+    user: dict = Depends(chat_auth),
     audio: UploadFile = File(...),
     formato: str = Form("consulta"),
     grade: str = Form("A"),
@@ -1424,7 +1424,7 @@ async def get_knowledge_base_chunk(chunk_id: str):
 
 
 @app.post("/api/refresh-clipping")
-async def refresh_clipping(user: dict = Depends(require_auth)):
+async def refresh_clipping(user: dict = Depends(chat_auth)):
     """Force refresh of clipping cache from GitHub Pages. Requires auth."""
     count = refresh()
     return {"status": "ok", "clipping_items": count, "timestamp": datetime.now().isoformat()}
@@ -1441,7 +1441,7 @@ class FeedbackRequest(BaseModel):
 
 
 @app.post("/api/feedback")
-async def feedback_endpoint(req: FeedbackRequest, user: dict = Depends(require_auth)):
+async def feedback_endpoint(req: FeedbackRequest, user: dict = Depends(chat_auth)):
     """Receive and log user feedback on chat responses.
 
     Feedback is logged to stdout for analysis. Future: persist to SQLite.
@@ -1466,7 +1466,7 @@ async def get_push_vapid_key():
 
 
 @app.post("/api/push/subscribe")
-async def push_subscribe_endpoint(req: PushSubscriptionRequest, user: dict = Depends(require_auth)):
+async def push_subscribe_endpoint(req: PushSubscriptionRequest, user: dict = Depends(chat_auth)):
     """Register a push subscription from a user device."""
     subscription = {
         "endpoint": req.endpoint,
@@ -1479,7 +1479,7 @@ async def push_subscribe_endpoint(req: PushSubscriptionRequest, user: dict = Dep
 
 
 @app.post("/api/push/unsubscribe")
-async def push_unsubscribe_endpoint(req: PushUnsubscribeRequest, user: dict = Depends(require_auth)):
+async def push_unsubscribe_endpoint(req: PushUnsubscribeRequest, user: dict = Depends(chat_auth)):
     """Remove a push subscription (user turned off notifications)."""
     success = push_unsubscribe(req.endpoint)
     if success:
@@ -1488,7 +1488,7 @@ async def push_unsubscribe_endpoint(req: PushUnsubscribeRequest, user: dict = De
 
 
 @app.post("/api/push/notify")
-async def push_notify_endpoint(req: PushNotifyRequest, user: dict = Depends(require_auth)):
+async def push_notify_endpoint(req: PushNotifyRequest, user: dict = Depends(chat_auth)):
     """Send a push notification to all subscribed devices.
 
     Called manually when a new clipping is published.
@@ -1640,7 +1640,7 @@ class ChatSyncRequest(BaseModel):
 
 
 @app.post("/api/chat/sync")
-async def chat_sync(req: ChatSyncRequest, user: dict = Depends(require_auth)):
+async def chat_sync(req: ChatSyncRequest, user: dict = Depends(chat_auth)):
     """Upsert batch of chat messages from a device. Rejects messages for deleted sessions."""
     username = user["username"]  # From JWT, cannot be spoofed
     if not req.messages:
@@ -1712,7 +1712,7 @@ async def chat_sync(req: ChatSyncRequest, user: dict = Depends(require_auth)):
 
 
 @app.get("/api/chat/sessions")
-async def chat_sessions(user: dict = Depends(require_auth)):
+async def chat_sessions(user: dict = Depends(chat_auth)):
     """List chat sessions for a user. Returns session metadata."""
     username = user["username"]
     with _get_pg_conn() as conn:
@@ -1743,7 +1743,7 @@ async def chat_sessions(user: dict = Depends(require_auth)):
 
 
 @app.get("/api/chat/messages")
-async def chat_messages(sessionId: str = "", user: dict = Depends(require_auth)):
+async def chat_messages(sessionId: str = "", user: dict = Depends(chat_auth)):
     """Get all messages for a specific chat session."""
     try:
         username = user["username"]
@@ -1792,7 +1792,7 @@ async def chat_messages(sessionId: str = "", user: dict = Depends(require_auth))
 
 
 @app.delete("/api/chat/session")
-async def chat_session_delete(sessionId: str = "", user: dict = Depends(require_auth)):
+async def chat_session_delete(sessionId: str = "", user: dict = Depends(chat_auth)):
     """Delete all messages for a chat session and record tombstone to prevent resurrection."""
     username = user["username"]
     if not sessionId:
@@ -1813,7 +1813,7 @@ async def chat_session_delete(sessionId: str = "", user: dict = Depends(require_
 
 
 @app.get("/api/chat/deleted-sessions")
-async def chat_deleted_sessions(user: dict = Depends(require_auth)):
+async def chat_deleted_sessions(user: dict = Depends(chat_auth)):
     """Return list of session IDs deleted by this user (tombstones for sync)."""
     username = user["username"]
     with _get_pg_conn() as conn:
@@ -1826,7 +1826,7 @@ async def chat_deleted_sessions(user: dict = Depends(require_auth)):
 
 
 @app.delete("/api/chat/clear-all")
-async def chat_clear_all(user: dict = Depends(require_auth)):
+async def chat_clear_all(user: dict = Depends(chat_auth)):
     """Clear ALL chat messages for ALL users. Requires auth."""
     with _get_pg_conn() as conn:
         cursor = conn.execute("DELETE FROM chat_messages")
@@ -1843,7 +1843,7 @@ class InformeSyncRequest(BaseModel):
 
 
 @app.post("/api/informes/sync")
-async def informes_sync(req: InformeSyncRequest, user: dict = Depends(require_auth)):
+async def informes_sync(req: InformeSyncRequest, user: dict = Depends(chat_auth)):
     """Upsert batch de informes desde un dispositivo. Timestamp guard: solo actualiza si más nuevo."""
     username = user["username"]  # From JWT, cannot be spoofed
     if not req.informes:
@@ -1907,7 +1907,7 @@ async def informes_sync(req: InformeSyncRequest, user: dict = Depends(require_au
 
 
 @app.get("/api/informes/all")
-async def informes_all(user: dict = Depends(require_auth)):
+async def informes_all(user: dict = Depends(chat_auth)):
     """Obtener todos los informes de un usuario."""
     username = user["username"]
     with _get_pg_conn() as conn:
@@ -1918,7 +1918,7 @@ async def informes_all(user: dict = Depends(require_auth)):
 
 
 @app.get("/api/informes/incoming")
-async def informes_incoming(user: dict = Depends(require_auth)):
+async def informes_incoming(user: dict = Depends(chat_auth)):
     """Informes visibles para un grado/territorio/empresa según jerarquía sindical.
     B.b (delegado): ve G1 pendiente/visto/aceptado de su territorio + empresa
     B.c (secretario): ve G2 pendiente/visto/aceptado de su territorio (todas las empresas)
@@ -2011,7 +2011,7 @@ def _row_to_informe(r):
 
 
 @app.delete("/api/informes/clear-user")
-async def informes_clear_user(user: dict = Depends(require_auth)):
+async def informes_clear_user(user: dict = Depends(chat_auth)):
     """Borrar todos los informes de un usuario."""
     username = user["username"]
     with _get_pg_conn() as conn:
@@ -2022,7 +2022,7 @@ async def informes_clear_user(user: dict = Depends(require_auth)):
 
 
 @app.delete("/api/informes/clear-all")
-async def informes_clear_all(user: dict = Depends(require_auth)):
+async def informes_clear_all(user: dict = Depends(chat_auth)):
     """Borrar TODOS los informes y correcciones de TODOS los usuarios. Requires auth."""
     with _get_pg_conn() as conn:
         inf_cursor = conn.execute("DELETE FROM informes")
@@ -2033,7 +2033,7 @@ async def informes_clear_all(user: dict = Depends(require_auth)):
 
 
 @app.delete("/api/informes/delete")
-async def informe_delete(id: str = "", user: dict = Depends(require_auth)):
+async def informe_delete(id: str = "", user: dict = Depends(chat_auth)):
     """Borrar un informe específico de un usuario + sus correcciones."""
     username = user["username"]
     if not id:
@@ -2054,7 +2054,7 @@ class CorreccionSyncRequest(BaseModel):
 
 
 @app.post("/api/correcciones/sync")
-async def correcciones_sync(req: CorreccionSyncRequest, user: dict = Depends(require_auth)):
+async def correcciones_sync(req: CorreccionSyncRequest, user: dict = Depends(chat_auth)):
     """Upsert batch de correcciones desde un dispositivo. Timestamp guard: solo actualiza si más nuevo."""
     username = user["username"]  # From JWT, cannot be spoofed
     if not req.correcciones:
@@ -2108,7 +2108,7 @@ async def correcciones_sync(req: CorreccionSyncRequest, user: dict = Depends(req
 
 
 @app.get("/api/correcciones")
-async def correcciones_get(informeId: str = "", user: dict = Depends(require_auth)):
+async def correcciones_get(informeId: str = "", user: dict = Depends(chat_auth)):
     """Obtener correcciones de un informe."""
     if not informeId:
         return []
@@ -2120,7 +2120,7 @@ async def correcciones_get(informeId: str = "", user: dict = Depends(require_aut
 
 
 @app.delete("/api/correcciones/clear-all")
-async def correcciones_clear_all(user: dict = Depends(require_auth)):
+async def correcciones_clear_all(user: dict = Depends(chat_auth)):
     """Borrar TODAS las correcciones. Requires auth."""
     with _get_pg_conn() as conn:
         cursor = conn.execute("DELETE FROM correcciones")
@@ -2151,7 +2151,7 @@ def _row_to_correccion(r):
 # ===== Chat: per-user clear =====
 
 @app.get("/api/chat/count")
-async def chat_count(user: dict = Depends(require_auth)):
+async def chat_count(user: dict = Depends(chat_auth)):
     """Diagnostic: count of chat messages for the authenticated user."""
     username = user["username"]
     conn = _get_pg_conn()
@@ -2163,7 +2163,7 @@ async def chat_count(user: dict = Depends(require_auth)):
 
 
 @app.delete("/api/chat/clear-user")
-async def chat_clear_user(user: dict = Depends(require_auth)):
+async def chat_clear_user(user: dict = Depends(chat_auth)):
     """Borrar todos los chats de un usuario (no borra los de otros usuarios)."""
     username = user["username"]
     with _get_pg_conn() as conn:
