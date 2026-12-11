@@ -86,7 +86,8 @@ def _get_conn():
     """Get a psycopg connection to the Hornero Postgres database."""
     if not HORNERO_DB_URL:
         raise HTTPException(500, "HORNERO_DB_URL not configured")
-    return psycopg.connect(HORNERO_DB_URL)
+    conn = psycopg.connect(HORNERO_DB_URL, autocommit=True)
+    return conn
 
 
 def _init_db():
