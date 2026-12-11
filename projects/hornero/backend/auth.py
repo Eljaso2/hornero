@@ -933,9 +933,18 @@ async def login(req: LoginRequest, request: Request):
     if not user.get("active"):
         raise HTTPException(403, "Cuenta desactivada")
 
-    # Check email confirmed
+    # Check email confirmed (auto-confirm if no Gmail configured)
     if not user.get("email_confirmed"):
-        raise HTTPException(403, "Email no confirmado. Te enviamos un email de confirmación.")
+        if not GMAIL_REFRESH_TOKEN:
+            # No email system — auto-confirm on first login
+            try:
+                with _get_conn() as conn:
+                    conn.execute("UPDATE users SET email_confirmed = TRUE, updated_at = CURRENT_TIMESTAMP WHERE id = %s", (user["id"],))
+                    user["email_confirmed"] = True
+            except Exception:
+                pass
+        else:
+            raise HTTPException(403, "Email no confirmado. Te enviamos un email de confirmación.")
 
     # Auto-upgrade admin emails to B.d if not already
     if ADMIN_EMAILS and user.get("email", "").lower() in ADMIN_EMAILS and user.get("grade") != "B.d":
