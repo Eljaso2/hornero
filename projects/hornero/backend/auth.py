@@ -819,10 +819,12 @@ async def register(req: RegisterRequest, request: Request):
 
             conn.execute("""
                 INSERT INTO users (id, email, username, password_hash, nombre, grade, sector, category, email_confirmed, confirmation_token, confirmation_sent_at, agremiacion, sindicato_id, verificacion_pendiente)
-                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, FALSE, %s, CURRENT_TIMESTAMP, %s, %s, %s)
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, CURRENT_TIMESTAMP, %s, %s, %s)
             """, (
                 user_id, email, username, password_hash, req.nombre.strip(),
-                grade, sector, category, confirmation_token,
+                grade, sector, category,
+                True if not GMAIL_REFRESH_TOKEN else False,  # auto-confirm if no email configured
+                confirmation_token,
                 json.dumps(agremiacion), req.sindicato_id, verificacion_pendiente
             ))
             conn.commit()
