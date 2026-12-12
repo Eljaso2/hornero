@@ -568,7 +568,16 @@ async def chat_auth(user: dict = Depends(current_user)) -> dict:
     if not user or not user.get("active"):
         raise HTTPException(401, "Autenticación requerida")
     if not user.get("email_confirmed"):
-        raise HTTPException(403, "Email no confirmado")
+        if not GMAIL_REFRESH_TOKEN:
+            # No email system — auto-confirm
+            try:
+                with _get_conn() as conn:
+                    conn.execute("UPDATE users SET email_confirmed = TRUE, updated_at = CURRENT_TIMESTAMP WHERE id = %s", (user["id"],))
+                    user["email_confirmed"] = True
+            except Exception:
+                pass
+        else:
+            raise HTTPException(403, "Email no confirmado")
     return user
 
 
@@ -851,6 +860,28 @@ async def register(req: RegisterRequest, request: Request):
     if not verification_passed:
         result["verification_failed"] = True
         result["claimed_cargo"] = req.cargo
+
+
+@router.post("/admin/confirm-email")
+async def admin_confirm_email(email: str):
+    """Confirm a user's email manually. Only works when no Gmail is configured."""
+    if GMAIL_REFRESH_TOKEN:
+        raise HTTPException(403, "Gmail está configurado — usar flujo normal de confirmación")
+    if not HORNERO_DB_URL:
+        raise HTTPException(500, "Auth not configured")
+    try:
+        with _get_conn() as conn:
+            row = conn.execute("SELECT id, email_confirmed FROM users WHERE email = %s", (email,)).fetchone()
+            if not row:
+                raise HTTPException(404, "No existe una cuenta con ese email")
+            if row[1]:
+                return {"message": "Esta cuenta ya está confirmada.", "email": email}
+            conn.execute("UPDATE users SET email_confirmed = TRUE, updated_at = CURRENT_TIMESTAMP WHERE id = %s", (row[0],))
+            return {"message": "Cuenta confirmada. Ya podés ingresar.", "email": email}
+    except HTTPException:
+        raise
+    except Exception as e:
+        raise HTTPException(500, f"Error: {e}")
     return result
 
 
