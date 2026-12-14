@@ -107,6 +107,12 @@ STEM_MAP = {
     # Escala ↔ escalafón: cuando preguntan por "escala salarial" también buscan "escalafón"
     "escala": "escalafon", "escalas": "escalafon", "escalafón": "escalafon",
     "escalafor": "escalafon",  # typo común
+    # DNU 70/2023 / reforma laboral Milei
+    "decretos": "decreto", "decreto-urgencia": "dnu",
+    "desregulaciones": "desregulacion", "desregulación": "desregulacion",
+    "flexibilizaciones": "flexibilizacion", "flexibilización": "flexibilizacion",
+    "modernizaciones": "modernizacion", "modernización": "modernizacion",
+    "reformas-laborales": "reforma-laboral",
 }
 
 
@@ -133,6 +139,10 @@ SYNONYM_GROUPS = [
     # moto ↔ automóvil: cuando preguntan por plus de motociclista,
     # también necesitan el Art. 36 de afectación de automóvil (base del cálculo 55%)
     {"motocicleta", "automovil", "moto"},
+    # DNU 70/2023 ↔ reforma laboral ↔ decreto de urgencia ↔ ley bases:
+    # cuando preguntan por "la reforma" o "el decreto" quieren ver el DNU y la Ley Bases
+    {"dnu", "decreto-urgencia", "70-2023", "decreto-necesidad-urgencia", "reforma-laboral"},
+    {"ley-bases", "27-742", "ley-bases-y-puntos-de-partida"},
 ]
 
 
