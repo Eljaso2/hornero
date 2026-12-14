@@ -1,6 +1,13 @@
 {
-  "version": "2026-09-09-v1",
+  "version": "2026-12-14-v1",
   "ediciones": [
+    {
+      "numero": 13,
+      "fecha": "2024-dossier-bases",
+      "archivo": "data/clipping-2024-dossier-bases.json",
+      "semana": "DOSSIER ESPECIAL — Debate Ley Bases 27.742",
+      "noticias": 10
+    },
     {
       "numero": 12,
       "fecha": "2026-09-09",
