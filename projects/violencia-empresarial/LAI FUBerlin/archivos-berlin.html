@@ -1,0 +1,1244 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Archivos Berlín y Buenos Aires</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='10.67' fill='%23000'/%3E%3Crect y='10.67' width='32' height='10.67' fill='%23DD0000'/%3E%3Crect y='21.33' width='32' height='10.67' fill='%23FFCC00'/%3E%3Cg transform='translate(16,16)'%3E%3Crect x='-7' y='-6' width='14' height='12' rx='1' fill='%23fff' fill-opacity='.9' stroke='%23333' stroke-width='.8'/%3E%3Cline x1='-5' y1='-3' x2='5' y2='-3' stroke='%23999' stroke-width='.6'/%3E%3Cline x1='-5' y1='-.5' x2='5' y2='-.5' stroke='%23999' stroke-width='.6'/%3E%3Cline x1='-5' y1='2' x2='3' y2='2' stroke='%23999' stroke-width='.6'/%3E%3Cpath d='M-7-6 L-7 6 Q0 3.5 7 6 L7-6 Q0-3.5-7-6Z' fill='%23c8a86e' fill-opacity='.3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: tabbed reference cards — Berlin / Buenos Aires */
+:root {
+  --bg: #f8f9fb;
+  --fg: #1a1d23;
+  --muted: #6b7280;
+  --accent: #1e3a5f;
+  --accent-light: #2d5a8e;
+  --card: #ffffff;
+  --card-border: #e2e5ea;
+  --alert-bg: #fef3e2;
+  --alert-border: #e5a833;
+  --alert-fg: #7c4a00;
+  --ok: #16a34a;
+  --ok-bg: #f0fdf4;
+  --closed: #94a3b8;
+  --tag-bg: #eef2f7;
+  --tag-fg: #1e3a5f;
+  --tab-active: var(--accent);
+  --tab-inactive: var(--muted);
+  --divider: #e2e5ea;
+  --radius: 8px;
+  --shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-lg: 0 4px 12px rgba(0,0,0,.08);
+  --font-body: 'Inter', -apple-system, system-ui, sans-serif;
+  --font-heading: 'Space Grotesk', 'Inter', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1219;
+    --fg: #e4e7ec;
+    --muted: #9ca3af;
+    --accent: #6b9fd4;
+    --accent-light: #8bb8e8;
+    --card: #1a1f2b;
+    --card-border: #2d3344;
+    --alert-bg: #2a2010;
+    --alert-border: #b8860b;
+    --alert-fg: #f5c563;
+    --ok: #4ade80;
+    --ok-bg: #0a1f0e;
+    --closed: #64748b;
+    --tag-bg: #1e2a3a;
+    --tag-fg: #6b9fd4;
+    --divider: #2d3344;
+    --shadow: 0 1px 3px rgba(0,0,0,.2);
+    --shadow-lg: 0 4px 12px rgba(0,0,0,.3);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1219;
+  --fg: #e4e7ec;
+  --muted: #9ca3af;
+  --accent: #6b9fd4;
+  --accent-light: #8bb8e8;
+  --card: #1a1f2b;
+  --card-border: #2d3344;
+  --alert-bg: #2a2010;
+  --alert-border: #b8860b;
+  --alert-fg: #f5c563;
+  --ok: #4ade80;
+  --ok-bg: #0a1f0e;
+  --closed: #64748b;
+  --tag-bg: #1e2a3a;
+  --tag-fg: #6b9fd4;
+  --divider: #2d3344;
+  --shadow: 0 1px 3px rgba(0,0,0,.2);
+  --shadow-lg: 0 4px 12px rgba(0,0,0,.3);
+  color-scheme: dark;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: var(--font-heading); text-wrap: balance; }
+h1 { font-size: 1.75rem; font-weight: 700; margin: 0; line-height: 1.2; }
+h2 { font-size: 1.25rem; font-weight: 600; margin: 0 0 .75rem; line-height: 1.3; }
+h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .5rem; }
+h4 { font-size: .875rem; font-weight: 600; margin: 0 0 .25rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+
+/* Header */
+.page-header {
+  padding: 2rem 0 1.5rem;
+  border-bottom: 1px solid var(--divider);
+  margin-bottom: 1.5rem;
+}
+.page-header .subtitle { color: var(--muted); font-size: .875rem; margin-top: .25rem; }
+.page-header .accent-line { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin-top: .75rem; }
+
+/* Alerts */
+.alert {
+  background: var(--alert-bg);
+  border: 1px solid var(--alert-border);
+  border-radius: var(--radius);
+  padding: .75rem 1rem;
+  margin-bottom: .75rem;
+  color: var(--alert-fg);
+  font-size: .875rem;
+  line-height: 1.5;
+  display: flex;
+  gap: .5rem;
+  align-items: flex-start;
+}
+.alert-icon { flex-shrink: 0; font-size: 1rem; margin-top: 1px; }
+
+/* Schedule grid */
+.schedule-wrapper {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+}
+.schedule-grid {
+  display: grid;
+  grid-template-columns: 120px repeat(5, 1fr);
+  gap: 1px;
+  background: var(--divider);
+  border-radius: 4px;
+  overflow: hidden;
+  min-width: 540px;
+  font-size: .8rem;
+}
+.schedule-grid .cell {
+  background: var(--card);
+  padding: .4rem .5rem;
+  text-align: center;
+}
+.schedule-grid .cell.archive-name {
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.schedule-grid .cell.header {
+  font-weight: 700;
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--muted);
+  background: var(--bg);
+}
+.schedule-grid .cell.open {
+  color: var(--ok);
+  font-weight: 500;
+}
+.schedule-grid .cell.closed {
+  color: var(--closed);
+}
+.schedule-grid .cell.extended {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+/* Archive cards */
+.archive-card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+}
+.archive-card .card-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--divider);
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+.archive-card .card-number {
+  background: var(--accent);
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.archive-card .card-title { font-size: 1.1rem; font-weight: 700; }
+.archive-card .card-body { padding: 1rem 1.25rem; }
+.archive-card .card-body + .card-body { border-top: 1px solid var(--divider); }
+
+/* Info rows */
+.info-row {
+  display: flex;
+  gap: .5rem;
+  margin-bottom: .5rem;
+  font-size: .9rem;
+  align-items: baseline;
+}
+.info-row:last-child { margin-bottom: 0; }
+.info-label {
+  font-weight: 600;
+  color: var(--muted);
+  min-width: 100px;
+  flex-shrink: 0;
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.info-value { flex: 1; min-width: 0; }
+
+/* Tags */
+.tag {
+  display: inline-block;
+  background: var(--tag-bg);
+  color: var(--tag-fg);
+  padding: .15rem .5rem;
+  border-radius: 4px;
+  font-size: .75rem;
+  font-weight: 500;
+  margin: .15rem .2rem .15rem 0;
+}
+
+/* Requirement badges */
+.req-yes { color: var(--ok); font-weight: 600; }
+.req-no { color: var(--closed); }
+.req-warn { color: var(--alert-fg); font-weight: 600; }
+
+/* Finding list */
+.finding-list { list-style: none; padding: 0; margin: .5rem 0 0; }
+.finding-list li {
+  padding: .4rem 0;
+  border-bottom: 1px solid var(--divider);
+  font-size: .875rem;
+}
+.finding-list li:last-child { border-bottom: none; }
+.finding-list li::before { content: "→ "; color: var(--accent); font-weight: 600; }
+
+/* URL list */
+.url-list { list-style: none; padding: 0; margin: .5rem 0 0; }
+.url-list li { padding: .25rem 0; font-size: .8rem; }
+.url-list a {
+  color: var(--accent);
+  text-decoration: none;
+  word-break: break-all;
+}
+.url-list a:hover { text-decoration: underline; }
+.url-label { color: var(--muted); margin-right: .25rem; }
+
+/* Checklist */
+.checklist {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+.checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: .5rem;
+  padding: .35rem 0;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.checklist-item input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.checklist-item.completed { text-decoration: line-through; color: var(--muted); }
+.phase-label {
+  font-weight: 700;
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--accent);
+  margin: 1rem 0 .25rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--divider);
+}
+.phase-label:first-child { border-top: none; margin-top: 0; padding-top: 0; }
+
+/* IAI catalog findings — split view */
+.pedidos-leyenda {
+  display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:1rem;
+  padding:.6rem .8rem; background:var(--tag-bg); border-radius:var(--radius); font-size:.82rem;
+}
+.pedidos-layout {
+  display:grid; grid-template-columns:320px 1fr; gap:1rem; min-height:60vh;
+}
+.pedidos-lista {
+  display:flex; flex-direction:column; gap:2px; overflow-y:auto;
+  max-height:75vh; padding-right:.5rem;
+  border-right:1px solid var(--divider);
+}
+.pedidos-item {
+  display:flex; align-items:center; gap:.5rem; text-align:left;
+  padding:.5rem .7rem; border:none; border-radius:4px; cursor:pointer;
+  background:transparent; color:var(--fg); font-family:var(--font-body); font-size:.85rem;
+  transition: background .15s, color .15s;
+}
+.pedidos-item:hover { background:var(--tag-bg); }
+.pedidos-item.active { background:var(--accent); color:#fff; }
+.pi-num {
+  display:inline-flex; align-items:center; justify-content:center;
+  min-width:1.8rem; height:1.8rem; border-radius:50%;
+  background:var(--tag-bg); color:var(--accent); font-weight:600; font-size:.78rem;
+  flex-shrink:0;
+}
+.pedidos-item.active .pi-num { background:rgba(255,255,255,.2); color:#fff; }
+.pi-ref { line-height:1.2; }
+
+.pedidos-cards {
+  position:relative; min-height:60vh; display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
+  gap:1rem;
+}
+.pedido-card {
+  display:none; padding:1.75rem 2rem; border-radius:var(--radius);
+  background:var(--card); border:1px solid var(--card-border); box-shadow:var(--shadow-lg);
+  max-width:680px; width:100%; min-height:340px;
+}
+.pedido-card.active { display:flex; flex-direction:column; }
+.pc-badge-row {
+  display:flex; gap:.5rem; align-items:center; margin-bottom:1rem;
+}
+.pc-title {
+  font-family:var(--font-heading); font-weight:600; font-size:1.25rem;
+  margin-bottom:1rem; line-height:1.35;
+}
+.pc-meta {
+  display:grid; gap:.35rem; margin-bottom:1rem; font-size:.95rem;
+  padding:.75rem 1rem; background:var(--tag-bg); border-radius:4px;
+}
+.pc-meta div { line-height:1.4; }
+.pc-note {
+  font-size:.95rem; line-height:1.6; color:var(--fg);
+  padding-top:.75rem; border-top:1px solid var(--divider); flex:1;
+}
+.pc-action {
+  margin-top:1rem; padding:.6rem 1rem; background:var(--alert-bg);
+  border:1px solid var(--alert-border); border-radius:4px; font-size:.9rem; color:var(--alert-fg);
+}
+.pc-nav {
+  display:flex; gap:1rem; justify-content:center; margin-top:1rem; padding-top:.75rem;
+}
+.pc-nav-btn {
+  background:var(--tag-bg); color:var(--accent); border:1px solid var(--card-border);
+  border-radius:6px; padding:.5rem 1.25rem; font-size:1.15rem; cursor:pointer;
+  font-family:var(--font-body); transition:background .15s, color .15s;
+}
+.pc-nav-btn:hover { background:var(--accent); color:#fff; }
+.pc-nav-btn:disabled { opacity:.3; cursor:default; background:var(--tag-bg); color:var(--muted); }
+
+@media (max-width:700px) {
+  .pedidos-layout { grid-template-columns:1fr; }
+  .pedidos-lista { max-height:35vh; border-right:none; border-bottom:1px solid var(--divider); flex-direction:row; flex-wrap:wrap; }
+  .pedidos-item { font-size:.72rem; }
+}
+
+/* Sections */
+.section-gap { margin-top: 2rem; }
+.section-intro { color: var(--muted); font-size: .875rem; margin-bottom: .75rem; }
+
+/* Footer */
+.page-footer {
+  margin-top: 2rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--divider);
+  color: var(--muted);
+  font-size: .8rem;
+  text-align: center;
+}
+
+/* Copy button */
+.copy-btn {
+  background: var(--tag-bg);
+  color: var(--tag-fg);
+  border: none;
+  border-radius: 4px;
+  padding: .15rem .4rem;
+  font-size: .7rem;
+  cursor: pointer;
+  font-family: var(--font-body);
+  margin-left: .25rem;
+}
+.copy-btn:hover { background: var(--accent); color: #fff; }
+
+/* Tabs */
+.tab-nav {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--divider);
+  margin-bottom: 1.5rem;
+}
+.tab-btn {
+  background: none;
+  border: none;
+  font-family: var(--font-heading);
+  font-size: .95rem;
+  font-weight: 600;
+  padding: .6rem 1.25rem;
+  cursor: pointer;
+  color: var(--tab-inactive);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: color .15s, border-color .15s;
+}
+.tab-btn:hover { color: var(--fg); }
+.tab-btn.active { color: var(--tab-active); border-bottom-color: var(--tab-active); }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+/* Access badges */
+.badge { display: inline-block; padding: .2rem .6rem; border-radius: 4px; font-size: .75rem; font-weight: 700; margin-right: .35rem; letter-spacing: .02em; vertical-align: middle; }
+.badge-red { background: #ef4444; color: #fff; }
+.badge-blue { background: #38bdf8; color: #0c4a6e; }
+.badge-yellow { background: #eab308; color: #422006; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    .badge-red { background: #dc2626; color: #fff; }
+    .badge-blue { background: #0ea5e9; color: #0c4a6e; }
+    .badge-yellow { background: #ca8a04; color: #fff; }
+  }
+}
+:root[data-theme="dark"] {
+  .badge-red { background: #dc2626; color: #fff; }
+  .badge-blue { background: #0ea5e9; color: #0c4a6e; }
+  .badge-yellow { background: #ca8a04; color: #fff; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  h1 { font-size: 1.4rem; }
+  .schedule-grid { font-size: .7rem; grid-template-columns: 90px repeat(5, 1fr); min-width: 420px; }
+  .info-row { flex-direction: column; gap: .15rem; }
+  .info-label { min-width: auto; }
+  .archive-card .card-body { padding: .75rem 1rem; }
+}
+</style>
+
+<header class="page-header">
+  <h1>Archivos de investigación</h1>
+  <p class="subtitle">La Forestal, Harteneck e imperialismo alemán en Argentina</p>
+  <div class="accent-line"></div>
+</header>
+
+<div class="tab-nav" id="tab-nav">
+  <button class="tab-btn active" data-tab="berlin">🇩🇪 Berlín</button>
+  <button class="tab-btn" data-tab="buenosaires">🇦🇷 Buenos Aires</button>
+  <button class="tab-btn" data-tab="pedidos">📋 Pedidos IAI</button>
+</div>
+
+<div class="tab-panel active" id="panel-berlin">
+
+<!-- ALERTS -->
+<div class="alert">
+  <span class="alert-icon">⚠️</span>
+  <div><strong>PA AA en mudanza.</strong> El Politisches Archiv se está trasladando a Kurstraße 36. La sala de lectura puede estar cerrada o con acceso limitado. Escribir a <strong>pa-nutzung@diplo.de</strong> para confirmar dirección y disponibilidad antes de viajar.</div>
+</div>
+<div class="alert">
+  <span class="alert-icon">⚠️</span>
+  <div><strong>Cierres de enero.</strong> IAI: cerrado 31 dic–3 ene. Landesarchiv: cerrado 1–2 ene. Bundesarchiv: cerrado entre Navidad y Año Nuevo (lunes cerrado siempre). GStA PK: cerrado ~23 dic–2 ene.</div>
+</div>
+<div class="alert">
+  <span class="alert-icon">📋</span>
+  <div><strong>Pedidos anticipados obligatorios.</strong> Bundesarchiv (5 días hábiles), PA AA (2-3 días), Landesarchiv (1 día), GStA PK (2-3 días). Solo el IAI permite entrega el mismo día.</div>
+</div>
+
+<!-- WEEKLY SCHEDULE -->
+<div class="schedule-wrapper">
+  <h2>Horarios semanales</h2>
+  <p class="section-intro">Vista rápida de días y horarios de apertura. Verificar antes de viajar.</p>
+  <div class="schedule-grid">
+    <div class="cell header">Archivo</div>
+    <div class="cell header">Lunes</div>
+    <div class="cell header">Martes</div>
+    <div class="cell header">Miércoles</div>
+    <div class="cell header">Jueves</div>
+    <div class="cell header">Viernes</div>
+
+    <div class="cell archive-name">IAI</div>
+    <div class="cell open">8–22</div>
+    <div class="cell open">8–22</div>
+    <div class="cell open">8–22</div>
+    <div class="cell open">8–22</div>
+    <div class="cell open">8–22</div>
+
+    <div class="cell archive-name">PA AA</div>
+    <div class="cell open">~9–16:30</div>
+    <div class="cell open">~9–16:30</div>
+    <div class="cell open">~9–16:30</div>
+    <div class="cell open">~9–16:30</div>
+    <div class="cell open">~9–16:30</div>
+
+    <div class="cell archive-name">Bundesarchiv</div>
+    <div class="cell closed">Cerrado</div>
+    <div class="cell extended">8:30–20</div>
+    <div class="cell extended">8:30–20</div>
+    <div class="cell open">8:30–16</div>
+    <div class="cell open">8:30–16</div>
+
+    <div class="cell archive-name">Landesarchiv</div>
+    <div class="cell open">10–17</div>
+    <div class="cell open">10–17</div>
+    <div class="cell open">10–17</div>
+    <div class="cell open">10–17</div>
+    <div class="cell open">10–17</div>
+
+    <div class="cell archive-name">GStA PK</div>
+    <div class="cell closed">Cerrado</div>
+    <div class="cell extended">9–19</div>
+    <div class="cell open">Confirmar</div>
+    <div class="cell open">Confirmar</div>
+    <div class="cell open">9–17</div>
+  </div>
+  <p style="font-size:.75rem; color:var(--muted); margin:.5rem 0 0;">IAI abierto sábados 8–22 (mostrador solo hasta 13). GStA PK: horarios mié/jue por confirmar. Bundesarchiv mar/mié extendido hasta 20.</p>
+</div>
+
+<!-- ARCHIVE 1: IAI -->
+<div class="archive-card" id="iai">
+  <div class="card-header">
+    <div class="card-number">1</div>
+    <div class="card-title">Ibero-Amerikanisches Institut (IAI)</div>
+    <span class="badge badge-blue">Acceso libre</span>
+  </div>
+  <div class="card-body">
+    <h4>Ubicación y acceso</h4>
+    <div class="info-row"><span class="info-label">Dirección</span><span class="info-value">Potsdamer Straße 37, 10785 Berlin (Kulturforum)</span></div>
+    <div class="info-row"><span class="info-label">Carné</span><span class="info-value"><span class="req-yes">Gratuito</span>. Se tramita en recepción con pasaporte. Pre-registro online disponible.</span></div>
+    <div class="info-row"><span class="info-label">No residentes</span><span class="info-value">Acceso completo en sala. <span class="req-warn">No se puede llevar material a casa</span> (solo préstamo en sala).</span></div>
+    <div class="info-row"><span class="info-label">Registro</span><span class="info-value">Online: <a href="https://www.iai.spk-berlin.de/en/collections/about-the-library/request-a-library-card.html" target="_blank">iai.spk-berlin.de</a> + confirmar en persona con pasaporte.</span></div>
+    <div class="info-row"><span class="info-label">Cerrado</span><span class="info-value">31 dic – 3 ene. Reabre 4 ene con horario normal.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Pedidos y entrega</h4>
+    <div class="info-row"><span class="info-label">Catálogo</span><span class="info-value"><a href="https://www.iaicat.de" target="_blank">iaicat.de</a></span></div>
+    <div class="info-row"><span class="info-label">Entrega</span><span class="info-value">Mismo día si se pide antes de las <strong>17:00</strong> (lun-vie) o <strong>12:00</strong> (sáb). Depósito Friedrichshagen: día siguiente.</span></div>
+    <div class="info-row"><span class="info-label">Antelación</span><span class="info-value"><span class="req-no">No obligatoria</span> para depósito general. Colecciones especiales: escribir antes.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Colecciones especiales (Sondersammlungen) <span class="badge badge-red">Permiso por email</span></h4>
+    <div class="alert" style="margin-bottom:.5rem">
+      <span class="alert-icon">🔑</span>
+      <div><strong>Cita previa obligatoria.</strong> Email: <strong>colecciones@iai.spk-berlin.de</strong>. Horarios de atención: lun 14–16, mar 10–12, mié 15–17, jue 10–12, vie 10–12.</div>
+    </div>
+    <div class="info-row"><span class="info-label">Fotografía</span><span class="info-value">Prohibida en colecciones especiales sin autorización. Sala general: OK sin flash.</span></div>
+    <div class="info-row"><span class="info-label">Mapas</span><span class="info-value">Mapas adquiridos antes de 1997: solo catálogo en fichas (no online).</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Qué encontrar sobre La Forestal / Harteneck</h4>
+    <ul class="finding-list">
+      <li><strong>Prensa germano-argentina</strong>: Deutsche La Plata Zeitung, Argentinisches Tageblatt, La Plata Post — necrológica de Carl Harteneck (1916), listas negras aliadas (WWI), crónicas del norte santafesino.</li>
+      <li><strong>Carta de Albert Harteneck a Robert Lehmann-Nitsche (03.12.1908)</strong> — documento primario clave en Nachlass, signatura <strong>N-0070 b 343</strong>. Lehmann-Nitsche hacía expediciones etnográficas en el Chaco entre mocovíes, tobas y vilelas, moviéndose por obrajes y estaciones de La Forestal. La carta probablemente trata sobre logística, permisos o contactos en la zona. Requiere cita en Sondersammlungen ("Nachlass: Auskunft fragen").</li>
+      <li><strong>Helga Harteneck, "La primera inmigración alemana protestante"</strong> — Todo es Historia N°413 (2001), pp. 20-30. Descendiente de la familia. La parroquia evangélica de Villa Ballester estuvo ligada a donaciones Harteneck.</li>
+      <li><strong>Publicaciones económicas</strong>: boletines Cámara de Comercio Alemana (BsAs), Deutsch-Argentinischer Centralverband, folletos promoción tierras, estudios sobre quebracho/tanino.</li>
+      <li><strong>Mapas históricos</strong>: Gran Chaco, ramales ferroviarios de la compañía, pueblos forestales (Villa Guillermina, Villa Ana, La Gallareta, Tartagal).</li>
+      <li><strong>Digitalizaciones gratuitas</strong>: material anterior a 1930 en <a href="https://digital.iai.spk-berlin.de" target="_blank">digital.iai.spk-berlin.de</a>. Hasta 30 páginas por título.</li>
+    </ul>
+  </div>
+  <div class="card-body">
+    <h4>Notas prácticas</h4>
+    <div class="info-row"><span class="info-label">Después 19h</span><span class="info-value">Puerta cerrada con llave. <strong>Tocar timbre</strong> para entrar.</span></div>
+    <div class="info-row"><span class="info-label">Escaneo</span><span class="info-value">Gratuito en escáneres de sala. Traer pendrive USB. No hay fotocopiadora.</span></div>
+    <div class="info-row"><span class="info-label">WiFi</span><span class="info-value">Cambiar contraseña default (DDMMYY) en wlan-iai.spk-berlin.de/en/pwchange</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Contactos y enlaces</h4>
+    <ul class="url-list">
+      <li><span class="url-label">Catálogo:</span><a href="https://www.iaicat.de" target="_blank">iaicat.de</a></li>
+      <li><span class="url-label">Colecciones digitales:</span><a href="https://digital.iai.spk-berlin.de" target="_blank">digital.iai.spk-berlin.de</a></li>
+      <li><span class="url-label">Digitalización a demanda:</span><a href="https://iai.spk-berlin.de/apps/digiwish/start" target="_blank">iai.spk-berlin.de/apps/digiwish</a></li>
+      <li><span class="url-label">Sondersammlungen:</span>colecciones@iai.spk-berlin.de</li>
+      <li><span class="url-label">Info general:</span>info@iai.spk-berlin.de</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ARCHIVE 2: PA AA -->
+<div class="archive-card" id="paaa">
+  <div class="card-header">
+    <div class="card-number">2</div>
+    <div class="card-title">Politisches Archiv des Auswärtigen Amts (PA AA)</div>
+    <span class="badge badge-red">Permiso por email</span>
+  </div>
+  <div class="card-body">
+    <div class="alert" style="margin-bottom:.75rem">
+      <span class="alert-icon">🏗️</span>
+      <div><strong>ALERTA: Mudanza en curso.</strong> Edificio nuevo en Kurstraße 36 (Berlin-Mitte) en construcción, finalización prevista 2025–2026. Ubicación actual: Klingelhöferstraße, Tiergarten. La sala de lectura puede estar cerrada o con servicios reducidos. <strong>Escribir a pa-nutzung@diplo.de para confirmar dirección actual y disponibilidad.</strong></div>
+    </div>
+    <h4>Ubicación y acceso</h4>
+    <div class="info-row"><span class="info-label">Dirección actual</span><span class="info-value">Klingelhöferstraße, 10785 Berlin (Tiergarten) <span class="req-warn">— verificar</span></span></div>
+    <div class="info-row"><span class="info-label">Futura</span><span class="info-value">Kurstraße 36, 10117 Berlin-Mitte</span></div>
+    <div class="info-row"><span class="info-label">Carné</span><span class="info-value"><span class="req-yes">Gratuito</span>. Se tramita con pasaporte + solicitud por email.</span></div>
+    <div class="info-row"><span class="info-label">Registro</span><span class="info-value"><span class="req-warn">Solo por email</span>: <strong>pa-nutzung@diplo.de</strong>. No hay portal online. Sin walk-in.</span></div>
+    <div class="info-row"><span class="info-label">Carta institucional</span><span class="info-value">Recomendada (no obligatoria explícitamente).</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Pedidos y entrega</h4>
+    <div class="info-row"><span class="info-label">Antelación</span><span class="info-value"><span class="req-warn">2–3 días hábiles mínimo</span>. Algunos fondos pueden estar embalados por la mudanza.</span></div>
+    <div class="info-row"><span class="info-label">Mismo día</span><span class="info-value">Solo si el legajo está en depósito inmediato. No confiar.</span></div>
+    <div class="info-row"><span class="info-label">Cómo pedir</span><span class="info-value">Por email a pa-nutzung@diplo.de con lista de signaturas.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Qué encontrar sobre La Forestal / Harteneck</h4>
+    <ul class="finding-list">
+      <li><strong>R 901 (Auswärtiges Amt, 1867–1945)</strong> — fondo principal. Abteilung II (Handelspolitische Abteilung): política comercial bilateral, empresas alemanas en Argentina.</li>
+      <li><strong>Referat Südamerika/Argentinien</strong>: despachos diplomáticos, informes consulares de la legación en Buenos Aires.</li>
+      <li><strong>Consulados alemanes en Argentina</strong>: reportes regulares sobre empresas alemanas, comercio de quebracho/tanino, situación de colonos.</li>
+      <li>Buscar bajo: <span class="tag">Argentinien — Handelspolitik</span> <span class="tag">Wirtschaftliche Beziehungen</span> <span class="tag">Deutsche Unternehmungen im Ausland</span></li>
+      <li>Período 1890–1930: <span class="req-yes">sin restricciones</span> (bien pasado el plazo de 30 años).</li>
+    </ul>
+  </div>
+  <div class="card-body">
+    <h4>Fuentes complementarias</h4>
+    <ul class="finding-list">
+      <li><strong>IfZ (Múnich), FA 16</strong> — microfilms del PA AA con subsección Argentinien/Südamerika. Alternativa si Berlin está limitado.</li>
+      <li><strong>NARA T-120</strong> — microfilms de registros capturados del AA en National Archives (College Park, USA).</li>
+    </ul>
+  </div>
+  <div class="card-body">
+    <h4>Fotografía</h4>
+    <div class="info-row"><span class="info-label">Permitida</span><span class="info-value"><span class="req-yes">Sí</span>, sin flash, sin trípode. Gratis para uso personal.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Contactos y enlaces</h4>
+    <ul class="url-list">
+      <li><span class="url-label">Registro y pedidos:</span><strong>pa-nutzung@diplo.de</strong> <button class="copy-btn" onclick="navigator.clipboard.writeText('pa-nutzung@diplo.de')">copiar</button></li>
+      <li><span class="url-label">Invenio:</span><a href="https://invenio.bundesarchiv.de" target="_blank">invenio.bundesarchiv.de</a></li>
+      <li><span class="url-label">Findbuch.bund:</span><a href="https://findbuch.bund.de" target="_blank">findbuch.bund.de</a></li>
+      <li><span class="url-label">Archivportal-D:</span><a href="https://www.archivportal-d.de" target="_blank">archivportal-d.de</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ARCHIVE 3: Bundesarchiv -->
+<div class="archive-card" id="bundesarchiv">
+  <div class="card-header">
+    <div class="card-number">3</div>
+    <div class="card-title">Bundesarchiv (Berlin-Lichterfelde)</div>
+    <span class="badge badge-yellow">Pedido anticipado</span>
+  </div>
+  <div class="card-body">
+    <h4>Ubicación y acceso</h4>
+    <div class="info-row"><span class="info-label">Dirección</span><span class="info-value">Finckensteinallee 63, 12205 Berlin (Steglitz-Zehlendorf)</span></div>
+    <div class="info-row"><span class="info-label">Transporte</span><span class="info-value">S25 Lichterfelde Ost + 10-15 min a pie. Bus M48 cerca.</span></div>
+    <div class="info-row"><span class="info-label">Carné</span><span class="info-value"><span class="req-yes">Lesekarte gratuita</span>. Pasaporte + carta de institución + descripción proyecto investigación.</span></div>
+    <div class="info-row"><span class="info-label">Registro</span><span class="info-value"><span class="req-warn">Pre-registro online recomendado</span> antes de viajar. Verificación final en persona.</span></div>
+    <div class="info-row"><span class="info-label">Lunes</span><span class="info-value"><span class="req-warn">CERRADO</span></span></div>
+  </div>
+  <div class="card-body">
+    <h4>Pedidos y entrega</h4>
+    <div class="alert" style="margin-bottom:.5rem">
+      <span class="alert-icon">⏰</span>
+      <div><strong>Mínimo 5 días hábiles de antelación.</strong> Muchos fondos están en depósito externo. No hay entrega el mismo día.</div>
+    </div>
+    <div class="info-row"><span class="info-label">Cómo pedir</span><span class="info-value">Via Invenio o ARCINSYS. Pedir primeros lotes ANTES de viajar.</span></div>
+    <div class="info-row"><span class="info-label">Estrategia</span><span class="info-value">Pedir lote inicial → trabajar → pedir siguiente lote para días posteriores.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Fondos relevantes</h4>
+    <div class="info-row"><span class="info-label"><strong>R 3</strong></span><span class="info-value"><strong>Reichswirtschaftsministerium</strong> (Economía). Política comercial, acuerdos clearing con Argentina, coordinación industrial, materias primas. Fondo principal.</span></div>
+    <div class="info-row"><span class="info-label"><strong>R 2</strong></span><span class="info-value"><strong>Reichsfinanzministerium</strong> (Hacienda). Presupuesto, aduanas, flujos financieros de empresas alemanas en el exterior.</span></div>
+    <div class="info-row"><span class="info-label"><strong>R 43 I/II</strong></span><span class="info-value"><strong>Reichskanzlei</strong>. Decisiones de política económica al más alto nivel, negociaciones comerciales con Argentina.</span></div>
+    <div class="info-row"><span class="info-label"><strong>R 13</strong></span><span class="info-value">Aussenhandelsstellen (oficinas de comercio exterior) y política comercial alemana.</span></div>
+    <div class="info-row"><span class="info-label"><strong>B 302</strong></span><span class="info-value"><strong>OMGUS</strong> (1945–1949). Control de propiedades, desnazificación, liquidación de activos alemanes en Argentina.</span></div>
+    <div class="info-row"><span class="info-label"><strong>R 3108</strong></span><span class="info-value">Auslandsgesellschaften / Reichswirtschaftskammer. Sociedades alemanas promoviendo intereses económicos en el exterior.</span></div>
+    <p style="font-size:.8rem; color:var(--muted); margin-top:.5rem;">Buscar en Invenio y ARCINSYS con: <span class="tag">Argentinien</span> <span class="tag">Quebracho</span> <span class="tag">Tannin</span> <span class="tag">Harteneck</span> <span class="tag">Aussenhandelsstelle</span> <span class="tag">La Forestal</span></p>
+  </div>
+  <div class="card-body">
+    <h4>Fotografía</h4>
+    <div class="info-row"><span class="info-label">Permitida</span><span class="info-value"><span class="req-yes">Sí</span>, con permiso en mostrador. Sin flash. Gratis uso personal.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Notas prácticas</h4>
+    <div class="info-row"><span class="info-label">Casilleros</span><span class="info-value">Obligatorio guardar bolsas. Laptops permitidos.</span></div>
+    <div class="info-row"><span class="info-label">Comida</span><span class="info-value">Pocas opciones cerca. Considerar llevar comida.</span></div>
+    <div class="info-row"><span class="info-label">Días productivos</span><span class="info-value">Mar y mié hasta 20:00 — aprovechar las horas extendidas.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Contactos y enlaces</h4>
+    <ul class="url-list">
+      <li><span class="url-label">Web:</span><a href="https://www.bundesarchiv.de" target="_blank">bundesarchiv.de</a></li>
+      <li><span class="url-label">Invenio:</span><a href="https://invenio.bundesarchiv.de" target="_blank">invenio.bundesarchiv.de</a></li>
+      <li><span class="url-label">ARCINSYS:</span><a href="https://arcinsys.bundesarchiv.de" target="_blank">arcinsys.bundesarchiv.de</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ARCHIVE 4: Landesarchiv -->
+<div class="archive-card" id="landesarchiv">
+  <div class="card-header">
+    <div class="card-number">4</div>
+    <div class="card-title">Landesarchiv Berlin</div>
+    <span class="badge badge-yellow">Reserva online</span> <span class="badge badge-red">Mapas: email</span>
+  </div>
+  <div class="card-body">
+    <h4>Ubicación y acceso</h4>
+    <div class="info-row"><span class="info-label">Dirección</span><span class="info-value">Eichborndamm 115–121, 13403 Berlin (Reinickendorf)</span></div>
+    <div class="info-row"><span class="info-label">Transporte</span><span class="info-value">Bus 221 "Landesarchiv". S25 "Eichborndamm". U6 Scharnweberstr. / U8 Rathaus Reinickendorf.</span></div>
+    <div class="info-row"><span class="info-label">Reserva</span><span class="info-value"><span class="req-warn">OBLIGATORIA</span> — sistema Einladbar. <span class="req-warn">No hay walk-in.</span></span></div>
+    <div class="info-row"><span class="info-label">Carné</span><span class="info-value">Benutzungsantrag en recepción con pasaporte. No enviar copias de ID por anticipado.</span></div>
+    <div class="info-row"><span class="info-label">Cerrado</span><span class="info-value">1 y 2 ene. Primera fecha disponible: <strong>5 de enero</strong>.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Pedidos y entrega</h4>
+    <div class="info-row"><span class="info-label">Antelación</span><span class="info-value">Pedir antes de las 16:00 → disponible <strong>día siguiente</strong>. <span class="req-warn">No hay entrega mismo día.</span></span></div>
+    <div class="info-row"><span class="info-label">Cómo pedir</span><span class="info-value">Función de pedido en Findbuch.net O email a benutzungsservice@landesarchiv.berlin.de (signaturas + fecha + número de asiento).</span></div>
+    <div class="info-row"><span class="info-label">Formato</span><span class="info-value">Signatura = abreviatura tektonik + n° repositorio + n° expediente. Ej: "A Rep. 080 Nr. 350"</span></div>
+    <div class="info-row"><span class="info-label">Límite</span><span class="info-value">Hasta 15 unidades por día.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Qué encontrar sobre La Forestal / Harteneck</h4>
+    <ul class="finding-list">
+      <li><strong>A Rep. 342 — Handelsregister des Amtsgerichts Berlin</strong>. Registros comerciales: constitución, accionistas, modificaciones, disolución. Buscar "La Forestal Ltd.", "H. Renner & Co.", "Harteneck".</li>
+      <li><strong>A Rep. 009 / 010</strong> — Amtsgericht Charlottenburg / Berlin-Mitte. Si la firma estaba registrada en un juzgado específico.</li>
+      <li><strong>Bauakten de Villa Harteneck</strong> (Limastrasse 7, Lichterfelde). Planos, permisos de construcción, inspecciones. Bezirk Zehlendorf (pre-2001) / Kreis Teltow (pre-1920).</li>
+    </ul>
+    <div class="alert" style="margin-top:.5rem">
+      <span class="alert-icon">🗺️</span>
+      <div><strong>Planos y mapas requieren cita separada.</strong> Contactar <strong>karteninfo@landesarchiv.berlin.de</strong> o tel. 030/90264-216. No es la misma reserva que la sala general.</div>
+    </div>
+    <p style="font-size:.8rem; color:var(--muted); margin-top:.5rem;">⚠️ Muchos registros comerciales pre-1945 se perdieron en la WWII. Los post-1945 son más completos.</p>
+  </div>
+  <div class="card-body">
+    <h4>Schutzfristen</h4>
+    <div class="info-row"><span class="info-label">Regla general</span><span class="info-value">10 años desde creación. Datos personales: 10 años tras fallecimiento o 100 años tras nacimiento. Se puede solicitar acortamiento a info@landesarchiv.berlin.de.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Fotografía</h4>
+    <div class="info-row"><span class="info-label">Permitida</span><span class="info-value"><span class="req-yes">Gratuita</span> con celular/cámara (sin flash). No trípodes. No materiales bajo Schutzfrist.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Contactos y enlaces</h4>
+    <ul class="url-list">
+      <li><span class="url-label">Web:</span><a href="https://landesarchiv-berlin.de" target="_blank">landesarchiv-berlin.de</a></li>
+      <li><span class="url-label">Catálogo:</span><a href="https://www.landesarchiv-berlin.findbuch.net/php/main.php" target="_blank">landesarchiv-berlin.findbuch.net</a></li>
+      <li><span class="url-label">Reservar asiento:</span><a href="https://landesarchiv-berlin.einladbar.de/de/termine/auswahl" target="_blank">landesarchiv-berlin.einladbar.de</a></li>
+      <li><span class="url-label">Pedidos:</span>benutzungsservice@landesarchiv.berlin.de</li>
+      <li><span class="url-label">Mapas/planos:</span>karteninfo@landesarchiv.berlin.de</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ARCHIVE 5: GStA PK -->
+<div class="archive-card" id="gsta">
+  <div class="card-header">
+    <div class="card-number">5</div>
+    <div class="card-title">Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)</div>
+    <span class="badge badge-red">Permiso por email</span>
+  </div>
+  <div class="card-body">
+    <h4>Ubicación y acceso</h4>
+    <div class="info-row"><span class="info-label">Dirección</span><span class="info-value">Archivstraße 12–14, 14195 Berlin-Dahlem</span></div>
+    <div class="info-row"><span class="info-label">Transporte</span><span class="info-value">U3 Oskar-Helene-Heim o Thielplatz + a pie.</span></div>
+    <div class="info-row"><span class="info-label">Carné</span><span class="info-value"><span class="req-yes">Gratuito</span>. Pasaporte + formulario + descripción proyecto. <span class="req-warn">No hay registro online.</span></span></div>
+    <div class="info-row"><span class="info-label">Orientación</span><span class="info-value"><span class="req-warn">Benutzereinführung obligatoria</span> para usuarios nuevos. No se pueden pedir archivos hasta completarla.</span></div>
+    <div class="info-row"><span class="info-label">Horarios</span><span class="info-value"><span class="req-warn">Solo mar (9–19) y vie (9–17)</span>. Mié/jue: confirmar. Sáb/dom: cerrado.</span></div>
+    <div class="info-row"><span class="info-label">Recomendación</span><span class="info-value">Escribir a poststelle@geheimes-staatsarchiv.de 2-3 semanas antes.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Pedidos y entrega</h4>
+    <div class="info-row"><span class="info-label">Antelación</span><span class="info-value">Archivos en Dahlem: <strong>mismo día</strong> (pocas horas). Depósitos externos: <span class="req-warn">1–3 días hábiles</span>.</span></div>
+    <div class="info-row"><span class="info-label">Cómo pedir</span><span class="info-value">Por email con signaturas exactas. No hay portal de pedidos online.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Fondos relevantes</h4>
+    <div class="info-row"><span class="info-label"><strong>II. HA Rep. 120</strong></span><span class="info-value"><strong>Ministerium für Handel und Gewerbe</strong>. Política comercial e industrial prusiana s. XIX–XX. Cámaras de comercio (IHK), reglamentación, fábricas, ferrocarriles. Fondo principal.</span></div>
+    <div class="info-row"><span class="info-label"><strong>II. HA Rep. 87</strong></span><span class="info-value"><strong>Ministerium für Landwirtschaft, Domänen und Forsten</strong>. Potencialmente relevante por "Forsten" (política forestal) y quebracho.</span></div>
+    <div class="info-row"><span class="info-label"><strong>Rep. 108</strong></span><span class="info-value"><strong>Preußische Seehandlung</strong>. Comercio marítimo/ultramar, incluido Sudamérica.</span></div>
+    <p style="font-size:.8rem; color:var(--muted); margin-top:.5rem;">Términos de búsqueda: <span class="tag">Argentinien</span> <span class="tag">Südamerika</span> <span class="tag">Quebracho</span> <span class="tag">Gerbextrakt</span> <span class="tag">Harteneck</span> <span class="tag">Überseehandel</span></p>
+    <p style="font-size:.8rem; color:var(--muted);">⚠️ No se encontraron entradas online específicas para La Forestal o Harteneck en Rep. 120. La indexación a nivel de expediente suele estar solo en Findbücher impresos en sala.</p>
+  </div>
+  <div class="card-body">
+    <h4>Fotografía</h4>
+    <div class="info-row"><span class="info-label">Permitida</span><span class="info-value"><span class="req-warn">Con costo</span>. Formulario + tarifa. Sin flash. A diferencia de otros archivos, aquí cobran.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Contactos y enlaces</h4>
+    <ul class="url-list">
+      <li><span class="url-label">Web:</span><a href="https://www.gsta.spk-berlin.de" target="_blank">gsta.spk-berlin.de</a> <span style="color:var(--alert-fg);">(puede estar caído)</span></li>
+      <li><span class="url-label">Arcinsys:</span><a href="https://arcinsys.de" target="_blank">arcinsys.de</a> (seleccionar GStA PK)</li>
+      <li><span class="url-label">Archivportal-D:</span><a href="https://www.archivportal-d.de" target="_blank">archivportal-d.de</a></li>
+      <li><span class="url-label">Kalliope (Nachlässe):</span><a href="https://kalliope-verbund.de" target="_blank">kalliope-verbund.de</a></li>
+      <li><span class="url-label">Email:</span>poststelle@geheimes-staatsarchiv.de</li>
+      <li><span class="url-label">Tel.:</span>+49 30 839 011 0</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Pedidos IAI: ver pestaña "Pedidos IAI" -->
+
+<!-- PREPARATION CHECKLIST -->
+<div class="section-gap" id="checklist">
+  <h2>Checklist de preparación</h2>
+</div>
+
+<div class="checklist" id="checklist-container">
+  <div class="phase-label">4–3 semanas antes</div>
+  <label class="checklist-item"><input type="checkbox"><span>Escribir a <strong>pa-nutzung@diplo.de</strong> (PA AA): confirmar dirección, sala abierta, registrar como usuario, pedir legajos</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Escribir a <strong>poststelle@geheimes-staatsarchiv.de</strong> (GStA PK): avisar visita, pedir legajos de Rep. 120</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Escribir a <strong>colecciones@iai.spk-berlin.de</strong>: pedir cita para consultar carta Harteneck–Lehmann-Nitsche (N-0070 b 343)</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Buscar en <strong>Invenio + ARCINSYS</strong>: identificar signaturas R 3, R 2, B 302 en Bundesarchiv</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Buscar en <strong>Arcinsys</strong>: identificar signaturas Rep. 120 en GStA PK</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Buscar en <strong>Findbuch.net</strong> (Landesarchiv): "La Forestal", "Harteneck", "Renner" en A Rep. 342</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Buscar en <strong>iaicat.de</strong> (IAI): completar búsqueda con "Forestal", "Quebracho", "Tannin", "Villa Guillermina"</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Descargar material digitalizado del IAI en <strong>digital.iai.spk-berlin.de</strong></span></label>
+
+  <div class="phase-label">2 semanas antes</div>
+  <label class="checklist-item"><input type="checkbox"><span>Pedir legajos en <strong>Bundesarchiv</strong> (5 días hábiles mínimo): vía Invenio/ARCINSYS</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Reservar asiento en <strong>Landesarchiv</strong> via Einladbar</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Contactar <strong>karteninfo@landesarchiv.berlin.de</strong>: pedir cita para Bauakten de Villa Harteneck (Limastrasse 7, Lichterfelde)</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Pedir legajos del <strong>Landesarchiv</strong> por email (signaturas + fecha + asiento)</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Confirmar horarios de enero de todos los archivos por email/web</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Registrar online en <strong>IAI</strong> y <strong>Bundesarchiv</strong></span></label>
+
+  <div class="phase-label">1 semana antes</div>
+  <label class="checklist-item"><input type="checkbox"><span>Pre-registro online <strong>IAI</strong> (si no se hizo antes)</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Pre-registro online <strong>Bundesarchiv</strong> (si no se hizo antes)</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Confirmar cita <strong>Sondersammlungen IAI</strong></span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Imprimir: pasaporte, carta de institución, lista de signaturas, descripción proyecto</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Pendrive USB para escaneos (IAI, Landesarchiv)</span></label>
+  <label class="checklist-item"><input type="checkbox"><span>Laptop + cargador</span></label>
+
+  <div class="phase-label">Al llegar</div>
+  <label class="checklist-item"><input type="checkbox"><span><strong>IAI</strong>: confirmar carné en recepción con pasaporte</span></label>
+  <label class="checklist-item"><input type="checkbox"><span><strong>Bundesarchiv</strong>: verificar identidad en mostrador, recibir Lesekarte</span></label>
+  <label class="checklist-item"><input type="checkbox"><span><strong>GStA PK</strong>: completar Benutzereinführung (orientación obligatoria primer día)</span></label>
+  <label class="checklist-item"><input type="checkbox"><span><strong>Landesarchiv</strong>: completar Benutzungsantrag en recepción</span></label>
+</div>
+
+<!-- STRATEGY -->
+<div class="section-gap" id="estrategia">
+  <h2>Estrategia de semana tipo</h2>
+  <p class="section-intro">Distribución sugerida considerando horarios, antelación de pedidos y cierres.</p>
+</div>
+
+<div class="archive-card">
+  <div class="card-body">
+    <h3>Mañana: archivos estatales</h3>
+    <ul class="finding-list">
+      <li><strong>Mar–Mié:</strong> Bundesarchiv (horario extendido 8:30–20). Pedir siguiente lote de legajos al terminar.</li>
+      <li><strong>Mar/Vie:</strong> GStA PK (9–19 / 9–17). Coordinar Benutzereinführung el primer día.</li>
+      <li><strong>Lun–Vie:</strong> PA AA (verificar disponibilidad). Landesarchiv (10–17, con reserva).</li>
+    </ul>
+    <h3 style="margin-top:1rem;">Tarde/noche: IAI como segundo turno</h3>
+    <ul class="finding-list">
+      <li>Sala abierta hasta las 22:00. Ideal para consultar prensa, folletos y material digitalizado.</li>
+      <li>Después de las 19:00: puerta cerrada, tocar timbre.</li>
+      <li>Usar para cruzar fuentes impresas con lo encontrado en legajos estatales durante el día.</li>
+    </ul>
+    <h3 style="margin-top:1rem;">Sábado: IAI</h3>
+    <ul class="finding-list">
+      <li>Único archivo abierto sábados (8–22). Mostrador solo hasta 13:00.</li>
+      <li>Buen momento para revisar microfilms y colecciones especiales (si hay cita).</li>
+    </ul>
+  </div>
+</div>
+
+</div><!-- fin panel-berlin -->
+
+<div class="tab-panel" id="panel-pedidos">
+
+<h2 style="margin-bottom:.25rem;">Pedidos IAI — Lista verificada</h2>
+<p class="section-intro">13 ítems verificados. Datos de los archivos OPAC descargados + verificación online. <strong>Nada inventado.</strong></p>
+<p class="section-intro" style="margin-bottom:.5rem;">🪪 <strong>Carné IAI:</strong> 20400117793</p>
+<p class="section-intro" style="margin-bottom:.5rem;">🔍 <strong>Catálogo online:</strong> <a href="https://www.iaicat.de" target="_blank">iaicat.de</a></p>
+
+<!-- LEYENDA -->
+<div class="pedidos-leyenda">
+  <span><span class="badge badge-red">🔴</span> Sondersammlungen</span>
+  <span><span class="badge badge-yellow">🟡</span> Friedrichshagen (día sig.)</span>
+  <span><span class="badge badge-blue">🔵</span> Magazin (mismo día)</span>
+  <span>📰 Revista</span>
+</div>
+
+<!-- SPLIT VIEW: lista + cards -->
+<div class="pedidos-layout">
+  <!-- LISTA IZQUIERDA -->
+  <nav class="pedidos-lista" id="pedidos-lista">
+    <button class="pedidos-item active" data-id="1"><span class="pi-num">1</span><span class="pi-ref">Harteneck → Lehmann-Nitsche (1908) 🔴</span></button>
+    <button class="pedidos-item" data-id="2"><span class="pi-num">2</span><span class="pi-ref">Arent, Argentinien (1913) 🟡</span></button>
+    <button class="pedidos-item" data-id="3"><span class="pi-num">3</span><span class="pi-ref">Dept. Agriculture, Quebracho (1904) 🟡</span></button>
+    <button class="pedidos-item" data-id="4"><span class="pi-num">4</span><span class="pi-ref">Kerr, quebracho forests (1922) 🟡</span></button>
+    <button class="pedidos-item" data-id="5"><span class="pi-num">5</span><span class="pi-ref">Kerr, naturalist Gran Chaco (1950) 🟡</span></button>
+    <button class="pedidos-item" data-id="6"><span class="pi-num">6</span><span class="pi-ref">Cassagne Serres, Ind. Forestal (1929) 🟡</span></button>
+    <button class="pedidos-item" data-id="7"><span class="pi-num">7</span><span class="pi-ref">Ramiro del Rio, extracto (2004) 🟡</span></button>
+    <button class="pedidos-item" data-id="8"><span class="pi-num">8</span><span class="pi-ref">Stunnenberg/Kleinpenning (1993) 🟡</span></button>
+    <button class="pedidos-item" data-id="9"><span class="pi-num">9</span><span class="pi-ref">Barth/Meissner, Grenzenlose Märkte (1995) 🟡</span></button>
+    <button class="pedidos-item" data-id="10"><span class="pi-num">10</span><span class="pi-ref">Jülich, Reisen Argentinien (2003) 🟡</span></button>
+    <button class="pedidos-item" data-id="11"><span class="pi-num">11</span><span class="pi-ref">Petrak, regeneración quebracho (1959) 🟡</span></button>
+    <button class="pedidos-item" data-id="12"><span class="pi-num">12</span><span class="pi-ref">Harteneck, Helga (2001) 📰</span></button>
+    <button class="pedidos-item" data-id="13"><span class="pi-num">13</span><span class="pi-ref">Drlje, extracto quebracho (1960) 📰</span></button>
+  </nav>
+
+  <!-- CARDS DERECHA -->
+  <div class="pedidos-cards" id="pedidos-cards">
+
+    <div class="pedido-card active" id="card-1">
+      <div class="pc-badge-row"><span class="badge badge-red">🔴 Sondersammlungen</span><span class="tag">Harteneck</span></div>
+      <div class="pc-title">Brief von A. Harteneck an Robert Lehmann-Nitsche 🏆</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Harteneck, A.</div>
+        <div><strong>Fecha:</strong> 03.12.1908, Berlín</div>
+        <div><strong>Signatura:</strong> Nachlass Lehmann-Nitsche [343]</div>
+      </div>
+      <div class="pc-note"><strong>FUENTE PRIMARIA.</strong> Lehmann-Nitsche hacía expediciones en el Chaco entre mocovíes, tobas y vilelas, moviéndose por obrajes de La Forestal. La carta probablemente trata sobre logística, permisos o contactos.</div>
+      <div class="pc-action">Escribir a <strong>colecciones@iai.spk-berlin.de</strong> para solicitar cita.</div>
+    </div>
+
+    <div class="pedido-card" id="card-2">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen + Solo sala</span><span class="tag">Capital alemán</span></div>
+      <div class="pc-title">Argentinien ein Land der Zukunft (3. Aufl.)</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Arent, Alfred</div>
+        <div><strong>Año:</strong> 1913 · Múnich: Steinebach</div>
+        <div><strong>Signatura:</strong> A 03 / 6509</div>
+      </div>
+      <div class="pc-note">Promoción alemana de Argentina. Inversiones y recursos antes de la guerra. Pre-1945: solo consulta en sala.</div>
+    </div>
+
+    <div class="pedido-card" id="card-3">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen + Solo sala</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">Quebracho colorado: the hard wood of the Argentine Republic</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Dept. of Agriculture, Division of Forestry</div>
+        <div><strong>Año:</strong> 1904 · Buenos Aires</div>
+        <div><strong>Signatura:</strong> Arg nd 219 [8]</div>
+      </div>
+      <div class="pc-note">Publicación oficial en inglés. Contemporánea a Harteneck y Cía. Pre-1945: solo consulta en sala.</div>
+    </div>
+
+    <div class="pedido-card" id="card-4">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen + Solo sala</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">The quebracho forests of South America</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Kerr, George A.</div>
+        <div><strong>Año:</strong> 1922 · Washington: Government Pr. Office</div>
+        <div><strong>Signatura:</strong> III nd 9 [8]°</div>
+        <div><strong>Nota:</strong> Aus: Bulletin of the Pan American Union, Jan 1922</div>
+      </div>
+      <div class="pc-note">Posterior a las huelgas de 1919-1921. Pre-1945: solo consulta en sala.</div>
+    </div>
+
+    <div class="pedido-card" id="card-5">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">A naturalist in the Gran Chaco</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Kerr, John Graham</div>
+        <div><strong>Año:</strong> 1950 · Cambridge: University Press</div>
+        <div><strong>Signatura:</strong> III cd 452 [8]°</div>
+        <div><strong>Sign. anterior:</strong> Am n 582 (reclasificado)</div>
+      </div>
+      <div class="pc-note">XI, 234 pp + XXIV láminas. Observaciones naturalistas del Chaco, incluye contexto de las empresas extractivas.</div>
+    </div>
+
+    <div class="pedido-card" id="card-6">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen + Solo sala</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">La Industria Forestal Argentina</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Cassagne Serres, Alberto</div>
+        <div><strong>Año:</strong> 1929 · Buenos Aires</div>
+        <div><strong>Signatura:</strong> Arg nd 51 [4]°</div>
+      </div>
+      <div class="pc-note"><strong>Panorama de la industria forestal en pleno auge del extracto.</strong> Contemporáneo a La Forestal. Puede contener datos sobre la empresa y la cadena productiva. Pre-1945: solo consulta en sala.</div>
+    </div>
+
+    <div class="pedido-card" id="card-7">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">El extracto de quebracho: origen y evolución</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Ramiro del Rio, Carlos</div>
+        <div><strong>Año:</strong> 2004</div>
+        <div><strong>Signatura:</strong> A 04 / 11201</div>
+      </div>
+      <div class="pc-note"><strong>Única monografía dedicada a la industria del extracto de quebracho.</strong></div>
+    </div>
+
+    <div class="pedido-card" id="card-8">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">The role of extractive industries in the process of colonization</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Stunnenberg, Peter Walter; Kleinpenning, Jan M. G.</div>
+        <div><strong>Año:</strong> 1993 · TESG Vol. 84, Nr. 3, pp. 220-229</div>
+        <div><strong>Signatura:</strong> A 93 / 5634</div>
+      </div>
+      <div class="pc-note">Colonización extractiva en el Gran Chaco. El caso de la explotación del quebracho.</div>
+    </div>
+
+    <div class="pedido-card" id="card-9">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen</span><span class="tag">Capital alemán</span></div>
+      <div class="pc-title">Grenzenlose Märkte? Die deutsch-lateinamerikanischen Wirtschaftsbeziehungen</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Barth, Boris; Meissner, Jochen (eds.)</div>
+        <div><strong>Año:</strong> 1995 · Münster: Lit</div>
+        <div><strong>Signatura:</strong> A 96 / 585</div>
+        <div><strong>Serie:</strong> Hamburger Ibero-Amerika-Studien 6</div>
+      </div>
+      <div class="pc-note"><strong>Capital alemán en AL, Imperialismus, Direktinvestition, Argentina como caso.</strong> Incluye redes del tanino, competencia anglo-alemana. 203 pp.</div>
+    </div>
+
+    <div class="pedido-card" id="card-10">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen</span><span class="tag">Capital alemán</span></div>
+      <div class="pc-title">Reisen nach dem Fernen Osten und nach Argentinien 1910-1914</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Jülich, Heinrich (1868-1941)</div>
+        <div><strong>Año:</strong> 2003 · Münster: ATE</div>
+        <div><strong>Signatura:</strong> A 04 / 9165</div>
+        <div><strong>Ed.:</strong> Berres, Amelie (ed.)</div>
+      </div>
+      <div class="pc-note">Viajero alemán en Argentina pre-WWI. XXX, 184 pp. Puede contener observaciones sobre empresas alemanas.</div>
+    </div>
+
+    <div class="pedido-card" id="card-11">
+      <div class="pc-badge-row"><span class="badge badge-yellow">🟡 Friedrichshagen</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">Regeneración natural y artificial del quebracho colorado (Schinopsis balansae Engl.)</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Petrak, Jorge</div>
+        <div><strong>Año:</strong> 1959 · Buenos Aires: Adm. Nac. de Bosques</div>
+        <div><strong>Signatura:</strong> Arg na 812 [4]°</div>
+        <div><strong>Serie:</strong> Folletos técnicos forestales N°3</div>
+      </div>
+      <div class="pc-note">18 pp. Cómo replantar/regenerar quebracho colorado. Interesa para entender las políticas de manejo del recurso después de la sobreexplotación de La Forestal.</div>
+    </div>
+
+    <div class="pedido-card" id="card-12">
+      <div class="pc-badge-row"><span class="badge" style="background:#7c3aed;color:#fff">📰 Revista</span><span class="tag">Harteneck</span></div>
+      <div class="pc-title">La primera inmigración alemana protestante</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Harteneck, Helga</div>
+        <div><strong>Revista:</strong> Todo es historia Año 35, N°413, 2001, pp. 20-30</div>
+      </div>
+      <div class="pc-note">Descendiente de la familia Harteneck. Contexto familiar. <strong>Verificar signatura de la revista en OPAC.</strong></div>
+    </div>
+
+    <div class="pedido-card" id="card-13">
+      <div class="pc-badge-row"><span class="badge" style="background:#7c3aed;color:#fff">📰 Revista</span><span class="tag">Quebracho</span></div>
+      <div class="pc-title">Algunas consideraciones sobre la industria del extracto de quebracho</div>
+      <div class="pc-meta">
+        <div><strong>Autor:</strong> Drlje, Reynaldo M.</div>
+        <div><strong>Revista:</strong> Mirador N°8, 1960, pp. 36-41, 112</div>
+        <div><strong>Signatura:</strong> Arg za 153 : 8 (1960) 4</div>
+      </div>
+      <div class="pc-note">Notas sobre la industria del extracto.</div>
+    </div>
+
+  <!-- Flechas de navegación -->
+  <div class="pc-nav">
+    <button class="pc-nav-btn" id="pc-prev" title="Anterior">← anterior</button>
+    <button class="pc-nav-btn" id="pc-next" title="Siguiente">siguiente →</button>
+  </div>
+
+  </div>
+
+<!-- 🌐 Colecciones digitales -->
+<div style="margin-top:1.2rem;padding:.6rem .8rem;background:var(--tag-bg);border-radius:var(--radius);font-size:.82rem;color:var(--muted);">
+  🌐 <strong>Colecciones digitales</strong> (buscador distinto al OPAC): <strong>digital.iai.spk-berlin.de</strong> — revistas históricas digitalizadas, manuscritos, mapas, fotografías. Buscar "Harteneck", "Forestal", "Quebracho".
+</div>
+
+</div><!-- fin panel-pedidos -->
+
+<div class="tab-panel" id="panel-buenosaires">
+
+<!-- BUENOS AIRES ALERT -->
+<div class="alert">
+  <span class="alert-icon">🇦🇷</span>
+  <div>Archivos en Buenos Aires para cruzar con los hallazgos de Berlín. Ambos son de consulta previa — escribir con antelación.</div>
+</div>
+
+<!-- ARCHIVE BA 1: Centro DIHA -->
+<div class="archive-card" id="diha">
+  <div class="card-header">
+    <div class="card-number">1</div>
+    <div class="card-title">Centro DIHA — UNSAM</div>
+  </div>
+  <div class="card-body">
+    <h4>Ubicación y acceso</h4>
+    <div class="info-row"><span class="info-label">Institución</span><span class="info-value">Centro de Documentación de la Inmigración de Habla Alemana en Argentina</span></div>
+    <div class="info-row"><span class="info-label">Sede</span><span class="info-value">Campus UNSAM (edificio Archivo / Biblioteca Central), San Martín, PBA. Antes vinculado al Instituto Ballester.</span></div>
+    <div class="info-row"><span class="info-label">Acceso</span><span class="info-value"><span class="req-yes">Público y gratuito</span> con <span class="req-warn">turno previo</span>.</span></div>
+    <div class="info-row"><span class="info-label">Contacto</span><span class="info-value"><strong>centrodiha@unsam.edu.ar</strong> o portal de archivos UNSAM.</span></div>
+    <div class="info-row"><span class="info-label">Recomendación</span><span class="info-value">Indicar por adelantado fondo/tema ("Harteneck", "Harteneck y Cía.", "La Forestal") para que preparen cajas e inventarios.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Fondo Harteneck</h4>
+    <ul class="finding-list">
+      <li><strong>Papeles privados, memorias y fotografías</strong> de la época de Harteneck y Cía. y La Forestal, conservados por la rama de <strong>Albert Harteneck</strong> (socio fundador junto a su hermano Carl, que regresó a Berlín).</li>
+      <li><strong>Guillermo H. Harteneck</strong> — descendiente clave en el mundo empresarial argentino. Participó en publicaciones sobre finanzas.</li>
+      <li>Material ingresado por <strong>donación o préstamo de descendientes</strong>. Parte consultable directamente en sala.</li>
+    </ul>
+    <div class="alert" style="margin-top:.5rem">
+      <span class="alert-icon">📋</span>
+      <div><strong>Restricciones sobre material familiar.</strong> Papeles privados o correspondencia íntima pueden requerir autorización previa de los donantes. Fotos de estudio permitidas; publicación directa requiere permiso de la familia.</div>
+    </div>
+  </div>
+  <div class="card-body">
+    <h4>Hemerografía complementaria</h4>
+    <ul class="finding-list">
+      <li>Colecciones físicas y digitalizadas de <strong>Argentinisches Tageblatt</strong> y <strong>Deutsche La Plata Zeitung</strong>.</li>
+      <li>Calendarios y publicaciones de asociaciones alemanas en Argentina.</li>
+      <li>Útil para <strong>cruzar información antes de viajar a Berlín</strong> — el IAI tiene los mismos periódicos desde Alemania.</li>
+    </ul>
+  </div>
+  <div class="card-body">
+    <h4>Conexión con archivos de Berlín</h4>
+    <ul class="finding-list">
+      <li><strong>IAI</strong>: misma hemerografía germano-argentina (AT, DLPZ). Carta Albert Harteneck → Lehmann-Nitsche (1908) en Nachlass del IAI.</li>
+      <li><strong>PA AA / Bundesarchiv</strong>: correspondencia consular y ministerial sobre Harteneck y Cía. / La Forestal desde el lado alemán.</li>
+      <li><strong>Landesarchiv</strong>: Handelsregister de Harteneck en Berlín (rama de Carl); Bauakten de Villa Harteneck, Limastrasse 7.</li>
+      <li>El <strong>Fondo Harteneck del DIHA</strong> es el contrapunto directo: documentación de la rama argentina para cruzar con la rama berlinesa.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ARCHIVE BA 2: Di Tella -->
+<div class="archive-card" id="ditella">
+  <div class="card-header">
+    <div class="card-number">2</div>
+    <div class="card-title">Archivo La Forestal — Universidad Torcuato Di Tella</div>
+  </div>
+  <div class="card-body">
+    <div class="alert" style="margin-bottom:.5rem">
+      <span class="alert-icon">🔍</span>
+      <div><strong>Verificar existencia.</strong> El sitio web de UTDT no lista explícitamente "Archivo La Forestal" en sus Colecciones Especiales. Múltiples fuentes académicas lo citan. Escribir a <strong>archivo@utdt.edu</strong> para confirmar.</div>
+    </div>
+    <h4>Ubicación y acceso</h4>
+    <div class="info-row"><span class="info-label">Institución</span><span class="info-value">Departamento de Historia / Biblioteca, Universidad Torcuato Di Tella</span></div>
+    <div class="info-row"><span class="info-label">Dirección</span><span class="info-value">Av. Figueroa Alcorta 2263, CABA</span></div>
+    <div class="info-row"><span class="info-label">Contacto</span><span class="info-value"><strong>archivo@utdt.edu</strong> · serviciosbiblio@utdt.edu · Tel: +54 911 3899 0210</span></div>
+    <div class="info-row"><span class="info-label">Horarios</span><span class="info-value">Lun-vie 10:00–18:00 (usuarios externos). Cita previa para material de depósito.</span></div>
+  </div>
+  <div class="card-body">
+    <h4>Qué encontrar (según fuentes académicas)</h4>
+    <ul class="finding-list">
+      <li><strong>Documentación institucional de La Forestal / The Forestal Land, Timber and Railways Co. Ltd.</strong> — balances, memorias anuales, correspondencia interna, registros de personal, fotografías, mapas.</li>
+      <li>Periodo: ~1900–1960s. Compañía anglo-argentina del quebracho/tanino en Chaco y Santa Fe.</li>
+      <li>Utilizado por historiadores de empresa, relaciones laborales en el Chaco e inversiones extranjeras (Girbal-Blacha y otros).</li>
+      <li>Complemento del Fondo Harteneck (DIHA) y los archivos berlineses: aquí está la documentación <strong>desde la empresa misma</strong>.</li>
+    </ul>
+  </div>
+</div>
+
+</div><!-- fin panel-buenosaires -->
+
+<footer class="page-footer">
+  Información verificada con sitios oficiales de cada archivo · Dic 2026<br>
+  Siempre confirmar horarios y disponibilidad antes de viajar
+</footer>
+
+<script>
+// Checklist persistence
+(function() {
+  try {
+    const saved = JSON.parse(localStorage.getItem('berlin-archives-checklist') || '{}');
+    const boxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+    boxes.forEach((box, i) => {
+      if (saved[i]) { box.checked = true; box.closest('.checklist-item').classList.add('completed'); }
+      box.addEventListener('change', () => {
+        box.closest('.checklist-item').classList.toggle('completed', box.checked);
+        const state = {};
+        boxes.forEach((b, j) => { state[j] = b.checked; });
+        localStorage.setItem('berlin-archives-checklist', JSON.stringify(state));
+      });
+    });
+  } catch(e) {}
+})();
+
+// Tab switching
+(function() {
+  const nav = document.getElementById('tab-nav');
+  if (!nav) return;
+  const btns = nav.querySelectorAll('.tab-btn');
+  const panels = { berlin: document.getElementById('panel-berlin'), buenosaires: document.getElementById('panel-buenosaires'), pedidos: document.getElementById('panel-pedidos') };
+
+  function switchTab(tabId) {
+    btns.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    Object.keys(panels).forEach(k => {
+      if (panels[k]) panels[k].classList.toggle('active', k === tabId);
+    });
+    try { localStorage.setItem('berlin-archives-tab', tabId); } catch(e) {}
+  }
+
+  btns.forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+
+  // Pedidos IAI: lista ↔ cards + flechas
+  const lista = document.getElementById('pedidos-lista');
+  const cardsContainer = document.getElementById('pedidos-cards');
+  if (lista && cardsContainer) {
+    const items = Array.from(lista.querySelectorAll('.pedidos-item'));
+    const cards = Array.from(cardsContainer.querySelectorAll('.pedido-card'));
+    const prevBtn = document.getElementById('pc-prev');
+    const nextBtn = document.getElementById('pc-next');
+    const ids = items.map(b => b.dataset.id);
+
+    function selectCard(id) {
+      items.forEach(b => b.classList.toggle('active', b.dataset.id === id));
+      cards.forEach(c => c.classList.toggle('active', c.id === 'card-' + id));
+      const idx = ids.indexOf(id);
+      if (prevBtn) prevBtn.disabled = idx <= 0;
+      if (nextBtn) nextBtn.disabled = idx >= ids.length - 1;
+      // scroll lista item into view
+      const activeBtn = lista.querySelector('.pedidos-item.active');
+      if (activeBtn) activeBtn.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+
+    items.forEach(btn => btn.addEventListener('click', () => selectCard(btn.dataset.id)));
+
+    if (prevBtn) prevBtn.addEventListener('click', () => {
+      const cur = lista.querySelector('.pedidos-item.active');
+      if (cur) { const idx = ids.indexOf(cur.dataset.id); if (idx > 0) selectCard(ids[idx - 1]); }
+    });
+    if (nextBtn) nextBtn.addEventListener('click', () => {
+      const cur = lista.querySelector('.pedidos-item.active');
+      if (cur) { const idx = ids.indexOf(cur.dataset.id); if (idx < ids.length - 1) selectCard(ids[idx + 1]); }
+    });
+
+    // keyboard nav
+    document.addEventListener('keydown', e => {
+      if (!document.getElementById('panel-pedidos')?.classList.contains('active')) return;
+      const cur = lista.querySelector('.pedidos-item.active');
+      if (!cur) return;
+      const idx = ids.indexOf(cur.dataset.id);
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); if (idx < ids.length - 1) selectCard(ids[idx + 1]); }
+      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); if (idx > 0) selectCard(ids[idx - 1]); }
+    });
+  }
+
+  // Restore last tab
+  try {
+    const last = localStorage.getItem('berlin-archives-tab');
+    if (last && panels[last]) switchTab(last);
+  } catch(e) {}
+})();
+</script>
