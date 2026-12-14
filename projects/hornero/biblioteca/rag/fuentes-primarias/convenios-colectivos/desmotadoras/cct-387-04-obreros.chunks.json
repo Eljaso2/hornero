@@ -24,7 +24,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "1-21"
+    "pages": "1-21",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-1",
@@ -49,7 +50,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "22-22"
+    "pages": "22-22",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-2",
@@ -71,7 +73,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "23-23"
+    "pages": "23-23",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-3",
@@ -96,7 +99,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "24-24"
+    "pages": "24-24",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-4",
@@ -121,7 +125,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "25-25"
+    "pages": "25-25",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-5",
@@ -144,7 +149,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "26-26"
+    "pages": "26-26",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-6",
@@ -169,7 +175,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "27-27"
+    "pages": "27-27",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-7",
@@ -194,7 +201,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "28-28"
+    "pages": "28-28",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-8",
@@ -220,7 +228,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "29-29"
+    "pages": "29-29",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-9",
@@ -241,7 +250,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "30-30"
+    "pages": "30-30",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-10",
@@ -265,7 +275,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "31-31"
+    "pages": "31-31",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-11",
@@ -287,7 +298,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "32-32"
+    "pages": "32-32",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-12",
@@ -313,7 +325,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "33-33"
+    "pages": "33-33",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-13",
@@ -341,7 +354,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "34-34"
+    "pages": "34-34",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-14",
@@ -367,7 +381,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "35-35"
+    "pages": "35-35",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-15",
@@ -389,7 +404,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "36-36"
+    "pages": "36-36",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-16",
@@ -417,7 +433,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "37-37"
+    "pages": "37-37",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-17",
@@ -444,7 +461,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "38-38"
+    "pages": "38-38",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-18",
@@ -472,7 +490,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "39-39"
+    "pages": "39-39",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct387-19",
@@ -499,6 +518,7 @@
     "vigencia": "vigente",
     "book_ref": "CCT 387/04 — Obreros Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "40-40"
+    "pages": "40-40",
+    "tenant": "shared"
   }
 ]

@@ -30,7 +30,8 @@
     "pages": "6-10",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso – Serie Estudios N° 61, 1988",
-    "article_num": 1
+    "article_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-1",
@@ -58,7 +59,8 @@
     "pages": "11-11",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso – Serie Estudios N° 61, 1988",
-    "article_num": 1
+    "article_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-2",
@@ -91,7 +93,8 @@
     "pages": "12-12",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso – Serie Estudios N° 61, 1988",
-    "article_num": 1
+    "article_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-3",
@@ -123,7 +126,8 @@
     "pages": "13-13",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso – Serie Estudios N° 61, 1988",
-    "article_num": 1
+    "article_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-4",
@@ -156,7 +160,8 @@
     "pages": "14-14",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso – Serie Estudios N° 61, 1988",
-    "article_num": 1
+    "article_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-5",
@@ -186,7 +191,8 @@
     "pages": "11-46",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-6",
@@ -219,7 +225,8 @@
     "pages": "47-47",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-7",
@@ -249,7 +256,8 @@
     "pages": "48-48",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-8",
@@ -283,7 +291,8 @@
     "pages": "49-49",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-9",
@@ -318,7 +327,8 @@
     "pages": "50-50",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-10",
@@ -351,7 +361,8 @@
     "pages": "51-51",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-11",
@@ -385,7 +396,8 @@
     "pages": "52-52",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-12",
@@ -418,7 +430,8 @@
     "pages": "53-53",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-13",
@@ -451,7 +464,8 @@
     "pages": "54-54",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-14",
@@ -482,7 +496,8 @@
     "pages": "55-55",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-15",
@@ -518,7 +533,8 @@
     "pages": "56-56",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-16",
@@ -553,7 +569,8 @@
     "pages": "57-57",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-17",
@@ -588,7 +605,8 @@
     "pages": "58-58",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-18",
@@ -622,7 +640,8 @@
     "pages": "59-59",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-19",
@@ -653,7 +672,8 @@
     "pages": "60-60",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-20",
@@ -682,7 +702,8 @@
     "pages": "61-61",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-21",
@@ -718,7 +739,8 @@
     "pages": "62-62",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-22",
@@ -753,7 +775,8 @@
     "pages": "63-63",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-23",
@@ -787,7 +810,8 @@
     "pages": "64-64",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-24",
@@ -821,7 +845,8 @@
     "pages": "65-65",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-25",
@@ -855,7 +880,8 @@
     "pages": "66-66",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-26",
@@ -887,7 +913,8 @@
     "pages": "67-67",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-27",
@@ -925,7 +952,8 @@
     "pages": "68-68",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-28",
@@ -961,7 +989,8 @@
     "pages": "69-69",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-29",
@@ -996,7 +1025,8 @@
     "pages": "70-70",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-30",
@@ -1028,7 +1058,8 @@
     "pages": "71-71",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-31",
@@ -1063,7 +1094,8 @@
     "pages": "72-72",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-32",
@@ -1099,7 +1131,8 @@
     "pages": "73-73",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-33",
@@ -1135,7 +1168,8 @@
     "pages": "74-74",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-34",
@@ -1172,7 +1206,8 @@
     "pages": "75-75",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-35",
@@ -1208,7 +1243,8 @@
     "pages": "76-76",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-36",
@@ -1245,7 +1281,8 @@
     "pages": "77-77",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-37",
@@ -1276,7 +1313,8 @@
     "pages": "78-78",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-38",
@@ -1308,7 +1346,8 @@
     "pages": "79-79",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-39",
@@ -1342,7 +1381,8 @@
     "pages": "80-80",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-40",
@@ -1380,7 +1420,8 @@
     "pages": "81-81",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°35, 1978. Reed. Centro Editor de América Latina, 1988",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-41",
@@ -1415,7 +1456,8 @@
     "pages": "47-69",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-42",
@@ -1446,7 +1488,8 @@
     "pages": "70-70",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-43",
@@ -1477,7 +1520,8 @@
     "pages": "71-71",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-44",
@@ -1512,7 +1556,8 @@
     "pages": "72-72",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-45",
@@ -1544,7 +1589,8 @@
     "pages": "73-73",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-46",
@@ -1578,7 +1624,8 @@
     "pages": "74-74",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-47",
@@ -1612,7 +1659,8 @@
     "pages": "75-75",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-48",
@@ -1648,7 +1696,8 @@
     "pages": "76-76",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-49",
@@ -1679,7 +1728,8 @@
     "pages": "77-77",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-50",
@@ -1710,7 +1760,8 @@
     "pages": "78-78",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-51",
@@ -1744,7 +1795,8 @@
     "pages": "79-79",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-52",
@@ -1775,7 +1827,8 @@
     "pages": "80-80",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-53",
@@ -1805,7 +1858,8 @@
     "pages": "81-81",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-54",
@@ -1838,7 +1892,8 @@
     "pages": "82-82",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-55",
@@ -1870,7 +1925,8 @@
     "pages": "83-83",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-56",
@@ -1901,7 +1957,8 @@
     "pages": "84-84",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-57",
@@ -1935,7 +1992,8 @@
     "pages": "85-85",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-58",
@@ -1967,7 +2025,8 @@
     "pages": "86-86",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-59",
@@ -2002,7 +2061,8 @@
     "pages": "87-87",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-60",
@@ -2038,7 +2098,8 @@
     "pages": "88-88",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-61",
@@ -2072,7 +2133,8 @@
     "pages": "89-89",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-62",
@@ -2106,7 +2168,8 @@
     "pages": "90-90",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-63",
@@ -2137,7 +2200,8 @@
     "pages": "91-91",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Cuadernos de Cicso N°4, 1973",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-64",
@@ -2168,7 +2232,8 @@
     "pages": "70-89",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-65",
@@ -2203,7 +2268,8 @@
     "pages": "90-90",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-66",
@@ -2238,7 +2304,8 @@
     "pages": "91-91",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-67",
@@ -2274,7 +2341,8 @@
     "pages": "92-92",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-68",
@@ -2308,7 +2376,8 @@
     "pages": "93-93",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-69",
@@ -2347,7 +2416,8 @@
     "pages": "94-94",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-70",
@@ -2382,7 +2452,8 @@
     "pages": "95-95",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-71",
@@ -2415,7 +2486,8 @@
     "pages": "96-96",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-72",
@@ -2451,7 +2523,8 @@
     "pages": "97-97",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-73",
@@ -2485,7 +2558,8 @@
     "pages": "98-98",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-74",
@@ -2524,7 +2598,8 @@
     "pages": "99-99",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-75",
@@ -2560,7 +2635,8 @@
     "pages": "100-100",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-76",
@@ -2597,7 +2673,8 @@
     "pages": "101-101",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-77",
@@ -2636,7 +2713,8 @@
     "pages": "102-102",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-78",
@@ -2675,7 +2753,8 @@
     "pages": "103-103",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-79",
@@ -2715,7 +2794,8 @@
     "pages": "104-104",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-80",
@@ -2754,7 +2834,8 @@
     "pages": "105-105",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-81",
@@ -2795,7 +2876,8 @@
     "pages": "106-106",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-82",
@@ -2835,7 +2917,8 @@
     "pages": "107-107",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-83",
@@ -2871,7 +2954,8 @@
     "pages": "108-108",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Universidad de Tucumán, compilación Daniel Campi, 1992",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-84",
@@ -2908,7 +2992,8 @@
     "pages": "90-104",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-85",
@@ -2940,7 +3025,8 @@
     "pages": "105-105",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-86",
@@ -2974,7 +3060,8 @@
     "pages": "106-106",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-87",
@@ -3009,7 +3096,8 @@
     "pages": "107-107",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-88",
@@ -3044,7 +3132,8 @@
     "pages": "108-108",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-89",
@@ -3082,7 +3171,8 @@
     "pages": "109-109",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-90",
@@ -3117,7 +3207,8 @@
     "pages": "110-110",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-91",
@@ -3152,7 +3243,8 @@
     "pages": "111-111",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-92",
@@ -3186,7 +3278,8 @@
     "pages": "112-112",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-93",
@@ -3229,7 +3322,8 @@
     "pages": "113-113",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-94",
@@ -3266,7 +3360,8 @@
     "pages": "114-114",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-95",
@@ -3305,7 +3400,8 @@
     "pages": "115-115",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-96",
@@ -3341,7 +3437,8 @@
     "pages": "116-116",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-97",
@@ -3373,7 +3470,8 @@
     "pages": "117-117",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-98",
@@ -3408,7 +3506,8 @@
     "pages": "118-118",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Revista Huaico N°43, 1994",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-99",
@@ -3442,7 +3541,8 @@
     "pages": "105-122",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-100",
@@ -3477,7 +3577,8 @@
     "pages": "123-123",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-101",
@@ -3511,7 +3612,8 @@
     "pages": "124-124",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-102",
@@ -3544,7 +3646,8 @@
     "pages": "125-125",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-103",
@@ -3578,7 +3681,8 @@
     "pages": "126-126",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-104",
@@ -3611,7 +3715,8 @@
     "pages": "127-127",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-105",
@@ -3645,7 +3750,8 @@
     "pages": "128-128",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-106",
@@ -3678,7 +3784,8 @@
     "pages": "129-129",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-107",
@@ -3709,7 +3816,8 @@
     "pages": "130-130",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-108",
@@ -3738,7 +3846,8 @@
     "pages": "131-122",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-109",
@@ -3768,7 +3877,8 @@
     "pages": "123-123",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-110",
@@ -3797,7 +3907,8 @@
     "pages": "124-124",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-111",
@@ -3830,7 +3941,8 @@
     "pages": "125-125",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-112",
@@ -3862,7 +3974,8 @@
     "pages": "126-126",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-113",
@@ -3890,7 +4003,8 @@
     "pages": "127-127",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-114",
@@ -3922,7 +4036,8 @@
     "pages": "128-128",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-115",
@@ -3960,7 +4075,8 @@
     "pages": "129-129",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Seminario Latinoamericano de Reforma Agraria, Costa Rica, 1978 (inédito)",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-116",
@@ -3993,7 +4109,8 @@
     "pages": "123-151",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-117",
@@ -4029,7 +4146,8 @@
     "pages": "152-152",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-118",
@@ -4063,7 +4181,8 @@
     "pages": "153-153",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-119",
@@ -4099,7 +4218,8 @@
     "pages": "154-154",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-120",
@@ -4132,7 +4252,8 @@
     "pages": "155-155",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-121",
@@ -4167,7 +4288,8 @@
     "pages": "156-156",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-122",
@@ -4201,7 +4323,8 @@
     "pages": "157-157",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-123",
@@ -4234,7 +4357,8 @@
     "pages": "158-158",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-124",
@@ -4266,7 +4390,8 @@
     "pages": "159-159",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-125",
@@ -4298,7 +4423,8 @@
     "pages": "160-160",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-126",
@@ -4335,7 +4461,8 @@
     "pages": "161-161",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-127",
@@ -4372,7 +4499,8 @@
     "pages": "162-162",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-128",
@@ -4405,7 +4533,8 @@
     "pages": "163-163",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-129",
@@ -4439,7 +4568,8 @@
     "pages": "164-164",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-130",
@@ -4476,7 +4606,8 @@
     "pages": "165-165",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-131",
@@ -4509,7 +4640,8 @@
     "pages": "166-166",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-132",
@@ -4544,7 +4676,8 @@
     "pages": "167-167",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-133",
@@ -4579,7 +4712,8 @@
     "pages": "168-168",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-134",
@@ -4614,7 +4748,8 @@
     "pages": "169-169",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-135",
@@ -4646,7 +4781,8 @@
     "pages": "170-170",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-136",
@@ -4678,7 +4814,8 @@
     "pages": "171-171",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-137",
@@ -4710,7 +4847,8 @@
     "pages": "172-172",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-138",
@@ -4743,7 +4881,8 @@
     "pages": "173-173",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-139",
@@ -4773,7 +4912,8 @@
     "pages": "174-151",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-140",
@@ -4804,7 +4944,8 @@
     "pages": "152-152",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-141",
@@ -4832,7 +4973,8 @@
     "pages": "153-153",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-142",
@@ -4864,7 +5006,8 @@
     "pages": "154-154",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Prealc – OIT, libro Economía Campesina y Empleo, 1981",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-143",
@@ -4900,7 +5043,8 @@
     "pages": "152-181",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-144",
@@ -4938,7 +5082,8 @@
     "pages": "182-182",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-145",
@@ -4973,7 +5118,8 @@
     "pages": "183-183",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-146",
@@ -5017,7 +5163,8 @@
     "pages": "184-184",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-147",
@@ -5057,7 +5204,8 @@
     "pages": "185-185",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-148",
@@ -5090,7 +5238,8 @@
     "pages": "186-186",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-149",
@@ -5122,7 +5271,8 @@
     "pages": "187-187",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-150",
@@ -5157,7 +5307,8 @@
     "pages": "188-188",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-151",
@@ -5192,7 +5343,8 @@
     "pages": "189-189",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-152",
@@ -5227,7 +5379,8 @@
     "pages": "190-190",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-153",
@@ -5259,7 +5412,8 @@
     "pages": "191-191",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-154",
@@ -5294,7 +5448,8 @@
     "pages": "192-192",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-155",
@@ -5325,7 +5480,8 @@
     "pages": "193-193",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-156",
@@ -5360,7 +5516,8 @@
     "pages": "194-194",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-157",
@@ -5394,7 +5551,8 @@
     "pages": "195-195",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-158",
@@ -5424,7 +5582,8 @@
     "pages": "196-196",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-159",
@@ -5457,7 +5616,8 @@
     "pages": "197-197",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-160",
@@ -5489,7 +5649,8 @@
     "pages": "198-198",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-161",
@@ -5528,7 +5689,8 @@
     "pages": "199-199",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-162",
@@ -5561,7 +5723,8 @@
     "pages": "200-200",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-163",
@@ -5600,7 +5763,8 @@
     "pages": "201-201",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-164",
@@ -5636,7 +5800,8 @@
     "pages": "202-202",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-165",
@@ -5673,7 +5838,8 @@
     "pages": "203-203",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-166",
@@ -5714,7 +5880,8 @@
     "pages": "204-204",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-167",
@@ -5754,7 +5921,8 @@
     "pages": "205-205",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-168",
@@ -5790,7 +5958,8 @@
     "pages": "206-206",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-169",
@@ -5824,7 +5993,8 @@
     "pages": "207-207",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-170",
@@ -5860,7 +6030,8 @@
     "pages": "208-208",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-171",
@@ -5895,7 +6066,8 @@
     "pages": "209-209",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-172",
@@ -5933,7 +6105,8 @@
     "pages": "210-210",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Documento de Trabajo N° 8, PIMSA, 1997",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-173",
@@ -5970,7 +6143,8 @@
     "pages": "182-214",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-174",
@@ -6003,7 +6177,8 @@
     "pages": "215-215",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-175",
@@ -6036,7 +6211,8 @@
     "pages": "216-216",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-176",
@@ -6069,7 +6245,8 @@
     "pages": "217-217",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-177",
@@ -6102,7 +6279,8 @@
     "pages": "218-218",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-178",
@@ -6136,7 +6314,8 @@
     "pages": "219-219",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-179",
@@ -6168,7 +6347,8 @@
     "pages": "220-220",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-180",
@@ -6201,7 +6381,8 @@
     "pages": "221-221",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-181",
@@ -6235,7 +6416,8 @@
     "pages": "222-222",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-182",
@@ -6271,7 +6453,8 @@
     "pages": "223-223",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-183",
@@ -6305,7 +6488,8 @@
     "pages": "224-224",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-184",
@@ -6340,7 +6524,8 @@
     "pages": "225-225",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-185",
@@ -6372,7 +6557,8 @@
     "pages": "226-226",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-186",
@@ -6403,7 +6589,8 @@
     "pages": "227-227",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-187",
@@ -6434,7 +6621,8 @@
     "pages": "228-228",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-188",
@@ -6466,7 +6654,8 @@
     "pages": "229-229",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-189",
@@ -6498,7 +6687,8 @@
     "pages": "230-230",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-190",
@@ -6531,7 +6721,8 @@
     "pages": "231-231",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-191",
@@ -6563,7 +6754,8 @@
     "pages": "232-232",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-192",
@@ -6597,7 +6789,8 @@
     "pages": "233-233",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-193",
@@ -6631,7 +6824,8 @@
     "pages": "234-234",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-194",
@@ -6665,7 +6859,8 @@
     "pages": "235-235",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-195",
@@ -6695,7 +6890,8 @@
     "pages": "236-236",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-196",
@@ -6723,7 +6919,8 @@
     "pages": "237-237",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-197",
@@ -6751,7 +6948,8 @@
     "pages": "238-238",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-198",
@@ -6781,7 +6979,8 @@
     "pages": "239-239",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-199",
@@ -6810,7 +7009,8 @@
     "pages": "240-240",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-200",
@@ -6843,7 +7043,8 @@
     "pages": "241-241",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-201",
@@ -6876,7 +7077,8 @@
     "pages": "242-242",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-202",
@@ -6908,7 +7110,8 @@
     "pages": "243-243",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-203",
@@ -6942,7 +7145,8 @@
     "pages": "244-244",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-204",
@@ -6974,7 +7178,8 @@
     "pages": "245-245",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-205",
@@ -7006,7 +7211,8 @@
     "pages": "246-246",
     "author": "Nicolás Iñigo Carrera y Jorge Podestá",
     "pub_origin": "Cuaderno de Cicso – serie estudios N° 77, 1991",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-206",
@@ -7037,7 +7243,8 @@
     "pages": "215-228",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-207",
@@ -7067,7 +7274,8 @@
     "pages": "229-229",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-208",
@@ -7097,7 +7305,8 @@
     "pages": "230-230",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-209",
@@ -7125,7 +7334,8 @@
     "pages": "231-231",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-210",
@@ -7158,7 +7368,8 @@
     "pages": "232-232",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-211",
@@ -7188,7 +7399,8 @@
     "pages": "233-233",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-212",
@@ -7221,7 +7433,8 @@
     "pages": "234-234",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-213",
@@ -7250,7 +7463,8 @@
     "pages": "235-235",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-214",
@@ -7282,7 +7496,8 @@
     "pages": "236-236",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-215",
@@ -7315,7 +7530,8 @@
     "pages": "237-237",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-216",
@@ -7343,7 +7559,8 @@
     "pages": "238-238",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-217",
@@ -7372,7 +7589,8 @@
     "pages": "239-239",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-218",
@@ -7403,7 +7621,8 @@
     "pages": "240-240",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-chaco-219",
@@ -7433,6 +7652,7 @@
     "pages": "241-241",
     "author": "Nicolás Iñigo Carrera",
     "pub_origin": "Fronteras, Ciudades y Estados (Teruel, Lacarrieu, Jerez comps.), 2001",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   }
 ]

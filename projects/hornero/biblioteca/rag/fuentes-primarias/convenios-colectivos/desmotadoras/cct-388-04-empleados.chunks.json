@@ -23,7 +23,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "1-15"
+    "pages": "1-15",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-1",
@@ -47,7 +48,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "16-16"
+    "pages": "16-16",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-2",
@@ -72,7 +74,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "17-17"
+    "pages": "17-17",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-3",
@@ -95,7 +98,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "18-18"
+    "pages": "18-18",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-4",
@@ -119,7 +123,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "19-19"
+    "pages": "19-19",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-5",
@@ -140,7 +145,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "20-15"
+    "pages": "20-15",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-6",
@@ -162,7 +168,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "16-16"
+    "pages": "16-16",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-7",
@@ -184,7 +191,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "17-17"
+    "pages": "17-17",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-8",
@@ -206,7 +214,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "18-18"
+    "pages": "18-18",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-9",
@@ -231,7 +240,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "19-19"
+    "pages": "19-19",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-10",
@@ -258,7 +268,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "20-20"
+    "pages": "20-20",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-11",
@@ -283,7 +294,8 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "21-21"
+    "pages": "21-21",
+    "tenant": "shared"
   },
   {
     "id": "kb-desmot-cct388-12",
@@ -306,6 +318,7 @@
     "vigencia": "vigente",
     "book_ref": "CCT 388/04 — Empleados Desmotadores de Algodón",
     "chapter": "Libro completo",
-    "pages": "22-22"
+    "pages": "22-22",
+    "tenant": "shared"
   }
 ]

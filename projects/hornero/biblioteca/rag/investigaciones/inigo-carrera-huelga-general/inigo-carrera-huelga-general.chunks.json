@@ -25,7 +25,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "1-13"
+    "pages": "1-13",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-1",
@@ -53,7 +54,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "14-14"
+    "pages": "14-14",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-2",
@@ -85,7 +87,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "15-15"
+    "pages": "15-15",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-3",
@@ -114,7 +117,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "16-16"
+    "pages": "16-16",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-4",
@@ -142,7 +146,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "17-17"
+    "pages": "17-17",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-5",
@@ -170,7 +175,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "18-18"
+    "pages": "18-18",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-6",
@@ -200,7 +206,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "19-19"
+    "pages": "19-19",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-7",
@@ -228,7 +235,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "20-20"
+    "pages": "20-20",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-8",
@@ -254,7 +262,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "21-21"
+    "pages": "21-21",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-9",
@@ -280,7 +289,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "22-22"
+    "pages": "22-22",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-10",
@@ -307,7 +317,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "23-23"
+    "pages": "23-23",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-11",
@@ -331,7 +342,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "24-24"
+    "pages": "24-24",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-huelga-12",
@@ -356,6 +368,7 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás, La huelga general como indicador de momentos de la acumulación capitalista en Argentina, Fundación Bariloche 2009",
     "chapter": "Libro completo",
-    "pages": "25-25"
+    "pages": "25-25",
+    "tenant": "shared"
   }
 ]

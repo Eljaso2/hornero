@@ -16,7 +16,8 @@
     "book_ref": "Acuerdo paritaria aceitera noviembre 2025",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "# Acuerdo paritaria aceitera noviembre 2025    <!-- página 1 -->  En la Ciudad de Buenos Ates alos 5 das del mes de novembre de 2025 se reunen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLE"
+    "excerpt": "# Acuerdo paritaria aceitera noviembre 2025    <!-- página 1 -->  En la Ciudad de Buenos Ates alos 5 das del mes de novembre de 2025 se reunen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLE",
+    "tenant": "aceiteros"
   },
   {
     "id": "ace-parit-2025nov-1",
@@ -35,6 +36,7 @@
     "book_ref": "Acuerdo paritaria aceitera noviembre 2025",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 3 -->  Asimismo, las empresas efectuarán los aportes (1 9%) y contribuciones (2%) respecto de dichas sumas de conformidad con lo establecido en el CCT 420/05, y las retenciones correspondi"
+    "excerpt": "<!-- página 3 -->  Asimismo, las empresas efectuarán los aportes (1 9%) y contribuciones (2%) respecto de dichas sumas de conformidad con lo establecido en el CCT 420/05, y las retenciones correspondi",
+    "tenant": "aceiteros"
   }
 ]

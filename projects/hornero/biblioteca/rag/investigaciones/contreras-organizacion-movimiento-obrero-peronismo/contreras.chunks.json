@@ -28,7 +28,8 @@
     "pages": "2-3",
     "author": "",
     "pub_origin": "",
-    "article_num": 1
+    "article_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-1",
@@ -58,7 +59,8 @@
     "pages": "4-4",
     "author": "",
     "pub_origin": "",
-    "article_num": 1
+    "article_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-2",
@@ -91,7 +93,8 @@
     "pages": "4-6",
     "author": "",
     "pub_origin": "",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-3",
@@ -128,7 +131,8 @@
     "pages": "7-7",
     "author": "",
     "pub_origin": "",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-4",
@@ -162,7 +166,8 @@
     "pages": "8-8",
     "author": "",
     "pub_origin": "",
-    "article_num": 2
+    "article_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-5",
@@ -198,7 +203,8 @@
     "pages": "7-8",
     "author": "",
     "pub_origin": "",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-6",
@@ -233,7 +239,8 @@
     "pages": "9-9",
     "author": "",
     "pub_origin": "",
-    "article_num": 3
+    "article_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-7",
@@ -275,7 +282,8 @@
     "pages": "9-9",
     "author": "",
     "pub_origin": "",
-    "article_num": 4
+    "article_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-8",
@@ -313,7 +321,8 @@
     "pages": "10-10",
     "author": "",
     "pub_origin": "",
-    "article_num": 5
+    "article_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-9",
@@ -353,7 +362,8 @@
     "pages": "11-12",
     "author": "",
     "pub_origin": "",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-10",
@@ -397,7 +407,8 @@
     "pages": "13-13",
     "author": "",
     "pub_origin": "",
-    "article_num": 6
+    "article_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-11",
@@ -435,7 +446,8 @@
     "pages": "13-13",
     "author": "",
     "pub_origin": "",
-    "article_num": 7
+    "article_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-12",
@@ -474,7 +486,8 @@
     "pages": "14-14",
     "author": "",
     "pub_origin": "",
-    "article_num": 8
+    "article_num": 8,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-13",
@@ -514,7 +527,8 @@
     "pages": "15-16",
     "author": "",
     "pub_origin": "",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-14",
@@ -548,7 +562,8 @@
     "pages": "17-17",
     "author": "",
     "pub_origin": "",
-    "article_num": 9
+    "article_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-15",
@@ -581,7 +596,8 @@
     "pages": "17-18",
     "author": "",
     "pub_origin": "",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-16",
@@ -619,7 +635,8 @@
     "pages": "19-19",
     "author": "",
     "pub_origin": "",
-    "article_num": 10
+    "article_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-17",
@@ -649,7 +666,8 @@
     "pages": "19-20",
     "author": "",
     "pub_origin": "",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-18",
@@ -680,7 +698,8 @@
     "pages": "21-21",
     "author": "",
     "pub_origin": "",
-    "article_num": 11
+    "article_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-19",
@@ -720,7 +739,8 @@
     "pages": "21-24",
     "author": "",
     "pub_origin": "",
-    "article_num": 12
+    "article_num": 12,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-20",
@@ -754,7 +774,8 @@
     "pages": "25-25",
     "author": "",
     "pub_origin": "",
-    "article_num": 12
+    "article_num": 12,
+    "tenant": "shared"
   },
   {
     "id": "kb-contreras-organizacion-movimiento-obrero-peronismo-21",
@@ -788,6 +809,7 @@
     "pages": "26-26",
     "author": "",
     "pub_origin": "",
-    "article_num": 12
+    "article_num": 12,
+    "tenant": "shared"
   }
 ]

@@ -31,7 +31,8 @@
     "vigencia": "vigente",
     "book_ref": "Acuerdo Salarial Desmotadores julio 2026",
     "chapter": "Libro completo",
-    "pages": "1-4"
+    "pages": "1-4",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-desmot-parit-2026jul-1",
@@ -61,6 +62,7 @@
     "vigencia": "vigente",
     "book_ref": "Acuerdo Salarial Desmotadores julio 2026",
     "chapter": "Libro completo",
-    "pages": "5-4"
+    "pages": "5-4",
+    "tenant": "aceiteros"
   }
 ]

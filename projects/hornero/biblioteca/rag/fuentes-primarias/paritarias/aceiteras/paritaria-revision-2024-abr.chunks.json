@@ -17,7 +17,8 @@
     "book_ref": "Revisión paritaria aceitera abril 2024",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "# Revisión paritaria aceitera abril 2024    <!-- página 1 -->  En la Ciudad de Rosario, a los 09 días del mes de abril de 2024 se reúnen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLEAGINOS"
+    "excerpt": "# Revisión paritaria aceitera abril 2024    <!-- página 1 -->  En la Ciudad de Rosario, a los 09 días del mes de abril de 2024 se reúnen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLEAGINOS",
+    "tenant": "aceiteros"
   },
   {
     "id": "ace-parit-2024abr-rev-1",
@@ -36,7 +37,8 @@
     "book_ref": "Revisión paritaria aceitera abril 2024",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 2 -->  personal convencionado sin incidencia en adicionales, conforme se detalla a continuación: Categorías A-E $103.928,96; Categorías B-F $112.633,74: Categorías C-G $123.222,17; Categor"
+    "excerpt": "<!-- página 2 -->  personal convencionado sin incidencia en adicionales, conforme se detalla a continuación: Categorías A-E $103.928,96; Categorías B-F $112.633,74: Categorías C-G $123.222,17; Categor",
+    "tenant": "aceiteros"
   },
   {
     "id": "ace-parit-2024abr-rev-2",
@@ -55,6 +57,7 @@
     "book_ref": "Revisión paritaria aceitera abril 2024",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 3 -->  OCTAVA: Sin perjuicio del carácter no remunerativo de las sumas mencionadas, las partes acuerdan como única excepción al mismo que las empresas abonarán con relación a estas sumas u"
+    "excerpt": "<!-- página 3 -->  OCTAVA: Sin perjuicio del carácter no remunerativo de las sumas mencionadas, las partes acuerdan como única excepción al mismo que las empresas abonarán con relación a estas sumas u",
+    "tenant": "aceiteros"
   }
 ]

@@ -19,7 +19,8 @@
     "book_ref": "Actas Comités Mixtos Salud y Seguridad CCT 420/05 (22/4/2016)",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "# Actas Comités Mixtos Salud y Seguridad CCT 420/05 (22/4/2016)    <!-- página 1 -->  REF. EXPTE. N* 1.713.599/16  En la Ciudad Autónoma de Buenos Aires, a los 22 días del mes de abril del año dos mil"
+    "excerpt": "# Actas Comités Mixtos Salud y Seguridad CCT 420/05 (22/4/2016)    <!-- página 1 -->  REF. EXPTE. N* 1.713.599/16  En la Ciudad Autónoma de Buenos Aires, a los 22 días del mes de abril del año dos mil",
+    "tenant": "shared"
   },
   {
     "id": "aceitero-comites-2016-1",
@@ -41,6 +42,7 @@
     "book_ref": "Actas Comités Mixtos Salud y Seguridad CCT 420/05 (22/4/2016)",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 3 -->  y medio ambiente de trabajo, cualquiera fuera la modalidad o plazo de su contratación o vínculo laboral.  En ningún caso serán atribuibles a los CMSST las consecuencias de los accid"
+    "excerpt": "<!-- página 3 -->  y medio ambiente de trabajo, cualquiera fuera la modalidad o plazo de su contratación o vínculo laboral.  En ningún caso serán atribuibles a los CMSST las consecuencias de los accid",
+    "tenant": "shared"
   }
 ]

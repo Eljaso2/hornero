@@ -18,7 +18,8 @@
     "book_ref": "Acuerdo paritaria aceitera diciembre 2023",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "# Acuerdo paritaria aceitera diciembre 2023    <!-- página 1 -->  En la Ciudad de Rosario, a los 6 días del mes de diciembre de 2023 se reúnen  la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OL"
+    "excerpt": "# Acuerdo paritaria aceitera diciembre 2023    <!-- página 1 -->  En la Ciudad de Rosario, a los 6 días del mes de diciembre de 2023 se reúnen  la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OL",
+    "tenant": "aceiteros"
   },
   {
     "id": "ace-parit-2023dic-1",
@@ -38,7 +39,8 @@
     "book_ref": "Acuerdo paritaria aceitera diciembre 2023",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 3 -->  Dicha retención se efectuará en dos cuotas iguales, una con la liquidación de  los salarios del mes de diciembre de 2023 y la otra con los salarios de enero de 2024.-  QUINTA: Revis"
+    "excerpt": "<!-- página 3 -->  Dicha retención se efectuará en dos cuotas iguales, una con la liquidación de  los salarios del mes de diciembre de 2023 y la otra con los salarios de enero de 2024.-  QUINTA: Revis",
+    "tenant": "aceiteros"
   },
   {
     "id": "ace-parit-2023dic-2",
@@ -57,7 +59,8 @@
     "book_ref": "Acuerdo paritaria aceitera diciembre 2023",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 5 -->  —  vigente a noviembre de 2023, se abonarán como sumas no remunerativas por  el mes de diciembre de 2023,  SEGUNDA: Las partes acuerdan el pago de una suma extraordinaria y no remun"
+    "excerpt": "<!-- página 5 -->  —  vigente a noviembre de 2023, se abonarán como sumas no remunerativas por  el mes de diciembre de 2023,  SEGUNDA: Las partes acuerdan el pago de una suma extraordinaria y no remun",
+    "tenant": "aceiteros"
   },
   {
     "id": "ace-parit-2023dic-3",
@@ -79,6 +82,7 @@
     "book_ref": "Acuerdo paritaria aceitera diciembre 2023",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 7 -->  En la Ciudad de Rosario, a los 6 días del mes de diciembre de 2023 se reúnen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLEAGINOSO, DESMOTADORES DE ALGODÓN Y AFINES DE LA"
+    "excerpt": "<!-- página 7 -->  En la Ciudad de Rosario, a los 6 días del mes de diciembre de 2023 se reúnen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLEAGINOSO, DESMOTADORES DE ALGODÓN Y AFINES DE LA",
+    "tenant": "aceiteros"
   }
 ]

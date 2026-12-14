@@ -23,7 +23,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino.............................................................  31: El chaco santafesino..................................................................................  31: Industria y concentración..........................................................................  32",
-    "pages": "6-6"
+    "pages": "6-6",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-1",
@@ -56,7 +57,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización............................  73: Asociaciones mutuales y acciones presindicales......................................  73: Villa Guillermina: como en Barranqueras...............................................  79",
-    "pages": "7-7"
+    "pages": "7-7",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-2",
@@ -83,7 +85,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920..............................................................  157: ¡Añá-membuí!..........................................................................................  157: Versiones de los sucesos..........................................................................  160",
-    "pages": "8-8"
+    "pages": "8-8",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-4",
@@ -113,7 +116,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Prólogo",
-    "pages": "10-11"
+    "pages": "10-11",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-5",
@@ -147,7 +151,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Prólogo",
-    "pages": "12-12"
+    "pages": "12-12",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-6",
@@ -171,7 +176,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Prólogo",
-    "pages": "12-12"
+    "pages": "12-12",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-7",
@@ -197,7 +203,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "14-15"
+    "pages": "14-15",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-8",
@@ -230,7 +237,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "16-16"
+    "pages": "16-16",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-9",
@@ -264,7 +272,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "16-17"
+    "pages": "16-17",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-10",
@@ -297,7 +306,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "18-18"
+    "pages": "18-18",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-11",
@@ -325,7 +335,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "18-19"
+    "pages": "18-19",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-12",
@@ -355,7 +366,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "20-20"
+    "pages": "20-20",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-13",
@@ -384,7 +396,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "20-21"
+    "pages": "20-21",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-14",
@@ -415,7 +428,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Introducción",
-    "pages": "22-22"
+    "pages": "22-22",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-16",
@@ -438,7 +452,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "26-33"
+    "pages": "26-33",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-17",
@@ -465,7 +480,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "34-34"
+    "pages": "34-34",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-18",
@@ -500,7 +516,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "35-35"
+    "pages": "35-35",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-19",
@@ -528,7 +545,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "36-36"
+    "pages": "36-36",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-20",
@@ -559,7 +577,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "37-37"
+    "pages": "37-37",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-21",
@@ -585,7 +604,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "38-38"
+    "pages": "38-38",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-22",
@@ -619,7 +639,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "39-39"
+    "pages": "39-39",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-23",
@@ -643,7 +664,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 1: Tierra de quebracho y tanino",
-    "pages": "40-40"
+    "pages": "40-40",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-24",
@@ -670,7 +692,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "34-42"
+    "pages": "34-42",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-25",
@@ -694,7 +717,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "43-43"
+    "pages": "43-43",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-26",
@@ -720,7 +744,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "44-44"
+    "pages": "44-44",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-27",
@@ -749,7 +774,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "45-45"
+    "pages": "45-45",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-28",
@@ -772,7 +798,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "46-46"
+    "pages": "46-46",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-29",
@@ -795,7 +822,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "47-47"
+    "pages": "47-47",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-30",
@@ -824,7 +852,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "48-48"
+    "pages": "48-48",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-31",
@@ -852,7 +881,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "49-49"
+    "pages": "49-49",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-32",
@@ -874,7 +904,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 2: El trabajo y los trabajadores",
-    "pages": "50-50"
+    "pages": "50-50",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-33",
@@ -898,7 +929,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "44-66"
+    "pages": "44-66",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-34",
@@ -927,7 +959,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "67-67"
+    "pages": "67-67",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-35",
@@ -955,7 +988,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "68-68"
+    "pages": "68-68",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-36",
@@ -983,7 +1017,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "69-69"
+    "pages": "69-69",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-37",
@@ -1012,7 +1047,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "70-70"
+    "pages": "70-70",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-38",
@@ -1039,7 +1075,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "71-71"
+    "pages": "71-71",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-39",
@@ -1066,7 +1103,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "72-72"
+    "pages": "72-72",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-40",
@@ -1092,7 +1130,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "73-73"
+    "pages": "73-73",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-41",
@@ -1123,7 +1162,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "74-74"
+    "pages": "74-74",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-42",
@@ -1146,7 +1186,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "75-75"
+    "pages": "75-75",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-43",
@@ -1174,7 +1215,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "76-76"
+    "pages": "76-76",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-44",
@@ -1203,7 +1245,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "77-77"
+    "pages": "77-77",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-45",
@@ -1232,7 +1275,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "78-78"
+    "pages": "78-78",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-46",
@@ -1258,7 +1302,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "79-79"
+    "pages": "79-79",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-47",
@@ -1283,7 +1328,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "80-80"
+    "pages": "80-80",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-48",
@@ -1311,7 +1357,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "81-81"
+    "pages": "81-81",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-49",
@@ -1339,7 +1386,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "82-82"
+    "pages": "82-82",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-50",
@@ -1363,7 +1411,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "83-83"
+    "pages": "83-83",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-51",
@@ -1388,7 +1437,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "84-84"
+    "pages": "84-84",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-52",
@@ -1418,7 +1468,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "85-85"
+    "pages": "85-85",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-53",
@@ -1450,7 +1501,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 3: Los poblados forestales",
-    "pages": "86-66"
+    "pages": "86-66",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-54",
@@ -1477,7 +1529,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "68-87"
+    "pages": "68-87",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-55",
@@ -1504,7 +1557,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "88-88"
+    "pages": "88-88",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-56",
@@ -1532,7 +1586,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "89-89"
+    "pages": "89-89",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-57",
@@ -1562,7 +1617,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "90-90"
+    "pages": "90-90",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-58",
@@ -1592,7 +1648,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "91-91"
+    "pages": "91-91",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-59",
@@ -1620,7 +1677,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "92-92"
+    "pages": "92-92",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-60",
@@ -1651,7 +1709,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "93-93"
+    "pages": "93-93",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-61",
@@ -1682,7 +1741,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "94-94"
+    "pages": "94-94",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-62",
@@ -1716,7 +1776,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "95-95"
+    "pages": "95-95",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-63",
@@ -1746,7 +1807,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "96-96"
+    "pages": "96-96",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-64",
@@ -1771,7 +1833,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "97-97"
+    "pages": "97-97",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-65",
@@ -1806,7 +1869,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "98-98"
+    "pages": "98-98",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-66",
@@ -1838,7 +1902,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "99-99"
+    "pages": "99-99",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-67",
@@ -1873,7 +1938,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "100-100"
+    "pages": "100-100",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-68",
@@ -1905,7 +1971,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "101-101"
+    "pages": "101-101",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-69",
@@ -1932,7 +1999,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "102-102"
+    "pages": "102-102",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-70",
@@ -1964,7 +2032,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "103-103"
+    "pages": "103-103",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-71",
@@ -1991,7 +2060,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "104-104"
+    "pages": "104-104",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-72",
@@ -2024,7 +2094,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "105-105"
+    "pages": "105-105",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-73",
@@ -2047,7 +2118,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 4: Primeras experiencias de lucha y organización",
-    "pages": "106-106"
+    "pages": "106-106",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-74",
@@ -2077,7 +2149,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "88-103"
+    "pages": "88-103",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-75",
@@ -2108,7 +2181,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "104-104"
+    "pages": "104-104",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-76",
@@ -2139,7 +2213,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "105-105"
+    "pages": "105-105",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-77",
@@ -2175,7 +2250,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "106-106"
+    "pages": "106-106",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-78",
@@ -2207,7 +2283,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "107-107"
+    "pages": "107-107",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-79",
@@ -2241,7 +2318,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "108-108"
+    "pages": "108-108",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-80",
@@ -2276,7 +2354,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "109-109"
+    "pages": "109-109",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-81",
@@ -2309,7 +2388,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "110-110"
+    "pages": "110-110",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-82",
@@ -2339,7 +2419,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "111-111"
+    "pages": "111-111",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-83",
@@ -2370,7 +2451,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "112-112"
+    "pages": "112-112",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-84",
@@ -2401,7 +2483,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "113-113"
+    "pages": "113-113",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-85",
@@ -2441,7 +2524,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "114-114"
+    "pages": "114-114",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-86",
@@ -2471,7 +2555,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "115-115"
+    "pages": "115-115",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-87",
@@ -2501,7 +2586,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "116-116"
+    "pages": "116-116",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-88",
@@ -2536,7 +2622,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "117-117"
+    "pages": "117-117",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-89",
@@ -2561,7 +2648,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 5: La sindicalización de los obreros en tanino",
-    "pages": "118-118"
+    "pages": "118-118",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-90",
@@ -2587,7 +2675,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "104-132"
+    "pages": "104-132",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-91",
@@ -2619,7 +2708,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "133-133"
+    "pages": "133-133",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-92",
@@ -2648,7 +2738,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "134-134"
+    "pages": "134-134",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-93",
@@ -2681,7 +2772,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "135-135"
+    "pages": "135-135",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-94",
@@ -2711,7 +2803,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "136-136"
+    "pages": "136-136",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-95",
@@ -2740,7 +2833,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "137-137"
+    "pages": "137-137",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-96",
@@ -2769,7 +2863,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "138-138"
+    "pages": "138-138",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-97",
@@ -2798,7 +2893,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "139-139"
+    "pages": "139-139",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-98",
@@ -2826,7 +2922,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "140-140"
+    "pages": "140-140",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-99",
@@ -2852,7 +2949,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "141-141"
+    "pages": "141-141",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-100",
@@ -2884,7 +2982,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "142-142"
+    "pages": "142-142",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-101",
@@ -2914,7 +3013,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "143-143"
+    "pages": "143-143",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-102",
@@ -2943,7 +3043,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "144-144"
+    "pages": "144-144",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-103",
@@ -2969,7 +3070,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "145-145"
+    "pages": "145-145",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-104",
@@ -3000,7 +3102,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "146-146"
+    "pages": "146-146",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-105",
@@ -3032,7 +3135,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "147-147"
+    "pages": "147-147",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-106",
@@ -3064,7 +3168,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "148-148"
+    "pages": "148-148",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-107",
@@ -3092,7 +3197,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "149-149"
+    "pages": "149-149",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-108",
@@ -3118,7 +3224,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "150-150"
+    "pages": "150-150",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-109",
@@ -3148,7 +3255,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "151-151"
+    "pages": "151-151",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-110",
@@ -3176,7 +3284,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "152-152"
+    "pages": "152-152",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-111",
@@ -3208,7 +3317,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "153-153"
+    "pages": "153-153",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-112",
@@ -3235,7 +3345,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "154-154"
+    "pages": "154-154",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-113",
@@ -3265,7 +3376,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "155-155"
+    "pages": "155-155",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-114",
@@ -3292,7 +3404,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "156-156"
+    "pages": "156-156",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-115",
@@ -3325,7 +3438,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "157-157"
+    "pages": "157-157",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-116",
@@ -3356,7 +3470,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 6: La gran huelga de 1919",
-    "pages": "158-132"
+    "pages": "158-132",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-117",
@@ -3383,7 +3498,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "134-151"
+    "pages": "134-151",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-118",
@@ -3411,7 +3527,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "152-152"
+    "pages": "152-152",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-119",
@@ -3446,7 +3563,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "153-153"
+    "pages": "153-153",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-120",
@@ -3477,7 +3595,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "154-154"
+    "pages": "154-154",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-121",
@@ -3505,7 +3624,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "155-155"
+    "pages": "155-155",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-122",
@@ -3539,7 +3659,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "156-156"
+    "pages": "156-156",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-123",
@@ -3571,7 +3692,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "157-157"
+    "pages": "157-157",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-124",
@@ -3602,7 +3724,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "158-158"
+    "pages": "158-158",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-125",
@@ -3632,7 +3755,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "159-159"
+    "pages": "159-159",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-126",
@@ -3661,7 +3785,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "160-160"
+    "pages": "160-160",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-127",
@@ -3688,7 +3813,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "161-161"
+    "pages": "161-161",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-128",
@@ -3715,7 +3841,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "162-162"
+    "pages": "162-162",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-129",
@@ -3741,7 +3868,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "163-163"
+    "pages": "163-163",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-130",
@@ -3773,7 +3901,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "164-164"
+    "pages": "164-164",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-131",
@@ -3800,7 +3929,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "165-165"
+    "pages": "165-165",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-132",
@@ -3826,7 +3956,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "166-166"
+    "pages": "166-166",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-133",
@@ -3857,7 +3988,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "167-167"
+    "pages": "167-167",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-134",
@@ -3885,7 +4017,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 7: Los desafíos al nuevo poder obrero",
-    "pages": "168-168"
+    "pages": "168-168",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-135",
@@ -3911,7 +4044,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "152-162"
+    "pages": "152-162",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-136",
@@ -3940,7 +4074,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "163-163"
+    "pages": "163-163",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-137",
@@ -3964,7 +4099,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "164-164"
+    "pages": "164-164",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-138",
@@ -3992,7 +4128,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "165-165"
+    "pages": "165-165",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-139",
@@ -4022,7 +4159,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "166-166"
+    "pages": "166-166",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-140",
@@ -4053,7 +4191,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "167-167"
+    "pages": "167-167",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-141",
@@ -4081,7 +4220,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "168-168"
+    "pages": "168-168",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-142",
@@ -4111,7 +4251,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "169-169"
+    "pages": "169-169",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-143",
@@ -4132,7 +4273,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "170-170"
+    "pages": "170-170",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-144",
@@ -4161,7 +4303,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "171-171"
+    "pages": "171-171",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-145",
@@ -4185,7 +4328,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 8: Los sucesos de abril de 1920",
-    "pages": "172-172"
+    "pages": "172-172",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-146",
@@ -4213,7 +4357,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "164-181"
+    "pages": "164-181",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-147",
@@ -4245,7 +4390,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "182-182"
+    "pages": "182-182",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-148",
@@ -4276,7 +4422,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "183-183"
+    "pages": "183-183",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-149",
@@ -4306,7 +4453,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "184-184"
+    "pages": "184-184",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-150",
@@ -4334,7 +4482,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "185-185"
+    "pages": "185-185",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-151",
@@ -4361,7 +4510,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "186-186"
+    "pages": "186-186",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-152",
@@ -4394,7 +4544,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "187-187"
+    "pages": "187-187",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-153",
@@ -4423,7 +4574,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "188-188"
+    "pages": "188-188",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-154",
@@ -4450,7 +4602,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "189-189"
+    "pages": "189-189",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-155",
@@ -4477,7 +4630,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "190-190"
+    "pages": "190-190",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-156",
@@ -4504,7 +4658,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "191-191"
+    "pages": "191-191",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-157",
@@ -4527,7 +4682,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "192-192"
+    "pages": "192-192",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-158",
@@ -4557,7 +4713,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "193-193"
+    "pages": "193-193",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-159",
@@ -4581,7 +4738,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "194-194"
+    "pages": "194-194",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-160",
@@ -4608,7 +4766,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "195-195"
+    "pages": "195-195",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-161",
@@ -4633,7 +4792,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "196-196"
+    "pages": "196-196",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-162",
@@ -4663,7 +4823,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "197-197"
+    "pages": "197-197",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-163",
@@ -4693,7 +4854,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 9: La Gendarmería Volante",
-    "pages": "198-198"
+    "pages": "198-198",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-164",
@@ -4721,7 +4883,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "182-190"
+    "pages": "182-190",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-165",
@@ -4754,7 +4917,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "191-191"
+    "pages": "191-191",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-166",
@@ -4789,7 +4953,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "192-192"
+    "pages": "192-192",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-167",
@@ -4823,7 +4988,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "193-193"
+    "pages": "193-193",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-168",
@@ -4854,7 +5020,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "194-194"
+    "pages": "194-194",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-169",
@@ -4886,7 +5053,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "195-195"
+    "pages": "195-195",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-170",
@@ -4916,7 +5084,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "196-196"
+    "pages": "196-196",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-171",
@@ -4951,7 +5120,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "197-197"
+    "pages": "197-197",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-172",
@@ -4978,7 +5148,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 10: Desorientación, división y “normalización”",
-    "pages": "198-198"
+    "pages": "198-198",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-173",
@@ -5004,7 +5175,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "191-198"
+    "pages": "191-198",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-174",
@@ -5029,7 +5201,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "199-199"
+    "pages": "199-199",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-175",
@@ -5058,7 +5231,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "200-200"
+    "pages": "200-200",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-176",
@@ -5087,7 +5261,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "201-201"
+    "pages": "201-201",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-177",
@@ -5118,7 +5293,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "202-202"
+    "pages": "202-202",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-178",
@@ -5152,7 +5328,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "203-203"
+    "pages": "203-203",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-179",
@@ -5181,7 +5358,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "204-204"
+    "pages": "204-204",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-180",
@@ -5204,7 +5382,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "conclusión",
-    "pages": "205-205"
+    "pages": "205-205",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-181",
@@ -5230,7 +5409,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "200-216"
+    "pages": "200-216",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-182",
@@ -5265,7 +5445,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "217-217"
+    "pages": "217-217",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-183",
@@ -5297,7 +5478,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "218-218"
+    "pages": "218-218",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-184",
@@ -5326,7 +5508,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "219-219"
+    "pages": "219-219",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-185",
@@ -5357,7 +5540,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "220-220"
+    "pages": "220-220",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-186",
@@ -5387,7 +5571,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "221-221"
+    "pages": "221-221",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-187",
@@ -5423,7 +5608,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "222-222"
+    "pages": "222-222",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-188",
@@ -5454,7 +5640,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "223-223"
+    "pages": "223-223",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-189",
@@ -5484,7 +5671,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "224-224"
+    "pages": "224-224",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-190",
@@ -5514,7 +5702,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "225-225"
+    "pages": "225-225",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-191",
@@ -5546,7 +5735,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "226-226"
+    "pages": "226-226",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-192",
@@ -5576,7 +5766,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "227-227"
+    "pages": "227-227",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-193",
@@ -5607,7 +5798,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "228-228"
+    "pages": "228-228",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-194",
@@ -5638,7 +5830,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "229-229"
+    "pages": "229-229",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-195",
@@ -5670,7 +5863,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 11: El dispositivo patronal",
-    "pages": "230-216"
+    "pages": "230-216",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-196",
@@ -5702,7 +5896,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "218-245"
+    "pages": "218-245",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-197",
@@ -5732,7 +5927,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "246-246"
+    "pages": "246-246",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-198",
@@ -5765,7 +5961,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "247-247"
+    "pages": "247-247",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-199",
@@ -5794,7 +5991,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "248-248"
+    "pages": "248-248",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-200",
@@ -5826,7 +6024,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "249-249"
+    "pages": "249-249",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-201",
@@ -5856,7 +6055,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "250-250"
+    "pages": "250-250",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-202",
@@ -5890,7 +6090,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "251-251"
+    "pages": "251-251",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-203",
@@ -5923,7 +6124,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "252-252"
+    "pages": "252-252",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-204",
@@ -5955,7 +6157,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "253-253"
+    "pages": "253-253",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-205",
@@ -5986,7 +6189,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "254-254"
+    "pages": "254-254",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-206",
@@ -6013,7 +6217,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "255-255"
+    "pages": "255-255",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-207",
@@ -6044,7 +6249,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "256-256"
+    "pages": "256-256",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-208",
@@ -6072,7 +6278,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "257-257"
+    "pages": "257-257",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-209",
@@ -6100,7 +6307,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "258-258"
+    "pages": "258-258",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-210",
@@ -6127,7 +6335,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "259-259"
+    "pages": "259-259",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-211",
@@ -6157,7 +6366,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "260-260"
+    "pages": "260-260",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-212",
@@ -6190,7 +6400,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "261-261"
+    "pages": "261-261",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-213",
@@ -6218,7 +6429,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "262-262"
+    "pages": "262-262",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-214",
@@ -6243,7 +6455,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "263-263"
+    "pages": "263-263",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-215",
@@ -6271,7 +6484,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "264-264"
+    "pages": "264-264",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-216",
@@ -6305,7 +6519,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "265-265"
+    "pages": "265-265",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-217",
@@ -6336,7 +6551,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "266-266"
+    "pages": "266-266",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-218",
@@ -6363,7 +6579,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "267-267"
+    "pages": "267-267",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-219",
@@ -6390,7 +6607,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "268-268"
+    "pages": "268-268",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-220",
@@ -6421,7 +6639,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "269-269"
+    "pages": "269-269",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-221",
@@ -6454,7 +6673,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "270-270"
+    "pages": "270-270",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-222",
@@ -6484,7 +6704,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "271-271"
+    "pages": "271-271",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-223",
@@ -6518,7 +6739,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 12: La mazorca en La Forestal",
-    "pages": "272-272"
+    "pages": "272-272",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-224",
@@ -6547,7 +6769,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "246-267"
+    "pages": "246-267",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-225",
@@ -6574,7 +6797,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "268-268"
+    "pages": "268-268",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-226",
@@ -6604,7 +6828,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "269-269"
+    "pages": "269-269",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-227",
@@ -6634,7 +6859,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "270-270"
+    "pages": "270-270",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-228",
@@ -6659,7 +6885,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "271-271"
+    "pages": "271-271",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-229",
@@ -6687,7 +6914,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "272-272"
+    "pages": "272-272",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-230",
@@ -6714,7 +6942,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "273-273"
+    "pages": "273-273",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-231",
@@ -6745,7 +6974,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "274-274"
+    "pages": "274-274",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-232",
@@ -6778,7 +7008,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "275-275"
+    "pages": "275-275",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-233",
@@ -6807,7 +7038,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "276-276"
+    "pages": "276-276",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-234",
@@ -6836,7 +7068,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "277-277"
+    "pages": "277-277",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-235",
@@ -6865,7 +7098,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "278-278"
+    "pages": "278-278",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-236",
@@ -6895,7 +7129,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "279-279"
+    "pages": "279-279",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-237",
@@ -6923,7 +7158,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "280-280"
+    "pages": "280-280",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-238",
@@ -6955,7 +7191,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "281-281"
+    "pages": "281-281",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-239",
@@ -6984,7 +7221,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "282-282"
+    "pages": "282-282",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-240",
@@ -7014,7 +7252,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "283-283"
+    "pages": "283-283",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-241",
@@ -7040,7 +7279,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "284-284"
+    "pages": "284-284",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-242",
@@ -7072,7 +7312,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "285-285"
+    "pages": "285-285",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-243",
@@ -7101,7 +7342,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "286-286"
+    "pages": "286-286",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-244",
@@ -7132,7 +7374,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "Capítulo 13: Revolucionarios, redentores y perseguidos:: la voz de los protagonistas",
-    "pages": "287-287"
+    "pages": "287-287",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-245",
@@ -7164,7 +7407,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "introducción",
-    "pages": "268-273"
+    "pages": "268-273",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-246",
@@ -7194,7 +7438,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "introducción",
-    "pages": "274-274"
+    "pages": "274-274",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-247",
@@ -7219,7 +7464,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "introducción",
-    "pages": "275-275"
+    "pages": "275-275",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-248",
@@ -7252,7 +7498,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "introducción",
-    "pages": "276-276"
+    "pages": "276-276",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-249",
@@ -7279,7 +7526,8 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "introducción",
-    "pages": "277-277"
+    "pages": "277-277",
+    "tenant": "shared"
   },
   {
     "id": "kb-jasinski-revuelta-obrera-masacre-forestal-250",
@@ -7304,6 +7552,7 @@
     "vigencia": "vigente",
     "book_ref": "Jasinski, Alejandro, Revuelta obrera y masacre en La Forestal, Siglo XXI 2013",
     "chapter": "introducción",
-    "pages": "278-278"
+    "pages": "278-278",
+    "tenant": "shared"
   }
 ]

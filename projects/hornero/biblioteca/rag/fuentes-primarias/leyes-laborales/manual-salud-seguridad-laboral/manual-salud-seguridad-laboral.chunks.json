@@ -18,7 +18,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "PARTE\nI: ntroducción general. Marco teórico y político  .................................... 13: Salud y la lucha de los trabajadores  ....................................................................... 18: «Non delega» El Modelo Obrero Italiano  ........................................................ 21",
-    "pages": "4-5"
+    "pages": "4-5",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-1",
@@ -46,7 +47,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "Prólogo",
-    "pages": "6-9"
+    "pages": "6-9",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-2",
@@ -74,7 +76,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "Prólogo",
-    "pages": "10-10"
+    "pages": "10-10",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-3",
@@ -96,7 +99,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "Prólogo",
-    "pages": "11-9"
+    "pages": "11-9",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-4",
@@ -120,7 +124,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "Parte\nI: NTRODUCCIÓN GENERAL.: MARCO TEÓRICO Y POLÍTICO",
-    "pages": "10-12"
+    "pages": "10-12",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-5",
@@ -141,7 +146,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "Parte\nI: NTRODUCCIÓN GENERAL.: MARCO TEÓRICO Y POLÍTICO",
-    "pages": "13-13"
+    "pages": "13-13",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-6",
@@ -162,7 +168,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "13-14"
+    "pages": "13-14",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-7",
@@ -184,7 +191,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "15-15"
+    "pages": "15-15",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-8",
@@ -205,7 +213,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "15-16"
+    "pages": "15-16",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-9",
@@ -227,7 +236,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "17-17"
+    "pages": "17-17",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-10",
@@ -250,7 +260,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "17-18"
+    "pages": "17-18",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-11",
@@ -272,7 +283,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "19-19"
+    "pages": "19-19",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-12",
@@ -292,7 +304,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "19-20"
+    "pages": "19-20",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-13",
@@ -314,7 +327,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "21-21"
+    "pages": "21-21",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-14",
@@ -338,7 +352,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "21-30"
+    "pages": "21-30",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-15",
@@ -362,7 +377,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "31-30"
+    "pages": "31-30",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-16",
@@ -385,7 +401,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "31-31"
+    "pages": "31-31",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-17",
@@ -412,7 +429,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "32-32"
+    "pages": "32-32",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-18",
@@ -436,7 +454,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "33-33"
+    "pages": "33-33",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-19",
@@ -464,7 +483,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "34-34"
+    "pages": "34-34",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-20",
@@ -491,7 +511,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "35-35"
+    "pages": "35-35",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-21",
@@ -513,7 +534,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "INTRODUCCIÓN",
-    "pages": "36-36"
+    "pages": "36-36",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-22",
@@ -539,7 +561,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "31-62"
+    "pages": "31-62",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-23",
@@ -563,7 +586,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "63-63"
+    "pages": "63-63",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-24",
@@ -591,7 +615,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "64-62"
+    "pages": "64-62",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-25",
@@ -612,7 +637,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "63-63"
+    "pages": "63-63",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-26",
@@ -633,7 +659,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "64-64"
+    "pages": "64-64",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-27",
@@ -655,7 +682,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "65-65"
+    "pages": "65-65",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-28",
@@ -676,7 +704,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "66-66"
+    "pages": "66-66",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-29",
@@ -697,7 +726,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "67-67"
+    "pages": "67-67",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-30",
@@ -717,7 +747,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "68-68"
+    "pages": "68-68",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-31",
@@ -737,7 +768,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "69-69"
+    "pages": "69-69",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-32",
@@ -759,7 +791,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "70-70"
+    "pages": "70-70",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-33",
@@ -782,7 +815,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "71-71"
+    "pages": "71-71",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-34",
@@ -802,7 +836,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "72-72"
+    "pages": "72-72",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-35",
@@ -823,7 +858,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "73-73"
+    "pages": "73-73",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-36",
@@ -845,7 +881,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "74-74"
+    "pages": "74-74",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-37",
@@ -866,7 +903,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "75-75"
+    "pages": "75-75",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-38",
@@ -891,7 +929,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "76-62"
+    "pages": "76-62",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-39",
@@ -915,7 +954,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "63-63"
+    "pages": "63-63",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-40",
@@ -939,7 +979,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "64-64"
+    "pages": "64-64",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-41",
@@ -963,7 +1004,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "65-65"
+    "pages": "65-65",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-42",
@@ -984,7 +1026,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "66-66"
+    "pages": "66-66",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-43",
@@ -1006,7 +1049,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "67-67"
+    "pages": "67-67",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-44",
@@ -1029,7 +1073,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "68-68"
+    "pages": "68-68",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-45",
@@ -1052,7 +1097,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "69-69"
+    "pages": "69-69",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-46",
@@ -1076,7 +1122,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "70-70"
+    "pages": "70-70",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-47",
@@ -1101,7 +1148,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "71-62"
+    "pages": "71-62",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-48",
@@ -1119,7 +1167,8 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "63-63"
+    "pages": "63-63",
+    "tenant": "shared"
   },
   {
     "id": "kb-manual-ssl-49",
@@ -1137,6 +1186,7 @@
     "vigencia": "vigente",
     "book_ref": "Censi, Mussi, Fridman, Lozano — Manual Práctico de Comités Mixtos en Salud y Seguridad Laboral, Federación Aceitera 2020",
     "chapter": "parte i: ngeniero que detalló las nocivas condiciones: en las que laboraban los trabajadores.: La retención de tareas constituye una herramienta legal funda-",
-    "pages": "64-64"
+    "pages": "64-64",
+    "tenant": "shared"
   }
 ]

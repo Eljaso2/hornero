@@ -17,7 +17,8 @@
     "book_ref": "Acuerdo paritaria aceitera abril 2025",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "# Acuerdo paritaria aceitera abril 2025    <!-- página 1 -->  En la Ciudad de Rosario, a los 9 días del mes de abril de 2025 se reúnen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLEAGINOSO,"
+    "excerpt": "# Acuerdo paritaria aceitera abril 2025    <!-- página 1 -->  En la Ciudad de Rosario, a los 9 días del mes de abril de 2025 se reúnen la FEDERACION DE TRABAJADORES DEL COMPLEJO INDUSTRIAL OLEAGINOSO,",
+    "tenant": "aceiteros"
   },
   {
     "id": "ace-parit-2025abr-1",
@@ -36,6 +37,7 @@
     "book_ref": "Acuerdo paritaria aceitera abril 2025",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 3 -->  sucursal Plaza de Mayo, CBU 0110599520000040367080, de titularidad de la Federación de Trabajadores del Complejo Industrial Oleaginoso, Desmotadores de Algodón y Afines de la Repúbl"
+    "excerpt": "<!-- página 3 -->  sucursal Plaza de Mayo, CBU 0110599520000040367080, de titularidad de la Federación de Trabajadores del Complejo Industrial Oleaginoso, Desmotadores de Algodón y Afines de la Repúbl",
+    "tenant": "aceiteros"
   }
 ]

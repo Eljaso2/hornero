@@ -30,7 +30,8 @@
     "vigencia": "vigente",
     "book_ref": "Acta desmotadores enero 2025",
     "chapter": "Libro completo",
-    "pages": "1-3"
+    "pages": "1-3",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-desmot-parit-2025ene-1",
@@ -56,6 +57,7 @@
     "vigencia": "vigente",
     "book_ref": "Acta desmotadores enero 2025",
     "chapter": "Libro completo",
-    "pages": "4-3"
+    "pages": "4-3",
+    "tenant": "aceiteros"
   }
 ]

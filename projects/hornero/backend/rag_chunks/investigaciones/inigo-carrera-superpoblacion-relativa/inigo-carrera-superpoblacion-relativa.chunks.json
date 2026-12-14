@@ -25,7 +25,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "1-30"
+    "pages": "1-30",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-1",
@@ -55,7 +56,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "31-31"
+    "pages": "31-31",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-2",
@@ -87,7 +89,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "32-32"
+    "pages": "32-32",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-3",
@@ -120,7 +123,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "33-33"
+    "pages": "33-33",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-4",
@@ -149,7 +153,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "34-34"
+    "pages": "34-34",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-5",
@@ -177,7 +182,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "35-35"
+    "pages": "35-35",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-6",
@@ -204,7 +210,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "36-36"
+    "pages": "36-36",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-7",
@@ -230,7 +237,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "37-37"
+    "pages": "37-37",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-8",
@@ -258,7 +266,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "38-38"
+    "pages": "38-38",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-9",
@@ -289,7 +298,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "39-39"
+    "pages": "39-39",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-10",
@@ -317,7 +327,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "40-40"
+    "pages": "40-40",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-11",
@@ -347,7 +358,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "41-41"
+    "pages": "41-41",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-12",
@@ -376,7 +388,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "42-42"
+    "pages": "42-42",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-13",
@@ -405,7 +418,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "43-43"
+    "pages": "43-43",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-14",
@@ -431,7 +445,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "44-44"
+    "pages": "44-44",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-15",
@@ -459,7 +474,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "45-45"
+    "pages": "45-45",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-16",
@@ -486,7 +502,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "46-46"
+    "pages": "46-46",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-17",
@@ -514,7 +531,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "47-47"
+    "pages": "47-47",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-18",
@@ -542,7 +560,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "48-48"
+    "pages": "48-48",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-19",
@@ -569,7 +588,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "49-49"
+    "pages": "49-49",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-20",
@@ -596,7 +616,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "50-50"
+    "pages": "50-50",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-21",
@@ -624,7 +645,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "51-51"
+    "pages": "51-51",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-22",
@@ -651,7 +673,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "52-52"
+    "pages": "52-52",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-23",
@@ -678,7 +701,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "53-53"
+    "pages": "53-53",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-24",
@@ -709,7 +733,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "54-54"
+    "pages": "54-54",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-25",
@@ -739,7 +764,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "55-55"
+    "pages": "55-55",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-26",
@@ -769,7 +795,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "56-56"
+    "pages": "56-56",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-27",
@@ -797,7 +824,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "57-57"
+    "pages": "57-57",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-28",
@@ -826,7 +854,8 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "58-58"
+    "pages": "58-58",
+    "tenant": "shared"
   },
   {
     "id": "kb-inigo-superpob-29",
@@ -852,6 +881,7 @@
     "vigencia": "vigente",
     "book_ref": "Iñigo Carrera, Nicolás; Cavalleri, Stella; Murruni, Marina; Nievas, Flabián; Guzmán, Mariana, La superpoblación relativa en Argentina actual: un ejercicio de medición, Cuadernos de PIMSA, pp. 105-162, 2012",
     "chapter": "Libro completo",
-    "pages": "59-59"
+    "pages": "59-59",
+    "tenant": "shared"
   }
 ]

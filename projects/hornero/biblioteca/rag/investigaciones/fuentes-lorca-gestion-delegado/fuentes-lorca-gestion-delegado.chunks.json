@@ -21,7 +21,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "1-25"
+    "pages": "1-25",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-1",
@@ -45,7 +46,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "26-26"
+    "pages": "26-26",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-2",
@@ -72,7 +74,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "27-27"
+    "pages": "27-27",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-3",
@@ -104,7 +107,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "28-28"
+    "pages": "28-28",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-4",
@@ -133,7 +137,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "29-29"
+    "pages": "29-29",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-5",
@@ -164,7 +169,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "30-30"
+    "pages": "30-30",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-6",
@@ -191,7 +197,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "31-31"
+    "pages": "31-31",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-7",
@@ -218,7 +225,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "32-32"
+    "pages": "32-32",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-8",
@@ -245,7 +253,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "33-33"
+    "pages": "33-33",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-9",
@@ -271,7 +280,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "34-34"
+    "pages": "34-34",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-10",
@@ -297,7 +307,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "35-35"
+    "pages": "35-35",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-11",
@@ -326,7 +337,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "36-36"
+    "pages": "36-36",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-12",
@@ -354,7 +366,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "37-37"
+    "pages": "37-37",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-13",
@@ -380,7 +393,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "38-38"
+    "pages": "38-38",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-14",
@@ -408,7 +422,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "39-39"
+    "pages": "39-39",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-15",
@@ -439,7 +454,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "40-40"
+    "pages": "40-40",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-16",
@@ -466,7 +482,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "41-41"
+    "pages": "41-41",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-17",
@@ -495,7 +512,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "42-42"
+    "pages": "42-42",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-18",
@@ -522,7 +540,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "43-43"
+    "pages": "43-43",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-19",
@@ -546,7 +565,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "44-44"
+    "pages": "44-44",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-20",
@@ -575,7 +595,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "45-45"
+    "pages": "45-45",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-21",
@@ -603,7 +624,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "46-46"
+    "pages": "46-46",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-22",
@@ -632,7 +654,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "47-47"
+    "pages": "47-47",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-23",
@@ -659,7 +682,8 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "48-48"
+    "pages": "48-48",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-lorca-01-24",
@@ -689,6 +713,7 @@
     "vigencia": "vigente",
     "book_ref": "Fuentes Lorca, L. (2023). La gestión del delegado aceitero: Confianza, conciencia e identidad en y desde el lugar de trabajo. Trabajo y Sociedad, 24(40), 270–294.",
     "chapter": "Libro completo",
-    "pages": "49-49"
+    "pages": "49-49",
+    "tenant": "aceiteros"
   }
 ]

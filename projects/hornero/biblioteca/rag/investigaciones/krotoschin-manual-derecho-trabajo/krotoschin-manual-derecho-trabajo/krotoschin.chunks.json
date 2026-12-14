@@ -18,7 +18,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "2-2"
+    "pages": "2-2",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-1",
@@ -39,7 +40,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "3-3"
+    "pages": "3-3",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-2",
@@ -60,7 +62,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "4-16"
+    "pages": "4-16",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-3",
@@ -82,7 +85,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "17-17"
+    "pages": "17-17",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-4",
@@ -104,7 +108,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "18-18"
+    "pages": "18-18",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-5",
@@ -126,7 +131,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "19-19"
+    "pages": "19-19",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-6",
@@ -149,7 +155,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "20-20"
+    "pages": "20-20",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-7",
@@ -174,7 +181,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "21-21"
+    "pages": "21-21",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-8",
@@ -198,7 +206,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "22-22"
+    "pages": "22-22",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-9",
@@ -221,7 +230,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "23-23"
+    "pages": "23-23",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-10",
@@ -248,7 +258,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "24-24"
+    "pages": "24-24",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-11",
@@ -271,7 +282,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "25-25"
+    "pages": "25-25",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-12",
@@ -293,7 +305,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "26-26"
+    "pages": "26-26",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-13",
@@ -317,7 +330,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "27-27"
+    "pages": "27-27",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-14",
@@ -340,7 +354,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "PRÓLOGO",
-    "pages": "28-28"
+    "pages": "28-28",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-15",
@@ -361,7 +376,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "Introducción",
-    "pages": "17-17"
+    "pages": "17-17",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-16",
@@ -383,7 +399,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "INTRODUCCIÓN",
-    "pages": "18-21"
+    "pages": "18-21",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-17",
@@ -405,7 +422,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "INTRODUCCIÓN",
-    "pages": "22-22"
+    "pages": "22-22",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-18",
@@ -430,7 +448,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "INTRODUCCIÓN",
-    "pages": "23-23"
+    "pages": "23-23",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-19",
@@ -456,7 +475,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "INTRODUCCIÓN",
-    "pages": "24-24"
+    "pages": "24-24",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-20",
@@ -480,7 +500,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "22-66"
+    "pages": "22-66",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-21",
@@ -506,7 +527,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "67-67"
+    "pages": "67-67",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-22",
@@ -527,7 +549,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "68-68"
+    "pages": "68-68",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-23",
@@ -554,7 +577,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "69-69"
+    "pages": "69-69",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-24",
@@ -577,7 +601,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "70-70"
+    "pages": "70-70",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-25",
@@ -603,7 +628,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "71-71"
+    "pages": "71-71",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-26",
@@ -624,7 +650,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "72-72"
+    "pages": "72-72",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-27",
@@ -645,7 +672,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "73-73"
+    "pages": "73-73",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-28",
@@ -669,7 +697,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "74-74"
+    "pages": "74-74",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-29",
@@ -691,7 +720,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "75-75"
+    "pages": "75-75",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-30",
@@ -716,7 +746,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "76-76"
+    "pages": "76-76",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-31",
@@ -740,7 +771,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "77-77"
+    "pages": "77-77",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-32",
@@ -764,7 +796,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "78-78"
+    "pages": "78-78",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-33",
@@ -791,7 +824,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "79-79"
+    "pages": "79-79",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-34",
@@ -818,7 +852,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "80-80"
+    "pages": "80-80",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-35",
@@ -842,7 +877,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "81-81"
+    "pages": "81-81",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-36",
@@ -865,7 +901,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "82-82"
+    "pages": "82-82",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-37",
@@ -890,7 +927,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "83-83"
+    "pages": "83-83",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-38",
@@ -913,7 +951,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "84-84"
+    "pages": "84-84",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-39",
@@ -935,7 +974,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "85-85"
+    "pages": "85-85",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-40",
@@ -956,7 +996,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "86-86"
+    "pages": "86-86",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-41",
@@ -978,7 +1019,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "87-87"
+    "pages": "87-87",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-42",
@@ -1000,7 +1042,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "88-88"
+    "pages": "88-88",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-43",
@@ -1024,7 +1067,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "89-89"
+    "pages": "89-89",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-44",
@@ -1047,7 +1091,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "90-90"
+    "pages": "90-90",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-45",
@@ -1070,7 +1115,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "91-91"
+    "pages": "91-91",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-46",
@@ -1092,7 +1138,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "92-92"
+    "pages": "92-92",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-47",
@@ -1115,7 +1162,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "93-93"
+    "pages": "93-93",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-48",
@@ -1140,7 +1188,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "94-94"
+    "pages": "94-94",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-49",
@@ -1163,7 +1212,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "95-95"
+    "pages": "95-95",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-50",
@@ -1185,7 +1235,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "96-96"
+    "pages": "96-96",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-51",
@@ -1208,7 +1259,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "97-97"
+    "pages": "97-97",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-52",
@@ -1233,7 +1285,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "98-98"
+    "pages": "98-98",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-53",
@@ -1256,7 +1309,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "99-99"
+    "pages": "99-99",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-54",
@@ -1279,7 +1333,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "100-100"
+    "pages": "100-100",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-55",
@@ -1302,7 +1357,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "101-101"
+    "pages": "101-101",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-56",
@@ -1329,7 +1385,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "102-102"
+    "pages": "102-102",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-57",
@@ -1351,7 +1408,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "103-103"
+    "pages": "103-103",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-58",
@@ -1373,7 +1431,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "104-104"
+    "pages": "104-104",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-59",
@@ -1395,7 +1454,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "105-105"
+    "pages": "105-105",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-60",
@@ -1420,7 +1480,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "106-106"
+    "pages": "106-106",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-61",
@@ -1442,7 +1503,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "107-107"
+    "pages": "107-107",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-62",
@@ -1466,7 +1528,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "108-108"
+    "pages": "108-108",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-63",
@@ -1489,7 +1552,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "109-109"
+    "pages": "109-109",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-64",
@@ -1512,7 +1576,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: mportantes innovaciones en el terreno de la pre-: visión social. -: 7 Al restablecerse, en_1973, el régimen constitucional,",
-    "pages": "110-110"
+    "pages": "110-110",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-65",
@@ -1538,7 +1603,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "67-159"
+    "pages": "67-159",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-66",
@@ -1559,7 +1625,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "160-160"
+    "pages": "160-160",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-67",
@@ -1582,7 +1649,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "161-161"
+    "pages": "161-161",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-68",
@@ -1604,7 +1672,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "162-162"
+    "pages": "162-162",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-69",
@@ -1625,7 +1694,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "163-163"
+    "pages": "163-163",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-70",
@@ -1649,7 +1719,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "164-164"
+    "pages": "164-164",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-71",
@@ -1671,7 +1742,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "165-165"
+    "pages": "165-165",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-72",
@@ -1694,7 +1766,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "166-166"
+    "pages": "166-166",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-73",
@@ -1719,7 +1792,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "167-167"
+    "pages": "167-167",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-74",
@@ -1743,7 +1817,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "168-168"
+    "pages": "168-168",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-75",
@@ -1766,7 +1841,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "169-169"
+    "pages": "169-169",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-76",
@@ -1790,7 +1866,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "170-170"
+    "pages": "170-170",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-77",
@@ -1814,7 +1891,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "171-171"
+    "pages": "171-171",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-78",
@@ -1836,7 +1914,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "172-172"
+    "pages": "172-172",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-79",
@@ -1859,7 +1938,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "173-173"
+    "pages": "173-173",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-80",
@@ -1882,7 +1962,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "174-174"
+    "pages": "174-174",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-81",
@@ -1904,7 +1985,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "175-175"
+    "pages": "175-175",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-82",
@@ -1927,7 +2009,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "176-176"
+    "pages": "176-176",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-83",
@@ -1949,7 +2032,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "177-177"
+    "pages": "177-177",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-84",
@@ -1970,7 +2054,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "178-178"
+    "pages": "178-178",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-85",
@@ -1994,7 +2079,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "179-179"
+    "pages": "179-179",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-86",
@@ -2015,7 +2101,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "180-180"
+    "pages": "180-180",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-87",
@@ -2039,7 +2126,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "181-181"
+    "pages": "181-181",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-88",
@@ -2061,7 +2149,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "182-182"
+    "pages": "182-182",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-89",
@@ -2085,7 +2174,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "183-183"
+    "pages": "183-183",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-90",
@@ -2107,7 +2197,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "184-184"
+    "pages": "184-184",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-91",
@@ -2131,7 +2222,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "185-185"
+    "pages": "185-185",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-92",
@@ -2154,7 +2246,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "186-186"
+    "pages": "186-186",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-93",
@@ -2178,7 +2271,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "187-187"
+    "pages": "187-187",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-94",
@@ -2204,7 +2298,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "188-188"
+    "pages": "188-188",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-95",
@@ -2228,7 +2323,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "189-189"
+    "pages": "189-189",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-96",
@@ -2253,7 +2349,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "190-190"
+    "pages": "190-190",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-97",
@@ -2275,7 +2372,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "191-191"
+    "pages": "191-191",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-98",
@@ -2299,7 +2397,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "192-192"
+    "pages": "192-192",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-99",
@@ -2321,7 +2420,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "193-193"
+    "pages": "193-193",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-100",
@@ -2343,7 +2443,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "194-194"
+    "pages": "194-194",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-101",
@@ -2365,7 +2466,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "195-195"
+    "pages": "195-195",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-102",
@@ -2388,7 +2490,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "196-196"
+    "pages": "196-196",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-103",
@@ -2409,7 +2512,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "197-197"
+    "pages": "197-197",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-104",
@@ -2432,7 +2536,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "198-198"
+    "pages": "198-198",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-105",
@@ -2455,7 +2560,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "199-199"
+    "pages": "199-199",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-106",
@@ -2478,7 +2584,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "200-200"
+    "pages": "200-200",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-107",
@@ -2501,7 +2608,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "201-201"
+    "pages": "201-201",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-108",
@@ -2523,7 +2631,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "202-202"
+    "pages": "202-202",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-109",
@@ -2547,7 +2656,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "203-203"
+    "pages": "203-203",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-110",
@@ -2574,7 +2684,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "204-204"
+    "pages": "204-204",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-111",
@@ -2598,7 +2709,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "205-205"
+    "pages": "205-205",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-112",
@@ -2622,7 +2734,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "206-206"
+    "pages": "206-206",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-113",
@@ -2647,7 +2760,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "207-207"
+    "pages": "207-207",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-114",
@@ -2673,7 +2787,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "208-208"
+    "pages": "208-208",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-115",
@@ -2699,7 +2814,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "209-209"
+    "pages": "209-209",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-116",
@@ -2725,7 +2841,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "210-210"
+    "pages": "210-210",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-117",
@@ -2750,7 +2867,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "211-211"
+    "pages": "211-211",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-118",
@@ -2779,7 +2897,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "212-212"
+    "pages": "212-212",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-119",
@@ -2805,7 +2924,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "213-213"
+    "pages": "213-213",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-120",
@@ -2828,7 +2948,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "214-214"
+    "pages": "214-214",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-121",
@@ -2851,7 +2972,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "215-215"
+    "pages": "215-215",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-122",
@@ -2876,7 +2998,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "216-216"
+    "pages": "216-216",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-123",
@@ -2901,7 +3024,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "217-217"
+    "pages": "217-217",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-124",
@@ -2927,7 +3051,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "218-218"
+    "pages": "218-218",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-125",
@@ -2950,7 +3075,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "219-219"
+    "pages": "219-219",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-126",
@@ -2979,7 +3105,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "220-220"
+    "pages": "220-220",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-127",
@@ -3006,7 +3133,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "221-221"
+    "pages": "221-221",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-128",
@@ -3029,7 +3157,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "222-222"
+    "pages": "222-222",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-129",
@@ -3052,7 +3181,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "223-223"
+    "pages": "223-223",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-130",
@@ -3079,7 +3209,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "224-224"
+    "pages": "224-224",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-131",
@@ -3105,7 +3236,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "225-225"
+    "pages": "225-225",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-132",
@@ -3128,7 +3260,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "226-226"
+    "pages": "226-226",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-133",
@@ -3154,7 +3287,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "227-227"
+    "pages": "227-227",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-134",
@@ -3177,7 +3311,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "228-228"
+    "pages": "228-228",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-135",
@@ -3202,7 +3337,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "229-229"
+    "pages": "229-229",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-136",
@@ -3227,7 +3363,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "230-230"
+    "pages": "230-230",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-137",
@@ -3252,7 +3389,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "231-231"
+    "pages": "231-231",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-138",
@@ -3277,7 +3415,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "232-232"
+    "pages": "232-232",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-139",
@@ -3301,7 +3440,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "233-233"
+    "pages": "233-233",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-140",
@@ -3326,7 +3466,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "234-234"
+    "pages": "234-234",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-141",
@@ -3353,7 +3494,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "235-235"
+    "pages": "235-235",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-142",
@@ -3378,7 +3520,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "236-236"
+    "pages": "236-236",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-143",
@@ -3401,7 +3544,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "237-237"
+    "pages": "237-237",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-144",
@@ -3426,7 +3570,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "238-238"
+    "pages": "238-238",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-145",
@@ -3452,7 +3597,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "239-239"
+    "pages": "239-239",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-146",
@@ -3479,7 +3625,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "240-240"
+    "pages": "240-240",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-147",
@@ -3506,7 +3653,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "241-241"
+    "pages": "241-241",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-148",
@@ -3530,7 +3678,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "242-242"
+    "pages": "242-242",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-149",
@@ -3555,7 +3704,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "243-243"
+    "pages": "243-243",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-150",
@@ -3579,7 +3729,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "244-244"
+    "pages": "244-244",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-151",
@@ -3603,7 +3754,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "245-245"
+    "pages": "245-245",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-152",
@@ -3629,7 +3781,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "246-246"
+    "pages": "246-246",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-153",
@@ -3654,7 +3807,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "247-247"
+    "pages": "247-247",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-154",
@@ -3679,7 +3833,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "248-248"
+    "pages": "248-248",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-155",
@@ -3705,7 +3860,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "249-249"
+    "pages": "249-249",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-156",
@@ -3730,7 +3886,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "250-250"
+    "pages": "250-250",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-157",
@@ -3755,7 +3912,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "251-251"
+    "pages": "251-251",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-158",
@@ -3781,7 +3939,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "160-175"
+    "pages": "160-175",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-159",
@@ -3805,7 +3964,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "176-176"
+    "pages": "176-176",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-160",
@@ -3831,7 +3991,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "177-177"
+    "pages": "177-177",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-161",
@@ -3855,7 +4016,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "178-178"
+    "pages": "178-178",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-162",
@@ -3880,7 +4042,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "179-179"
+    "pages": "179-179",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-163",
@@ -3905,7 +4068,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "180-180"
+    "pages": "180-180",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-164",
@@ -3930,7 +4094,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "181-181"
+    "pages": "181-181",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-165",
@@ -3957,7 +4122,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "182-182"
+    "pages": "182-182",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-166",
@@ -3981,7 +4147,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "183-183"
+    "pages": "183-183",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-167",
@@ -4008,7 +4175,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "184-184"
+    "pages": "184-184",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-168",
@@ -4034,7 +4202,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "185-185"
+    "pages": "185-185",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-169",
@@ -4057,7 +4226,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "186-186"
+    "pages": "186-186",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-170",
@@ -4082,7 +4252,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "187-187"
+    "pages": "187-187",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-171",
@@ -4106,7 +4277,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "188-188"
+    "pages": "188-188",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-172",
@@ -4129,7 +4301,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "189-189"
+    "pages": "189-189",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-173",
@@ -4152,7 +4325,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "190-190"
+    "pages": "190-190",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-174",
@@ -4179,7 +4353,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "176-192"
+    "pages": "176-192",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-175",
@@ -4203,7 +4378,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "193-193"
+    "pages": "193-193",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-176",
@@ -4229,7 +4405,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "194-194"
+    "pages": "194-194",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-177",
@@ -4254,7 +4431,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "195-195"
+    "pages": "195-195",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-178",
@@ -4276,7 +4454,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "196-196"
+    "pages": "196-196",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-179",
@@ -4299,7 +4478,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "197-197"
+    "pages": "197-197",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-180",
@@ -4323,7 +4503,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "198-198"
+    "pages": "198-198",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-181",
@@ -4346,7 +4527,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "199-199"
+    "pages": "199-199",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-182",
@@ -4366,7 +4548,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "200-200"
+    "pages": "200-200",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-183",
@@ -4391,7 +4574,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "201-201"
+    "pages": "201-201",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-184",
@@ -4417,7 +4601,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "202-202"
+    "pages": "202-202",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-185",
@@ -4442,7 +4627,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "203-203"
+    "pages": "203-203",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-186",
@@ -4465,7 +4651,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "204-204"
+    "pages": "204-204",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-187",
@@ -4489,7 +4676,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "205-205"
+    "pages": "205-205",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-188",
@@ -4511,7 +4699,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "206-206"
+    "pages": "206-206",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-189",
@@ -4535,7 +4724,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "207-207"
+    "pages": "207-207",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-190",
@@ -4558,7 +4748,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "conclusión",
-    "pages": "208-208"
+    "pages": "208-208",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-191",
@@ -4581,7 +4772,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "193-210"
+    "pages": "193-210",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-192",
@@ -4601,7 +4793,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "211-211"
+    "pages": "211-211",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-193",
@@ -4625,7 +4818,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "212-212"
+    "pages": "212-212",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-194",
@@ -4648,7 +4842,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "213-213"
+    "pages": "213-213",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-195",
@@ -4670,7 +4865,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "214-214"
+    "pages": "214-214",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-196",
@@ -4694,7 +4890,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "215-215"
+    "pages": "215-215",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-197",
@@ -4716,7 +4913,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "216-216"
+    "pages": "216-216",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-198",
@@ -4738,7 +4936,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "217-217"
+    "pages": "217-217",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-199",
@@ -4762,7 +4961,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "218-218"
+    "pages": "218-218",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-200",
@@ -4788,7 +4988,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "219-219"
+    "pages": "219-219",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-201",
@@ -4810,7 +5011,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "220-220"
+    "pages": "220-220",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-202",
@@ -4834,7 +5036,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "221-221"
+    "pages": "221-221",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-203",
@@ -4860,7 +5063,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "222-222"
+    "pages": "222-222",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-204",
@@ -4882,7 +5086,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "223-223"
+    "pages": "223-223",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-205",
@@ -4902,7 +5107,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "224-224"
+    "pages": "224-224",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-206",
@@ -4924,7 +5130,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "225-225"
+    "pages": "225-225",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-207",
@@ -4948,7 +5155,8 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "226-226"
+    "pages": "226-226",
+    "tenant": "shared"
   },
   {
     "id": "kb-krotoschin-208",
@@ -4973,6 +5181,7 @@
     "vigencia": "vigente",
     "book_ref": "Krotoschin, Manual del derecho del trabajo, 4ta ed., Depalma 1993",
     "chapter": "parte i: nteresada, los casos comprendidos ca la: Sobre el proce:: SA seguir, ver L.C.T., art, 200, aps. 2% a 4% La declaración",
-    "pages": "227-227"
+    "pages": "227-227",
+    "tenant": "shared"
   }
 ]

@@ -18,7 +18,8 @@
     "book_ref": "Acta Clasificación de Categorías CCT 420/05 (24/4/2014)",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "# Acta Clasificación de Categorías CCT 420/05 (24/4/2014)    <!-- página 1 -->  \"2014 Año de Homenaje al Almirante Guillermo Brown, en el Bicentenario del Combate Naval de Montevideo”  MINISTERIO de"
+    "excerpt": "# Acta Clasificación de Categorías CCT 420/05 (24/4/2014)    <!-- página 1 -->  \"2014 Año de Homenaje al Almirante Guillermo Brown, en el Bicentenario del Combate Naval de Montevideo”  MINISTERIO de",
+    "tenant": "shared"
   },
   {
     "id": "aceitero-cat-2014-1",
@@ -38,6 +39,7 @@
     "book_ref": "Acta Clasificación de Categorías CCT 420/05 (24/4/2014)",
     "grade_access": "open",
     "vigencia": "vigente",
-    "excerpt": "<!-- página 3 -->  o  Recibidor/Perito en granos, Operador de Prelimpieza, Operador de Secado A Planta Tanques,Cubicaje de Celdas/Silos Etc, Operador Tras-sile a Producción \"| D  -. |] Operador Pala C"
+    "excerpt": "<!-- página 3 -->  o  Recibidor/Perito en granos, Operador de Prelimpieza, Operador de Secado A Planta Tanques,Cubicaje de Celdas/Silos Etc, Operador Tras-sile a Producción \"| D  -. |] Operador Pala C",
+    "tenant": "shared"
   }
 ]

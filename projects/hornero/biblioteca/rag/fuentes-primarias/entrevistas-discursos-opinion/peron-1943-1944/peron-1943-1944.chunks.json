@@ -23,7 +23,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "21-51"
+    "pages": "21-51",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-1",
@@ -49,7 +50,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "52-52"
+    "pages": "52-52",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-2",
@@ -75,7 +77,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "53-53"
+    "pages": "53-53",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-3",
@@ -101,7 +104,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "54-54"
+    "pages": "54-54",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-4",
@@ -128,7 +132,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "55-55"
+    "pages": "55-55",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-5",
@@ -159,7 +164,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "56-56"
+    "pages": "56-56",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-6",
@@ -186,7 +192,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "57-57"
+    "pages": "57-57",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-7",
@@ -212,7 +219,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "58-58"
+    "pages": "58-58",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-8",
@@ -240,7 +248,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "59-59"
+    "pages": "59-59",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-9",
@@ -268,7 +277,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "60-60"
+    "pages": "60-60",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-10",
@@ -294,7 +304,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "61-61"
+    "pages": "61-61",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-11",
@@ -323,7 +334,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "62-62"
+    "pages": "62-62",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-12",
@@ -348,7 +360,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "63-63"
+    "pages": "63-63",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-13",
@@ -374,7 +387,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "64-51"
+    "pages": "64-51",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-14",
@@ -400,7 +414,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "52-52"
+    "pages": "52-52",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-15",
@@ -427,7 +442,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "53-53"
+    "pages": "53-53",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-16",
@@ -452,7 +468,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "54-54"
+    "pages": "54-54",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-17",
@@ -478,7 +495,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "55-55"
+    "pages": "55-55",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-18",
@@ -506,7 +524,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "56-56"
+    "pages": "56-56",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-19",
@@ -535,7 +554,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "57-57"
+    "pages": "57-57",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-20",
@@ -570,7 +590,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "58-58"
+    "pages": "58-58",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-21",
@@ -598,7 +619,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "59-59"
+    "pages": "59-59",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-22",
@@ -624,7 +646,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "60-60"
+    "pages": "60-60",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-23",
@@ -649,7 +672,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "61-61"
+    "pages": "61-61",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-24",
@@ -676,7 +700,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "62-62"
+    "pages": "62-62",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-25",
@@ -702,7 +727,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "63-63"
+    "pages": "63-63",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-26",
@@ -728,7 +754,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "64-64"
+    "pages": "64-64",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-27",
@@ -755,7 +782,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "65-65"
+    "pages": "65-65",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-28",
@@ -783,7 +811,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "66-66"
+    "pages": "66-66",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-29",
@@ -808,7 +837,8 @@
     "vigencia": "vigente",
     "book_ref": "Perón, Juan Domingo, Discursos, mensajes, declaraciones, documentos, entrevistas y escritos 1943-1944, Biblioteca del Congreso de la Nación 2022, ISBN 978-950-691-127-0",
     "chapter": "Pre-texto (Prefacio, Prólogos)",
-    "pages": "67-67"
+    "pages": "67-67",
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-30",
@@ -835,7 +865,8 @@
     "pages": "52-68",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-31",
@@ -865,7 +896,8 @@
     "pages": "69-69",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-32",
@@ -895,7 +927,8 @@
     "pages": "70-70",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-33",
@@ -925,7 +958,8 @@
     "pages": "71-71",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-34",
@@ -958,7 +992,8 @@
     "pages": "72-72",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-35",
@@ -991,7 +1026,8 @@
     "pages": "73-73",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-36",
@@ -1024,7 +1060,8 @@
     "pages": "74-74",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-37",
@@ -1055,7 +1092,8 @@
     "pages": "75-75",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-38",
@@ -1084,7 +1122,8 @@
     "pages": "76-76",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-39",
@@ -1113,7 +1152,8 @@
     "pages": "77-77",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-40",
@@ -1143,7 +1183,8 @@
     "pages": "78-78",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-41",
@@ -1171,7 +1212,8 @@
     "pages": "79-79",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-42",
@@ -1200,7 +1242,8 @@
     "pages": "80-80",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-43",
@@ -1231,7 +1274,8 @@
     "pages": "81-81",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-44",
@@ -1264,7 +1308,8 @@
     "pages": "82-82",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-45",
@@ -1293,7 +1338,8 @@
     "pages": "83-83",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-46",
@@ -1322,7 +1368,8 @@
     "pages": "84-84",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 5
+    "registro_num": 5,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-47",
@@ -1349,7 +1396,8 @@
     "pages": "69-87",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-48",
@@ -1379,7 +1427,8 @@
     "pages": "88-88",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-49",
@@ -1406,7 +1455,8 @@
     "pages": "89-89",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-50",
@@ -1433,7 +1483,8 @@
     "pages": "90-90",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-51",
@@ -1461,7 +1512,8 @@
     "pages": "91-91",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-52",
@@ -1488,7 +1540,8 @@
     "pages": "92-92",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-53",
@@ -1515,7 +1568,8 @@
     "pages": "93-93",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-54",
@@ -1543,7 +1597,8 @@
     "pages": "94-94",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-55",
@@ -1572,7 +1627,8 @@
     "pages": "95-95",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-56",
@@ -1599,7 +1655,8 @@
     "pages": "96-96",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-57",
@@ -1627,7 +1684,8 @@
     "pages": "97-97",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-58",
@@ -1654,7 +1712,8 @@
     "pages": "98-98",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-59",
@@ -1682,7 +1741,8 @@
     "pages": "99-99",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-60",
@@ -1710,7 +1770,8 @@
     "pages": "100-100",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-61",
@@ -1739,7 +1800,8 @@
     "pages": "101-101",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-62",
@@ -1766,7 +1828,8 @@
     "pages": "102-102",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 1
+    "registro_num": 1,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-63",
@@ -1793,7 +1856,8 @@
     "pages": "88-97",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-64",
@@ -1821,7 +1885,8 @@
     "pages": "98-98",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-65",
@@ -1850,7 +1915,8 @@
     "pages": "99-99",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-66",
@@ -1878,7 +1944,8 @@
     "pages": "100-100",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-67",
@@ -1908,7 +1975,8 @@
     "pages": "101-101",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-68",
@@ -1936,7 +2004,8 @@
     "pages": "102-102",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-69",
@@ -1963,7 +2032,8 @@
     "pages": "103-103",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-70",
@@ -1992,7 +2062,8 @@
     "pages": "104-104",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-71",
@@ -2020,7 +2091,8 @@
     "pages": "105-105",
     "doc_type": "",
     "doc_date": "",
-    "registro_num": 2
+    "registro_num": 2,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-72",
@@ -2047,7 +2119,8 @@
     "pages": "98-106",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-73",
@@ -2075,7 +2148,8 @@
     "pages": "107-107",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-74",
@@ -2103,7 +2177,8 @@
     "pages": "108-108",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-75",
@@ -2131,7 +2206,8 @@
     "pages": "109-109",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-76",
@@ -2158,7 +2234,8 @@
     "pages": "110-110",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-77",
@@ -2189,7 +2266,8 @@
     "pages": "111-111",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-78",
@@ -2218,7 +2296,8 @@
     "pages": "112-112",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-79",
@@ -2246,7 +2325,8 @@
     "pages": "113-113",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-80",
@@ -2274,7 +2354,8 @@
     "pages": "114-114",
     "doc_type": "Escrito",
     "doc_date": "Abril",
-    "registro_num": 3
+    "registro_num": 3,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-81",
@@ -2306,7 +2387,8 @@
     "pages": "107-124",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-82",
@@ -2333,7 +2415,8 @@
     "pages": "125-125",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-83",
@@ -2361,7 +2444,8 @@
     "pages": "126-126",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-84",
@@ -2389,7 +2473,8 @@
     "pages": "127-127",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-85",
@@ -2421,7 +2506,8 @@
     "pages": "128-128",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-86",
@@ -2449,7 +2535,8 @@
     "pages": "129-129",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-87",
@@ -2480,7 +2567,8 @@
     "pages": "130-130",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-88",
@@ -2507,7 +2595,8 @@
     "pages": "131-131",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-89",
@@ -2537,7 +2626,8 @@
     "pages": "132-132",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-90",
@@ -2564,7 +2654,8 @@
     "pages": "133-133",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-91",
@@ -2595,7 +2686,8 @@
     "pages": "134-134",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-92",
@@ -2623,7 +2715,8 @@
     "pages": "135-135",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-93",
@@ -2654,7 +2747,8 @@
     "pages": "136-136",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-94",
@@ -2684,7 +2778,8 @@
     "pages": "137-137",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-95",
@@ -2711,7 +2806,8 @@
     "pages": "138-138",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-96",
@@ -2741,7 +2837,8 @@
     "pages": "139-139",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-97",
@@ -2768,7 +2865,8 @@
     "pages": "140-140",
     "doc_type": "Informe para el G.O.U.",
     "doc_date": "",
-    "registro_num": 4
+    "registro_num": 4,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-98",
@@ -2796,7 +2894,8 @@
     "pages": "125-127",
     "doc_type": "Documento",
     "doc_date": "Viernes 4 de junio",
-    "registro_num": 6
+    "registro_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-99",
@@ -2827,7 +2926,8 @@
     "pages": "128-128",
     "doc_type": "Documento",
     "doc_date": "Viernes 4 de junio",
-    "registro_num": 6
+    "registro_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-100",
@@ -2856,7 +2956,8 @@
     "pages": "129-129",
     "doc_type": "Documento",
     "doc_date": "Viernes 4 de junio",
-    "registro_num": 6
+    "registro_num": 6,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-101",
@@ -2883,7 +2984,8 @@
     "pages": "128-128",
     "doc_type": "Fotorreportaje",
     "doc_date": "sido jefe de estado mayor de la Revolución del 4 de Junio.",
-    "registro_num": 7
+    "registro_num": 7,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-102",
@@ -2912,7 +3014,8 @@
     "pages": "129-133",
     "doc_type": "Documento",
     "doc_date": "Sábado 10 de julio",
-    "registro_num": 8
+    "registro_num": 8,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-103",
@@ -2940,7 +3043,8 @@
     "pages": "134-134",
     "doc_type": "Documento",
     "doc_date": "Sábado 10 de julio",
-    "registro_num": 8
+    "registro_num": 8,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-104",
@@ -2967,7 +3071,8 @@
     "pages": "135-135",
     "doc_type": "Documento",
     "doc_date": "Sábado 10 de julio",
-    "registro_num": 8
+    "registro_num": 8,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-105",
@@ -2994,7 +3099,8 @@
     "pages": "136-136",
     "doc_type": "Documento",
     "doc_date": "Sábado 10 de julio",
-    "registro_num": 8
+    "registro_num": 8,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-106",
@@ -3024,7 +3130,8 @@
     "pages": "134-138",
     "doc_type": "Crónicas periodísticas",
     "doc_date": "Miércoles 27 y jueves 28 de octubre",
-    "registro_num": 9
+    "registro_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-107",
@@ -3057,7 +3164,8 @@
     "pages": "139-139",
     "doc_type": "Crónicas periodísticas",
     "doc_date": "Miércoles 27 y jueves 28 de octubre",
-    "registro_num": 9
+    "registro_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-108",
@@ -3091,7 +3199,8 @@
     "pages": "140-140",
     "doc_type": "Crónicas periodísticas",
     "doc_date": "Miércoles 27 y jueves 28 de octubre",
-    "registro_num": 9
+    "registro_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-109",
@@ -3124,7 +3233,8 @@
     "pages": "141-141",
     "doc_type": "Crónicas periodísticas",
     "doc_date": "Miércoles 27 y jueves 28 de octubre",
-    "registro_num": 9
+    "registro_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-110",
@@ -3156,7 +3266,8 @@
     "pages": "142-142",
     "doc_type": "Crónicas periodísticas",
     "doc_date": "Miércoles 27 y jueves 28 de octubre",
-    "registro_num": 9
+    "registro_num": 9,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-111",
@@ -3186,7 +3297,8 @@
     "pages": "139-144",
     "doc_type": "Entrevista, en El Mercurio de Chile",
     "doc_date": "Viernes 29 de octubre",
-    "registro_num": 10
+    "registro_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-112",
@@ -3213,7 +3325,8 @@
     "pages": "145-145",
     "doc_type": "Entrevista, en El Mercurio de Chile",
     "doc_date": "Viernes 29 de octubre",
-    "registro_num": 10
+    "registro_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-113",
@@ -3244,7 +3357,8 @@
     "pages": "146-146",
     "doc_type": "Entrevista, en El Mercurio de Chile",
     "doc_date": "Viernes 29 de octubre",
-    "registro_num": 10
+    "registro_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-114",
@@ -3274,7 +3388,8 @@
     "pages": "147-147",
     "doc_type": "Entrevista, en El Mercurio de Chile",
     "doc_date": "Viernes 29 de octubre",
-    "registro_num": 10
+    "registro_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-115",
@@ -3303,7 +3418,8 @@
     "pages": "148-148",
     "doc_type": "Entrevista, en El Mercurio de Chile",
     "doc_date": "Viernes 29 de octubre",
-    "registro_num": 10
+    "registro_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-116",
@@ -3331,7 +3447,8 @@
     "pages": "149-149",
     "doc_type": "Entrevista, en El Mercurio de Chile",
     "doc_date": "Viernes 29 de octubre",
-    "registro_num": 10
+    "registro_num": 10,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-117",
@@ -3360,7 +3477,8 @@
     "pages": "145-146",
     "doc_type": "Comunicado de prensa",
     "doc_date": "Sábado 13 de noviembre",
-    "registro_num": 11
+    "registro_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-118",
@@ -3389,7 +3507,8 @@
     "pages": "147-147",
     "doc_type": "Comunicado de prensa",
     "doc_date": "Sábado 13 de noviembre",
-    "registro_num": 11
+    "registro_num": 11,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-119",
@@ -3420,7 +3539,8 @@
     "pages": "147-150",
     "doc_type": "Discurso",
     "doc_date": "Noviembre",
-    "registro_num": 12
+    "registro_num": 12,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-120",
@@ -3456,7 +3576,8 @@
     "pages": "151-151",
     "doc_type": "Discurso",
     "doc_date": "Noviembre",
-    "registro_num": 12
+    "registro_num": 12,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-121",
@@ -3487,7 +3608,8 @@
     "pages": "152-152",
     "doc_type": "Discurso",
     "doc_date": "Noviembre",
-    "registro_num": 12
+    "registro_num": 12,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-123",
@@ -3520,7 +3642,8 @@
     "pages": "151-153",
     "doc_type": "Declaraciones",
     "doc_date": "Miércoles 1.o de diciembre",
-    "registro_num": 13
+    "registro_num": 13,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-124",
@@ -3554,7 +3677,8 @@
     "pages": "154-154",
     "doc_type": "Declaraciones",
     "doc_date": "Miércoles 1.o de diciembre",
-    "registro_num": 13
+    "registro_num": 13,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-125",
@@ -3585,7 +3709,8 @@
     "pages": "155-155",
     "doc_type": "Declaraciones",
     "doc_date": "Miércoles 1.o de diciembre",
-    "registro_num": 13
+    "registro_num": 13,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-126",
@@ -3617,7 +3742,8 @@
     "pages": "154-156",
     "doc_type": "Entrevista concedida a Prensa Unida",
     "doc_date": "Jueves 2 de diciembre (1)",
-    "registro_num": 14
+    "registro_num": 14,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-127",
@@ -3648,7 +3774,8 @@
     "pages": "157-157",
     "doc_type": "Entrevista concedida a Prensa Unida",
     "doc_date": "Jueves 2 de diciembre (1)",
-    "registro_num": 14
+    "registro_num": 14,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-128",
@@ -3679,7 +3806,8 @@
     "pages": "158-158",
     "doc_type": "Entrevista concedida a Prensa Unida",
     "doc_date": "Jueves 2 de diciembre (1)",
-    "registro_num": 14
+    "registro_num": 14,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-129",
@@ -3713,7 +3841,8 @@
     "pages": "157-157",
     "doc_type": "2",
     "doc_date": "Jueves 2 de diciembre (2)",
-    "registro_num": 15
+    "registro_num": 15,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-130",
@@ -3745,7 +3874,8 @@
     "pages": "158-163",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 2 de diciembre (3)",
-    "registro_num": 16
+    "registro_num": 16,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-131",
@@ -3776,7 +3906,8 @@
     "pages": "164-164",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 2 de diciembre (3)",
-    "registro_num": 16
+    "registro_num": 16,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-132",
@@ -3810,7 +3941,8 @@
     "pages": "165-165",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 2 de diciembre (3)",
-    "registro_num": 16
+    "registro_num": 16,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-133",
@@ -3843,7 +3975,8 @@
     "pages": "166-166",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 2 de diciembre (3)",
-    "registro_num": 16
+    "registro_num": 16,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-134",
@@ -3876,7 +4009,8 @@
     "pages": "167-167",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 2 de diciembre (3)",
-    "registro_num": 16
+    "registro_num": 16,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-135",
@@ -3909,7 +4043,8 @@
     "pages": "168-168",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 2 de diciembre (3)",
-    "registro_num": 16
+    "registro_num": 16,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-136",
@@ -3945,7 +4080,8 @@
     "pages": "164-168",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de diciembre",
-    "registro_num": 17
+    "registro_num": 17,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-137",
@@ -3980,7 +4116,8 @@
     "pages": "169-169",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de diciembre",
-    "registro_num": 17
+    "registro_num": 17,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-138",
@@ -4010,7 +4147,8 @@
     "pages": "170-170",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de diciembre",
-    "registro_num": 17
+    "registro_num": 17,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-139",
@@ -4041,7 +4179,8 @@
     "pages": "171-171",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de diciembre",
-    "registro_num": 17
+    "registro_num": 17,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-140",
@@ -4075,7 +4214,8 @@
     "pages": "172-172",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de diciembre",
-    "registro_num": 17
+    "registro_num": 17,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-141",
@@ -4105,7 +4245,8 @@
     "pages": "169-171",
     "doc_type": "Discurso",
     "doc_date": "Lunes 20 de diciembre",
-    "registro_num": 18
+    "registro_num": 18,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-142",
@@ -4132,7 +4273,8 @@
     "pages": "172-172",
     "doc_type": "Discurso",
     "doc_date": "Lunes 20 de diciembre",
-    "registro_num": 18
+    "registro_num": 18,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-143",
@@ -4161,7 +4303,8 @@
     "pages": "173-173",
     "doc_type": "Discurso",
     "doc_date": "Lunes 20 de diciembre",
-    "registro_num": 18
+    "registro_num": 18,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-144",
@@ -4194,7 +4337,8 @@
     "pages": "172-177",
     "doc_type": "Discurso",
     "doc_date": "Jueves 23 de diciembre",
-    "registro_num": 19
+    "registro_num": 19,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-145",
@@ -4228,7 +4372,8 @@
     "pages": "178-178",
     "doc_type": "Discurso",
     "doc_date": "Jueves 23 de diciembre",
-    "registro_num": 19
+    "registro_num": 19,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-146",
@@ -4256,7 +4401,8 @@
     "pages": "179-179",
     "doc_type": "Discurso",
     "doc_date": "Jueves 23 de diciembre",
-    "registro_num": 19
+    "registro_num": 19,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-147",
@@ -4285,7 +4431,8 @@
     "pages": "180-180",
     "doc_type": "Discurso",
     "doc_date": "Jueves 23 de diciembre",
-    "registro_num": 19
+    "registro_num": 19,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-148",
@@ -4316,7 +4463,8 @@
     "pages": "181-181",
     "doc_type": "Discurso",
     "doc_date": "Jueves 23 de diciembre",
-    "registro_num": 19
+    "registro_num": 19,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-149",
@@ -4346,7 +4494,8 @@
     "pages": "182-182",
     "doc_type": "Discurso",
     "doc_date": "Jueves 23 de diciembre",
-    "registro_num": 19
+    "registro_num": 19,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-150",
@@ -4375,7 +4524,8 @@
     "pages": "179-186",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 10 de enero",
-    "registro_num": 21
+    "registro_num": 21,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-151",
@@ -4408,7 +4558,8 @@
     "pages": "187-187",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 10 de enero",
-    "registro_num": 21
+    "registro_num": 21,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-152",
@@ -4439,7 +4590,8 @@
     "pages": "188-188",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 10 de enero",
-    "registro_num": 21
+    "registro_num": 21,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-153",
@@ -4471,7 +4623,8 @@
     "pages": "189-189",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 10 de enero",
-    "registro_num": 21
+    "registro_num": 21,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-154",
@@ -4502,7 +4655,8 @@
     "pages": "190-190",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 10 de enero",
-    "registro_num": 21
+    "registro_num": 21,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-155",
@@ -4534,7 +4688,8 @@
     "pages": "187-188",
     "doc_type": "Discurso",
     "doc_date": "Jueves 13 de enero",
-    "registro_num": 22
+    "registro_num": 22,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-156",
@@ -4562,7 +4717,8 @@
     "pages": "189-189",
     "doc_type": "Discurso",
     "doc_date": "Jueves 13 de enero",
-    "registro_num": 22
+    "registro_num": 22,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-157",
@@ -4591,7 +4747,8 @@
     "pages": "189-193",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (1)",
-    "registro_num": 23
+    "registro_num": 23,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-158",
@@ -4619,7 +4776,8 @@
     "pages": "194-194",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (1)",
-    "registro_num": 23
+    "registro_num": 23,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-159",
@@ -4647,7 +4805,8 @@
     "pages": "195-195",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (1)",
-    "registro_num": 23
+    "registro_num": 23,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-160",
@@ -4677,7 +4836,8 @@
     "pages": "196-196",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (1)",
-    "registro_num": 23
+    "registro_num": 23,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-161",
@@ -4706,7 +4866,8 @@
     "pages": "197-197",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (1)",
-    "registro_num": 23
+    "registro_num": 23,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-162",
@@ -4733,7 +4894,8 @@
     "pages": "194-199",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (2)",
-    "registro_num": 24
+    "registro_num": 24,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-163",
@@ -4762,7 +4924,8 @@
     "pages": "200-200",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (2)",
-    "registro_num": 24
+    "registro_num": 24,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-164",
@@ -4790,7 +4953,8 @@
     "pages": "201-201",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (2)",
-    "registro_num": 24
+    "registro_num": 24,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-165",
@@ -4817,7 +4981,8 @@
     "pages": "202-202",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (2)",
-    "registro_num": 24
+    "registro_num": 24,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-166",
@@ -4847,7 +5012,8 @@
     "pages": "203-203",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (2)",
-    "registro_num": 24
+    "registro_num": 24,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-167",
@@ -4884,7 +5050,8 @@
     "pages": "204-204",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 16 de enero (2)",
-    "registro_num": 24
+    "registro_num": 24,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-168",
@@ -4913,7 +5080,8 @@
     "pages": "200-201",
     "doc_type": "Discurso",
     "doc_date": "Martes 18 de enero",
-    "registro_num": 25
+    "registro_num": 25,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-169",
@@ -4941,7 +5109,8 @@
     "pages": "202-202",
     "doc_type": "Discurso",
     "doc_date": "Martes 18 de enero",
-    "registro_num": 25
+    "registro_num": 25,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-170",
@@ -4970,7 +5139,8 @@
     "pages": "202-213",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-171",
@@ -5000,7 +5170,8 @@
     "pages": "214-214",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-172",
@@ -5033,7 +5204,8 @@
     "pages": "215-215",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-173",
@@ -5061,7 +5233,8 @@
     "pages": "216-216",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-174",
@@ -5092,7 +5265,8 @@
     "pages": "217-217",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-175",
@@ -5119,7 +5293,8 @@
     "pages": "218-218",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-176",
@@ -5149,7 +5324,8 @@
     "pages": "219-219",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-177",
@@ -5181,7 +5357,8 @@
     "pages": "220-220",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-178",
@@ -5210,7 +5387,8 @@
     "pages": "221-221",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-179",
@@ -5240,7 +5418,8 @@
     "pages": "222-222",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-180",
@@ -5271,7 +5450,8 @@
     "pages": "223-223",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-181",
@@ -5299,7 +5479,8 @@
     "pages": "224-224",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 19 de enero",
-    "registro_num": 26
+    "registro_num": 26,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-182",
@@ -5326,7 +5507,8 @@
     "pages": "214-216",
     "doc_type": "Documento",
     "doc_date": "Buenos Aires, 27 de enero de 1944",
-    "registro_num": 27
+    "registro_num": 27,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-183",
@@ -5355,7 +5537,8 @@
     "pages": "217-217",
     "doc_type": "Documento",
     "doc_date": "Buenos Aires, 27 de enero de 1944",
-    "registro_num": 27
+    "registro_num": 27,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-184",
@@ -5382,7 +5565,8 @@
     "pages": "218-218",
     "doc_type": "Documento",
     "doc_date": "Buenos Aires, 27 de enero de 1944",
-    "registro_num": 27
+    "registro_num": 27,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-185",
@@ -5412,7 +5596,8 @@
     "pages": "217-220",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 10 de febrero",
-    "registro_num": 28
+    "registro_num": 28,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-186",
@@ -5443,7 +5628,8 @@
     "pages": "221-221",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 10 de febrero",
-    "registro_num": 28
+    "registro_num": 28,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-187",
@@ -5475,7 +5661,8 @@
     "pages": "222-222",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 10 de febrero",
-    "registro_num": 28
+    "registro_num": 28,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-188",
@@ -5508,7 +5695,8 @@
     "pages": "223-223",
     "doc_type": "Mensaje radial",
     "doc_date": "Jueves 10 de febrero",
-    "registro_num": 28
+    "registro_num": 28,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-189",
@@ -5538,7 +5726,8 @@
     "pages": "221-223",
     "doc_type": "Mensaje radial",
     "doc_date": "Martes 15 de febrero",
-    "registro_num": 29
+    "registro_num": 29,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-190",
@@ -5567,7 +5756,8 @@
     "pages": "224-224",
     "doc_type": "Mensaje radial",
     "doc_date": "Martes 15 de febrero",
-    "registro_num": 29
+    "registro_num": 29,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-191",
@@ -5596,7 +5786,8 @@
     "pages": "225-225",
     "doc_type": "Mensaje radial",
     "doc_date": "Martes 15 de febrero",
-    "registro_num": 29
+    "registro_num": 29,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-192",
@@ -5623,7 +5814,8 @@
     "pages": "224-224",
     "doc_type": "I",
     "doc_date": "Jueves 2 de marzo de 1944",
-    "registro_num": 30
+    "registro_num": 30,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-193",
@@ -5650,7 +5842,8 @@
     "pages": "225-225",
     "doc_type": "II",
     "doc_date": "Viernes 3 de marzo de 1",
-    "registro_num": 31
+    "registro_num": 31,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-194",
@@ -5679,7 +5872,8 @@
     "pages": "226-230",
     "doc_type": "Documento",
     "doc_date": "Sábado 4 de marzo (1)",
-    "registro_num": 32
+    "registro_num": 32,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-195",
@@ -5707,7 +5901,8 @@
     "pages": "231-231",
     "doc_type": "Documento",
     "doc_date": "Sábado 4 de marzo (1)",
-    "registro_num": 32
+    "registro_num": 32,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-196",
@@ -5734,7 +5929,8 @@
     "pages": "232-232",
     "doc_type": "Documento",
     "doc_date": "Sábado 4 de marzo (1)",
-    "registro_num": 32
+    "registro_num": 32,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-197",
@@ -5761,7 +5957,8 @@
     "pages": "233-233",
     "doc_type": "Documento",
     "doc_date": "Sábado 4 de marzo (1)",
-    "registro_num": 32
+    "registro_num": 32,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-198",
@@ -5789,7 +5986,8 @@
     "pages": "234-234",
     "doc_type": "Documento",
     "doc_date": "Sábado 4 de marzo (1)",
-    "registro_num": 32
+    "registro_num": 32,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-199",
@@ -5817,7 +6015,8 @@
     "pages": "231-231",
     "doc_type": "III",
     "doc_date": "Sábado 4 de marzo (2)",
-    "registro_num": 33
+    "registro_num": 33,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-200",
@@ -5846,7 +6045,8 @@
     "pages": "232-233",
     "doc_type": "Correspondencia",
     "doc_date": "Buenos Aires, 14 de marzo de 1",
-    "registro_num": 34
+    "registro_num": 34,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-201",
@@ -5873,7 +6073,8 @@
     "pages": "234-234",
     "doc_type": "Correspondencia",
     "doc_date": "Buenos Aires, 14 de marzo de 1",
-    "registro_num": 34
+    "registro_num": 34,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-202",
@@ -5906,7 +6107,8 @@
     "pages": "234-240",
     "doc_type": "",
     "doc_date": "Domingo 19 de marzo",
-    "registro_num": 35
+    "registro_num": 35,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-203",
@@ -5934,7 +6136,8 @@
     "pages": "241-241",
     "doc_type": "",
     "doc_date": "Domingo 19 de marzo",
-    "registro_num": 35
+    "registro_num": 35,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-204",
@@ -5962,7 +6165,8 @@
     "pages": "242-242",
     "doc_type": "",
     "doc_date": "Domingo 19 de marzo",
-    "registro_num": 35
+    "registro_num": 35,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-205",
@@ -5991,7 +6195,8 @@
     "pages": "243-243",
     "doc_type": "",
     "doc_date": "Domingo 19 de marzo",
-    "registro_num": 35
+    "registro_num": 35,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-206",
@@ -6020,7 +6225,8 @@
     "pages": "244-244",
     "doc_type": "",
     "doc_date": "Domingo 19 de marzo",
-    "registro_num": 35
+    "registro_num": 35,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-207",
@@ -6050,7 +6256,8 @@
     "pages": "245-245",
     "doc_type": "",
     "doc_date": "Domingo 19 de marzo",
-    "registro_num": 35
+    "registro_num": 35,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-209",
@@ -6081,7 +6288,8 @@
     "pages": "241-249",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-210",
@@ -6115,7 +6323,8 @@
     "pages": "250-250",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-211",
@@ -6143,7 +6352,8 @@
     "pages": "251-251",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-212",
@@ -6174,7 +6384,8 @@
     "pages": "252-252",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-213",
@@ -6205,7 +6416,8 @@
     "pages": "253-253",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-214",
@@ -6239,7 +6451,8 @@
     "pages": "254-254",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-215",
@@ -6273,7 +6486,8 @@
     "pages": "255-255",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-216",
@@ -6305,7 +6519,8 @@
     "pages": "256-256",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-217",
@@ -6335,7 +6550,8 @@
     "pages": "257-257",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Marzo",
-    "registro_num": 36
+    "registro_num": 36,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-218",
@@ -6364,7 +6580,8 @@
     "pages": "250-252",
     "doc_type": "Discurso",
     "doc_date": "Martes 4 de abril",
-    "registro_num": 37
+    "registro_num": 37,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-219",
@@ -6393,7 +6610,8 @@
     "pages": "253-253",
     "doc_type": "Discurso",
     "doc_date": "Martes 4 de abril",
-    "registro_num": 37
+    "registro_num": 37,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-220",
@@ -6422,7 +6640,8 @@
     "pages": "254-254",
     "doc_type": "Discurso",
     "doc_date": "Martes 4 de abril",
-    "registro_num": 37
+    "registro_num": 37,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-221",
@@ -6452,7 +6671,8 @@
     "pages": "253-262",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-222",
@@ -6482,7 +6702,8 @@
     "pages": "263-263",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-223",
@@ -6513,7 +6734,8 @@
     "pages": "264-264",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-224",
@@ -6548,7 +6770,8 @@
     "pages": "265-265",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-225",
@@ -6582,7 +6805,8 @@
     "pages": "266-266",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-226",
@@ -6614,7 +6838,8 @@
     "pages": "267-267",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-227",
@@ -6648,7 +6873,8 @@
     "pages": "268-268",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-228",
@@ -6680,7 +6906,8 @@
     "pages": "269-269",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-229",
@@ -6711,7 +6938,8 @@
     "pages": "270-270",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-230",
@@ -6739,7 +6967,8 @@
     "pages": "271-271",
     "doc_type": "Discurso",
     "doc_date": "Lunes 1.o de mayo",
-    "registro_num": 38
+    "registro_num": 38,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-231",
@@ -6768,7 +6997,8 @@
     "pages": "263-267",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (1)",
-    "registro_num": 39
+    "registro_num": 39,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-232",
@@ -6801,7 +7031,8 @@
     "pages": "268-268",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (1)",
-    "registro_num": 39
+    "registro_num": 39,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-233",
@@ -6832,7 +7063,8 @@
     "pages": "269-269",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (1)",
-    "registro_num": 39
+    "registro_num": 39,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-234",
@@ -6862,7 +7094,8 @@
     "pages": "270-270",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (1)",
-    "registro_num": 39
+    "registro_num": 39,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-235",
@@ -6893,7 +7126,8 @@
     "pages": "271-271",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (1)",
-    "registro_num": 39
+    "registro_num": 39,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-236",
@@ -6922,7 +7156,8 @@
     "pages": "268-270",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (2)",
-    "registro_num": 40
+    "registro_num": 40,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-237",
@@ -6950,7 +7185,8 @@
     "pages": "271-271",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (2)",
-    "registro_num": 40
+    "registro_num": 40,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-238",
@@ -6977,7 +7213,8 @@
     "pages": "272-272",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 3 de mayo (2)",
-    "registro_num": 40
+    "registro_num": 40,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-239",
@@ -7014,7 +7251,8 @@
     "pages": "271-273",
     "doc_type": "Comunicado de prensa y Resolución",
     "doc_date": "Sábado 20 de mayo",
-    "registro_num": 41
+    "registro_num": 41,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-240",
@@ -7049,7 +7287,8 @@
     "pages": "274-274",
     "doc_type": "Comunicado de prensa y Resolución",
     "doc_date": "Sábado 20 de mayo",
-    "registro_num": 41
+    "registro_num": 41,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-241",
@@ -7081,7 +7320,8 @@
     "pages": "275-275",
     "doc_type": "Comunicado de prensa y Resolución",
     "doc_date": "Sábado 20 de mayo",
-    "registro_num": 41
+    "registro_num": 41,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-242",
@@ -7110,7 +7350,8 @@
     "pages": "274-277",
     "doc_type": "Discurso",
     "doc_date": "Lunes 29 de mayo",
-    "registro_num": 42
+    "registro_num": 42,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-243",
@@ -7138,7 +7379,8 @@
     "pages": "278-278",
     "doc_type": "Discurso",
     "doc_date": "Lunes 29 de mayo",
-    "registro_num": 42
+    "registro_num": 42,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-244",
@@ -7167,7 +7409,8 @@
     "pages": "279-279",
     "doc_type": "Discurso",
     "doc_date": "Lunes 29 de mayo",
-    "registro_num": 42
+    "registro_num": 42,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-245",
@@ -7195,7 +7438,8 @@
     "pages": "280-280",
     "doc_type": "Discurso",
     "doc_date": "Lunes 29 de mayo",
-    "registro_num": 42
+    "registro_num": 42,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-246",
@@ -7224,7 +7468,8 @@
     "pages": "278-280",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (1)",
-    "registro_num": 43
+    "registro_num": 43,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-247",
@@ -7255,7 +7500,8 @@
     "pages": "281-281",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (1)",
-    "registro_num": 43
+    "registro_num": 43,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-249",
@@ -7288,7 +7534,8 @@
     "pages": "281-287",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (2)",
-    "registro_num": 44
+    "registro_num": 44,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-250",
@@ -7323,7 +7570,8 @@
     "pages": "288-288",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (2)",
-    "registro_num": 44
+    "registro_num": 44,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-251",
@@ -7355,7 +7603,8 @@
     "pages": "289-289",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (2)",
-    "registro_num": 44
+    "registro_num": 44,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-252",
@@ -7386,7 +7635,8 @@
     "pages": "290-290",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (2)",
-    "registro_num": 44
+    "registro_num": 44,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-253",
@@ -7421,7 +7671,8 @@
     "pages": "291-291",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (2)",
-    "registro_num": 44
+    "registro_num": 44,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-254",
@@ -7453,7 +7704,8 @@
     "pages": "292-292",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (2)",
-    "registro_num": 44
+    "registro_num": 44,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-255",
@@ -7484,7 +7736,8 @@
     "pages": "293-293",
     "doc_type": "Discurso",
     "doc_date": "Martes 30 de mayo (2)",
-    "registro_num": 44
+    "registro_num": 44,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-256",
@@ -7511,7 +7764,8 @@
     "pages": "288-290",
     "doc_type": "Declaraciones a la prensa",
     "doc_date": "Miércoles 31 de mayo",
-    "registro_num": 45
+    "registro_num": 45,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-257",
@@ -7541,7 +7795,8 @@
     "pages": "291-291",
     "doc_type": "Declaraciones a la prensa",
     "doc_date": "Miércoles 31 de mayo",
-    "registro_num": 45
+    "registro_num": 45,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-258",
@@ -7570,7 +7825,8 @@
     "pages": "292-292",
     "doc_type": "Declaraciones a la prensa",
     "doc_date": "Miércoles 31 de mayo",
-    "registro_num": 45
+    "registro_num": 45,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-259",
@@ -7599,7 +7855,8 @@
     "pages": "291-295",
     "doc_type": "Discurso",
     "doc_date": "Jueves 1.o de junio",
-    "registro_num": 46
+    "registro_num": 46,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-260",
@@ -7629,7 +7886,8 @@
     "pages": "296-296",
     "doc_type": "Discurso",
     "doc_date": "Jueves 1.o de junio",
-    "registro_num": 46
+    "registro_num": 46,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-261",
@@ -7661,7 +7919,8 @@
     "pages": "297-297",
     "doc_type": "Discurso",
     "doc_date": "Jueves 1.o de junio",
-    "registro_num": 46
+    "registro_num": 46,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-262",
@@ -7690,7 +7949,8 @@
     "pages": "298-298",
     "doc_type": "Discurso",
     "doc_date": "Jueves 1.o de junio",
-    "registro_num": 46
+    "registro_num": 46,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-263",
@@ -7719,7 +7979,8 @@
     "pages": "299-299",
     "doc_type": "Discurso",
     "doc_date": "Jueves 1.o de junio",
-    "registro_num": 46
+    "registro_num": 46,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-264",
@@ -7752,7 +8013,8 @@
     "pages": "296-302",
     "doc_type": "Discurso",
     "doc_date": "Sábado 3 de junio",
-    "registro_num": 47
+    "registro_num": 47,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-265",
@@ -7785,7 +8047,8 @@
     "pages": "303-303",
     "doc_type": "Discurso",
     "doc_date": "Sábado 3 de junio",
-    "registro_num": 47
+    "registro_num": 47,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-266",
@@ -7817,7 +8080,8 @@
     "pages": "304-304",
     "doc_type": "Discurso",
     "doc_date": "Sábado 3 de junio",
-    "registro_num": 47
+    "registro_num": 47,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-267",
@@ -7848,7 +8112,8 @@
     "pages": "305-305",
     "doc_type": "Discurso",
     "doc_date": "Sábado 3 de junio",
-    "registro_num": 47
+    "registro_num": 47,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-268",
@@ -7880,7 +8145,8 @@
     "pages": "306-306",
     "doc_type": "Discurso",
     "doc_date": "Sábado 3 de junio",
-    "registro_num": 47
+    "registro_num": 47,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-269",
@@ -7910,7 +8176,8 @@
     "pages": "307-307",
     "doc_type": "Discurso",
     "doc_date": "Sábado 3 de junio",
-    "registro_num": 47
+    "registro_num": 47,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-270",
@@ -7938,7 +8205,8 @@
     "pages": "308-308",
     "doc_type": "Discurso",
     "doc_date": "Sábado 3 de junio",
-    "registro_num": 47
+    "registro_num": 47,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-271",
@@ -7965,7 +8233,8 @@
     "pages": "303-327",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-272",
@@ -7994,7 +8263,8 @@
     "pages": "328-328",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-273",
@@ -8021,7 +8291,8 @@
     "pages": "329-329",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-274",
@@ -8051,7 +8322,8 @@
     "pages": "330-330",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-275",
@@ -8079,7 +8351,8 @@
     "pages": "331-331",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-276",
@@ -8107,7 +8380,8 @@
     "pages": "332-332",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-277",
@@ -8135,7 +8409,8 @@
     "pages": "333-333",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-278",
@@ -8162,7 +8437,8 @@
     "pages": "334-334",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-279",
@@ -8192,7 +8468,8 @@
     "pages": "335-335",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-280",
@@ -8222,7 +8499,8 @@
     "pages": "336-336",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-281",
@@ -8251,7 +8529,8 @@
     "pages": "337-337",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-282",
@@ -8280,7 +8559,8 @@
     "pages": "338-338",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-283",
@@ -8309,7 +8589,8 @@
     "pages": "339-339",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-284",
@@ -8337,7 +8618,8 @@
     "pages": "340-340",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-285",
@@ -8366,7 +8648,8 @@
     "pages": "341-341",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-286",
@@ -8395,7 +8678,8 @@
     "pages": "342-342",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-287",
@@ -8424,7 +8708,8 @@
     "pages": "343-343",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-288",
@@ -8453,7 +8738,8 @@
     "pages": "344-344",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-289",
@@ -8482,7 +8768,8 @@
     "pages": "345-345",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-290",
@@ -8512,7 +8799,8 @@
     "pages": "346-346",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-291",
@@ -8541,7 +8829,8 @@
     "pages": "347-347",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-292",
@@ -8568,7 +8857,8 @@
     "pages": "348-348",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-293",
@@ -8598,7 +8888,8 @@
     "pages": "349-349",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-294",
@@ -8626,7 +8917,8 @@
     "pages": "350-350",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-295",
@@ -8654,7 +8946,8 @@
     "pages": "351-351",
     "doc_type": "Conferencia",
     "doc_date": "Sábado 10 de junio",
-    "registro_num": 48
+    "registro_num": 48,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-296",
@@ -8683,7 +8976,8 @@
     "pages": "328-329",
     "doc_type": "Discurso",
     "doc_date": "Lunes 12 de junio",
-    "registro_num": 49
+    "registro_num": 49,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-297",
@@ -8713,7 +9007,8 @@
     "pages": "330-330",
     "doc_type": "Discurso",
     "doc_date": "Lunes 12 de junio",
-    "registro_num": 49
+    "registro_num": 49,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-298",
@@ -8747,7 +9042,8 @@
     "pages": "330-335",
     "doc_type": "Discurso",
     "doc_date": "Sábado 17 de junio",
-    "registro_num": 50
+    "registro_num": 50,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-299",
@@ -8781,7 +9077,8 @@
     "pages": "336-336",
     "doc_type": "Discurso",
     "doc_date": "Sábado 17 de junio",
-    "registro_num": 50
+    "registro_num": 50,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-300",
@@ -8815,7 +9112,8 @@
     "pages": "337-337",
     "doc_type": "Discurso",
     "doc_date": "Sábado 17 de junio",
-    "registro_num": 50
+    "registro_num": 50,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-301",
@@ -8849,7 +9147,8 @@
     "pages": "338-338",
     "doc_type": "Discurso",
     "doc_date": "Sábado 17 de junio",
-    "registro_num": 50
+    "registro_num": 50,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-302",
@@ -8882,7 +9181,8 @@
     "pages": "339-339",
     "doc_type": "Discurso",
     "doc_date": "Sábado 17 de junio",
-    "registro_num": 50
+    "registro_num": 50,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-303",
@@ -8914,7 +9214,8 @@
     "pages": "340-340",
     "doc_type": "Discurso",
     "doc_date": "Sábado 17 de junio",
-    "registro_num": 50
+    "registro_num": 50,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-304",
@@ -8946,7 +9247,8 @@
     "pages": "336-338",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (1)",
-    "registro_num": 51
+    "registro_num": 51,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-305",
@@ -8975,7 +9277,8 @@
     "pages": "339-339",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (1)",
-    "registro_num": 51
+    "registro_num": 51,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-306",
@@ -9004,7 +9307,8 @@
     "pages": "340-340",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (1)",
-    "registro_num": 51
+    "registro_num": 51,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-307",
@@ -9035,7 +9339,8 @@
     "pages": "339-344",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (2)",
-    "registro_num": 52
+    "registro_num": 52,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-308",
@@ -9065,7 +9370,8 @@
     "pages": "345-345",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (2)",
-    "registro_num": 52
+    "registro_num": 52,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-309",
@@ -9095,7 +9401,8 @@
     "pages": "346-346",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (2)",
-    "registro_num": 52
+    "registro_num": 52,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-310",
@@ -9127,7 +9434,8 @@
     "pages": "347-347",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (2)",
-    "registro_num": 52
+    "registro_num": 52,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-311",
@@ -9157,7 +9465,8 @@
     "pages": "348-348",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (2)",
-    "registro_num": 52
+    "registro_num": 52,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-312",
@@ -9185,7 +9494,8 @@
     "pages": "349-349",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 21 de junio (2)",
-    "registro_num": 52
+    "registro_num": 52,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-313",
@@ -9214,7 +9524,8 @@
     "pages": "345-350",
     "doc_type": "Discurso",
     "doc_date": "Jueves 22 de junio",
-    "registro_num": 53
+    "registro_num": 53,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-314",
@@ -9241,7 +9552,8 @@
     "pages": "351-351",
     "doc_type": "Discurso",
     "doc_date": "Jueves 22 de junio",
-    "registro_num": 53
+    "registro_num": 53,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-315",
@@ -9273,7 +9585,8 @@
     "pages": "352-352",
     "doc_type": "Discurso",
     "doc_date": "Jueves 22 de junio",
-    "registro_num": 53
+    "registro_num": 53,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-316",
@@ -9305,7 +9618,8 @@
     "pages": "353-353",
     "doc_type": "Discurso",
     "doc_date": "Jueves 22 de junio",
-    "registro_num": 53
+    "registro_num": 53,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-317",
@@ -9335,7 +9649,8 @@
     "pages": "354-354",
     "doc_type": "Discurso",
     "doc_date": "Jueves 22 de junio",
-    "registro_num": 53
+    "registro_num": 53,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-319",
@@ -9366,7 +9681,8 @@
     "pages": "351-357",
     "doc_type": "Discurso",
     "doc_date": "Domingo 25 de junio",
-    "registro_num": 54
+    "registro_num": 54,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-320",
@@ -9401,7 +9717,8 @@
     "pages": "358-358",
     "doc_type": "Discurso",
     "doc_date": "Domingo 25 de junio",
-    "registro_num": 54
+    "registro_num": 54,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-321",
@@ -9434,7 +9751,8 @@
     "pages": "359-359",
     "doc_type": "Discurso",
     "doc_date": "Domingo 25 de junio",
-    "registro_num": 54
+    "registro_num": 54,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-322",
@@ -9466,7 +9784,8 @@
     "pages": "360-360",
     "doc_type": "Discurso",
     "doc_date": "Domingo 25 de junio",
-    "registro_num": 54
+    "registro_num": 54,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-323",
@@ -9497,7 +9816,8 @@
     "pages": "361-361",
     "doc_type": "Discurso",
     "doc_date": "Domingo 25 de junio",
-    "registro_num": 54
+    "registro_num": 54,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-324",
@@ -9526,7 +9846,8 @@
     "pages": "362-362",
     "doc_type": "Discurso",
     "doc_date": "Domingo 25 de junio",
-    "registro_num": 54
+    "registro_num": 54,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-325",
@@ -9556,7 +9877,8 @@
     "pages": "363-363",
     "doc_type": "Discurso",
     "doc_date": "Domingo 25 de junio",
-    "registro_num": 54
+    "registro_num": 54,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-326",
@@ -9586,7 +9908,8 @@
     "pages": "358-361",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 28 de junio",
-    "registro_num": 55
+    "registro_num": 55,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-327",
@@ -9620,7 +9943,8 @@
     "pages": "362-362",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 28 de junio",
-    "registro_num": 55
+    "registro_num": 55,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-328",
@@ -9651,7 +9975,8 @@
     "pages": "363-363",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 28 de junio",
-    "registro_num": 55
+    "registro_num": 55,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-329",
@@ -9678,7 +10003,8 @@
     "pages": "364-364",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 28 de junio",
-    "registro_num": 55
+    "registro_num": 55,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-330",
@@ -9710,7 +10036,8 @@
     "pages": "362-364",
     "doc_type": "Nota",
     "doc_date": "Buenos Aires, junio 30 de 1944 (1)",
-    "registro_num": 56
+    "registro_num": 56,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-331",
@@ -9744,7 +10071,8 @@
     "pages": "365-365",
     "doc_type": "Nota",
     "doc_date": "Buenos Aires, junio 30 de 1944 (1)",
-    "registro_num": 56
+    "registro_num": 56,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-332",
@@ -9774,7 +10102,8 @@
     "pages": "366-366",
     "doc_type": "Nota",
     "doc_date": "Buenos Aires, junio 30 de 1944 (1)",
-    "registro_num": 56
+    "registro_num": 56,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-333",
@@ -9804,7 +10133,8 @@
     "pages": "365-367",
     "doc_type": "Discurso",
     "doc_date": "Viernes 30 de junio (2)",
-    "registro_num": 57
+    "registro_num": 57,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-334",
@@ -9832,7 +10162,8 @@
     "pages": "368-368",
     "doc_type": "Discurso",
     "doc_date": "Viernes 30 de junio (2)",
-    "registro_num": 57
+    "registro_num": 57,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-335",
@@ -9862,7 +10193,8 @@
     "pages": "369-369",
     "doc_type": "Discurso",
     "doc_date": "Viernes 30 de junio (2)",
-    "registro_num": 57
+    "registro_num": 57,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-336",
@@ -9894,7 +10226,8 @@
     "pages": "368-369",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Junio",
-    "registro_num": 58
+    "registro_num": 58,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-337",
@@ -9923,7 +10256,8 @@
     "pages": "370-370",
     "doc_type": "Prólogo para la Revista de Trabajo y Previsión",
     "doc_date": "Junio",
-    "registro_num": 58
+    "registro_num": 58,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-338",
@@ -9952,7 +10286,8 @@
     "pages": "370-371",
     "doc_type": "Discurso",
     "doc_date": "Lunes 3 de julio (1)",
-    "registro_num": 59
+    "registro_num": 59,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-339",
@@ -9980,7 +10315,8 @@
     "pages": "372-372",
     "doc_type": "Discurso",
     "doc_date": "Lunes 3 de julio (1)",
-    "registro_num": 59
+    "registro_num": 59,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-340",
@@ -10010,7 +10346,8 @@
     "pages": "372-374",
     "doc_type": "Conferencia y comunicado de prensa",
     "doc_date": "Lunes 3 de julio (2)",
-    "registro_num": 60
+    "registro_num": 60,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-341",
@@ -10038,7 +10375,8 @@
     "pages": "375-375",
     "doc_type": "Conferencia y comunicado de prensa",
     "doc_date": "Lunes 3 de julio (2)",
-    "registro_num": 60
+    "registro_num": 60,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-342",
@@ -10065,7 +10403,8 @@
     "pages": "376-376",
     "doc_type": "Conferencia y comunicado de prensa",
     "doc_date": "Lunes 3 de julio (2)",
-    "registro_num": 60
+    "registro_num": 60,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-343",
@@ -10100,7 +10439,8 @@
     "pages": "375-377",
     "doc_type": "Discurso",
     "doc_date": "Martes 4 de julio",
-    "registro_num": 61
+    "registro_num": 61,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-344",
@@ -10132,7 +10472,8 @@
     "pages": "378-378",
     "doc_type": "Discurso",
     "doc_date": "Martes 4 de julio",
-    "registro_num": 61
+    "registro_num": 61,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-345",
@@ -10159,7 +10500,8 @@
     "pages": "379-379",
     "doc_type": "Discurso",
     "doc_date": "Martes 4 de julio",
-    "registro_num": 61
+    "registro_num": 61,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-346",
@@ -10188,7 +10530,8 @@
     "pages": "378-380",
     "doc_type": "Discurso",
     "doc_date": "Sábado 8 de julio",
-    "registro_num": 62
+    "registro_num": 62,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-347",
@@ -10216,7 +10559,8 @@
     "pages": "381-381",
     "doc_type": "Discurso",
     "doc_date": "Sábado 8 de julio",
-    "registro_num": 62
+    "registro_num": 62,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-348",
@@ -10243,7 +10587,8 @@
     "pages": "382-382",
     "doc_type": "Discurso",
     "doc_date": "Sábado 8 de julio",
-    "registro_num": 62
+    "registro_num": 62,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-349",
@@ -10271,7 +10616,8 @@
     "pages": "381-383",
     "doc_type": "Discurso",
     "doc_date": "Martes 11 de julio",
-    "registro_num": 63
+    "registro_num": 63,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-350",
@@ -10300,7 +10646,8 @@
     "pages": "384-384",
     "doc_type": "Discurso",
     "doc_date": "Martes 11 de julio",
-    "registro_num": 63
+    "registro_num": 63,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-351",
@@ -10327,7 +10674,8 @@
     "pages": "385-385",
     "doc_type": "Discurso",
     "doc_date": "Martes 11 de julio",
-    "registro_num": 63
+    "registro_num": 63,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-352",
@@ -10355,7 +10703,8 @@
     "pages": "384-386",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 12 de julio",
-    "registro_num": 64
+    "registro_num": 64,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-353",
@@ -10386,7 +10735,8 @@
     "pages": "387-387",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 12 de julio",
-    "registro_num": 64
+    "registro_num": 64,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-354",
@@ -10414,7 +10764,8 @@
     "pages": "388-388",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 12 de julio",
-    "registro_num": 64
+    "registro_num": 64,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-355",
@@ -10441,7 +10792,8 @@
     "pages": "387-387",
     "doc_type": "Discurso",
     "doc_date": "Viernes 14 de julio (1)",
-    "registro_num": 65
+    "registro_num": 65,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-356",
@@ -10473,7 +10825,8 @@
     "pages": "388-389",
     "doc_type": "Discurso",
     "doc_date": "Viernes 14 de julio (2)",
-    "registro_num": 66
+    "registro_num": 66,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-357",
@@ -10504,7 +10857,8 @@
     "pages": "390-390",
     "doc_type": "Discurso",
     "doc_date": "Viernes 14 de julio (2)",
-    "registro_num": 66
+    "registro_num": 66,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-358",
@@ -10533,7 +10887,8 @@
     "pages": "390-392",
     "doc_type": "Comunicado oficial",
     "doc_date": "Sábado 15 de julio",
-    "registro_num": 67
+    "registro_num": 67,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-359",
@@ -10563,7 +10918,8 @@
     "pages": "393-393",
     "doc_type": "Comunicado oficial",
     "doc_date": "Sábado 15 de julio",
-    "registro_num": 67
+    "registro_num": 67,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-360",
@@ -10590,7 +10946,8 @@
     "pages": "394-394",
     "doc_type": "Comunicado oficial",
     "doc_date": "Sábado 15 de julio",
-    "registro_num": 67
+    "registro_num": 67,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-361",
@@ -10623,7 +10980,8 @@
     "pages": "393-395",
     "doc_type": "Discurso",
     "doc_date": "Lunes 17 de julio",
-    "registro_num": 68
+    "registro_num": 68,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-362",
@@ -10653,7 +11011,8 @@
     "pages": "396-396",
     "doc_type": "Discurso",
     "doc_date": "Lunes 17 de julio",
-    "registro_num": 68
+    "registro_num": 68,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-363",
@@ -10682,7 +11041,8 @@
     "pages": "397-397",
     "doc_type": "Discurso",
     "doc_date": "Lunes 17 de julio",
-    "registro_num": 68
+    "registro_num": 68,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-364",
@@ -10709,7 +11069,8 @@
     "pages": "396-397",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 19 de julio",
-    "registro_num": 69
+    "registro_num": 69,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-365",
@@ -10738,7 +11099,8 @@
     "pages": "398-398",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 19 de julio",
-    "registro_num": 69
+    "registro_num": 69,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-366",
@@ -10769,7 +11131,8 @@
     "pages": "398-401",
     "doc_type": "Discurso",
     "doc_date": "Jueves 20 de julio",
-    "registro_num": 70
+    "registro_num": 70,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-367",
@@ -10798,7 +11161,8 @@
     "pages": "402-402",
     "doc_type": "Discurso",
     "doc_date": "Jueves 20 de julio",
-    "registro_num": 70
+    "registro_num": 70,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-368",
@@ -10830,7 +11194,8 @@
     "pages": "403-403",
     "doc_type": "Discurso",
     "doc_date": "Jueves 20 de julio",
-    "registro_num": 70
+    "registro_num": 70,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-369",
@@ -10857,7 +11222,8 @@
     "pages": "404-404",
     "doc_type": "Discurso",
     "doc_date": "Jueves 20 de julio",
-    "registro_num": 70
+    "registro_num": 70,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-370",
@@ -10887,7 +11253,8 @@
     "pages": "402-403",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 22 de julio",
-    "registro_num": 71
+    "registro_num": 71,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-371",
@@ -10914,7 +11281,8 @@
     "pages": "404-404",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 22 de julio",
-    "registro_num": 71
+    "registro_num": 71,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-372",
@@ -10947,7 +11315,8 @@
     "pages": "404-406",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (1)",
-    "registro_num": 72
+    "registro_num": 72,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-373",
@@ -10978,7 +11347,8 @@
     "pages": "407-407",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (1)",
-    "registro_num": 72
+    "registro_num": 72,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-374",
@@ -11011,7 +11381,8 @@
     "pages": "408-408",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (1)",
-    "registro_num": 72
+    "registro_num": 72,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-375",
@@ -11043,7 +11414,8 @@
     "pages": "407-412",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (2)",
-    "registro_num": 73
+    "registro_num": 73,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-376",
@@ -11073,7 +11445,8 @@
     "pages": "413-413",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (2)",
-    "registro_num": 73
+    "registro_num": 73,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-377",
@@ -11102,7 +11475,8 @@
     "pages": "414-414",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (2)",
-    "registro_num": 73
+    "registro_num": 73,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-378",
@@ -11137,7 +11511,8 @@
     "pages": "415-415",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (2)",
-    "registro_num": 73
+    "registro_num": 73,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-379",
@@ -11170,7 +11545,8 @@
     "pages": "416-416",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (2)",
-    "registro_num": 73
+    "registro_num": 73,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-380",
@@ -11201,7 +11577,8 @@
     "pages": "417-417",
     "doc_type": "Discurso",
     "doc_date": "Domingo 23 de julio (2)",
-    "registro_num": 73
+    "registro_num": 73,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-381",
@@ -11233,7 +11610,8 @@
     "pages": "413-417",
     "doc_type": "Discurso",
     "doc_date": "Lunes 24 de julio",
-    "registro_num": 74
+    "registro_num": 74,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-382",
@@ -11266,7 +11644,8 @@
     "pages": "418-418",
     "doc_type": "Discurso",
     "doc_date": "Lunes 24 de julio",
-    "registro_num": 74
+    "registro_num": 74,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-383",
@@ -11299,7 +11678,8 @@
     "pages": "419-419",
     "doc_type": "Discurso",
     "doc_date": "Lunes 24 de julio",
-    "registro_num": 74
+    "registro_num": 74,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-384",
@@ -11332,7 +11712,8 @@
     "pages": "420-420",
     "doc_type": "Discurso",
     "doc_date": "Lunes 24 de julio",
-    "registro_num": 74
+    "registro_num": 74,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-385",
@@ -11361,7 +11742,8 @@
     "pages": "421-421",
     "doc_type": "Discurso",
     "doc_date": "Lunes 24 de julio",
-    "registro_num": 74
+    "registro_num": 74,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-386",
@@ -11392,7 +11774,8 @@
     "pages": "418-419",
     "doc_type": "Discurso",
     "doc_date": "Jueves 27 de julio (1)",
-    "registro_num": 75
+    "registro_num": 75,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-387",
@@ -11424,7 +11807,8 @@
     "pages": "420-420",
     "doc_type": "Discurso",
     "doc_date": "Jueves 27 de julio (1)",
-    "registro_num": 75
+    "registro_num": 75,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-388",
@@ -11456,7 +11840,8 @@
     "pages": "420-421",
     "doc_type": "Discurso",
     "doc_date": "Jueves 27 de julio (2)",
-    "registro_num": 76
+    "registro_num": 76,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-389",
@@ -11485,7 +11870,8 @@
     "pages": "422-422",
     "doc_type": "Discurso",
     "doc_date": "Jueves 27 de julio (2)",
-    "registro_num": 76
+    "registro_num": 76,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-390",
@@ -11515,7 +11901,8 @@
     "pages": "422-423",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (1)",
-    "registro_num": 77
+    "registro_num": 77,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-391",
@@ -11543,7 +11930,8 @@
     "pages": "424-424",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (1)",
-    "registro_num": 77
+    "registro_num": 77,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-392",
@@ -11573,7 +11961,8 @@
     "pages": "424-433",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-393",
@@ -11603,7 +11992,8 @@
     "pages": "434-434",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-394",
@@ -11630,7 +12020,8 @@
     "pages": "435-435",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-395",
@@ -11661,7 +12052,8 @@
     "pages": "436-436",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-396",
@@ -11689,7 +12081,8 @@
     "pages": "437-437",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-397",
@@ -11718,7 +12111,8 @@
     "pages": "438-438",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-398",
@@ -11745,7 +12139,8 @@
     "pages": "439-439",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-399",
@@ -11773,7 +12168,8 @@
     "pages": "440-440",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-400",
@@ -11803,7 +12199,8 @@
     "pages": "441-441",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-401",
@@ -11835,7 +12232,8 @@
     "pages": "442-442",
     "doc_type": "Discurso",
     "doc_date": "Sábado 29 de julio (2)",
-    "registro_num": 78
+    "registro_num": 78,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-402",
@@ -11866,7 +12264,8 @@
     "pages": "434-440",
     "doc_type": "Discurso",
     "doc_date": "Lunes 31 de julio",
-    "registro_num": 79
+    "registro_num": 79,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-403",
@@ -11893,7 +12292,8 @@
     "pages": "441-441",
     "doc_type": "Discurso",
     "doc_date": "Lunes 31 de julio",
-    "registro_num": 79
+    "registro_num": 79,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-404",
@@ -11923,7 +12323,8 @@
     "pages": "442-442",
     "doc_type": "Discurso",
     "doc_date": "Lunes 31 de julio",
-    "registro_num": 79
+    "registro_num": 79,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-405",
@@ -11952,7 +12353,8 @@
     "pages": "443-443",
     "doc_type": "Discurso",
     "doc_date": "Lunes 31 de julio",
-    "registro_num": 79
+    "registro_num": 79,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-406",
@@ -11979,7 +12381,8 @@
     "pages": "444-444",
     "doc_type": "Discurso",
     "doc_date": "Lunes 31 de julio",
-    "registro_num": 79
+    "registro_num": 79,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-407",
@@ -12009,7 +12412,8 @@
     "pages": "445-445",
     "doc_type": "Discurso",
     "doc_date": "Lunes 31 de julio",
-    "registro_num": 79
+    "registro_num": 79,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-408",
@@ -12037,7 +12441,8 @@
     "pages": "446-446",
     "doc_type": "Discurso",
     "doc_date": "Lunes 31 de julio",
-    "registro_num": 79
+    "registro_num": 79,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-409",
@@ -12068,7 +12473,8 @@
     "pages": "441-444",
     "doc_type": "Discurso",
     "doc_date": "Viernes 4 de agosto",
-    "registro_num": 80
+    "registro_num": 80,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-410",
@@ -12101,7 +12507,8 @@
     "pages": "445-445",
     "doc_type": "Discurso",
     "doc_date": "Viernes 4 de agosto",
-    "registro_num": 80
+    "registro_num": 80,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-411",
@@ -12133,7 +12540,8 @@
     "pages": "446-446",
     "doc_type": "Discurso",
     "doc_date": "Viernes 4 de agosto",
-    "registro_num": 80
+    "registro_num": 80,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-412",
@@ -12163,7 +12571,8 @@
     "pages": "447-447",
     "doc_type": "Discurso",
     "doc_date": "Viernes 4 de agosto",
-    "registro_num": 80
+    "registro_num": 80,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-413",
@@ -12191,7 +12600,8 @@
     "pages": "445-448",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 5 de agosto (1)",
-    "registro_num": 81
+    "registro_num": 81,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-414",
@@ -12221,7 +12631,8 @@
     "pages": "449-449",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 5 de agosto (1)",
-    "registro_num": 81
+    "registro_num": 81,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-415",
@@ -12249,7 +12660,8 @@
     "pages": "450-450",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 5 de agosto (1)",
-    "registro_num": 81
+    "registro_num": 81,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-416",
@@ -12277,7 +12689,8 @@
     "pages": "451-451",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 5 de agosto (1)",
-    "registro_num": 81
+    "registro_num": 81,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-417",
@@ -12306,7 +12719,8 @@
     "pages": "449-453",
     "doc_type": "Comunicado de prensa",
     "doc_date": "Sábado 5 de agosto (2)",
-    "registro_num": 82
+    "registro_num": 82,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-418",
@@ -12336,7 +12750,8 @@
     "pages": "454-454",
     "doc_type": "Comunicado de prensa",
     "doc_date": "Sábado 5 de agosto (2)",
-    "registro_num": 82
+    "registro_num": 82,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-419",
@@ -12364,7 +12779,8 @@
     "pages": "455-455",
     "doc_type": "Comunicado de prensa",
     "doc_date": "Sábado 5 de agosto (2)",
-    "registro_num": 82
+    "registro_num": 82,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-420",
@@ -12396,7 +12812,8 @@
     "pages": "456-456",
     "doc_type": "Comunicado de prensa",
     "doc_date": "Sábado 5 de agosto (2)",
-    "registro_num": 82
+    "registro_num": 82,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-421",
@@ -12424,7 +12841,8 @@
     "pages": "457-457",
     "doc_type": "Comunicado de prensa",
     "doc_date": "Sábado 5 de agosto (2)",
-    "registro_num": 82
+    "registro_num": 82,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-422",
@@ -12453,7 +12871,8 @@
     "pages": "454-460",
     "doc_type": "Discurso",
     "doc_date": "Sábado 5 de agosto (4)",
-    "registro_num": 83
+    "registro_num": 83,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-423",
@@ -12483,7 +12902,8 @@
     "pages": "461-461",
     "doc_type": "Discurso",
     "doc_date": "Sábado 5 de agosto (4)",
-    "registro_num": 83
+    "registro_num": 83,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-424",
@@ -12513,7 +12933,8 @@
     "pages": "462-462",
     "doc_type": "Discurso",
     "doc_date": "Sábado 5 de agosto (4)",
-    "registro_num": 83
+    "registro_num": 83,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-425",
@@ -12547,7 +12968,8 @@
     "pages": "463-463",
     "doc_type": "Discurso",
     "doc_date": "Sábado 5 de agosto (4)",
-    "registro_num": 83
+    "registro_num": 83,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-426",
@@ -12576,7 +12998,8 @@
     "pages": "464-464",
     "doc_type": "Discurso",
     "doc_date": "Sábado 5 de agosto (4)",
-    "registro_num": 83
+    "registro_num": 83,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-427",
@@ -12604,7 +13027,8 @@
     "pages": "465-465",
     "doc_type": "Discurso",
     "doc_date": "Sábado 5 de agosto (4)",
-    "registro_num": 83
+    "registro_num": 83,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-428",
@@ -12634,7 +13058,8 @@
     "pages": "466-466",
     "doc_type": "Discurso",
     "doc_date": "Sábado 5 de agosto (4)",
-    "registro_num": 83
+    "registro_num": 83,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-429",
@@ -12667,7 +13092,8 @@
     "pages": "461-463",
     "doc_type": "Discurso",
     "doc_date": "Lunes 7 de agosto",
-    "registro_num": 84
+    "registro_num": 84,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-430",
@@ -12701,7 +13127,8 @@
     "pages": "464-464",
     "doc_type": "Discurso",
     "doc_date": "Lunes 7 de agosto",
-    "registro_num": 84
+    "registro_num": 84,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-431",
@@ -12728,7 +13155,8 @@
     "pages": "465-465",
     "doc_type": "Discurso",
     "doc_date": "Lunes 7 de agosto",
-    "registro_num": 84
+    "registro_num": 84,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-432",
@@ -12760,7 +13188,8 @@
     "pages": "464-468",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (1)",
-    "registro_num": 85
+    "registro_num": 85,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-433",
@@ -12792,7 +13221,8 @@
     "pages": "469-469",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (1)",
-    "registro_num": 85
+    "registro_num": 85,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-434",
@@ -12826,7 +13256,8 @@
     "pages": "470-470",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (1)",
-    "registro_num": 85
+    "registro_num": 85,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-435",
@@ -12857,7 +13288,8 @@
     "pages": "471-471",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (1)",
-    "registro_num": 85
+    "registro_num": 85,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-436",
@@ -12888,7 +13320,8 @@
     "pages": "472-472",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (1)",
-    "registro_num": 85
+    "registro_num": 85,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-437",
@@ -12917,7 +13350,8 @@
     "pages": "469-472",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (2)",
-    "registro_num": 86
+    "registro_num": 86,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-438",
@@ -12948,7 +13382,8 @@
     "pages": "473-473",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (2)",
-    "registro_num": 86
+    "registro_num": 86,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-439",
@@ -12979,7 +13414,8 @@
     "pages": "474-474",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (2)",
-    "registro_num": 86
+    "registro_num": 86,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-440",
@@ -13009,7 +13445,8 @@
     "pages": "475-475",
     "doc_type": "Discurso",
     "doc_date": "Jueves 10 de agosto (2)",
-    "registro_num": 86
+    "registro_num": 86,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-441",
@@ -13040,7 +13477,8 @@
     "pages": "473-475",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (1)",
-    "registro_num": 87
+    "registro_num": 87,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-442",
@@ -13070,7 +13508,8 @@
     "pages": "476-476",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (1)",
-    "registro_num": 87
+    "registro_num": 87,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-443",
@@ -13097,7 +13536,8 @@
     "pages": "477-477",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (1)",
-    "registro_num": 87
+    "registro_num": 87,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-444",
@@ -13127,7 +13567,8 @@
     "pages": "476-478",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (2)",
-    "registro_num": 88
+    "registro_num": 88,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-445",
@@ -13156,7 +13597,8 @@
     "pages": "479-479",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (2)",
-    "registro_num": 88
+    "registro_num": 88,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-446",
@@ -13185,7 +13627,8 @@
     "pages": "480-480",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (2)",
-    "registro_num": 88
+    "registro_num": 88,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-447",
@@ -13216,7 +13659,8 @@
     "pages": "479-480",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (3)",
-    "registro_num": 89
+    "registro_num": 89,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-448",
@@ -13246,7 +13690,8 @@
     "pages": "481-481",
     "doc_type": "Discurso",
     "doc_date": "Viernes 11 de agosto (3)",
-    "registro_num": 89
+    "registro_num": 89,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-449",
@@ -13278,7 +13723,8 @@
     "pages": "481-486",
     "doc_type": "Discurso",
     "doc_date": "Sábado 12 de agosto",
-    "registro_num": 90
+    "registro_num": 90,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-450",
@@ -13309,7 +13755,8 @@
     "pages": "487-487",
     "doc_type": "Discurso",
     "doc_date": "Sábado 12 de agosto",
-    "registro_num": 90
+    "registro_num": 90,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-451",
@@ -13339,7 +13786,8 @@
     "pages": "488-488",
     "doc_type": "Discurso",
     "doc_date": "Sábado 12 de agosto",
-    "registro_num": 90
+    "registro_num": 90,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-452",
@@ -13371,7 +13819,8 @@
     "pages": "489-489",
     "doc_type": "Discurso",
     "doc_date": "Sábado 12 de agosto",
-    "registro_num": 90
+    "registro_num": 90,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-453",
@@ -13399,7 +13848,8 @@
     "pages": "490-490",
     "doc_type": "Discurso",
     "doc_date": "Sábado 12 de agosto",
-    "registro_num": 90
+    "registro_num": 90,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-454",
@@ -13429,7 +13879,8 @@
     "pages": "491-491",
     "doc_type": "Discurso",
     "doc_date": "Sábado 12 de agosto",
-    "registro_num": 90
+    "registro_num": 90,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-455",
@@ -13463,7 +13914,8 @@
     "pages": "487-488",
     "doc_type": "Discurso",
     "doc_date": "Lunes 14 de agosto (1)",
-    "registro_num": 91
+    "registro_num": 91,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-456",
@@ -13493,7 +13945,8 @@
     "pages": "489-489",
     "doc_type": "Discurso",
     "doc_date": "Lunes 14 de agosto (1)",
-    "registro_num": 91
+    "registro_num": 91,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-457",
@@ -13527,7 +13980,8 @@
     "pages": "489-490",
     "doc_type": "Discurso",
     "doc_date": "Lunes 14 de agosto (2)",
-    "registro_num": 92
+    "registro_num": 92,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-458",
@@ -13559,7 +14013,8 @@
     "pages": "491-491",
     "doc_type": "Discurso",
     "doc_date": "Lunes 14 de agosto (2)",
-    "registro_num": 92
+    "registro_num": 92,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-459",
@@ -13590,7 +14045,8 @@
     "pages": "491-493",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 16 de agosto (1)",
-    "registro_num": 93
+    "registro_num": 93,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-460",
@@ -13622,7 +14078,8 @@
     "pages": "494-494",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 16 de agosto (1)",
-    "registro_num": 93
+    "registro_num": 93,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-461",
@@ -13654,7 +14111,8 @@
     "pages": "495-495",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 16 de agosto (1)",
-    "registro_num": 93
+    "registro_num": 93,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-462",
@@ -13687,7 +14145,8 @@
     "pages": "494-496",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 16 de agosto (2)",
-    "registro_num": 94
+    "registro_num": 94,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-463",
@@ -13719,7 +14178,8 @@
     "pages": "497-497",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 16 de agosto (2)",
-    "registro_num": 94
+    "registro_num": 94,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-464",
@@ -13747,7 +14207,8 @@
     "pages": "498-498",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 16 de agosto (2)",
-    "registro_num": 94
+    "registro_num": 94,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-465",
@@ -13778,7 +14239,8 @@
     "pages": "497-498",
     "doc_type": "Discurso",
     "doc_date": "Domingo 20 de agosto (1)",
-    "registro_num": 95
+    "registro_num": 95,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-466",
@@ -13807,7 +14269,8 @@
     "pages": "499-499",
     "doc_type": "Discurso",
     "doc_date": "Domingo 20 de agosto (1)",
-    "registro_num": 95
+    "registro_num": 95,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-467",
@@ -13838,7 +14301,8 @@
     "pages": "499-503",
     "doc_type": "Discurso",
     "doc_date": "Domingo 20 de agosto (2)",
-    "registro_num": 96
+    "registro_num": 96,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-468",
@@ -13868,7 +14332,8 @@
     "pages": "504-504",
     "doc_type": "Discurso",
     "doc_date": "Domingo 20 de agosto (2)",
-    "registro_num": 96
+    "registro_num": 96,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-469",
@@ -13899,7 +14364,8 @@
     "pages": "505-505",
     "doc_type": "Discurso",
     "doc_date": "Domingo 20 de agosto (2)",
-    "registro_num": 96
+    "registro_num": 96,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-470",
@@ -13930,7 +14396,8 @@
     "pages": "506-506",
     "doc_type": "Discurso",
     "doc_date": "Domingo 20 de agosto (2)",
-    "registro_num": 96
+    "registro_num": 96,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-472",
@@ -13960,7 +14427,8 @@
     "pages": "504-521",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-473",
@@ -13991,7 +14459,8 @@
     "pages": "522-522",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-474",
@@ -14023,7 +14492,8 @@
     "pages": "523-523",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-475",
@@ -14052,7 +14522,8 @@
     "pages": "524-524",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-476",
@@ -14085,7 +14556,8 @@
     "pages": "525-525",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-477",
@@ -14118,7 +14590,8 @@
     "pages": "526-526",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-478",
@@ -14155,7 +14628,8 @@
     "pages": "527-527",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-479",
@@ -14190,7 +14664,8 @@
     "pages": "528-528",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-480",
@@ -14224,7 +14699,8 @@
     "pages": "529-529",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-481",
@@ -14255,7 +14731,8 @@
     "pages": "530-530",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-482",
@@ -14284,7 +14761,8 @@
     "pages": "531-531",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-483",
@@ -14315,7 +14793,8 @@
     "pages": "532-532",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-484",
@@ -14348,7 +14827,8 @@
     "pages": "533-533",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-485",
@@ -14380,7 +14860,8 @@
     "pages": "534-534",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-486",
@@ -14413,7 +14894,8 @@
     "pages": "535-535",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-487",
@@ -14443,7 +14925,8 @@
     "pages": "536-536",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-488",
@@ -14476,7 +14959,8 @@
     "pages": "537-537",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-489",
@@ -14509,7 +14993,8 @@
     "pages": "538-538",
     "doc_type": "Discurso",
     "doc_date": "Viernes 25 de agosto",
-    "registro_num": 97
+    "registro_num": 97,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-490",
@@ -14538,7 +15023,8 @@
     "pages": "522-526",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 26 de agosto",
-    "registro_num": 98
+    "registro_num": 98,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-491",
@@ -14574,7 +15060,8 @@
     "pages": "527-527",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 26 de agosto",
-    "registro_num": 98
+    "registro_num": 98,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-492",
@@ -14609,7 +15096,8 @@
     "pages": "528-528",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 26 de agosto",
-    "registro_num": 98
+    "registro_num": 98,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-493",
@@ -14637,7 +15125,8 @@
     "pages": "529-529",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 26 de agosto",
-    "registro_num": 98
+    "registro_num": 98,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-494",
@@ -14664,7 +15153,8 @@
     "pages": "530-530",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 26 de agosto",
-    "registro_num": 98
+    "registro_num": 98,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-495",
@@ -14695,7 +15185,8 @@
     "pages": "527-531",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (1)",
-    "registro_num": 99
+    "registro_num": 99,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-496",
@@ -14724,7 +15215,8 @@
     "pages": "532-532",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (1)",
-    "registro_num": 99
+    "registro_num": 99,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-497",
@@ -14756,7 +15248,8 @@
     "pages": "533-533",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (1)",
-    "registro_num": 99
+    "registro_num": 99,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-498",
@@ -14790,7 +15283,8 @@
     "pages": "534-534",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (1)",
-    "registro_num": 99
+    "registro_num": 99,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-499",
@@ -14818,7 +15312,8 @@
     "pages": "535-535",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (1)",
-    "registro_num": 99
+    "registro_num": 99,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-500",
@@ -14848,7 +15343,8 @@
     "pages": "532-535",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (2)",
-    "registro_num": 100
+    "registro_num": 100,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-501",
@@ -14881,7 +15377,8 @@
     "pages": "536-536",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (2)",
-    "registro_num": 100
+    "registro_num": 100,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-502",
@@ -14915,7 +15412,8 @@
     "pages": "537-537",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (2)",
-    "registro_num": 100
+    "registro_num": 100,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-503",
@@ -14949,7 +15447,8 @@
     "pages": "538-538",
     "doc_type": "Discurso",
     "doc_date": "Domingo 27 de agosto (2)",
-    "registro_num": 100
+    "registro_num": 100,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-504",
@@ -14980,7 +15479,8 @@
     "pages": "536-537",
     "doc_type": "Discurso",
     "doc_date": "Martes 29 de agosto",
-    "registro_num": 101
+    "registro_num": 101,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-505",
@@ -15010,7 +15510,8 @@
     "pages": "538-538",
     "doc_type": "Discurso",
     "doc_date": "Martes 29 de agosto",
-    "registro_num": 101
+    "registro_num": 101,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-506",
@@ -15041,7 +15542,8 @@
     "pages": "538-541",
     "doc_type": "Discurso",
     "doc_date": "Jueves 31 de agosto",
-    "registro_num": 102
+    "registro_num": 102,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-507",
@@ -15069,7 +15571,8 @@
     "pages": "542-542",
     "doc_type": "Discurso",
     "doc_date": "Jueves 31 de agosto",
-    "registro_num": 102
+    "registro_num": 102,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-508",
@@ -15099,7 +15602,8 @@
     "pages": "543-543",
     "doc_type": "Discurso",
     "doc_date": "Jueves 31 de agosto",
-    "registro_num": 102
+    "registro_num": 102,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-509",
@@ -15131,7 +15635,8 @@
     "pages": "544-544",
     "doc_type": "Discurso",
     "doc_date": "Jueves 31 de agosto",
-    "registro_num": 102
+    "registro_num": 102,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-510",
@@ -15163,7 +15668,8 @@
     "pages": "542-544",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 2 de septiembre (1)",
-    "registro_num": 103
+    "registro_num": 103,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-511",
@@ -15193,7 +15699,8 @@
     "pages": "545-545",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 2 de septiembre (1)",
-    "registro_num": 103
+    "registro_num": 103,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-512",
@@ -15221,7 +15728,8 @@
     "pages": "546-546",
     "doc_type": "Crónica periodística",
     "doc_date": "Sábado 2 de septiembre (1)",
-    "registro_num": 103
+    "registro_num": 103,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-513",
@@ -15253,7 +15761,8 @@
     "pages": "545-548",
     "doc_type": "Discurso",
     "doc_date": "Sábado 2 de septiembre (3)",
-    "registro_num": 104
+    "registro_num": 104,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-514",
@@ -15284,7 +15793,8 @@
     "pages": "549-549",
     "doc_type": "Discurso",
     "doc_date": "Sábado 2 de septiembre (3)",
-    "registro_num": 104
+    "registro_num": 104,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-515",
@@ -15315,7 +15825,8 @@
     "pages": "550-550",
     "doc_type": "Discurso",
     "doc_date": "Sábado 2 de septiembre (3)",
-    "registro_num": 104
+    "registro_num": 104,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-516",
@@ -15343,7 +15854,8 @@
     "pages": "551-551",
     "doc_type": "Discurso",
     "doc_date": "Sábado 2 de septiembre (3)",
-    "registro_num": 104
+    "registro_num": 104,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-517",
@@ -15374,7 +15886,8 @@
     "pages": "549-551",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (1)",
-    "registro_num": 105
+    "registro_num": 105,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-518",
@@ -15408,7 +15921,8 @@
     "pages": "552-552",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (1)",
-    "registro_num": 105
+    "registro_num": 105,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-519",
@@ -15436,7 +15950,8 @@
     "pages": "553-553",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (1)",
-    "registro_num": 105
+    "registro_num": 105,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-520",
@@ -15466,7 +15981,8 @@
     "pages": "552-565",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-521",
@@ -15497,7 +16013,8 @@
     "pages": "566-566",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-522",
@@ -15524,7 +16041,8 @@
     "pages": "567-567",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-523",
@@ -15554,7 +16072,8 @@
     "pages": "568-568",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-524",
@@ -15582,7 +16101,8 @@
     "pages": "569-569",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-525",
@@ -15611,7 +16131,8 @@
     "pages": "570-570",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-526",
@@ -15640,7 +16161,8 @@
     "pages": "571-571",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-527",
@@ -15668,7 +16190,8 @@
     "pages": "572-572",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-528",
@@ -15696,7 +16219,8 @@
     "pages": "573-573",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-529",
@@ -15729,7 +16253,8 @@
     "pages": "574-574",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-530",
@@ -15760,7 +16285,8 @@
     "pages": "575-575",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-531",
@@ -15794,7 +16320,8 @@
     "pages": "576-576",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-532",
@@ -15822,7 +16349,8 @@
     "pages": "577-577",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-533",
@@ -15851,7 +16379,8 @@
     "pages": "578-578",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 6 de septiembre (2)",
-    "registro_num": 106
+    "registro_num": 106,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-534",
@@ -15883,7 +16412,8 @@
     "pages": "566-569",
     "doc_type": "Discurso",
     "doc_date": "Viernes 8 de septiembre",
-    "registro_num": 107
+    "registro_num": 107,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-535",
@@ -15912,7 +16442,8 @@
     "pages": "570-570",
     "doc_type": "Discurso",
     "doc_date": "Viernes 8 de septiembre",
-    "registro_num": 107
+    "registro_num": 107,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-536",
@@ -15944,7 +16475,8 @@
     "pages": "571-571",
     "doc_type": "Discurso",
     "doc_date": "Viernes 8 de septiembre",
-    "registro_num": 107
+    "registro_num": 107,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-537",
@@ -15977,7 +16509,8 @@
     "pages": "572-572",
     "doc_type": "Discurso",
     "doc_date": "Viernes 8 de septiembre",
-    "registro_num": 107
+    "registro_num": 107,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-538",
@@ -16009,7 +16542,8 @@
     "pages": "570-574",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de septiembre",
-    "registro_num": 108
+    "registro_num": 108,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-539",
@@ -16040,7 +16574,8 @@
     "pages": "575-575",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de septiembre",
-    "registro_num": 108
+    "registro_num": 108,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-540",
@@ -16073,7 +16608,8 @@
     "pages": "576-576",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de septiembre",
-    "registro_num": 108
+    "registro_num": 108,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-541",
@@ -16103,7 +16639,8 @@
     "pages": "577-577",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de septiembre",
-    "registro_num": 108
+    "registro_num": 108,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-542",
@@ -16131,7 +16668,8 @@
     "pages": "578-578",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de septiembre",
-    "registro_num": 108
+    "registro_num": 108,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-543",
@@ -16160,7 +16698,8 @@
     "pages": "575-579",
     "doc_type": "Documento",
     "doc_date": "Lunes 11 de septiembre",
-    "registro_num": 109
+    "registro_num": 109,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-544",
@@ -16189,7 +16728,8 @@
     "pages": "580-580",
     "doc_type": "Documento",
     "doc_date": "Lunes 11 de septiembre",
-    "registro_num": 109
+    "registro_num": 109,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-545",
@@ -16217,7 +16757,8 @@
     "pages": "581-581",
     "doc_type": "Documento",
     "doc_date": "Lunes 11 de septiembre",
-    "registro_num": 109
+    "registro_num": 109,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-546",
@@ -16248,7 +16789,8 @@
     "pages": "582-582",
     "doc_type": "Documento",
     "doc_date": "Lunes 11 de septiembre",
-    "registro_num": 109
+    "registro_num": 109,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-547",
@@ -16275,7 +16817,8 @@
     "pages": "583-583",
     "doc_type": "Documento",
     "doc_date": "Lunes 11 de septiembre",
-    "registro_num": 109
+    "registro_num": 109,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-548",
@@ -16305,7 +16848,8 @@
     "pages": "580-582",
     "doc_type": "Discurso",
     "doc_date": "Martes 12 de septiembre",
-    "registro_num": 110
+    "registro_num": 110,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-549",
@@ -16336,7 +16880,8 @@
     "pages": "583-583",
     "doc_type": "Discurso",
     "doc_date": "Martes 12 de septiembre",
-    "registro_num": 110
+    "registro_num": 110,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-550",
@@ -16365,7 +16910,8 @@
     "pages": "584-584",
     "doc_type": "Discurso",
     "doc_date": "Martes 12 de septiembre",
-    "registro_num": 110
+    "registro_num": 110,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-551",
@@ -16394,7 +16940,8 @@
     "pages": "583-584",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 13 de septiembre",
-    "registro_num": 111
+    "registro_num": 111,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-552",
@@ -16424,7 +16971,8 @@
     "pages": "585-588",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (1)",
-    "registro_num": 112
+    "registro_num": 112,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-553",
@@ -16454,7 +17002,8 @@
     "pages": "589-589",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (1)",
-    "registro_num": 112
+    "registro_num": 112,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-554",
@@ -16484,7 +17033,8 @@
     "pages": "590-590",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (1)",
-    "registro_num": 112
+    "registro_num": 112,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-556",
@@ -16515,7 +17065,8 @@
     "pages": "589-591",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (2)",
-    "registro_num": 113
+    "registro_num": 113,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-557",
@@ -16544,7 +17095,8 @@
     "pages": "592-592",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (2)",
-    "registro_num": 113
+    "registro_num": 113,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-558",
@@ -16575,7 +17127,8 @@
     "pages": "593-593",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (2)",
-    "registro_num": 113
+    "registro_num": 113,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-559",
@@ -16607,7 +17160,8 @@
     "pages": "592-594",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (3)",
-    "registro_num": 114
+    "registro_num": 114,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-560",
@@ -16639,7 +17193,8 @@
     "pages": "595-595",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (3)",
-    "registro_num": 114
+    "registro_num": 114,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-561",
@@ -16668,7 +17223,8 @@
     "pages": "596-596",
     "doc_type": "Discurso",
     "doc_date": "Jueves 21 de septiembre (3)",
-    "registro_num": 114
+    "registro_num": 114,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-562",
@@ -16699,7 +17255,8 @@
     "pages": "595-597",
     "doc_type": "Discurso",
     "doc_date": "Martes 26 de septiembre",
-    "registro_num": 115
+    "registro_num": 115,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-563",
@@ -16731,7 +17288,8 @@
     "pages": "598-598",
     "doc_type": "Discurso",
     "doc_date": "Martes 26 de septiembre",
-    "registro_num": 115
+    "registro_num": 115,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-565",
@@ -16762,7 +17320,8 @@
     "pages": "598-600",
     "doc_type": "Discurso",
     "doc_date": "Jueves 28 de septiembre",
-    "registro_num": 116
+    "registro_num": 116,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-566",
@@ -16792,7 +17351,8 @@
     "pages": "601-601",
     "doc_type": "Discurso",
     "doc_date": "Jueves 28 de septiembre",
-    "registro_num": 116
+    "registro_num": 116,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-567",
@@ -16823,7 +17383,8 @@
     "pages": "602-602",
     "doc_type": "Discurso",
     "doc_date": "Jueves 28 de septiembre",
-    "registro_num": 116
+    "registro_num": 116,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-568",
@@ -16855,7 +17416,8 @@
     "pages": "601-604",
     "doc_type": "Discurso",
     "doc_date": "Martes 3 de octubre",
-    "registro_num": 117
+    "registro_num": 117,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-569",
@@ -16887,7 +17449,8 @@
     "pages": "605-605",
     "doc_type": "Discurso",
     "doc_date": "Martes 3 de octubre",
-    "registro_num": 117
+    "registro_num": 117,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-570",
@@ -16919,7 +17482,8 @@
     "pages": "606-606",
     "doc_type": "Discurso",
     "doc_date": "Martes 3 de octubre",
-    "registro_num": 117
+    "registro_num": 117,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-571",
@@ -16950,7 +17514,8 @@
     "pages": "607-607",
     "doc_type": "Discurso",
     "doc_date": "Martes 3 de octubre",
-    "registro_num": 117
+    "registro_num": 117,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-572",
@@ -16981,7 +17546,8 @@
     "pages": "605-612",
     "doc_type": "Discurso",
     "doc_date": "Jueves 5 de octubre",
-    "registro_num": 118
+    "registro_num": 118,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-573",
@@ -17011,7 +17577,8 @@
     "pages": "613-613",
     "doc_type": "Discurso",
     "doc_date": "Jueves 5 de octubre",
-    "registro_num": 118
+    "registro_num": 118,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-574",
@@ -17041,7 +17608,8 @@
     "pages": "614-614",
     "doc_type": "Discurso",
     "doc_date": "Jueves 5 de octubre",
-    "registro_num": 118
+    "registro_num": 118,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-575",
@@ -17070,7 +17638,8 @@
     "pages": "615-615",
     "doc_type": "Discurso",
     "doc_date": "Jueves 5 de octubre",
-    "registro_num": 118
+    "registro_num": 118,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-576",
@@ -17100,7 +17669,8 @@
     "pages": "616-616",
     "doc_type": "Discurso",
     "doc_date": "Jueves 5 de octubre",
-    "registro_num": 118
+    "registro_num": 118,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-577",
@@ -17130,7 +17700,8 @@
     "pages": "617-617",
     "doc_type": "Discurso",
     "doc_date": "Jueves 5 de octubre",
-    "registro_num": 118
+    "registro_num": 118,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-578",
@@ -17158,7 +17729,8 @@
     "pages": "618-618",
     "doc_type": "Discurso",
     "doc_date": "Jueves 5 de octubre",
-    "registro_num": 118
+    "registro_num": 118,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-580",
@@ -17191,7 +17763,8 @@
     "pages": "613-617",
     "doc_type": "Discurso",
     "doc_date": "Viernes 6 de octubre",
-    "registro_num": 119
+    "registro_num": 119,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-581",
@@ -17224,7 +17797,8 @@
     "pages": "618-618",
     "doc_type": "Discurso",
     "doc_date": "Viernes 6 de octubre",
-    "registro_num": 119
+    "registro_num": 119,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-582",
@@ -17255,7 +17829,8 @@
     "pages": "619-619",
     "doc_type": "Discurso",
     "doc_date": "Viernes 6 de octubre",
-    "registro_num": 119
+    "registro_num": 119,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-583",
@@ -17287,7 +17862,8 @@
     "pages": "620-620",
     "doc_type": "Discurso",
     "doc_date": "Viernes 6 de octubre",
-    "registro_num": 119
+    "registro_num": 119,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-585",
@@ -17318,7 +17894,8 @@
     "pages": "618-619",
     "doc_type": "Discurso",
     "doc_date": "Lunes 9 de octubre",
-    "registro_num": 120
+    "registro_num": 120,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-586",
@@ -17348,7 +17925,8 @@
     "pages": "620-620",
     "doc_type": "Discurso",
     "doc_date": "Lunes 9 de octubre",
-    "registro_num": 120
+    "registro_num": 120,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-587",
@@ -17381,7 +17959,8 @@
     "pages": "620-624",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 11 de octubre",
-    "registro_num": 121
+    "registro_num": 121,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-588",
@@ -17416,7 +17995,8 @@
     "pages": "625-625",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 11 de octubre",
-    "registro_num": 121
+    "registro_num": 121,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-589",
@@ -17446,7 +18026,8 @@
     "pages": "626-626",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 11 de octubre",
-    "registro_num": 121
+    "registro_num": 121,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-590",
@@ -17478,7 +18059,8 @@
     "pages": "627-627",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 11 de octubre",
-    "registro_num": 121
+    "registro_num": 121,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-591",
@@ -17506,7 +18088,8 @@
     "pages": "628-628",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 11 de octubre",
-    "registro_num": 121
+    "registro_num": 121,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-592",
@@ -17533,7 +18116,8 @@
     "pages": "625-626",
     "doc_type": "Discurso",
     "doc_date": "Sábado 14 de octubre",
-    "registro_num": 122
+    "registro_num": 122,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-593",
@@ -17562,7 +18146,8 @@
     "pages": "627-627",
     "doc_type": "Discurso",
     "doc_date": "Sábado 14 de octubre",
-    "registro_num": 122
+    "registro_num": 122,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-594",
@@ -17591,7 +18176,8 @@
     "pages": "627-634",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (1)",
-    "registro_num": 123
+    "registro_num": 123,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-595",
@@ -17620,7 +18206,8 @@
     "pages": "635-635",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (1)",
-    "registro_num": 123
+    "registro_num": 123,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-596",
@@ -17653,7 +18240,8 @@
     "pages": "636-636",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (1)",
-    "registro_num": 123
+    "registro_num": 123,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-597",
@@ -17689,7 +18277,8 @@
     "pages": "637-637",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (1)",
-    "registro_num": 123
+    "registro_num": 123,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-598",
@@ -17723,7 +18312,8 @@
     "pages": "638-638",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (1)",
-    "registro_num": 123
+    "registro_num": 123,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-599",
@@ -17758,7 +18348,8 @@
     "pages": "639-639",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (1)",
-    "registro_num": 123
+    "registro_num": 123,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-600",
@@ -17789,7 +18380,8 @@
     "pages": "640-640",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (1)",
-    "registro_num": 123
+    "registro_num": 123,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-602",
@@ -17817,7 +18409,8 @@
     "pages": "635-639",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (2)",
-    "registro_num": 124
+    "registro_num": 124,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-603",
@@ -17844,7 +18437,8 @@
     "pages": "640-640",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (2)",
-    "registro_num": 124
+    "registro_num": 124,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-604",
@@ -17873,7 +18467,8 @@
     "pages": "641-641",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (2)",
-    "registro_num": 124
+    "registro_num": 124,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-605",
@@ -17904,7 +18499,8 @@
     "pages": "642-642",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (2)",
-    "registro_num": 124
+    "registro_num": 124,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-606",
@@ -17931,7 +18527,8 @@
     "pages": "643-643",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (2)",
-    "registro_num": 124
+    "registro_num": 124,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-607",
@@ -17962,7 +18559,8 @@
     "pages": "640-641",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (3)",
-    "registro_num": 125
+    "registro_num": 125,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-608",
@@ -17990,7 +18588,8 @@
     "pages": "642-642",
     "doc_type": "Discurso",
     "doc_date": "Domingo 15 de octubre (3)",
-    "registro_num": 125
+    "registro_num": 125,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-609",
@@ -18019,7 +18618,8 @@
     "pages": "642-644",
     "doc_type": "Discurso",
     "doc_date": "Viernes 20 de octubre (1)",
-    "registro_num": 126
+    "registro_num": 126,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-610",
@@ -18050,7 +18650,8 @@
     "pages": "645-645",
     "doc_type": "Discurso",
     "doc_date": "Viernes 20 de octubre (1)",
-    "registro_num": 126
+    "registro_num": 126,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-611",
@@ -18079,7 +18680,8 @@
     "pages": "646-646",
     "doc_type": "Discurso",
     "doc_date": "Viernes 20 de octubre (1)",
-    "registro_num": 126
+    "registro_num": 126,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-612",
@@ -18109,7 +18711,8 @@
     "pages": "645-648",
     "doc_type": "Discurso",
     "doc_date": "Viernes 20 de octubre (2)",
-    "registro_num": 127
+    "registro_num": 127,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-613",
@@ -18142,7 +18745,8 @@
     "pages": "649-649",
     "doc_type": "Discurso",
     "doc_date": "Viernes 20 de octubre (2)",
-    "registro_num": 127
+    "registro_num": 127,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-614",
@@ -18175,7 +18779,8 @@
     "pages": "650-650",
     "doc_type": "Discurso",
     "doc_date": "Viernes 20 de octubre (2)",
-    "registro_num": 127
+    "registro_num": 127,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-615",
@@ -18205,7 +18810,8 @@
     "pages": "651-651",
     "doc_type": "Discurso",
     "doc_date": "Viernes 20 de octubre (2)",
-    "registro_num": 127
+    "registro_num": 127,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-616",
@@ -18234,7 +18840,8 @@
     "pages": "649-652",
     "doc_type": "Conferencia y comunicado de prensa",
     "doc_date": "Sábado 21 de octubre",
-    "registro_num": 128
+    "registro_num": 128,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-617",
@@ -18265,7 +18872,8 @@
     "pages": "653-653",
     "doc_type": "Conferencia y comunicado de prensa",
     "doc_date": "Sábado 21 de octubre",
-    "registro_num": 128
+    "registro_num": 128,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-618",
@@ -18301,7 +18909,8 @@
     "pages": "654-654",
     "doc_type": "Conferencia y comunicado de prensa",
     "doc_date": "Sábado 21 de octubre",
-    "registro_num": 128
+    "registro_num": 128,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-619",
@@ -18330,7 +18939,8 @@
     "pages": "655-655",
     "doc_type": "Conferencia y comunicado de prensa",
     "doc_date": "Sábado 21 de octubre",
-    "registro_num": 128
+    "registro_num": 128,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-620",
@@ -18359,7 +18969,8 @@
     "pages": "653-654",
     "doc_type": "Discurso",
     "doc_date": "Domingo 22 de octubre (1)",
-    "registro_num": 129
+    "registro_num": 129,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-621",
@@ -18388,7 +18999,8 @@
     "pages": "655-655",
     "doc_type": "Discurso",
     "doc_date": "Domingo 22 de octubre (1)",
-    "registro_num": 129
+    "registro_num": 129,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-622",
@@ -18421,7 +19033,8 @@
     "pages": "655-657",
     "doc_type": "Discurso",
     "doc_date": "Domingo 22 de octubre (2)",
-    "registro_num": 130
+    "registro_num": 130,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-623",
@@ -18452,7 +19065,8 @@
     "pages": "658-658",
     "doc_type": "Discurso",
     "doc_date": "Domingo 22 de octubre (2)",
-    "registro_num": 130
+    "registro_num": 130,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-624",
@@ -18481,7 +19095,8 @@
     "pages": "659-659",
     "doc_type": "Discurso",
     "doc_date": "Domingo 22 de octubre (2)",
-    "registro_num": 130
+    "registro_num": 130,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-625",
@@ -18512,7 +19127,8 @@
     "pages": "658-660",
     "doc_type": "Discurso",
     "doc_date": "Lunes 23 de octubre",
-    "registro_num": 131
+    "registro_num": 131,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-626",
@@ -18544,7 +19160,8 @@
     "pages": "661-661",
     "doc_type": "Discurso",
     "doc_date": "Lunes 23 de octubre",
-    "registro_num": 131
+    "registro_num": 131,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-627",
@@ -18574,7 +19191,8 @@
     "pages": "662-662",
     "doc_type": "Discurso",
     "doc_date": "Lunes 23 de octubre",
-    "registro_num": 131
+    "registro_num": 131,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-628",
@@ -18603,7 +19221,8 @@
     "pages": "661-662",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 25 de octubre",
-    "registro_num": 132
+    "registro_num": 132,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-629",
@@ -18633,7 +19252,8 @@
     "pages": "663-663",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 25 de octubre",
-    "registro_num": 132
+    "registro_num": 132,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-630",
@@ -18660,7 +19280,8 @@
     "pages": "663-674",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-631",
@@ -18690,7 +19311,8 @@
     "pages": "675-675",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-632",
@@ -18720,7 +19342,8 @@
     "pages": "676-676",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-633",
@@ -18748,7 +19371,8 @@
     "pages": "677-677",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-634",
@@ -18778,7 +19402,8 @@
     "pages": "678-678",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-635",
@@ -18807,7 +19432,8 @@
     "pages": "679-679",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-636",
@@ -18839,7 +19465,8 @@
     "pages": "680-680",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-637",
@@ -18869,7 +19496,8 @@
     "pages": "681-681",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-638",
@@ -18897,7 +19525,8 @@
     "pages": "682-682",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-639",
@@ -18926,7 +19555,8 @@
     "pages": "683-683",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-640",
@@ -18954,7 +19584,8 @@
     "pages": "684-684",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-641",
@@ -18982,7 +19613,8 @@
     "pages": "685-685",
     "doc_type": "Discurso",
     "doc_date": "Jueves 26 de octubre",
-    "registro_num": 133
+    "registro_num": 133,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-642",
@@ -19013,7 +19645,8 @@
     "pages": "675-677",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (1)",
-    "registro_num": 134
+    "registro_num": 134,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-643",
@@ -19043,7 +19676,8 @@
     "pages": "678-678",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (1)",
-    "registro_num": 134
+    "registro_num": 134,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-644",
@@ -19072,7 +19706,8 @@
     "pages": "679-679",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (1)",
-    "registro_num": 134
+    "registro_num": 134,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-645",
@@ -19107,7 +19742,8 @@
     "pages": "678-679",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (2)",
-    "registro_num": 135
+    "registro_num": 135,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-646",
@@ -19140,7 +19776,8 @@
     "pages": "680-680",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (2)",
-    "registro_num": 135
+    "registro_num": 135,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-647",
@@ -19168,7 +19805,8 @@
     "pages": "680-683",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (3)",
-    "registro_num": 136
+    "registro_num": 136,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-648",
@@ -19198,7 +19836,8 @@
     "pages": "684-684",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (3)",
-    "registro_num": 136
+    "registro_num": 136,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-649",
@@ -19227,7 +19866,8 @@
     "pages": "685-685",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (3)",
-    "registro_num": 136
+    "registro_num": 136,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-650",
@@ -19254,7 +19894,8 @@
     "pages": "686-686",
     "doc_type": "Discurso",
     "doc_date": "Sábado 28 de octubre (3)",
-    "registro_num": 136
+    "registro_num": 136,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-651",
@@ -19284,7 +19925,8 @@
     "pages": "684-687",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 30 de octubre",
-    "registro_num": 137
+    "registro_num": 137,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-652",
@@ -19317,7 +19959,8 @@
     "pages": "688-688",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 30 de octubre",
-    "registro_num": 137
+    "registro_num": 137,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-653",
@@ -19347,7 +19990,8 @@
     "pages": "689-689",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 30 de octubre",
-    "registro_num": 137
+    "registro_num": 137,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-654",
@@ -19375,7 +20019,8 @@
     "pages": "690-690",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 30 de octubre",
-    "registro_num": 137
+    "registro_num": 137,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-655",
@@ -19407,7 +20052,8 @@
     "pages": "688-690",
     "doc_type": "Discurso",
     "doc_date": "Jueves 2 de noviembre",
-    "registro_num": 138
+    "registro_num": 138,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-656",
@@ -19439,7 +20085,8 @@
     "pages": "691-691",
     "doc_type": "Discurso",
     "doc_date": "Jueves 2 de noviembre",
-    "registro_num": 138
+    "registro_num": 138,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-657",
@@ -19469,7 +20116,8 @@
     "pages": "692-692",
     "doc_type": "Discurso",
     "doc_date": "Jueves 2 de noviembre",
-    "registro_num": 138
+    "registro_num": 138,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-658",
@@ -19497,7 +20145,8 @@
     "pages": "691-693",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 6 de noviembre",
-    "registro_num": 139
+    "registro_num": 139,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-659",
@@ -19525,7 +20174,8 @@
     "pages": "694-694",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 6 de noviembre",
-    "registro_num": 139
+    "registro_num": 139,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-660",
@@ -19555,7 +20205,8 @@
     "pages": "695-695",
     "doc_type": "Mensaje radial",
     "doc_date": "Lunes 6 de noviembre",
-    "registro_num": 139
+    "registro_num": 139,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-661",
@@ -19587,7 +20238,8 @@
     "pages": "694-697",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 8 de noviembre",
-    "registro_num": 140
+    "registro_num": 140,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-662",
@@ -19620,7 +20272,8 @@
     "pages": "698-698",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 8 de noviembre",
-    "registro_num": 140
+    "registro_num": 140,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-663",
@@ -19653,7 +20306,8 @@
     "pages": "699-699",
     "doc_type": "Discurso",
     "doc_date": "Miércoles 8 de noviembre",
-    "registro_num": 140
+    "registro_num": 140,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-665",
@@ -19683,7 +20337,8 @@
     "pages": "698-701",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de noviembre",
-    "registro_num": 141
+    "registro_num": 141,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-666",
@@ -19716,7 +20371,8 @@
     "pages": "702-702",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de noviembre",
-    "registro_num": 141
+    "registro_num": 141,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-667",
@@ -19745,7 +20401,8 @@
     "pages": "703-703",
     "doc_type": "Discurso",
     "doc_date": "Jueves 9 de noviembre",
-    "registro_num": 141
+    "registro_num": 141,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-669",
@@ -19776,7 +20433,8 @@
     "pages": "702-704",
     "doc_type": "Discurso",
     "doc_date": "Viernes 10 de noviembre",
-    "registro_num": 142
+    "registro_num": 142,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-670",
@@ -19808,7 +20466,8 @@
     "pages": "705-705",
     "doc_type": "Discurso",
     "doc_date": "Viernes 10 de noviembre",
-    "registro_num": 142
+    "registro_num": 142,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-671",
@@ -19838,7 +20497,8 @@
     "pages": "706-706",
     "doc_type": "Discurso",
     "doc_date": "Viernes 10 de noviembre",
-    "registro_num": 142
+    "registro_num": 142,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-672",
@@ -19867,7 +20527,8 @@
     "pages": "705-721",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-673",
@@ -19895,7 +20556,8 @@
     "pages": "722-722",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-674",
@@ -19923,7 +20585,8 @@
     "pages": "723-723",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-675",
@@ -19951,7 +20614,8 @@
     "pages": "724-724",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-676",
@@ -19979,7 +20643,8 @@
     "pages": "725-725",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-677",
@@ -20009,7 +20674,8 @@
     "pages": "726-726",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-678",
@@ -20037,7 +20703,8 @@
     "pages": "727-727",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-679",
@@ -20064,7 +20731,8 @@
     "pages": "728-728",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-680",
@@ -20092,7 +20760,8 @@
     "pages": "729-729",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-681",
@@ -20119,7 +20788,8 @@
     "pages": "730-730",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-682",
@@ -20147,7 +20817,8 @@
     "pages": "731-731",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-683",
@@ -20177,7 +20848,8 @@
     "pages": "732-732",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-684",
@@ -20209,7 +20881,8 @@
     "pages": "733-733",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-685",
@@ -20240,7 +20913,8 @@
     "pages": "734-734",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-686",
@@ -20269,7 +20943,8 @@
     "pages": "735-735",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-687",
@@ -20301,7 +20976,8 @@
     "pages": "736-736",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-688",
@@ -20329,7 +21005,8 @@
     "pages": "737-737",
     "doc_type": "Comunicado de prensa oficial",
     "doc_date": "Viernes 17 de noviembre (1)",
-    "registro_num": 143
+    "registro_num": 143,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-689",
@@ -20361,7 +21038,8 @@
     "pages": "722-726",
     "doc_type": "Discurso",
     "doc_date": "Viernes 17 de noviembre (2)",
-    "registro_num": 144
+    "registro_num": 144,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-690",
@@ -20391,7 +21069,8 @@
     "pages": "727-727",
     "doc_type": "Discurso",
     "doc_date": "Viernes 17 de noviembre (2)",
-    "registro_num": 144
+    "registro_num": 144,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-691",
@@ -20420,7 +21099,8 @@
     "pages": "728-728",
     "doc_type": "Discurso",
     "doc_date": "Viernes 17 de noviembre (2)",
-    "registro_num": 144
+    "registro_num": 144,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-692",
@@ -20453,7 +21133,8 @@
     "pages": "729-729",
     "doc_type": "Discurso",
     "doc_date": "Viernes 17 de noviembre (2)",
-    "registro_num": 144
+    "registro_num": 144,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-693",
@@ -20480,7 +21161,8 @@
     "pages": "730-730",
     "doc_type": "Discurso",
     "doc_date": "Viernes 17 de noviembre (2)",
-    "registro_num": 144
+    "registro_num": 144,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-694",
@@ -20513,7 +21195,8 @@
     "pages": "727-729",
     "doc_type": "Discurso",
     "doc_date": "Viernes 24 de noviembre",
-    "registro_num": 145
+    "registro_num": 145,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-695",
@@ -20543,7 +21226,8 @@
     "pages": "730-730",
     "doc_type": "Discurso",
     "doc_date": "Viernes 24 de noviembre",
-    "registro_num": 145
+    "registro_num": 145,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-696",
@@ -20576,7 +21260,8 @@
     "pages": "731-731",
     "doc_type": "Discurso",
     "doc_date": "Viernes 24 de noviembre",
-    "registro_num": 145
+    "registro_num": 145,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-697",
@@ -20611,7 +21296,8 @@
     "pages": "730-738",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-698",
@@ -20644,7 +21330,8 @@
     "pages": "739-739",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-699",
@@ -20677,7 +21364,8 @@
     "pages": "740-740",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-700",
@@ -20712,7 +21400,8 @@
     "pages": "741-741",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-701",
@@ -20744,7 +21433,8 @@
     "pages": "742-742",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-702",
@@ -20776,7 +21466,8 @@
     "pages": "743-743",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-703",
@@ -20805,7 +21496,8 @@
     "pages": "744-744",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-704",
@@ -20834,7 +21526,8 @@
     "pages": "745-745",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-705",
@@ -20861,7 +21554,8 @@
     "pages": "746-746",
     "doc_type": "Discurso",
     "doc_date": "Domingo 26 de noviembre",
-    "registro_num": 146
+    "registro_num": 146,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-706",
@@ -20890,7 +21584,8 @@
     "pages": "739-743",
     "doc_type": "Discurso",
     "doc_date": "Jueves 30 de noviembre",
-    "registro_num": 147
+    "registro_num": 147,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-707",
@@ -20921,7 +21616,8 @@
     "pages": "744-744",
     "doc_type": "Discurso",
     "doc_date": "Jueves 30 de noviembre",
-    "registro_num": 147
+    "registro_num": 147,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-708",
@@ -20951,7 +21647,8 @@
     "pages": "745-745",
     "doc_type": "Discurso",
     "doc_date": "Jueves 30 de noviembre",
-    "registro_num": 147
+    "registro_num": 147,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-709",
@@ -20983,7 +21680,8 @@
     "pages": "746-746",
     "doc_type": "Discurso",
     "doc_date": "Jueves 30 de noviembre",
-    "registro_num": 147
+    "registro_num": 147,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-710",
@@ -21014,7 +21712,8 @@
     "pages": "747-747",
     "doc_type": "Discurso",
     "doc_date": "Jueves 30 de noviembre",
-    "registro_num": 147
+    "registro_num": 147,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-711",
@@ -21044,7 +21743,8 @@
     "pages": "744-751",
     "doc_type": "Discurso",
     "doc_date": "Lunes 4 de diciembre",
-    "registro_num": 148
+    "registro_num": 148,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-712",
@@ -21073,7 +21773,8 @@
     "pages": "752-752",
     "doc_type": "Discurso",
     "doc_date": "Lunes 4 de diciembre",
-    "registro_num": 148
+    "registro_num": 148,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-713",
@@ -21104,7 +21805,8 @@
     "pages": "753-753",
     "doc_type": "Discurso",
     "doc_date": "Lunes 4 de diciembre",
-    "registro_num": 148
+    "registro_num": 148,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-714",
@@ -21138,7 +21840,8 @@
     "pages": "754-754",
     "doc_type": "Discurso",
     "doc_date": "Lunes 4 de diciembre",
-    "registro_num": 148
+    "registro_num": 148,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-715",
@@ -21168,7 +21871,8 @@
     "pages": "755-755",
     "doc_type": "Discurso",
     "doc_date": "Lunes 4 de diciembre",
-    "registro_num": 148
+    "registro_num": 148,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-716",
@@ -21196,7 +21900,8 @@
     "pages": "756-756",
     "doc_type": "Discurso",
     "doc_date": "Lunes 4 de diciembre",
-    "registro_num": 148
+    "registro_num": 148,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-717",
@@ -21228,7 +21933,8 @@
     "pages": "757-757",
     "doc_type": "Discurso",
     "doc_date": "Lunes 4 de diciembre",
-    "registro_num": 148
+    "registro_num": 148,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-719",
@@ -21258,7 +21964,8 @@
     "pages": "752-755",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 6 de diciembre",
-    "registro_num": 149
+    "registro_num": 149,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-720",
@@ -21287,7 +21994,8 @@
     "pages": "756-756",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 6 de diciembre",
-    "registro_num": 149
+    "registro_num": 149,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-721",
@@ -21318,7 +22026,8 @@
     "pages": "757-757",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 6 de diciembre",
-    "registro_num": 149
+    "registro_num": 149,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-722",
@@ -21347,7 +22056,8 @@
     "pages": "758-758",
     "doc_type": "Mensaje radial",
     "doc_date": "Miércoles 6 de diciembre",
-    "registro_num": 149
+    "registro_num": 149,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-723",
@@ -21376,7 +22086,8 @@
     "pages": "756-758",
     "doc_type": "Mensaje radial",
     "doc_date": "Sábado 9 de diciembre (1)",
-    "registro_num": 150
+    "registro_num": 150,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-724",
@@ -21404,7 +22115,8 @@
     "pages": "759-759",
     "doc_type": "Mensaje radial",
     "doc_date": "Sábado 9 de diciembre (1)",
-    "registro_num": 150
+    "registro_num": 150,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-725",
@@ -21432,7 +22144,8 @@
     "pages": "760-760",
     "doc_type": "Mensaje radial",
     "doc_date": "Sábado 9 de diciembre (1)",
-    "registro_num": 150
+    "registro_num": 150,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-726",
@@ -21462,7 +22175,8 @@
     "pages": "759-761",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de diciembre (2)",
-    "registro_num": 151
+    "registro_num": 151,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-727",
@@ -21494,7 +22208,8 @@
     "pages": "762-762",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de diciembre (2)",
-    "registro_num": 151
+    "registro_num": 151,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-728",
@@ -21521,7 +22236,8 @@
     "pages": "763-763",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de diciembre (2)",
-    "registro_num": 151
+    "registro_num": 151,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-729",
@@ -21552,7 +22268,8 @@
     "pages": "762-764",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de diciembre (3)",
-    "registro_num": 152
+    "registro_num": 152,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-730",
@@ -21583,7 +22300,8 @@
     "pages": "765-765",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de diciembre (3)",
-    "registro_num": 152
+    "registro_num": 152,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-731",
@@ -21613,7 +22331,8 @@
     "pages": "766-766",
     "doc_type": "Discurso",
     "doc_date": "Sábado 9 de diciembre (3)",
-    "registro_num": 152
+    "registro_num": 152,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-732",
@@ -21643,7 +22362,8 @@
     "pages": "765-775",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-733",
@@ -21673,7 +22393,8 @@
     "pages": "776-776",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-734",
@@ -21700,7 +22421,8 @@
     "pages": "777-777",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-735",
@@ -21732,7 +22454,8 @@
     "pages": "778-778",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-736",
@@ -21762,7 +22485,8 @@
     "pages": "779-779",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-737",
@@ -21793,7 +22517,8 @@
     "pages": "780-780",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-738",
@@ -21821,7 +22546,8 @@
     "pages": "781-781",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-739",
@@ -21849,7 +22575,8 @@
     "pages": "782-782",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-740",
@@ -21880,7 +22607,8 @@
     "pages": "783-783",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-741",
@@ -21913,7 +22641,8 @@
     "pages": "784-784",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-742",
@@ -21942,7 +22671,8 @@
     "pages": "785-785",
     "doc_type": "Discurso",
     "doc_date": "Viernes 15 de diciembre",
-    "registro_num": 153
+    "registro_num": 153,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-743",
@@ -21974,7 +22704,8 @@
     "pages": "776-787",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-744",
@@ -22002,7 +22733,8 @@
     "pages": "788-788",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-745",
@@ -22033,7 +22765,8 @@
     "pages": "789-789",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-746",
@@ -22066,7 +22799,8 @@
     "pages": "790-790",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-747",
@@ -22097,7 +22831,8 @@
     "pages": "791-791",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-748",
@@ -22125,7 +22860,8 @@
     "pages": "792-792",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-749",
@@ -22155,7 +22891,8 @@
     "pages": "793-793",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-750",
@@ -22185,7 +22922,8 @@
     "pages": "794-794",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-751",
@@ -22215,7 +22953,8 @@
     "pages": "795-795",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-752",
@@ -22243,7 +22982,8 @@
     "pages": "796-796",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-753",
@@ -22275,7 +23015,8 @@
     "pages": "797-797",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-754",
@@ -22302,7 +23043,8 @@
     "pages": "798-798",
     "doc_type": "1",
     "doc_date": "Martes 26 de diciembre (1)",
-    "registro_num": 154
+    "registro_num": 154,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-755",
@@ -22329,7 +23071,8 @@
     "pages": "788-789",
     "doc_type": "Escrito",
     "doc_date": "Martes 26 de diciembre (2)",
-    "registro_num": 155
+    "registro_num": 155,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-756",
@@ -22360,7 +23103,8 @@
     "pages": "790-790",
     "doc_type": "Escrito",
     "doc_date": "Martes 26 de diciembre (2)",
-    "registro_num": 155
+    "registro_num": 155,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-757",
@@ -22388,7 +23132,8 @@
     "pages": "790-790",
     "doc_type": "Memorándum",
     "doc_date": "Sábado 30 de diciembre",
-    "registro_num": 156
+    "registro_num": 156,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-758",
@@ -22416,7 +23161,8 @@
     "pages": "791-828",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-759",
@@ -22445,7 +23191,8 @@
     "pages": "829-829",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-760",
@@ -22476,7 +23223,8 @@
     "pages": "830-830",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-761",
@@ -22506,7 +23254,8 @@
     "pages": "831-831",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-762",
@@ -22535,7 +23284,8 @@
     "pages": "832-832",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-763",
@@ -22565,7 +23315,8 @@
     "pages": "833-828",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-764",
@@ -22594,7 +23345,8 @@
     "pages": "829-829",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-765",
@@ -22623,7 +23375,8 @@
     "pages": "830-830",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-766",
@@ -22652,7 +23405,8 @@
     "pages": "831-831",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-767",
@@ -22680,7 +23434,8 @@
     "pages": "832-832",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-768",
@@ -22709,7 +23464,8 @@
     "pages": "833-833",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-769",
@@ -22741,7 +23497,8 @@
     "pages": "834-834",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-770",
@@ -22770,7 +23527,8 @@
     "pages": "835-835",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-771",
@@ -22799,7 +23557,8 @@
     "pages": "836-836",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-772",
@@ -22829,7 +23588,8 @@
     "pages": "837-837",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-773",
@@ -22867,7 +23627,8 @@
     "pages": "838-838",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-774",
@@ -22897,7 +23658,8 @@
     "pages": "839-839",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-775",
@@ -22925,7 +23687,8 @@
     "pages": "840-840",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-776",
@@ -22952,7 +23715,8 @@
     "pages": "841-841",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-777",
@@ -22981,7 +23745,8 @@
     "pages": "842-842",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-778",
@@ -23008,7 +23773,8 @@
     "pages": "843-843",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-779",
@@ -23037,7 +23803,8 @@
     "pages": "844-844",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-780",
@@ -23064,7 +23831,8 @@
     "pages": "845-845",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-781",
@@ -23094,7 +23862,8 @@
     "pages": "846-846",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-782",
@@ -23124,7 +23893,8 @@
     "pages": "847-847",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-783",
@@ -23153,7 +23923,8 @@
     "pages": "848-848",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-784",
@@ -23185,7 +23956,8 @@
     "pages": "849-849",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-785",
@@ -23217,7 +23989,8 @@
     "pages": "850-850",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-786",
@@ -23249,7 +24022,8 @@
     "pages": "851-851",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-787",
@@ -23278,7 +24052,8 @@
     "pages": "852-852",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   },
   {
     "id": "kb-peron-43-44-788",
@@ -23307,6 +24082,7 @@
     "pages": "853-828",
     "doc_type": "Mensaje radial",
     "doc_date": "Domingo 31 de diciembre",
-    "registro_num": 157
+    "registro_num": 157,
+    "tenant": "shared"
   }
 ]

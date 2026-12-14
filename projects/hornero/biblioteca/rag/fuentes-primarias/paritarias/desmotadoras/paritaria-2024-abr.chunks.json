@@ -30,7 +30,8 @@
     "vigencia": "vigente",
     "book_ref": "Acta desmotadores abril 2024",
     "chapter": "Libro completo",
-    "pages": "1-4"
+    "pages": "1-4",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-desmot-parit-2024abr-1",
@@ -53,7 +54,8 @@
     "vigencia": "vigente",
     "book_ref": "Acta desmotadores abril 2024",
     "chapter": "Libro completo",
-    "pages": "5-5"
+    "pages": "5-5",
+    "tenant": "aceiteros"
   },
   {
     "id": "kb-desmot-parit-2024abr-2",
@@ -82,6 +84,7 @@
     "vigencia": "vigente",
     "book_ref": "Acta desmotadores abril 2024",
     "chapter": "Libro completo",
-    "pages": "6-4"
+    "pages": "6-4",
+    "tenant": "aceiteros"
   }
 ]
