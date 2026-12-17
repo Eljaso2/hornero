@@ -1,220 +1,521 @@
 {
   "meta": {
-    "version": "1",
+    "version": "5",
     "tipo": "clipping-especial",
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-17",
     "frecuencia": "especial",
     "numero": 13,
-    "fuentes": [
-      "Página/12",
-      "InfoGremiales",
-      "La Nación",
-      "Ámbito Financiero",
-      "ALAL",
-      "Estudio O'Farrell",
-      "Tiempo Argentino",
-      "La Izquierda Diario",
-      "SAIJ"
-    ]
+    "descripcion": "Cronología de la reforma laboral del gobierno de Milei: DNU 70/2023, Ley Bases 27.742 y Ley de Modernización Laboral 27.802"
   },
   "noticias": [
     {
-      "id": "dossier-bases-2024-1",
-      "fecha": "2024-06-27",
+      "id": "dossier-reforma-027",
+      "fecha": "2026-12-01",
       "tags": [
-        "Ley-Bases",
-        "aprobación",
-        "Congreso",
-        "reforma-laboral",
-        "delegación-legislativa",
+        "Ley-27.802",
+        "FAL",
+        "vigencia",
+        "Decreto-1228",
         "posicion-institucional"
       ],
-      "emoji": "⚖️",
-      "titulo": "27/06/2024 — El Congreso convalida la reforma laboral que el movimiento obrero rechazó en las calles",
-      "bajada": "Tras meses de debate y modificaciones, la Cámara de Diputados aprueba la ley que delega amplias facultades al Poder Ejecutivo en materia económica, laboral y administrativa.",
-      "desarrollo": "El 27 de junio de 2024, el Congreso sancionó la Ley 27.742, conocida como Ley Bases, que declara la emergencia pública en materia administrativa, económica, financiera y energética por el plazo de un año, delegando al Poder Ejecutivo amplias facultades legislativas. La ley incorporó gran parte de las medidas laborales del DNU 70/2023 que habían sido cuestionadas judicialmente, pero con modificaciones: se eliminó la licitación obligatoria de obras sociales (reemplazada por un sistema de opción), se redujo el período de prueba extendido y se acotaron las facultades de despido en PYMEs. La votación fue ajustada y se realizó en un contexto de fuerte movilización social frente al Congreso. La CGT y las centrales sindicales rechazaron la ley por considerarla una ratificación de las medidas más regresivas del DNU 70/2023. Desde el sector empresarial, la UIA y las cámaras celebraron la aprobación como señal de certeza jurídica para la inversión.",
-      "fuente": "Página/12, La Nación, Ámbito Financiero",
+      "emoji": "📋",
+      "tipo_pieza": "informativa",
+      "titulo": "01/12/2026 — Entra en vigencia el régimen del Fondo de Asistencia Laboral",
+      "bajada": "Tras dos postergaciones, comenzó a regir el FAL creado por el Título II de la Ley 27.802 y reglamentado por el Decreto 408/2026.",
+      "desarrollo": "Tras dos postergaciones, comenzó a regir el régimen de Fondos de Asistencia Laboral creado por el Título II de la Ley 27.802 y reglamentado por el Decreto 408/2026. La segunda prórroga había sido dispuesta por el Decreto 1228/2026, que fijó el 1 de diciembre como nueva fecha de entrada en vigencia. El FAL establece un mecanismo de financiamiento de las obligaciones indemnizatorias patronales mediante contribuciones de los empleadores, sin sustituir el régimen indemnizatorio vigente.",
+      "fuente": "InfoLeg",
       "foto": "",
-      "fuente_url": "https://www.pagina12.com.ar"
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/decreto-1228-2026"
     },
     {
-      "id": "dossier-bases-2024-2",
-      "fecha": "2024-07-09",
+      "id": "dossier-reforma-020",
+      "fecha": "2026-11-05",
+      "tags": [
+        "Ley-27.802",
+        "Corte-Suprema",
+        "Cabana-Opanasiuk",
+        "artículo-55",
+        "actualización-créditos",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "analisis",
+      "titulo": "05/11/2026 — La Corte aplica el artículo 55 de la Ley 27.802 a juicios laborales en trámite: el fallo «Cabana Opanasiuk»",
+      "bajada": "En ocho causas, la Corte dejó sin efecto sentencias que habían declarado inconstitucionales las prohibiciones de indexación y aplicó el régimen de actualización de la nueva ley. No resolvió la constitucionalidad general de la reforma.",
+      "desarrollo": "En «Cabana Opanasiuk, Leonardo c/ UNIR S.A. y otros s/ despido» y otras siete causas conexas, la Corte Suprema dejó sin efecto las sentencias de la Sala II de la Cámara Nacional de Apelaciones del Trabajo que habían declarado inconstitucionales las leyes 23.928 y 25.561 en cuanto impedían la actualización monetaria de los créditos laborales. La Cámara había dispuesto la actualización mediante IPC más un interés del 3% anual. La Corte consideró que, tras la sanción de la Ley 27.802, correspondía aplicar el régimen sobreviniente del artículo 55 a los juicios en trámite que no contaran con sentencia definitiva firme. Por eso declaró inoficioso pronunciarse sobre la constitucionalidad de las prohibiciones de indexación y devolvió las actuaciones para que se dictaran nuevos pronunciamientos conforme a la nueva legislación. El artículo 55 establece, para esos procesos, un mecanismo de actualización basado en la tasa pasiva del Banco Central, con un techo equivalente al capital actualizado por IPC más un 3% anual y un piso del 67% de ese resultado. La importancia del fallo es doble: la Corte reconoce la aplicación de la ley nueva a procesos judiciales que ya estaban en trámite, siempre que no tengan sentencia definitiva firme; y le da eficacia judicial concreta a una disposición de la reforma laboral, aunque no resuelve la constitucionalidad general de la Ley 27.802.",
+      "fuente": "Microjuris, Errepar",
+      "foto": "",
+      "fuente_url": "https://www.microjuris.com/"
+    },
+    {
+      "id": "dossier-reforma-023",
+      "fecha": "2026-10-20",
+      "tags": [
+        "Ley-27.802",
+        "FAL",
+        "reglamentación",
+        "prórroga",
+        "Decreto-1228",
+        "posicion-institucional"
+      ],
+      "emoji": "📋",
+      "tipo_pieza": "informativa",
+      "titulo": "20/10/2026 — Segunda prórroga del Fondo de Asistencia Laboral: la entrada en vigencia se posterga al 1 de diciembre",
+      "bajada": "El Decreto 1228/2026 postergó nuevamente la entrada en vigencia del FAL, originalmente prevista para el 1 de noviembre. Es la segunda prórroga desde su reglamentación en junio.",
+      "desarrollo": "El Decreto 408/2026 había reglamentado el Título II de la Ley 27.802, que crea el Fondo de Asistencia Laboral (FAL), y prorrogado su entrada en vigencia al 1 de noviembre de 2026. El Decreto 1228/2026, publicado el 20 de octubre, volvió a postergarla al 1 de diciembre de 2026. El régimen del FAL entró en vigencia el 1 de diciembre de 2026. El FAL es uno de los ejes centrales de la segunda reforma laboral: establece un fondo con aporte patronal (1% para grandes empresas, 2,5% para PYMEs) como mecanismo de financiamiento de las obligaciones indemnizatorias patronales. El régimen no modifica las obligaciones indemnizatorias previstas en la legislación laboral, y su implementación ha sido sucesivamente postergada.",
+      "fuente": "InfoLeg",
+      "foto": "",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/decreto-1228-2026"
+    },
+    {
+      "id": "dossier-reforma-009",
+      "fecha": "2026-09-09",
+      "tags": [
+        "DNU-70",
+        "Corte-Suprema",
+        "Casal",
+        "constitucionalidad",
+        "artículo-73",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "analisis",
+      "titulo": "09/09/2026 — Dictamen del procurador Casal: no había necesidad ni urgencia para el DNU 70, pero el artículo 73 sigue pendiente",
+      "bajada": "El dictamen no es vinculante. Propone declarar inoficioso el recurso sobre la mayoría de los artículos y confirmar la inconstitucionalidad del artículo 73 (consentimiento expreso para contribuciones solidarias). La Corte aún no resolvió.",
+      "desarrollo": "El procurador general Eduardo Casal dictaminó el 9 de septiembre de 2026 en la causa sobre el capítulo laboral del DNU 70/2023. Un dictamen del procurador no es una sentencia de la Corte Suprema: es una opinión jurídica no vinculante que antecede a la decisión del tribunal. El procurador general Eduardo Casal consideró que el debate se volvió abstracto para la mayoría de los artículos del Título IV (arts. 53 a 97) porque esas normas fueron incorporadas a la Ley Bases 27.742 (primera reforma laboral por vía legislativa, promulgada en julio de 2024) y a la Ley de Modernización Laboral 27.802 (segunda reforma, sancionada en febrero de 2026). El artículo 73 del DNU, que modificó el artículo 132, inciso c), de la LCT condicionando determinados descuentos de cuotas, aportes y contribuciones al consentimiento explícito del trabajador, había sido declarado inconstitucional por la Cámara Nacional del Trabajo en el amparo de la CGT. El procurador Casal propuso confirmar esa declaración. La constitucionalidad del artículo 73 continúa sometida a revisión de la Corte Suprema; la discusión pendiente se concentra particularmente en las contribuciones solidarias establecidas por convenios colectivos. El procurador general Eduardo Casal consideró que no existían las circunstancias excepcionales de necesidad y urgencia. La Cámara del Trabajo había declarado inconstitucional todo el Título IV sosteniendo que «no existían las circunstancias excepcionales» y que el Congreso estaba «convocado, en funciones». La Corte aún no resolvió el fondo.",
+      "fuente": "Infobae",
+      "foto": "",
+      "fuente_url": "https://www.infobae.com/judiciales/2026/10/04/la-corte-ya-puede-resolver-un-planteo-de-la-cgt-contra-el-dnu-702023-y-podria-fijar-un-criterio-sobre-la-necesidad-y-urgencia/"
+    },
+    {
+      "id": "dossier-reforma-001",
+      "fecha": "2026-07-08",
+      "tags": [
+        "Ley-27.802",
+        "CGT",
+        "cautelar",
+        "Cámara",
+        "fondo-constitucionalidad",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "08/07/2026 — La Sala IV rechaza la apelación de la CGT: la Ley 27.802 permanece en vigor mientras se resuelve el fondo",
+      "bajada": "La Sala IV rechazó suspender 81 artículos. No resolvió la constitucionalidad: una cautelar negativa no equivale a una declaración de constitucionalidad.",
+      "desarrollo": "La Sala IV de la Cámara Contencioso Administrativo Federal rechazó el pedido de la CGT de suspender 81 artículos de la Ley 27.802 de Modernización Laboral. Los jueces Rogelio Vincenti y Jorge Eduardo Morán firmaron el fallo. El tribunal sostuvo que «examinar el pedido de inconstitucionalidad para decidir una suspensión provisional significaría adelantar una decisión sobre el fondo del asunto». Para suspender una ley del Congreso, según el tribunal, «debe existir una verosimilitud calificada» y la CGT «no logra rebatir los fundamentos expuestos en la resolución apelada». El tribunal también señaló que «la razonable proximidad del dictado de la sentencia definitiva evidencia la falta de configuración del requisito de peligro en la demora». La CGT había argumentado que la aplicación inmediata de la ley causa «perjuicios graves e irreversibles». La Unión Industrial Argentina y la Sociedad Rural se opusieron a la apelación de la CGT. Al igual que los dos fallos anteriores, la Sala IV no resolvió la constitucionalidad de la ley: se limitó a mantener la vigencia provisional mientras se sustancia el juicio de fondo. Una decisión cautelar negativa no equivale a una declaración de constitucionalidad. La causa de fondo sobre la constitucionalidad sigue abierta ante el Juzgado Contencioso Administrativo Federal N°12.",
+      "fuente": "Infobae",
+      "foto": "",
+      "fuente_url": "https://www.infobae.com/politica/2026/07/08/la-justicia-rechazo-el-pedido-de-la-cgt-para-frenar-la-aplicacion-de-la-reforma-laboral-impulsada-por-el-gobierno/"
+    },
+    {
+      "id": "dossier-reforma-005",
+      "fecha": "2026-05-08",
+      "tags": [
+        "CGT",
+        "paro-general",
+        "Ley-27.802",
+        "Diputados",
+        "cuarto-paro",
+        "posicion-movimiento-obrero"
+      ],
+      "emoji": "✊",
+      "tipo_pieza": "denuncia-comunicado",
+      "titulo": "08/05/2026 — La jueza Marra Giménez deja sin efecto la cautelar de Ojeda; continúa pendiente el juicio sobre la constitucionalidad",
+      "bajada": "La jueza aclaró que no estaba anticipando opinión sobre la legitimación de la CGT ni sobre el fondo del litigio. La vigencia de los artículos había sido recuperada el 23 de abril por la Sala VIII.",
+      "desarrollo": "La CGT convocó un paro general para el 19 de febrero de 2026, el mismo día en que la Cámara de Diputados trató el proyecto de Ley de Modernización Laboral. El paro comenzó en las primeras horas de la mañana. Es el cuarto paro general contra el gobierno de Milei. Es un récord en la democracia argentina: ningún presidente desde 1983 enfrentó cuatro paros generales en tan poco tiempo. Según la CGT, el acatamiento fue del 90%; esta cifra proviene de la central obrera y no es una medición independiente. Diputados aprobó el proyecto ese mismo día con 135 votos a favor y 115 en contra.",
+      "fuente": "iProfesional, Página/12, Euronews, Infobae",
+      "foto": "",
+      "fuente_url": "https://www.iprofesional.com/politica/448465-comenzo-el-paro-general-de-la-cgt-contra-la-reforma-laboral-de-milei"
+    },
+    {
+      "id": "dossier-reforma-021",
+      "fecha": "2026-05-07",
+      "tags": [
+        "Ley-27.802",
+        "Corte-Suprema",
+        "per-saltum",
+        "artículo-257-bis",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "07/05/2026 — La Corte rechaza el per saltum del Gobierno: la causa sobre la Ley 27.802 sigue su trámite ordinario",
+      "bajada": "La Corte consideró que no se cumplían los requisitos del artículo 257 bis del CPCN. No declaró constitucional la reforma ni confirmó la cautelar: rechazó una vía procesal excepcional.",
+      "desarrollo": "La Corte Suprema rechazó el recurso extraordinario por salto de instancia (per saltum) presentado por el Estado nacional para que el máximo tribunal interviniera directamente en la controversia sobre la constitucionalidad de la Ley 27.802. La Corte consideró que no se cumplían los requisitos del artículo 257 bis del Código Procesal Civil y Comercial de la Nación para habilitar esa vía excepcional. Firmaron los jueces Horacio Rosatti, Ricardo Lorenzetti y Carlos Rosenkrantz. La precisión fundamental: la Corte no declaró constitucional la reforma ni confirmó la cautelar del juez Ojeda. Tampoco resolvió el fondo de la controversia. Rechazó una vía procesal excepcional y dejó que el litigio siguiera su trámite ordinario ante los tribunales inferiores.",
+      "fuente": "Errepar",
+      "foto": "",
+      "fuente_url": "https://www.errepar.com/"
+    },
+    {
+      "id": "dossier-reforma-025",
+      "fecha": "2026-04-23",
+      "tags": [
+        "Ley-27.802",
+        "Sala-VIII",
+        "cautelar",
+        "efecto-suspensivo",
+        "Ley-26.854",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "23/04/2026 — La Sala VIII otorga efecto suspensivo a la apelación del Estado: la cautelar de Ojeda queda provisoriamente sin efecto",
+      "bajada": "Los artículos suspendidos por la cautelar del 30 de marzo recuperan su exigibilidad mientras se tramita la apelación. La Sala VIII no revocó la cautelar ni resolvió el fondo.",
+      "desarrollo": "La Sala VIII de la Cámara Nacional de Apelaciones del Trabajo hizo lugar a la queja del Estado nacional y otorgó efecto suspensivo al recurso de apelación interpuesto contra la medida cautelar del juez Raúl Horacio Ojeda, que había suspendido la aplicación de 81 artículos de la Ley 27.802. El tribunal aplicó el artículo 13, inciso 3, de la Ley 26.854, que establece, como regla, el efecto suspensivo de las apelaciones contra medidas cautelares que suspenden los efectos de una disposición legal. La decisión no revocó la cautelar ni resolvió la cuestión de fondo, pero dejó provisoriamente sin efecto su eficacia: los artículos alcanzados recuperaron su exigibilidad mientras se sustanciaba la apelación. Esto completa la secuencia judicial de la Ley 27.802: cautelar de Ojeda (30 de marzo) → efecto suspensivo de la apelación (23 de abril) → conflicto de competencia resuelto a favor del fuero contencioso administrativo (28 de abril) → la jueza Marra Giménez deja sin efecto la cautelar (8 de mayo) → la Sala IV ratifica la vigencia provisional de la reforma (8 de julio).",
+      "fuente": "Ignacio Online",
+      "foto": "",
+      "fuente_url": "https://ignacioonline.com.ar/"
+    },
+    {
+      "id": "dossier-reforma-003",
+      "fecha": "2026-03-30",
+      "tags": [
+        "Ley-27.802",
+        "Ojeda",
+        "cautelar",
+        "82-artículos",
+        "CGT",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "30/03/2026 — El juez Ojeda suspende 81 artículos de la reforma laboral: «Podrían producir perjuicios inmediatos e irreparables»",
+      "bajada": "El juez laboral suspende cautelarmente más de un tercio de la Ley 27.802, incluyendo el fondo de cese, la ultraactividad de convenios y el traspaso de la justicia laboral.",
+      "desarrollo": "El juez Raúl Horacio Ojeda del Juzgado Nacional del Trabajo N°63 (fuero laboral) dictó una cautelar que suspendió 81 artículos de la Ley 27.802, de un total de 218. El juez sostuvo que la aplicación de esos artículos «podría producir perjuicios inmediatos e irreparables» y que «en esta etapa corresponde emitir una prudente consideración que permita adoptar una decisión provisoria, para aguardar con paz social hasta la sentencia definitiva». Sobre el Fondo de Asistencia Laboral (FAL), el juez preguntó: «¿Qué ocurriría si se pusiera en marcha el complejo entramado del F.A.L. y luego fuera declarado inconstitucional?». El co-titular de la CGT Cristian Jerónimo declaró: «Esta es una presentación que hizo la CGT y, como lo habíamos dicho cuando se aprobó la ley, íbamos a ir a la justicia». Jerónimo calificó la cautelar como «muy fuerte y contundente» y afirmó que «esta ley, tal cual como está redactada, tiene una redacción maliciosa y va en contra de la Constitución Nacional». Entre los artículos suspendidos figuran: la exclusión de trabajadores de plataformas, la eliminación del principio in dubio pro operario, limitaciones a la responsabilidad solidaria, la exclusión del aguinaldo del cálculo indemnizatorio, la declaración de actividades esenciales limitando el derecho de huelga, la prioridad de convenios de ámbito menor, la restricción de la ultraactividad de convenios colectivos (la Ley 27.802 distingue: las cláusulas normativas continúan vigentes; las obligacionales, solo por acuerdo de partes) y la transferencia de la justicia nacional del trabajo a la Ciudad de Buenos Aires.",
+      "fuente": "Radiográfica",
+      "foto": "",
+      "fuente_url": "https://radiografica.org.ar/2026/03/30/la-justicia-puso-freno-a-la-reforma-laboral-con-una-cautelar-mientras-se-define-su-constitucionalidad/"
+    },
+    {
+      "id": "dossier-reforma-004",
+      "fecha": "2026-03-06",
+      "tags": [
+        "Ley-27.802",
+        "promulgación",
+        "CGT",
+        "amparo",
+        "fuero-laboral",
+        "posicion-movimiento-obrero"
+      ],
+      "emoji": "📄",
+      "tipo_pieza": "informativa",
+      "titulo": "06/03/2026 — Promulgación de la Ley 27.802: la CGT presenta amparo contra el traspaso de la justicia laboral",
+      "bajada": "El mismo día de la publicación en el Boletín Oficial, la CGT recurrió a la justicia para frenar los artículos que disuelven 30 juzgados laborales.",
+      "desarrollo": "La Ley 27.802 fue promulgada el 5 de marzo de 2026 mediante el decreto 137/2026 y publicada en el Boletín Oficial el 6 de marzo. El mismo día, la CGT presentó un amparo ante el Juzgado en lo Contencioso Administrativo Federal N°7, a cargo del juez Enrique Lavie Pico. La presentación fue firmada por los co-secretarios generales Jorge Sola, Octavio Arguello y Cristian Jerónimo. La CGT solicitó «el dictado de una medida cautelar de no innovar que suspenda de inmediato la operatividad de los artículos 90 y 91» de la ley y del acuerdo de transferencia firmado el 9 de febrero entre el Estado y la Ciudad de Buenos Aires. También pidió «se dicte sentencia declarando nulo el Acuerdo de Transferencia e inconstitucionales los arts. 90 y 91». Los artículos 90 y 91 disponen la transferencia de la justicia nacional del trabajo con asiento en la Ciudad de Buenos Aires. El artículo 90 aprueba el acuerdo de transferencia; el 91 encomienda la transferencia de recursos. El anexo prevé un proceso de transferencia y cierre progresivo, sujeto a condiciones y a la continuidad transitoria de la justicia nacional. El artículo 92 mantiene vigente la Ley 18.345 hasta que concluya el proceso. No se trata de una transferencia inmediata: el cierre de los órganos queda condicionado a la aprobación legislativa de la Ciudad y a la celebración del primer convenio específico de transferencia de recursos. La CGT argumentó que los hechos «constituyen una afrenta al orden constitucional, a la división de poderes y al deber estatal de proceder de acuerdo al derecho vigente». La CGT reservó el derecho a plantear el caso federal ante la Corte Suprema.",
+      "fuente": "Diario Época",
+      "foto": "",
+      "fuente_url": "https://www.diarioepoca.com/1375094-la-cgt-presento-un-amparo-contra-la-reforma-laboral"
+    },
+    {
+      "id": "dossier-reforma-006",
+      "fecha": "2026-02-27",
+      "tags": [
+        "Ley-27.802",
+        "Senado",
+        "sanción",
+        "Congreso",
+        "posicion-institucional"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "27/02/2026 — Sanción definitiva de la Ley 27.802: el Senado acepta el texto de Diputados por 42 votos contra 28",
+      "bajada": "La segunda gran reforma laboral del gobierno de Milei obtiene sanción definitiva. 218 artículos que modifican la LCT, la Ley de Empleo y la legislación sindical.",
+      "desarrollo": "El Senado aceptó las modificaciones introducidas por Diputados y sancionó definitivamente la Ley de Modernización Laboral. La votación final fue de 42 votos a favor, 28 en contra y 2 abstenciones. Diputados había aprobado el texto el 20 de febrero con 135 votos a favor y 115 en contra, eliminando el artículo 44 (recorte salarial por licencias médicas). El Senado había dado media sanción el 11 de febrero con 42 a favor y 30 en contra. La ley contiene 218 artículos. Entre las principales disposiciones figuran: el Fondo de Asistencia Laboral (FAL) con aporte patronal del 1% para grandes empresas y 2,5% para PYMEs, la indemnización topeada a 3 veces el salario promedio del convenio, la prioridad de los convenios de ámbito menor sobre los de actividad, la restricción de la ultraactividad de los convenios colectivos. La Ley 27.802 modificó el artículo 6 de la Ley 14.250. La reforma restringe la ultraactividad de los convenios colectivos: una vez vencidos, continúan vigentes las cláusulas que establecen condiciones y beneficios individuales directos para los trabajadores (normativas), hasta la entrada en vigencia de un nuevo convenio o un acuerdo de prórroga. En cambio, las cláusulas que establecen compromisos entre las organizaciones sindicales y empresariales (obligacionales) solo mantienen su vigencia por acuerdo de partes. ",
+      "fuente": "Amvelazquez",
+      "foto": "",
+      "fuente_url": "https://amvelazquez.com/reforma-laboral/"
+    },
+    {
+      "id": "dossier-reforma-010",
+      "fecha": "2026-02-19",
+      "tags": [
+        "Ley-Bases",
+        "27.742",
+        "promulgación",
+        "reforma-laboral",
+        "período-prueba",
+        "fondo-cese",
+        "posicion-institucional"
+      ],
+      "emoji": "📋",
+      "tipo_pieza": "informativa",
+      "titulo": "19/02/2026 — Cuarto paro general contra Milei, durante el debate de la reforma laboral en Diputados",
+      "bajada": "La primera gran reforma laboral de Milei se convierte en ley. 17 artículos (arts. 82 a 98) que modifican la LCT, alineados con los primeros puntos del DNU 70 declarado inconstitucional.",
+      "desarrollo": "El 8 de julio de 2024 se promulgó la Ley 27.742 mediante el decreto 592/2024. La versión final contiene 238 artículos y el capítulo laboral (Título V) se redujo a 17 artículos (arts. 82 a 98) tras la negociación con el bloque Hacemos Coalición Federal. Miguel Ángel Pichetto, titular del bloque Hacemos Coalición Federal, advirtió que el texto original de la UCR (60 artículos) «ameritaba un debate más profundo». La reforma se alinea con los primeros tres puntos del DNU 70/2023, declarado inconstitucional. Las principales disposiciones: el período de prueba se extiende a 6 meses (más de 100 trabajadores), 8 meses (6 a 100) y hasta 1 año (hasta 5); se crea el Fondo de Cese Laboral con aporte mensual de hasta el 8% de la remuneración, mediante convenio colectivo; se establece un régimen simplificado de registro para empresas de hasta 12 trabajadores inclusive (art. 82); el despido discriminatorio agrava la indemnización hasta un 50%. El Senado reincorporó el artículo 91 bis que tipifica la participación en bloqueos o tomas como causal de despido, eliminado en la sesión del 29 de abril en Diputados. Obras sociales, cuotas solidarias y sindicatos quedaron fuera del capítulo.",
+      "fuente": "Chequeado, Bloomberg Línea",
+      "foto": "",
+      "fuente_url": "https://chequeado.com/el-explicador/que-dice-la-ley-bases-sobre-la-reforma-laboral/"
+    },
+    {
+      "id": "dossier-reforma-007",
+      "fecha": "2026-02-11",
+      "tags": [
+        "Ley-27.802",
+        "Senado",
+        "media-sanción",
+        "posicion-institucional"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "11/02/2026 — El Senado da media sanción a la Ley de Modernización Laboral: 42 votos a favor, 30 en contra",
+      "bajada": "Primera votación legislativa de la segunda gran reforma laboral del gobierno. El proyecto avanza a Diputados.",
+      "desarrollo": "El Senado dio media sanción al proyecto de Ley de Modernización Laboral con 42 votos a favor y 30 en contra. El proyecto había sido enviado al Senado el 11 de diciembre de 2025. La ley contiene 218 artículos que constituyen la segunda gran ofensiva legislativa del gobierno contra el marco laboral, después de la Ley Bases 27.742. Entre los puntos más cuestionados: la creación del Fondo de Asistencia Laboral, la restricción de la ultraactividad de los convenios colectivos, la habilitación de convenios de empresa por sobre los de actividad, la exclusión de trabajadores de plataformas como dependientes y la transferencia de la justicia laboral a la Ciudad de Buenos Aires nacional. El proyecto pasó a Diputados.",
+      "fuente": "Amvelazquez",
+      "foto": "",
+      "fuente_url": "https://amvelazquez.com/reforma-laboral/"
+    },
+    {
+      "id": "dossier-reforma-008",
+      "fecha": "2025-12-11",
+      "tags": [
+        "Ley-27.802",
+        "Senado",
+        "proyecto",
+        "extraordinarias",
+        "posicion-institucional"
+      ],
+      "emoji": "📋",
+      "tipo_pieza": "informativa",
+      "titulo": "11/12/2025 — El Gobierno envía al Senado el proyecto de reforma laboral en sesiones extraordinarias",
+      "bajada": "Milei firmó el proyecto que ingresó al Senado pasadas las 10 de la mañana. El decreto 865/2025 había convocado a sesiones extraordinarias del 10 al 30 de diciembre.",
+      "desarrollo": "El 11 de diciembre de 2025, el proyecto de Ley de Modernización Laboral ingresó al Senado como parte de un paquete más amplio de reforma del Estado, pasadas las 10 de la mañana, tras ser firmado por el presidente Milei. El 9 de diciembre se había publicado el decreto 865/2025 que convocó a sesiones extraordinarias del 10 al 30 de diciembre,. El sitio Entre los puntos centrales del proyecto figuran: la creación del Fondo de Asistencia Laboral como mecanismo de financiamiento de las obligaciones indemnizatorias patronales. El régimen no modifica las obligaciones indemnizatorias previstas en la legislación laboral, la modificación del cálculo de las indemnizaciones, la extensión del período de prueba, la regulación de los trabajadores de plataformas y la transferencia de la justicia laboral a la Ciudad de Buenos Aires nacional. El proyecto constituye la continuación legislativa del capítulo laboral del DNU 70/2023, que fue declarado inconstitucional por la Cámara del Trabajo, y de los artículos laborales de la Ley Bases 27.742.",
+      "fuente": "Ámbito, iProfesional",
+      "foto": "",
+      "fuente_url": "https://www.ambito.com/politica/javier-milei-firmo-el-proyecto-reforma-laboral-que-enviara-al-congreso-n6222984"
+    },
+    {
+      "id": "dossier-reforma-019",
+      "fecha": "2025-04-10",
+      "tags": [
+        "CGT",
+        "paro-general",
+        "CTA",
+        "jubilados",
+        "paritarias",
+        "posicion-movimiento-obrero"
+      ],
+      "emoji": "✊",
+      "tipo_pieza": "denuncia-comunicado",
+      "titulo": "10/04/2025 — Tercer paro general contra Milei, con marcha de jubilados el día anterior",
+      "bajada": "La CGT y las dos CTA convocaron un plan de 36 horas: movilización al Congreso el 9 de abril y paro general de 24 horas el 10. Fue el tercer paro contra Milei, tras 334 días sin medidas nacionales.",
+      "desarrollo": "La CGT y las dos CTA (Autónoma y de los Trabajadores), con reuniones de coordinación entre las tres centrales, convocaron un plan de acción contra el gobierno de Javier Milei: una movilización al Congreso el 9 de abril y un paro general de 24 horas el 10 de abril. El 9 de abril, una movilización al Congreso reunió a sindicatos y organizaciones de jubilados. El 10 de abril se cumplió el paro general de 24 horas, el tercero desde la asunción de Milei —pasaron 334 días entre el segundo paro (9 de mayo de 2024) y este—. La medida expresó el rechazo a la política económica del Gobierno y reclamó la libertad de negociación paritaria y la homologación de los acuerdos salariales, un aumento de emergencia para jubilados, la actualización del bono previsional, la revisión de las asignaciones familiares, la reactivación de la obra pública y medidas de protección para la industria y la producción nacional. La CGT también vinculó la convocatoria con el repudio a la represión policial de la movilización de jubilados del 12 de marzo de 2025. El paro tuvo adhesión de numerosos gremios del transporte ferroviario, aéreo y de subterráneos, estatales, docentes, bancarios, industriales y de servicios. La UTA no adhirió al paro —justificó su decisión en la conciliación obligatoria vigente en el conflicto salarial del transporte automotor— y los colectivos funcionaron, lo que produjo un acatamiento desigual entre actividades y regiones. El Gobierno cuestionó la medida y anunció descuentos salariales para quienes no concurrieran a trabajar.",
+      "fuente": "EFE, Infobae",
+      "foto": "",
+      "fuente_url": "https://www.infobae.com/politica/2026/02/16/javier-milei-afrontara-su-cuarto-paro-general-de-la-cgt-desde-que-asumio-cual-es-el-record-en-democracia-que-registra/"
+    },
+    {
+      "id": "dossier-reforma-024",
+      "fecha": "2024-12-27",
+      "tags": [
+        "Corte-Suprema",
+        "Levinas",
+        "TSJ-CABA",
+        "traspaso-judicial",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "analisis",
+      "titulo": "27/12/2024 — Fallo «Levinas»: la Corte reconoce al TSJ de la Ciudad como tribunal superior para la justicia nacional",
+      "bajada": "Antecedente institucional del traspaso de la justicia laboral. La Ley 27.802 invoca este precedente en el acuerdo de transferencia.",
+      "desarrollo": "En «Ferrari, María Alicia c/ Levinas, Gabriel Isaías» (Fallos: 347:2286), la Corte Suprema reconoció al Tribunal Superior de Justicia de la Ciudad Autónoma de Buenos Aires como tribunal superior de la causa para los recursos extraordinarios en los procesos de la justicia nacional ordinaria con asiento en la Ciudad. No es un fallo sobre la reforma laboral en sentido estricto, pero es un antecedente institucional relevante para la discusión sobre el traspaso de la justicia nacional a la Ciudad de Buenos Aires. La Ley 27.802 invoca expresamente ese precedente en el acuerdo de transferencia incluido como anexo.",
+      "fuente": "SAIJ",
+      "foto": "",
+      "fuente_url": "https://www.saij.gob.ar/"
+    },
+    {
+      "id": "dossier-reforma-022",
+      "fecha": "2024-09-26",
+      "tags": [
+        "Ley-Bases",
+        "27.742",
+        "reglamentación",
+        "Decreto-847",
+        "posicion-institucional"
+      ],
+      "emoji": "📋",
+      "tipo_pieza": "informativa",
+      "titulo": "26/09/2024 — Decreto 847/2024: el Gobierno reglamenta la reforma laboral de la Ley Bases",
+      "bajada": "El decreto reglamentó el Título IV (promoción del empleo registrado) y el Título V (modernización laboral, arts. 82 a 98) de la Ley 27.742. Es el paso de la sanción legislativa a la implementación efectiva.",
+      "desarrollo": "El Decreto 847/2024 reglamentó el Título IV, relativo a la promoción del empleo registrado, y el Título V, referido a la modernización laboral, de la Ley 27.742. En particular, reglamentó los artículos 82 a 98: el régimen simplificado de registro para empresas de hasta 12 trabajadores, el período de prueba y sus ampliaciones por convenio colectivo, el Fondo de Cese Laboral y la tipificación de la participación activa en bloqueos o tomas como causal de despido. Este decreto marca el pasaje de la sanción legislativa a la implementación efectiva de la primera reforma laboral del gobierno.",
+      "fuente": "InfoLeg",
+      "foto": "",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/decreto-847-2024"
+    },
+    {
+      "id": "dossier-reforma-026",
+      "fecha": "2024-07-08",
+      "tags": [
+        "Ley-Bases",
+        "27.742",
+        "promulgación",
+        "reforma-laboral",
+        "período-de-prueba",
+        "fondo-cese",
+        "artículo-94",
+        "posicion-institucional"
+      ],
+      "emoji": "📋",
+      "tipo_pieza": "informativa",
+      "titulo": "08/07/2024 — Promulgación de la Ley Bases 27.742: 17 artículos de modernización laboral (arts. 82 a 98)",
+      "bajada": "La primera gran reforma laboral de Milei se convierte en ley. El capítulo laboral reproduce por vía legislativa los puntos del DNU 70 declarado inconstitucional.",
+      "desarrollo": "Se promulgó la Ley 27.742 («Ley Bases»), una norma de 238 artículos que establecía las bases de sostenimiento del modelo económico del gobierno, mediante decreto 592/2024. El Título V (artículos 82 a 98: 17 artículos) contiene la reforma laboral. La reforma reproduce por vía legislativa los puntos del capítulo laboral del DNU 70/2023, que había sido declarado inconstitucional por la Cámara del Trabajo. Las principales disposiciones: el período de prueba de seis meses como regla general, ampliable a ocho meses por convenio colectivo en empresas de entre 6 y 100 trabajadores, y hasta un año en empresas de hasta cinco trabajadores; el Fondo de Cese Laboral como mecanismo de financiamiento de las obligaciones indemnizatorias patronales, con aporte de hasta 8% vía convenio colectivo; el régimen simplificado de registro para empresas de hasta 12 trabajadores inclusive (art. 82); el despido discriminatorio agrava la indemnización hasta un 50%. El artículo 94 tipifica la participación activa en bloqueos o tomas como causal de despido, incorporando una modificación al artículo 242 de la LCT. Obras sociales, cuotas solidarias y sindicatos quedaron fuera del capítulo.",
+      "fuente": "Chequeado, InfoLeg",
+      "foto": "",
+      "fuente_url": "https://chequeado.com/el-explicador/que-dice-la-ley-bases-sobre-la-reforma-laboral/"
+    },
+    {
+      "id": "dossier-reforma-011",
+      "fecha": "2024-05-09",
       "tags": [
         "CGT",
         "paro-general",
         "Ley-Bases",
         "reforma-laboral",
-        "obras-sociales",
-        "movilización",
         "posicion-movimiento-obrero"
       ],
       "emoji": "✊",
-      "titulo": "09/07/2024 — Paro general del 9 de julio: la clase trabajadora paraliza el país contra la reforma",
-      "bajada": "El 9 de julio, la central obrera paraliza el país en rechazo a la reforma laboral, la licitación de obras sociales y el ajuste. Es el primer paro general del gobierno de Milei.",
-      "desarrollo": "La CGT convocó un paro general para el 9 de julio de 2024, fecha en que se promulgó la Ley Bases. La medida fue respaldada por las dos corrientes de la CGT (Hugo Moyano y Héctor Daer), la CTA de los Trabajadores y la CTA Autónoma, además de movimientos sociales y partidos opositores. Los puntos de rechazo centrales fueron: la reforma laboral que flexibiliza despidos y debilita la negociación colectiva, la possibility de licitación de obras sociales sindicales, la extensión del período de prueba, y la modificación del régimen de riesgos del trabajo. La CGT argumentó que la ley representaba el mayor retroceso laboral desde la dictadura, devolviendo a los trabajadores a condiciones del siglo XIX. El paro tuvo alta adhesión en los sectores industriales, estatales y de servicios, con marchas en todo el país. El gobierno minimizó el impacto y reafirmó su compromiso con las reformas.",
-      "fuente": "InfoGremiales, Página/12, Ámbito Financiero",
+      "tipo_pieza": "denuncia-comunicado",
+      "titulo": "09/05/2024 — Segundo paro general contra Milei, coincidiendo con el avance de la Ley Bases",
+      "bajada": "La CGT convocó un paro de 24 horas, el segundo en menos de cuatro meses. El anuncio se produjo el 11 de abril, cuando Diputados debatía el capítulo laboral de la Ley Bases.",
+      "desarrollo": "La CGT convocó un paro general de 24 horas para el 9 de mayo de 2024, el segundo contra el gobierno de Milei. La convocatoria se anunció el 11 de abril, durante el debate del capítulo laboral de la Ley Bases en Diputados. Los motivos del paro incluyeron el rechazo a la reforma laboral (ahora tramitada como capítulo de la Ley Bases, tras la inconstitucionalidad del DNU 70) y a las políticas de ajuste. Es el segundo paro general en menos de cuatro meses: el primero fue el 24 de enero. El paro se realizó en un contexto de avance legislativo: el 30 de abril, Diputados había aprobado el capítulo laboral de la Ley Bases con 140 votos a favor.",
+      "fuente": "El Economista, Chequeado",
       "foto": "",
-      "fuente_url": "https://www.infogremiales.com.ar"
+      "fuente_url": "https://chequeado.com/el-explicador/paro-general-del-9-de-mayo-en-vivo-todo-lo-que-tenes-que-saber-sobre-la-medida-de-fuerza-contra-la-gestion-de-javier-milei/"
     },
     {
-      "id": "dossier-bases-2024-3",
-      "fecha": "2024-07-01",
+      "id": "dossier-reforma-012",
+      "fecha": "2024-04-30",
       "tags": [
-        "UIA",
-        "empresarios",
         "Ley-Bases",
-        "certeza-jurídica",
-        "inversión",
-        "mirada-empresarial",
-        "posicion-empresarial"
-      ],
-      "emoji": "🏢",
-      "titulo": "01/07/2024 — Empresarios celebran la reforma que facilita despidos y debilita la negociación colectiva",
-      "bajada": "El sector empresarial recibe la ley con optimismo: destacan la simplificación registral, la reducción de multas laborales y la flexibilidad contractual para PYMEs.",
-      "desarrollo": "La Unión Industrial Argentina (UIA), la Cámara Argentina de Comercio y Servicios (CAC) y la Asociación Empresaria de Rosado celebraron la sanción de la Ley Bases como una señal de certeza jurídica necesaria para la inversión productiva. Desde la perspectiva empresarial, los puntos más valorados fueron: la simplificación del registro laboral (un sistema electrónico único), la derogación de multas por deficiente registración (que las empresas consideraban confiscatorias), la reducción de la multa del artículo 80 LCT por no entrega de certificados, la extensión del período de prueba a 8 meses para PYMEs, y la habilitación de convenios de empresa que puedan mejorar —o flexibilizar— condiciones respecto del convenio de actividad. El Estudio O'Farrell, vinculando a los mayores intereses empresariales del país, publicó un análisis detallado destacando que la reforma busca «simplificar procedimientos, promover la regularización del trabajo informal, reducir la litigiosidad y modernizar el marco normativo». Para las empresas, la Ley Bases corrige lo que consideraban un exceso regulatorio del derecho laboral argentino.",
-      "fuente": "Ámbito Financiero, La Nación, Estudio O'Farrell",
-      "foto": "",
-      "fuente_url": "https://www.estudio-ofarrell.com/reforma-laboral-introducida-por-ley-bases-n-27-742/"
-    },
-    {
-      "id": "dossier-bases-2024-4",
-      "fecha": "2024-06-20",
-      "tags": [
-        "obras-sociales",
-        "licitación",
-        "sindicatos",
-        "Ley-Bases",
-        "salud",
-        "modelo-sindical",
-        "posicion-movimiento-obrero"
-      ],
-      "emoji": "🏥",
-      "titulo": "20/06/2024 — La reforma busca destruir las obras sociales sindicales: la resistencia frenó la licitación",
-      "bajada": "El proyecto original de licitación obligatoria de obras sociales cayó por la resistencia sindical. La versión final establece un sistema de opción que igualmente preocupa al movimiento obrero.",
-      "desarrollo": "Uno de los puntos más conflictivos de la Ley Bases fue el régimen de obras sociales. El proyecto original del DNU 70/2023 establecía la licitación obligatoria de las obras sociales sindicales, permitiendo que las aseguradoras privadas compitan por la gestión de la salud de los trabajadores. La CGT y todas las corrientes sindicales se opusieron con dureza, argumentando que la licitación destruía un pilar del modelo sindical argentino y abría la puerta a la privatización de la salud obrera. Tras la resistencia, el texto final de la Ley Bases reemplazó la licitación obligatoria por un sistema de «opción» donde el trabajador puede elegir cambiar de obra social, pero con restricciones. Los sindicatos consideran que igualmente debilita la solvencia de las obras sociales al permitir la salida de afiliados con menor riesgo sanitario (lo que se conoce como «descreme»), dejando a las obras sociales sindicales con los afiliados de mayor costo. La Asociación Sindical de Profesionales de la Salud y la Federación de Sindicatos de Obras Sociales pidieron amparos contra esta disposición.",
-      "fuente": "InfoGremiales, Página/12, La Nación",
-      "foto": "",
-      "fuente_url": "https://www.infogremiales.com.ar"
-    },
-    {
-      "id": "dossier-bases-2024-5",
-      "fecha": "2024-08-15",
-      "tags": [
-        "Corte-Suprema",
-        "inconstitucionalidad",
-        "delegación-legislativa",
-        "amparos",
-        "Ley-Bases",
-        "posicion-judicial"
-      ],
-      "emoji": "🔨",
-      "titulo": "15/08/2024 — La Justicia declara inconstitucional la delegación legislativa que permitía reformar por decreto",
-      "bajada": "Múltiples amparos sindicales logran que la justicia declare inconstitucional la delegación amplia de facultades legislativas al Poder Ejecutivo. La ley queda significativamente recortada.",
-      "desarrollo": "A lo largo de 2024 y 2025, múltiples organizaciones presentaron amparos contra disposiciones de la Ley Bases. La Corte Suprema falló progresivamente a favor de la inconstitucionalidad de las porciones más amplias de delegación legislativa. El artículo 17, que delegaba facultades legislativas al PEN en materias económicas y laborales, fue declarado inconstitucional por exceder los límites de la delegación permitida por la Constitución (art. 76 CN). El artículo 24, que permitía al PEN reestructurar ministerios y organismos sin control congressional, también cayó. El decreto reglamentario 941/2024 fue parcialmente dejado sin efecto por exceder la delegación. Las disposiciones laborales específicas (período de prueba, despido en PYMEs, modificación de la LRT) no fueron declaradas inconstitucionales en sí mismas, pero las organizaciones sindicales mantienen recursos en trámite. El resultado es una ley significativamente recortada: el marco de emergencia y las reformas puntuales vigentes, pero sin la delegación amplia que permitía al PEN legislar por decreto en materia laboral.",
-      "fuente": "SAIJ, Centro de Información Judicial, Página/12",
-      "foto": "",
-      "fuente_url": "https://www.saij.gob.ar"
-    },
-    {
-      "id": "dossier-bases-2024-6",
-      "fecha": "2024-09-10",
-      "tags": [
-        "negociación-colectiva",
-        "convenio-empresa",
-        "ultraactividad",
-        "Ley-Bases",
-        "LCT",
-        "sindicatos",
-        "posicion-debate"
-      ],
-      "emoji": "📋",
-      "titulo": "10/09/2024 — La reforma habilita convenios de empresa para debilitar la negociación colectiva por actividad",
-      "bajada": "La Ley Bases habilita convenios de empresa que pueden modificar condiciones del convenio de actividad. Los sindicatos lo ven como un mecanismo de debilitamiento; las empresas como flexibilidad necesaria.",
-      "desarrollo": "Una de las disposiciones más debatidas de la Ley Bases es la que permite que los convenios colectivos de empresa prevalezcan sobre los convenios de actividad en ciertas condiciones. Hasta la reforma, el convenio de actividad era la norma base y el convenio de empresa solo podía mejorar condiciones. La Ley Bases invierte parcialmente esa lógica: permite que el convenio de empresa acuerde condiciones diferentes —no necesariamente mejores— en materia de jornada, remuneración, categorías y modalidades de contratación. Para los sindicatos, esto fragmenta la negociación colectiva y permite que las empresas individualicen las condiciones laborales, debilitando al sindicato como interlocutor. Para las empresas, es una herramienta de competitividad que permite adaptar las condiciones a la realidad productiva de cada empresa. El debate se inscribe en una tendencia regional: en Brasil, la reforma laboral de 2017 (Ley 13.467) estableció un principio similar con la prevalencia del negociado sobre el legislado. La ALAL (Asociación Latinoamericana de Abogados Laboralistas) alertó que estas reformas representan un retroceso del derecho del trabajo en toda la región.",
-      "fuente": "InfoGremiales, ALAL, La Nación",
-      "foto": "",
-      "fuente_url": "https://www.infogremiales.com.ar"
-    },
-    {
-      "id": "dossier-bases-2024-7",
-      "fecha": "2024-10-05",
-      "tags": [
-        "despido",
-        "PYMEs",
-        "indemnización",
-        "período-prueba",
-        "flexibilización",
-        "Ley-Bases",
-        "posicion-debate"
-      ],
-      "emoji": "📄",
-      "titulo": "05/10/2024 — Ocho meses sin protección: el período de prueba que precariza a los trabajadores",
-      "bajada": "Las PYMEs pueden despedir sin causa en los primeros 8 meses sin indemnización. Empresarios lo ven como incentivo para contratar; los laboralistas como precarización encubierta.",
-      "desarrollo": "La Ley Bases extendió el período de prueba de 3 a 8 meses para empresas de hasta 12 trabajadores, y de 3 a 6 meses para empresas de hasta 50 trabajadores. Durante ese período, el empleador puede despedir sin causa y sin obligación de pagar indemnización por antigüedad ni preaviso. Para las cámaras empresariales, esto reduce el riesgo de contratar y fomenta la formalización: un empleador que teme un juicio costoso por despido preferirá no contratar. Para los laboralistas y los sindicatos, es un mecanismo de precarización: un trabajador puede pasar 8 meses en una empresa, ser despedido sin causa ni indemnización, y empezar de cero en otra. Esto genera un ciclo de rotación laboral que imposibilita la acumulación de antigüedad y la estabilidad. El presidente de la ALAL, Matías Cremonte, calificó estas medidas como un retorno al siglo XIX, cuando los trabajadores no tenían ningún tipo de protección contra el despido arbitrario. El Estudio O'Farrell, por su parte, lo presentó como una modernización necesaria que elimina «incentivos a la litigiosidad».",
-      "fuente": "Tiempo Argentino, La Izquierda Diario, Estudio O'Farrell",
-      "foto": "",
-      "fuente_url": "https://www.estudio-ofarrell.com/reforma-laboral-introducida-por-ley-bases-n-27-742/"
-    },
-    {
-      "id": "dossier-bases-2024-8",
-      "fecha": "2025-01-20",
-      "tags": [
-        "DNU-70",
-        "Ley-Bases",
-        "relación",
-        "vigencia",
-        "derogación",
-        "artículos",
+        "Diputados",
+        "votación",
+        "reforma-laboral",
+        "UCR",
         "posicion-institucional"
       ],
-      "emoji": "🔄",
-      "titulo": "20/01/2025 — DNU 70 y Ley Bases: un mapa de lo que el proyecto empresarial logró y lo que la resistencia frenó",
-      "bajada": "La Ley Bases ratificó parte del DNU 70/2023 pero modificó o eliminó disposiciones clave. Un mapeo de la relación entre ambos textos muestra los vaivenes de la reforma laboral.",
-      "desarrollo": "La relación entre el DNU 70/2023 (diciembre 2023) y la Ley Bases 27.742 (junio-julio 2024) es compleja. El DNU 70 contenía más de 360 artículos que modificaban o derogaban numerosas leyes. Cuando la Corte Suprema validó el mecanismo general del DNU pero no cada artículo individualmente, el gobierno buscó convalidar las medidas más importantes a través de una ley del Congreso. La Ley Bases tomó los puntos centrales del DNU pero con modificaciones: (1) La licitación de obras sociales pasó de obligatoria a optativa; (2) El período de prueba se redujo respecto del DNU (que lo extendía a 1 año); (3) El régimen de despido en PYMEs se acotó; (4) La derogación de la ultraactividad de los convenios colectivos fue atenuada. A su vez, artículos enteros del DNU que no fueron incluidos en la Ley Bases quedaron sin efecto. El Senado rechazó el DNU 70, pero como la Cámara de Diputados no alcanzó la mayoría para el rechazo, el DNU se mantuvo vigente hasta que la Ley Bases lo reemplazó parcialmente. Los artículos del DNU que no fueron ratificados por la Ley Bases ni por el Congreso perdieron vigencia. El resultado es un mapa fragmentado donde conviven artículos del DNU vigentes, artículos de la Ley Bases vigentes, artículos del DNU derogados por la Ley Bases, y artículos de ambos declarados inconstitucionales por la justicia.",
-      "fuente": "SAIJ, InfoLeg, Centro de Implementación de Políticas Públicas para la Equidad y el Crecimiento (CIPPEC)",
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "30/04/2024 — Diputados aprueba el capítulo laboral de la Ley Bases: 140 a favor, 111 en contra, tras más de 20 horas de debate",
+      "bajada": "La UCR logra incluir la reforma laboral. El texto se reduce de 60 a 14 artículos (la versión definitiva tuvo 17) para conseguir los votos.",
+      "desarrollo": "Tras la declaración de inconstitucionalidad del capítulo laboral del DNU 70/2023 (notas 15 y 17), el Gobierno envió esas mismas reformas por la vía legislativa como parte de la llamada «Ley Bases» (originalmente conocida como «ley ómnibus», un proyecto que agrupaba cientos de reformas en un solo paquete legislativo). El capítulo de modernización laboral de esa ley reproducía los puntos centrales del Título IV del DNU ya declarado inconstitucional. Diputados aprobó ese capítulo con 140 votos a favor, 111 en contra y 1 abstención, tras más de 20 horas de debate. La votación se realizó por capítulos para evitar repetir el fracaso del primer intento en febrero, cuando el proyecto completo fue devuelto al Ejecutivo. La UCR incorporó la reforma laboral; el capítulo original contenía 60 artículos y se redujo a 14 tras la negociación con Miguel Ángel Pichetto, titular del bloque Hacemos Coalición Federal. Tres pilares: período de prueba extendido (6, 8 o 12 meses según tamaño de la empresa), fondo de cese laboral (aporte de hasta 8% vía convenio colectivo), régimen simplificado de registro para empresas de hasta 20 empleados. La indemnización por despido no incluye el aguinaldo ni otros pagos semestrales o anuales. Obras sociales, cuotas solidarias y sindicatos quedaron fuera del capítulo.",
+      "fuente": "Bloomberg Línea, Chequeado",
       "foto": "",
-      "fuente_url": "https://www.saij.gob.ar"
+      "fuente_url": "https://www.bloomberglinea.com/latinoamerica/argentina/diputados-aprobo-la-reforma-laboral-de-la-ley-de-bases-las-principales-modificaciones/"
     },
     {
-      "id": "dossier-bases-2024-9",
-      "fecha": "2024-11-02",
+      "id": "dossier-reforma-013",
+      "fecha": "2024-04-18",
       "tags": [
-        "Cremonte",
-        "ALAL",
-        "retroceso",
-        "derecho-huelga",
-        "movimiento-obrero",
-        "Latinoamérica",
+        "DNU-70",
+        "Cámara-del-Trabajo",
+        "inconstitucionalidad",
+        "APA",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "18/04/2024 — Segundo fallo: la Cámara vuelve a declarar inconstitucional el capítulo laboral del DNU",
+      "bajada": "En un amparo de la Asociación del Personal Aeronáutico, los jueces Cañal y Perugini ratifican que la reforma por decreto carece de necesidad y urgencia.",
+      "desarrollo": "La Asociación del Personal Aeronáutico (APA) presentó un amparo propio ante el Juzgado Nacional del Trabajo N°58, que declaró inconstitucional el capítulo laboral del DNU 70/2023 en primera instancia. El Gobierno apeló. La Cámara Nacional del Trabajo confirmó el fallo de primera instancia y declaró inconstitucional el capítulo laboral del DNU (la Cámara ya lo había declarado inconstitucional el 30 de enero en el amparo de la CGT). Los jueces Diana Cañal y Alejandro Perugini firmaron el fallo. Calificaron el capítulo como «una reforma laboral completa». Sostuvieron que «pretender socavar la legitimidad de que los Sindicatos reclamen por los derechos individuales» revela que «detrás de esta pretensión se escuda la de desangrar el poder del sindicato y del activismo sindical». Advirtieron que «este decreto puede provocar en la práctica, una vuelta de campana muy difícil de reconducir», llevando «de regreso al periodo de mayor sumisión histórica». Correspondía, afirmaron, «seguir los trámites normales de la formación de las leyes» en el Congreso. Es el segundo fallo de la Cámara contra el capítulo laboral del DNU, pero proviene de un amparo independiente del de la CGT.",
+      "fuente": "Diario de Cuyo",
+      "foto": "",
+      "fuente_url": "https://diariodecuyo.com.ar/argentina/Reves-para-el-Gobierno-la-Camara-Laboral-volvio-a-decretar-la-inconstitucionalidad-del-capitulo-laboral-del-DNU-20240418-0014.html"
+    },
+    {
+      "id": "dossier-reforma-014",
+      "fecha": "2024-03-14",
+      "tags": [
+        "DNU-70",
+        "Senado",
+        "rechazo",
+        "posicion-institucional"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "14/03/2024 — El Senado rechaza el DNU 70: 42 votos contra 25, pero la norma permanece en vigor por la ley 26.122",
+      "bajada": "La ley 26.122 exige que ambas cámaras rechacen el decreto. Con solo el Senado en contra, el DNU sigue en vigor.",
+      "desarrollo": "El Senado rechazó el DNU 70/2023 con 42 votos en contra, 25 a favor y 4 abstenciones. Una moción de LLA para postergar el debate fue rechazada por 41 a 30. Sin embargo, el DNU permanece en vigor porque la ley 26.122 exige que ambas cámaras lo rechacen. En Diputados, no había mayoría para el rechazo. El DNU contiene más de 300 artículos que «deroga 100 leyes y modifica otras 300». El capítulo laboral ya estaba suspendido por la Cámara del Trabajo. Un senador provincial citado por iProfesional dijo que «la clave va a estar en que el Ejecutivo acepte buscar entendimientos tanto con gobernadores como con el Congreso, en lugar de seguir con la confrontación». Tras la votación, Milei republicó en X críticas a los senadores opositores, y el Gobierno envió un nuevo proyecto de ley ómnibus —la «Ley Bases»—, un texto que agrupaba múltiples reformas en un solo paquete legislativo.",
+      "fuente": "iProfesional",
+      "foto": "",
+      "fuente_url": "https://www.iprofesional.com/politica/402072-cayo-el-dnu-de-javier-milei-en-senadores-los-proximos-pasos"
+    },
+    {
+      "id": "dossier-reforma-015",
+      "fecha": "2024-01-30",
+      "tags": [
+        "DNU-70",
+        "Cámara-del-Trabajo",
+        "inconstitucionalidad",
+        "Título-IV",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "30/01/2024 — La Cámara declara inconstitucional todo el capítulo laboral del DNU: «No se evidencia la necesidad ni la urgencia»",
+      "bajada": "La Sala de Feria declara inconstitucionales los 45 artículos del Título IV. El Congreso estaba en funciones y podía legislar.",
+      "desarrollo": "La Sala de Feria de la Cámara Nacional del Trabajo declaró inconstitucional todo el Título IV del DNU 70/2023 (artículos 53 a 97: 45 artículos), en la apelación del amparo de la CGT contra el fallo de la jueza Rodríguez Fernández del 24 de enero. Firmaron los jueces Manuel Diez Selva, Héctor Guisado y Mario Fera. La Cámara amplió el fallo de primera instancia, que había invalidado solo 6 artículos, y revocó la distinción entre derechos colectivos e individuales, caracterizándolos como «derechos de incidencia colectiva referentes a intereses individuales homogéneos». La Cámara sostuvo que «no se registraba impedimento para la reunión de las cámaras del Congreso», que estaba «convocado, en funciones, y con facultades para examinar el contenido de las reformas» desde el 27 de diciembre de 2023. El tribunal afirmó que «no se evidencia objetivamente la 'necesidad' de adoptar tan numerosas medidas» ni «urgencia para eludir la debida intervención del Poder Legislativo». La Cámara agregó que «el texto de la Constitución Nacional no habilita a elegir discrecionalmente entre la sanción de una ley o la imposición más rápida». El Gobierno apeló ante la Corte; la Cámara concedió el recurso con efecto devolutivo, manteniendo la suspensión.",
+      "fuente": "Infobae",
+      "foto": "",
+      "fuente_url": "https://www.infobae.com/judiciales/2024/01/30/la-camara-del-trabajo-resolvio-el-planteo-de-la-cgt-y-determino-que-la-reforma-laboral-es-inconstitucional/"
+    },
+    {
+      "id": "dossier-reforma-016",
+      "fecha": "2024-01-24",
+      "tags": [
+        "CGT",
+        "paro-general",
+        "DNU-70",
+        "Rodríguez-Fernández",
         "posicion-movimiento-obrero"
       ],
-      "emoji": "📢",
-      "titulo": "02/11/2024 — Cremonte (ALAL): «El mayor retroceso del derecho del trabajo desde la creación de la OIT»",
-      "bajada": "El presidente de la ALAL advierte que la reforma laboral argentina no es un caso aislado sino parte de una ofensiva continental contra los derechos de los trabajadores.",
-      "desarrollo": "Matías Cremonte, presidente de la Asociación Latinoamericana de Abogados Laboralistas (ALAL), ha sido una de las voces más firmes contra la reforma laboral del gobierno de Milei. En entrevistas con Tiempo Argentino y La Izquierda Diario, Cremonte argumentó que el DNU 70 y la Ley Bases representan el mayor retroceso del derecho del trabajo desde la creación de la OIT en 1919. Señaló que la Argentina no es un caso aislado: Brasil (reforma de 2017), Colombia, Ecuador y Perú aplicaron reformas similares de flexibilización, debilitamiento sindical y precarización contractual. Cremonte destacó que la reforma argentina se distingue por su profundidad y velocidad: en pocos meses, se derogaron normas construidas a lo largo de un siglo de luchas obreras. Sobre el derecho de huelga, advirtió que la reforma lo convierte en un derecho condicionado y restrictivo, cuando la OIT lo considera un derecho fundamental. La ALAL presentó documentos ante la OIT denunciando el incumplimiento de los convenios 87 y 98 ratificados por Argentina. Cremonte también cuestionó la narrativa empresarial de la «modernización»: «No es modernización, es regresión. La modernización del derecho del trabajo implica ampliar derechos, no reducirlos.»",
-      "fuente": "Tiempo Argentino, La Izquierda Diario, ALAL",
+      "emoji": "✊",
+      "tipo_pieza": "denuncia-comunicado",
+      "titulo": "24/01/2024 — Primer paro general contra Milei, durante el rechazo al DNU y la ley ómnibus",
+      "bajada": "El primer paro general se realizó a 45 días del asumir. El mismo día, la jueza Rodríguez Fernández declaró inválidos 6 artículos del DNU.",
+      "desarrollo": "El 24 de enero de 2024, la CGT convocó el primer paro general contra el gobierno de Milei, a 45 días de asumir. Fue un paro de 12 horas desde el mediodía, con marcha al Congreso. En rechazo al DNU y a la ley ómnibus (un proyecto que agrupaba cientos de reformas en un solo texto). El mismo día, en el amparo que la CGT había presentado ante la jueza Liliana Rodríguez Fernández, la magistrada declaró inválidos 6 artículos del DNU 70/2023 (arts. 73, 79, 86, 87, 88 y 97), vinculados al derecho colectivo: cuotas sindicales, negociación colectiva, validez de cláusulas convencionales, asambleas en el lugar de trabajo, bloqueos durante huelgas y servicios esenciales (50–75% del personal). Se trató del mismo amparo de la CGT cuyo recorrido judicial comenzó con la cautelar de la Cámara del 3 de enero. Rodríguez Fernández declaró inválidos solo los artículos que afectaban directamente los intereses de la CGT; los restantes, según la jueza, «corresponden al ámbito del derecho individual». Ambas partes apelaron: la CGT para que cayera todo el DNU, el Estado para defenderlo.",
+      "fuente": "Ámbito Financiero, Infobae",
       "foto": "",
-      "fuente_url": "https://www.laizquierdadiario.com"
+      "fuente_url": "https://www.ambito.com/masiva-marcha-al-congreso-rechazo-al-dnu-y-la-ley-omnibus-del-gobierno-n5929446"
     },
     {
-      "id": "dossier-bases-2024-10",
-      "fecha": "2024-12-10",
+      "id": "dossier-reforma-017",
+      "fecha": "2024-01-03",
       "tags": [
-        "empresas",
-        "litigiosidad",
-        "reducción-multas",
-        "certeza-jurídica",
-        "mirada-empresarial",
-        "Ley-Bases",
-        "posicion-empresarial"
+        "DNU-70",
+        "cautelar",
+        "Cámara-del-Trabajo",
+        "Sudera",
+        "García-Vior",
+        "posicion-judicial"
       ],
-      "emoji": "💼",
-      "titulo": "10/12/2024 — Empresarios celebran que haya menos juicios: la reforma eliminó el costo de incumplir",
-      "bajada": "Los estudios jurídicos empresariales destacan la reducción de la litigiosidad laboral como el mayor impacto de la reforma. Las cámaras celebran la derogación de multas por deficiente registración.",
-      "desarrollo": "Desde la perspectiva empresarial, la reforma laboral de la Ley Bases tuvo un impacto positivo medible en la reducción de la litigiosidad. Las multas por deficiente registración (art. 52 Ley 25.323), que las empresas consideraban confiscatorias y un incentivo al litigio, fueron derogadas. La multa del artículo 80 LCT por no entrega de certificados de trabajo se redujo significativamente. Los estudios jurídicos vinculados al sector empresarial reportan una disminución de las demandas laborales en los meses posteriores a la entrada en vigencia de la reforma. Para las empresas, esto representa un ahorro directo y un incentivo a la contratación formal. Sin embargo, desde el movimiento obrero se advierte que la reducción de la litigiosidad no equivale a reducción del conflicto: los trabajadores dejan de litigar no porque sus derechos estén mejor respetados, sino porque las herramientas jurídicas para defenderlos fueron debilitadas. La derogación de multas elimina el costo del incumplimiento empresarial, trasladando el peso de la irregularidad al trabajador que ya no tiene incentivo económico para reclamar. Esta tensión entre «menos juicios» y «menos derechos efectivos» es el núcleo del debate sobre la reforma.",
-      "fuente": "La Nación, Ámbito Financiero, Estudio O'Farrell",
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "03/01/2024 — Apenas publicado el DNU, la Cámara del Trabajo lo suspende: «No se evidencia la necesidad de adoptar tan numerosas medidas»",
+      "bajada": "Los jueces Sudera y García Vior suspenden cautelarmente el capítulo laboral del DNU. El recurso del Gobierno fue concedido con efecto devolutivo: la suspensión se mantuvo mientras se sustanció la apelación.",
+      "desarrollo": "El 27 de diciembre de 2023, la CGT presentó un amparo ante el Juzgado de Primera Instancia N°69 (juez Alejandro Ramonet). Ramonet reconoció la legitimación de la CGT pero rechazó la cautelar porque el DNU aún no estaba en vigor. La CGT apeló ante la Cámara Nacional del Trabajo. El 3 de enero de 2024, la Sala de Feria de la Cámara (jueces Pablo Sudera y Paula García Vior por mayoría) dictó la cautelar que suspendió el capítulo laboral del DNU. La jueza Dora González disintió. Los jueces sostuvieron que «no se evidenciaría objetivamente la 'necesidad' de adoptar tan numerosas medidas» ni que las razones alegadas constituyeran «urgencia para eludir la debida intervención del Poder Legislativo». El juez Pablo Sudera citó a Alberdi: «Lo peor del despotismo no es su dureza, sino su inconsecuencia, y solo la Constitución es inmutable» y afirmó que «las formas republicanas no son solo adornos, sino que constituyen la esencia misma del sistema». El propio DNU reconocía que el empleo formal estaba estancado desde hacía 12 años. Entre el 17 y el 18 de enero, la Sala concedió el recurso extraordinario del Gobierno con efecto devolutivo: la suspensión cautelar se mantuvo mientras se sustanció la apelación. Posteriormente, la Cámara amplió la declaración de inconstitucionalidad a todo el Título IV el 30 de enero (nota 21). Las disposiciones del Título IV fueron luego incorporadas a las leyes 27.742 y 27.802, y el dictamen del procurador Casal propuso declarar inoficioso el recurso sobre la mayoría de los artículos. Paralelamente, otros sindicatos presentaron amparos independientes ante otros juzgados (la Asociación Bancaria, la CTA, la Asociación del Personal Aeronáutico), que siguieron caminos judiciales propios y generaron fallos distintos sobre las mismas disposiciones del DNU.",
+      "fuente": "Class Actions Argentina, Palabras del Derecho",
       "foto": "",
-      "fuente_url": "https://www.lanacion.com.ar"
+      "fuente_url": "https://classactionsargentina.com/2024/01/05/tutela-colectiva-del-derecho-de-trabajadoras-y-sindicatos-la-camara-nacional-del-trabajo-suspendio-cautelarmente-los-cambios-del-dnu-70-2023-en-materia-laboral-no-hay-necesidad-que-justifique-la/"
+    },
+    {
+      "id": "dossier-reforma-018",
+      "fecha": "2023-12-20",
+      "tags": [
+        "DNU-70",
+        "Milei",
+        "reforma-laboral",
+        "decreto",
+        "Título-IV",
+        "posicion-institucional"
+      ],
+      "emoji": "📝",
+      "tipo_pieza": "informativa",
+      "titulo": "20/12/2023 — Milei firma el DNU 70/2023: 45 artículos de reforma laboral por decreto, sin debate en el Congreso",
+      "bajada": "El Título IV del DNU modifica la LCT, la Ley de Empleo y la legislación sindical. La CGT presenta amparo antes de que entre en vigencia.",
+      "desarrollo": "El 20 de diciembre de 2023, Javier Milei firmó el DNU 70/2023, un paquete de más de 300 artículos que derogaba unas 100 leyes y modificaba otras 300, abarcando desde la derogación de la ley de alquileres y la ley de góndolas hasta la transformación de empresas estatales. El Título IV (artículos 53 a 97: 45 artículos) contenía la reforma laboral, que modificaba la LCT, leyes especiales y la Ley de Asociaciones Profesionales. Fue publicado en el Boletín Oficial el 21 de diciembre y entró en vigencia el 29 de diciembre. Inmediatamente, la CGT y otros sindicatos presentaron amparos colectivos ante la justicia laboral.",
+      "fuente": "Chequeado",
+      "foto": "",
+      "fuente_url": "https://chequeado.com/el-explicador/el-dnu-de-javier-milei-que-modificaciones-fueron-suspendidas-por-la-justicia-y-cuales-estan-vigentes/"
     }
   ]
 }
