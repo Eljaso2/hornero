@@ -9,6 +9,42 @@
   },
   "noticias": [
     {
+      "id": "dossier-reforma-029",
+      "fecha": "2026-12-17",
+      "tags": [
+        "CGT",
+        "jornada-protesta",
+        "adhesión-sindical",
+        "movimiento-obrero"
+      ],
+      "emoji": "✊",
+      "tipo_pieza": "informativa",
+      "titulo": "17/12/2026 — Se amplía la adhesión sindical a la medida de fuerza del 21 de diciembre",
+      "bajada": "Camioneros, Bancaria, CATT, CSIRA, UOCRA y Sanidad se sumaron. La UTA y los gastronómicos, entre otros, no adhirieron.",
+      "desarrollo": "En los días previos a la jornada de protesta, distintos sindicatos y organizaciones sectoriales confirmaron su adhesión, entre ellos Camioneros, la Asociación Bancaria, la Confederación Argentina de Trabajadores del Transporte (CATT), la Confederación de Sindicatos Industriales de la República Argentina (CSIRA), UOCRA y Sanidad. La modalidad y el alcance efectivo de la interrupción de actividades quedaron sujetos a las decisiones de cada organización sindical. La UTA y los gastronómicos, entre otros gremios, no se sumaron a la convocatoria.",
+      "fuente": "Ámbito, El Economista",
+      "foto": "",
+      "fuente_url": "https://www.ambito.com/sindicales/amplia-adhesion-sindical-medida-fuerza-21-diciembre_20261217.html"
+    },
+    {
+      "id": "dossier-reforma-028",
+      "fecha": "2026-12-03",
+      "tags": [
+        "CGT",
+        "jornada-protesta",
+        "movimiento-obrero",
+        "Ley-27.802"
+      ],
+      "emoji": "✊",
+      "tipo_pieza": "informativa",
+      "titulo": "03/12/2026 — La CGT convoca a una jornada nacional de protesta para el 21 de diciembre",
+      "bajada": "Cese de actividades de cuatro horas y asambleas en los lugares de trabajo, sin movilización. No es un paro general de 24 horas.",
+      "desarrollo": "La conducción de la Confederación General del Trabajo resolvió convocar a una jornada nacional de protesta para el lunes 21 de diciembre, con ceses de actividades durante cuatro horas —en una franja horaria sugerida de 10 a 14— y asambleas en los lugares de trabajo, sin movilización. La decisión fue adoptada por el Consejo Directivo de la central en rechazo a las políticas económicas y laborales del Gobierno de Javier Milei. Entre los reclamos señalados por sus dirigentes se encuentran la pérdida del poder adquisitivo de los salarios, la situación de las negociaciones paritarias y el deterioro del empleo. La conducción descartó convocar a un paro general de 24 horas, alternativa que había sido planteada por dirigentes sindicales vinculados a Luis Barrionuevo. Es la primera medida de fuerza de alcance nacional de la CGT desde la aprobación de la Ley 27.802. ATE convocó para ese mismo 21 de diciembre a un paro nacional de 24 horas con movilización, en una convocatoria independiente de la CGT, con modalidad y alcance distintos.",
+      "fuente": "TN, Ámbito",
+      "foto": "",
+      "fuente_url": "https://www.tn.com.ar/sociedad/cgt-convoca-jornada-protesta-21-diciembre_20261203.html"
+    },
+    {
       "id": "dossier-reforma-027",
       "fecha": "2026-12-01",
       "tags": [
