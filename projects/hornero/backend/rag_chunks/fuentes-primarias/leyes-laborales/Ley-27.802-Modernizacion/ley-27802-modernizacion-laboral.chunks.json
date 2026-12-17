@@ -10,12 +10,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-2"
   },
   {
     "id": "ley-27802-modernizacion-art-2",
@@ -28,12 +30,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-4"
   },
   {
     "id": "ley-27802-modernizacion-art-3",
@@ -46,12 +50,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-9"
   },
   {
     "id": "ley-27802-modernizacion-art-4",
@@ -64,12 +70,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-11"
   },
   {
     "id": "ley-27802-modernizacion-art-5",
@@ -82,12 +90,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-11-bis"
   },
   {
     "id": "ley-27802-modernizacion-art-6",
@@ -100,12 +110,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-12"
   },
   {
     "id": "ley-27802-modernizacion-art-7",
@@ -118,12 +130,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-15"
   },
   {
     "id": "ley-27802-modernizacion-art-8",
@@ -136,12 +150,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-16"
   },
   {
     "id": "ley-27802-modernizacion-art-9",
@@ -154,12 +170,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-18"
   },
   {
     "id": "ley-27802-modernizacion-art-10",
@@ -172,12 +190,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-20"
   },
   {
     "id": "ley-27802-modernizacion-art-11",
@@ -190,12 +210,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-21"
   },
   {
     "id": "ley-27802-modernizacion-art-12",
@@ -208,12 +230,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-22"
   },
   {
     "id": "ley-27802-modernizacion-art-13",
@@ -226,12 +250,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-23"
   },
   {
     "id": "ley-27802-modernizacion-art-14",
@@ -244,12 +270,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-26"
   },
   {
     "id": "ley-27802-modernizacion-art-15",
@@ -262,12 +290,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-27"
   },
   {
     "id": "ley-27802-modernizacion-art-16",
@@ -280,12 +310,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-29"
   },
   {
     "id": "ley-27802-modernizacion-art-17",
@@ -298,12 +330,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-29-bis"
   },
   {
     "id": "ley-27802-modernizacion-art-18",
@@ -316,12 +350,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-30"
   },
   {
     "id": "ley-27802-modernizacion-art-19",
@@ -334,12 +370,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-31"
   },
   {
     "id": "ley-27802-modernizacion-art-20",
@@ -352,12 +390,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-52"
   },
   {
     "id": "ley-27802-modernizacion-art-21",
@@ -370,12 +410,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-53"
   },
   {
     "id": "ley-27802-modernizacion-art-22",
@@ -388,12 +430,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-55"
   },
   {
     "id": "ley-27802-modernizacion-art-23",
@@ -406,12 +450,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-66"
   },
   {
     "id": "ley-27802-modernizacion-art-24",
@@ -424,12 +470,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-68"
   },
   {
     "id": "ley-27802-modernizacion-art-25",
@@ -442,12 +490,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-80"
   },
   {
     "id": "ley-27802-modernizacion-art-26",
@@ -460,12 +510,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-Cap-VIII-derogado"
   },
   {
     "id": "ley-27802-modernizacion-art-27",
@@ -478,12 +530,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-92-ter"
   },
   {
     "id": "ley-27802-modernizacion-art-28",
@@ -496,12 +550,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-95"
   },
   {
     "id": "ley-27802-modernizacion-art-29",
@@ -514,12 +570,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-99"
   },
   {
     "id": "ley-27802-modernizacion-art-30",
@@ -532,12 +590,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-102"
   },
   {
     "id": "ley-27802-modernizacion-art-31",
@@ -550,12 +610,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-103-bis"
   },
   {
     "id": "ley-27802-modernizacion-art-32",
@@ -568,12 +630,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-104"
   },
   {
     "id": "ley-27802-modernizacion-art-33",
@@ -586,12 +650,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-104-bis"
   },
   {
     "id": "ley-27802-modernizacion-art-34",
@@ -604,12 +670,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-105"
   },
   {
     "id": "ley-27802-modernizacion-art-35",
@@ -622,12 +690,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-124"
   },
   {
     "id": "ley-27802-modernizacion-art-36",
@@ -640,12 +710,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-132"
   },
   {
     "id": "ley-27802-modernizacion-art-37",
@@ -658,12 +730,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-133"
   },
   {
     "id": "ley-27802-modernizacion-art-38",
@@ -676,12 +750,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-139"
   },
   {
     "id": "ley-27802-modernizacion-art-39",
@@ -694,12 +770,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-140"
   },
   {
     "id": "ley-27802-modernizacion-art-40",
@@ -712,12 +790,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-143"
   },
   {
     "id": "ley-27802-modernizacion-art-41",
@@ -730,12 +810,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-154"
   },
   {
     "id": "ley-27802-modernizacion-art-42",
@@ -748,12 +830,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-197-bis"
   },
   {
     "id": "ley-27802-modernizacion-art-43",
@@ -766,12 +850,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-198"
   },
   {
     "id": "ley-27802-modernizacion-art-44",
@@ -784,12 +870,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-209"
   },
   {
     "id": "ley-27802-modernizacion-art-45",
@@ -802,12 +890,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-210"
   },
   {
     "id": "ley-27802-modernizacion-art-46",
@@ -820,12 +910,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-225"
   },
   {
     "id": "ley-27802-modernizacion-art-47",
@@ -838,12 +930,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-228"
   },
   {
     "id": "ley-27802-modernizacion-art-48",
@@ -856,12 +950,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-231"
   },
   {
     "id": "ley-27802-modernizacion-art-49",
@@ -874,12 +970,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-240"
   },
   {
     "id": "ley-27802-modernizacion-art-50",
@@ -892,12 +990,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-241"
   },
   {
     "id": "ley-27802-modernizacion-art-51",
@@ -910,12 +1010,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-245"
   },
   {
     "id": "ley-27802-modernizacion-art-52",
@@ -928,12 +1030,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-248"
   },
   {
     "id": "ley-27802-modernizacion-art-53",
@@ -946,12 +1050,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-255"
   },
   {
     "id": "ley-27802-modernizacion-art-54",
@@ -964,12 +1070,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-276"
   },
   {
     "id": "ley-27802-modernizacion-art-55",
@@ -982,12 +1090,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-juicios-en-tramite"
   },
   {
     "id": "ley-27802-modernizacion-art-56",
@@ -1000,12 +1110,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-277"
   },
   {
     "id": "ley-27802-modernizacion-art-57",
@@ -1018,12 +1130,14 @@
       "Ley-27.802",
       "modernizacion-laboral",
       "modificacion-LCT",
-      "reforma-laboral"
+      "reforma-laboral",
+      "modifica-LCT"
     ],
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "LCT-art-278"
   },
   {
     "id": "ley-27802-modernizacion-art-58",
@@ -1401,7 +1515,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-18"
   },
   {
     "id": "ley-27802-modernizacion-art-79",
@@ -1419,7 +1534,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-20"
   },
   {
     "id": "ley-27802-modernizacion-art-80",
@@ -1437,7 +1553,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-24"
   },
   {
     "id": "ley-27802-modernizacion-art-81",
@@ -1455,7 +1572,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-26"
   },
   {
     "id": "ley-27802-modernizacion-art-82",
@@ -1473,7 +1591,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-46"
   },
   {
     "id": "ley-27802-modernizacion-art-83",
@@ -1491,7 +1610,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-65"
   },
   {
     "id": "ley-27802-modernizacion-art-84",
@@ -1509,7 +1629,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-71"
   },
   {
     "id": "ley-27802-modernizacion-art-85",
@@ -1527,7 +1648,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-76"
   },
   {
     "id": "ley-27802-modernizacion-art-86",
@@ -1545,7 +1667,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-108"
   },
   {
     "id": "ley-27802-modernizacion-art-87",
@@ -1563,7 +1686,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-110"
   },
   {
     "id": "ley-27802-modernizacion-art-88",
@@ -1581,7 +1705,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-124"
   },
   {
     "id": "ley-27802-modernizacion-art-89",
@@ -1599,7 +1724,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-18345-art-124-plenarios"
   },
   {
     "id": "ley-27802-modernizacion-art-90",
@@ -1617,7 +1743,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Acuerdo-Transferencia-Fuero-CABA"
   },
   {
     "id": "ley-27802-modernizacion-art-91",
@@ -1707,7 +1834,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-27423-art-60"
   },
   {
     "id": "ley-27802-modernizacion-art-96",
@@ -1725,7 +1853,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-27423-art-61"
   },
   {
     "id": "ley-27802-modernizacion-art-97",
@@ -1743,7 +1872,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-27423-art-61-bis"
   },
   {
     "id": "ley-27802-modernizacion-art-98",
@@ -1761,7 +1891,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-24013-art-7-ter"
   },
   {
     "id": "ley-27802-modernizacion-art-99",
@@ -1779,7 +1910,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-24013-art-114"
   },
   {
     "id": "ley-27802-modernizacion-art-100",
@@ -1797,7 +1929,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-11544-art-3"
   },
   {
     "id": "ley-27802-modernizacion-art-101",
@@ -1815,7 +1948,8 @@
     "sources": [
       "Ley 27.802 (Modernización Laboral), texto consolidado InfoLeg"
     ],
-    "vigencia": "vigente"
+    "vigencia": "vigente",
+    "modifica_a": "Ley-25877-art-24"
   },
   {
     "id": "ley-27802-modernizacion-art-102",

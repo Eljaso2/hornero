@@ -58,6 +58,21 @@ SOURCES = {
         "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/42104/norma.htm",  # URL por verificar
         "tipo": "cct", "capa": "fuentes", "tenant": "prensa",
     },
+    "DNU_70_2023": {
+        "norma": "DNU 70/2023",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/355000-359999/355726/norma.htm",
+        "tipo": "decreto", "capa": "general", "tenant": "shared",
+    },
+    "LEY_27742_bases": {
+        "norma": "Ley 27.742 (Bases)",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/400000-404999/400219/norma.htm",
+        "tipo": "ley", "capa": "general", "tenant": "shared",
+    },
+    "LEY_27802_modernizacion": {
+        "norma": "Ley 27.802 (Modernización Laboral)",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/420000-424999/423680/norma.htm",
+        "tipo": "ley", "capa": "general", "tenant": "shared",
+    },
     "LEY_12908_estatuto_periodista": {
         "norma": "Ley 12.908 (Estatuto del Periodista)",
         "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/10000-14999/11706/norma.htm",  # URL por verificar

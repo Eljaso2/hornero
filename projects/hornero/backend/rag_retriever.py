@@ -112,6 +112,9 @@ STEM_MAP = {
     "desregulaciones": "desregulacion", "desregulación": "desregulacion",
     "flexibilizaciones": "flexibilizacion", "flexibilización": "flexibilizacion",
     "modernizaciones": "modernizacion", "modernización": "modernizacion",
+    "modernización-laboral": "modernizacion-laboral",
+    "ley-modernización-laboral": "modernizacion-laboral",
+    "27-802": "modernizacion-laboral",
     "reformas-laborales": "reforma-laboral",
 }
 
@@ -143,6 +146,10 @@ SYNONYM_GROUPS = [
     # cuando preguntan por "la reforma" o "el decreto" quieren ver el DNU y la Ley Bases
     {"dnu", "decreto-urgencia", "70-2023", "decreto-necesidad-urgencia", "reforma-laboral"},
     {"ley-bases", "27-742", "ley-bases-y-puntos-de-partida"},
+    # Ley 27.802 Modernización Laboral ↔ reforma laboral ↔ LCT modificada:
+    {"modernizacion-laboral", "27-802", "ley-modernizacion-laboral", "modifica-LCT"},
+    # Conexión transversal: cuando preguntan por "la reforma" quieren ver DNU + Ley Bases + 27.802
+    {"reforma-laboral", "dnu", "ley-bases", "modernizacion-laboral"},
 ]
 
 
@@ -571,6 +578,16 @@ def keyword_search(query: str, max_chunks: int = 5, tenant: str = "aceiteros",
             # give those chunks a +4 bonus so they can compete with own-tenant chunks
             score += cross_tenant_boosts[chunk_tenant]
         # other tenants: no bonus, but still searchable
+
+        # Cross-reference bonus: when a query mentions both LCT and modernización/27.802,
+        # boost chunks that have modificado_por or modifica_a metadata.
+        # This ensures the chat connects "art. 245 LCT" → "modificado por Ley 27.802 art. 51"
+        chunk_modificado = chunk.get("modificado_por", "")
+        chunk_modifica = chunk.get("modifica_a", "")
+        if chunk_modificado and ("27.802" in query_lower or "modernizacion" in query_lower or "modernización" in query_lower):
+            score += 5.0  # boost LCT chunk when user asks about 27.802
+        if chunk_modifica and ("lct" in query_lower or "contrato de trabajo" in query_lower or "20744" in query_lower):
+            score += 5.0  # boost 27.802 chunk when user asks about LCT
 
         if score > 0:
             scored.append({**chunk, "relevance_score": round(score, 2)})
