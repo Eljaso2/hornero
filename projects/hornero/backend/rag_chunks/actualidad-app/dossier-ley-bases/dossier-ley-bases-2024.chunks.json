@@ -1,24 +1,5 @@
 [
   {
-    "id": "dossier-reforma-000",
-    "text": "Dossier: la reforma laboral del gobierno de Milei\nCronología de las tres ofensivas normativas contra el marco laboral argentino, la conflictividad sindical que generaron y la disputa judicial por su constitucionalidad.\nEste dossier documenta el proceso de transformación del marco laboral argentino bajo el gobierno de Javier Milei, desde diciembre de 2023 hasta diciembre de 2026. Recoge tres procesos interrelacionados: la reforma normativa (el DNU 70/2023, la Ley Bases 27.742 y la Ley de Modernización Laboral 27.802), la judicialización de esas reformas (amparos, cautelares, declaraciones de inconstitucionalidad y recursos ante la Corte Suprema) y la conflictividad sindical (cuatro paros generales, movilizaciones y jornadas de protesta). Las notas están ordenadas de la más reciente a la más antigua. Cada entrada identifica la fecha del hecho que documenta, sin adelantar eventos posteriores. Las fuentes son verificables y preferentemente primarias (texto legal, resoluciones judiciales) o periodísticas cuando la fuente institucional no está disponible. El dossier se enmarca dentro del sistema de clipping del Ecosistema Hornero.",
-    "metadata": {
-      "category": "actualidad",
-      "tipo": "clipping",
-      "tenant": "shared",
-      "source": "dossier-ley-bases",
-      "fecha": "2023-12-20",
-      "tags": [
-        "dossier",
-        "reforma-laboral",
-        "Milei",
-        "DNU-70",
-        "Ley-Bases",
-        "Ley-27.802"
-      ]
-    }
-  },
-  {
     "id": "dossier-reforma-029",
     "text": "17/12/2026 — Se amplía la adhesión sindical a la medida de fuerza del 21 de diciembre\nCamioneros, Bancaria, CATT, CSIRA, UOCRA y Sanidad se sumaron. La UTA y los gastronómicos, entre otros, no adhirieron.\nEn los días previos a la jornada de protesta, distintos sindicatos y organizaciones sectoriales confirmaron su adhesión, entre ellos Camioneros, la Asociación Bancaria, la Confederación Argentina de Trabajadores del Transporte (CATT), la Confederación de Sindicatos Industriales de la República Argentina (CSIRA), UOCRA y Sanidad. La adhesión de cada gremio no implica necesariamente una interrupción total de sus actividades: la modalidad y el alcance efectivo del cese quedaron sujetos a las decisiones de cada organización sindical. La UTA y los gastronómicos, entre otros gremios, no se sumaron a la convocatoria.",
     "metadata": {
@@ -91,7 +72,7 @@
   },
   {
     "id": "dossier-reforma-023",
-    "text": "20/10/2026 — Segunda prórroga del Fondo de Asistencia Laboral: la entrada en vigencia se posterga al 1 de diciembre\nEl Decreto 1228/2026 postergó nuevamente la entrada en vigencia del FAL, originalmente prevista para el 1 de noviembre. Es la segunda prórroga desde su reglamentación en junio.\nEl Decreto 408/2026 había reglamentado el Título II de la Ley 27.802, que crea el Fondo de Asistencia Laboral (FAL), y prorrogado su entrada en vigencia al 1 de noviembre de 2026. El Decreto 1228/2026, publicado el 20 de octubre, volvió a postergarla al 1 de diciembre de 2026. El régimen del FAL entró en vigencia el 1 de diciembre de 2026. El FAL es uno de los ejes centrales de la segunda reforma laboral: establece un fondo financiado mediante la reasignación de una parte de las contribuciones patronales al SIPA (1% para grandes empresas y 2,5% para MiPyMEs), con una reducción equivalente de esas contribuciones. El régimen no modifica las obligaciones indemnizatorias previstas en la legislación laboral. El régimen no modifica las obligaciones indemnizatorias previstas en la legislación laboral, y su implementación ha sido sucesivamente postergada.",
+    "text": "20/10/2026 — Segunda prórroga del Fondo de Asistencia Laboral: la entrada en vigencia se posterga al 1 de diciembre\nEl Decreto 1228/2026 postergó nuevamente la entrada en vigencia del FAL, originalmente prevista para el 1 de noviembre. Es la segunda prórroga desde su reglamentación en junio.\nEl Decreto 408/2026 había reglamentado el Título II de la Ley 27.802, que crea el Fondo de Asistencia Laboral (FAL), y prorrogado su entrada en vigencia al 1 de noviembre de 2026. El Decreto 1228/2026, publicado el 20 de octubre, volvió a postergarla al 1 de diciembre de 2026. El régimen del FAL entró en vigencia el 1 de diciembre de 2026. El FAL es uno de los ejes centrales de la segunda reforma laboral: el artículo 60 de la Ley 27.802 establece una contribución mensual obligatoria del 1% para grandes empresas y del 2,5% para MiPyMEs. La reglamentación y las normas de ARCA disponen cómo se detrae ese importe de las contribuciones patronales destinadas a distintos subsistemas de la seguridad social. El régimen no sustituye las obligaciones indemnizatorias previstas en la legislación laboral, y su implementación ha sido sucesivamente postergada.",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -148,7 +129,7 @@
   },
   {
     "id": "dossier-reforma-005",
-    "text": "08/05/2026 — La jueza Marra Giménez deja sin efecto la cautelar de Ojeda; continúa pendiente el juicio sobre la constitucionalidad\nLa jueza aclaró que no estaba anticipando opinión sobre la legitimación de la CGT ni sobre el fondo del litigio. La vigencia de los artículos había sido recuperada el 23 de abril por la Sala VIII.\nLa jueza Graciela Marra Giménez, del Juzgado Nacional de Primera Instancia en lo Contencioso Administrativo Federal N°12, dictó una resolución que dejó sin efecto la medida cautelar que el juez Raúl Horacio Ojeda había dictado el 30 de marzo contra 81 artículos de la Ley 27.802. La decisión se fundó en que la Sala VIII de la Cámara Nacional del Trabajo había otorgado efecto suspensivo a la apelación del Estado el 23 de abril, lo que produjo la recuperación provisional de la vigencia de los artículos cuestionados. La jueza aclaró que no estaba anticipando opinión sobre la legitimación de la CGT ni sobre el fondo del litigio sobre la constitucionalidad de la ley. La cuestión de fondo sigue pendiente ante el juzgado.",
+    "text": "08/05/2026 — La jueza Macarena Marra Giménez deja sin efecto la cautelar de Ojeda; continúa pendiente el juicio sobre la constitucionalidad\nUna vez resuelta la competencia a favor del fuero contencioso administrativo, correspondía a la jueza pronunciarse sobre la cautelar concedida por un juez declarado incompetente. Consideró el trámite sumarísimo y los requisitos de procedencia.\nLa jueza Macarena Marra Giménez, del Juzgado Nacional de Primera Instancia en lo Contencioso Administrativo Federal N°12, dictó una resolución que dejó sin efecto la medida cautelar que el juez Raúl Horacio Ojeda había dictado el 30 de marzo contra 81 artículos de la Ley 27.802. La decisión del 23 de abril de la Sala VIII (efecto suspensivo de la apelación) y la del 8 de mayo de Marra Giménez son dos actos procesales diferentes, con fundamentos distintos. La Sala VIII se pronunció sobre el recurso de apelación del Estado contra la cautelar. Marra Giménez, en cambio, actuó en un contexto distinto: una vez resuelto el conflicto de competencia a favor del fuero contencioso administrativo (28 de abril), correspondía a la jueza de ese fuero pronunciarse sobre la cautelar concedida por un juez que había sido declarado incompetente. La resolución analizó el trámite sumarísimo previsto para las medidas cautelares y los requisitos de procedencia de la medida, y concluyó que no correspondía mantener la suspensión. La jueza aclaró que no estaba anticipando opinión sobre la legitimación de la CGT ni sobre el fondo del litigio sobre la constitucionalidad de la ley. La cuestión de fondo sigue pendiente ante el juzgado.",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -184,8 +165,26 @@
     }
   },
   {
+    "id": "dossier-reforma-033",
+    "text": "28/04/2026 — Conflicto de competencia resuelto a favor del fuero contencioso administrativo\nLa causa sobre la constitucionalidad de la Ley 27.802 pasa del fuero laboral al contencioso administrativo. No es un trámite menor: define qué tribunales intervienen.\nSe resolvió el conflicto de competencia planteado en la causa sobre la constitucionalidad de la Ley 27.802, y se declaró competente al fuero contencioso administrativo federal. Esta decisión no es un trámite menor: explica por qué la causa pasó del juez Ojeda (fuero laboral) a la jueza Marra Giménez (fuero contencioso administrativo), y por qué Marra Giménez debió pronunciarse sobre la cautelar de un juez que había sido declarado incompetente. El conflicto de competencia es un hito procesal relevante dentro de la secuencia judicial de la Ley 27.802: cautelar de Ojeda (30 de marzo) → efecto suspensivo de la apelación (23 de abril) → conflicto de competencia resuelto a favor del fuero contencioso administrativo (28 de abril) → Marra Giménez deja sin efecto la cautelar (8 de mayo) → la Sala IV ratifica la vigencia provisional (8 de julio).",
+    "metadata": {
+      "category": "actualidad",
+      "tipo": "clipping",
+      "tenant": "shared",
+      "source": "dossier-ley-bases",
+      "fecha": "2026-04-28",
+      "tags": [
+        "Ley-27.802",
+        "competencia",
+        "fuero-laboral",
+        "contencioso-administrativo",
+        "posicion-judicial"
+      ]
+    }
+  },
+  {
     "id": "dossier-reforma-025",
-    "text": "23/04/2026 — La Sala VIII otorga efecto suspensivo a la apelación del Estado: la cautelar de Ojeda queda provisoriamente sin efecto\nLos artículos suspendidos por la cautelar del 30 de marzo recuperan su exigibilidad mientras se tramita la apelación. La Sala VIII no revocó la cautelar ni resolvió el fondo.\nLa Sala VIII de la Cámara Nacional de Apelaciones del Trabajo hizo lugar a la queja del Estado nacional y otorgó efecto suspensivo al recurso de apelación interpuesto contra la medida cautelar del juez Raúl Horacio Ojeda, que había suspendido la aplicación de 81 artículos de la Ley 27.802. El tribunal aplicó el artículo 13, inciso 3, de la Ley 26.854, que establece, como regla, el efecto suspensivo de las apelaciones contra medidas cautelares que suspenden los efectos de una disposición legal. La decisión no revocó la cautelar ni resolvió la cuestión de fondo, pero dejó provisoriamente sin efecto su eficacia: los artículos alcanzados recuperaron su exigibilidad mientras se sustanciaba la apelación. Esto completa la secuencia judicial de la Ley 27.802: cautelar de Ojeda (30 de marzo) → efecto suspensivo de la apelación (23 de abril) → conflicto de competencia resuelto a favor del fuero contencioso administrativo (28 de abril) → la jueza Marra Giménez deja sin efecto la cautelar (8 de mayo) → la Sala IV ratifica la vigencia provisional de la reforma (8 de julio).",
+    "text": "23/04/2026 — La Sala VIII otorga efecto suspensivo a la apelación del Estado: la cautelar de Ojeda queda provisoriamente sin efecto\nLos artículos suspendidos por la cautelar del 30 de marzo recuperan su exigibilidad mientras se tramita la apelación. La Sala VIII, integrada por María Dora González y Víctor Arturo Pesino, no revocó la cautelar ni resolvió el fondo.\nLa Sala VIII de la Cámara Nacional de Apelaciones del Trabajo, integrada por las juezas María Dora González y Víctor Arturo Pesino, hizo lugar a la queja del Estado nacional y otorgó efecto suspensivo al recurso de apelación interpuesto contra la medida cautelar del juez Raúl Horacio Ojeda, que había suspendido la aplicación de 81 artículos de la Ley 27.802. El fallo tiene fecha 23 de abril de 2026. El tribunal aplicó el artículo 13, inciso 3, de la Ley 26.854, que establece, como regla, el efecto suspensivo de las apelaciones contra medidas cautelares que suspenden los efectos de una disposición legal. La decisión no revocó la cautelar ni resolvió la cuestión de fondo, pero dejó provisoriamente sin efecto su eficacia: los artículos alcanzados recuperaron su exigibilidad mientras se sustanciaba la apelación. Esto completa la secuencia judicial de la Ley 27.802: cautelar de Ojeda (30 de marzo) → efecto suspensivo de la apelación (23 de abril) → conflicto de competencia resuelto a favor del fuero contencioso administrativo (28 de abril) → la jueza Marra Giménez deja sin efecto la cautelar (8 de mayo) → la Sala IV ratifica la vigencia provisional de la reforma (8 de julio).",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -203,8 +202,28 @@
     }
   },
   {
+    "id": "dossier-reforma-035",
+    "text": "15/04/2026 — Ojeda revoca parcialmente su propia cautelar: el artículo 55 (actualización de créditos laborales) recupera vigencia\nEl juez dejó sin efecto la suspensión del artículo 55, que establece el régimen de actualización monetaria de los créditos laborales. El resto de la cautelar se mantiene.\nEl juez Raúl Horacio Ojeda revocó parcialmente la medida cautelar que él mismo había dictado el 30 de marzo, y dejó sin efecto la suspensión del artículo 55 de la Ley 27.802, que establece el régimen de actualización monetaria de los créditos laborales. El resto de la cautelar —que suspendía otros 80 artículos— se mantuvo vigente. La revocación parcial respecto del artículo 55 es relevante porque afecta directamente el régimen de actualización de los créditos laborales en juicios en trámite. El artículo 55 establece un mecanismo de actualización basado en la tasa pasiva del Banco Central, con un techo equivalente al capital actualizado por IPC más un 3% anual y un piso del 67% de ese resultado. Posteriormente, el fallo «Cabana Opanasiuk» de la Corte Suprema (5 de noviembre de 2026) aplicaría este artículo a juicios en trámite, confirmando su operatividad. La cautelar de Ojeda sobre el resto de los artículos fue luego dejada sin efecto por Marra Giménez el 8 de mayo.",
+    "metadata": {
+      "category": "actualidad",
+      "tipo": "clipping",
+      "tenant": "shared",
+      "source": "dossier-ley-bases",
+      "fecha": "2026-04-15",
+      "tags": [
+        "Ley-27.802",
+        "Ojeda",
+        "artículo-55",
+        "cautelar",
+        "revocación-parcial",
+        "actualización-créditos",
+        "posicion-judicial"
+      ]
+    }
+  },
+  {
     "id": "dossier-reforma-003",
-    "text": "30/03/2026 — El juez Ojeda suspende 81 artículos de la reforma laboral: «Podrían producir perjuicios inmediatos e irreparables»\nEl juez laboral suspende cautelarmente más de un tercio de la Ley 27.802, incluyendo el Fondo de Asistencia Laboral (FAL), la ultraactividad de convenios y el traspaso de la justicia laboral.\nEl juez Raúl Horacio Ojeda del Juzgado Nacional del Trabajo N°63 (fuero laboral) dictó una cautelar que suspendió 81 artículos de la Ley 27.802, de un total de 218. El juez sostuvo que la aplicación de esos artículos «podría producir perjuicios inmediatos e irreparables» y que «en esta etapa corresponde emitir una prudente consideración que permita adoptar una decisión provisoria, para aguardar con paz social hasta la sentencia definitiva». Sobre el Fondo de Asistencia Laboral (FAL), el juez preguntó: «¿Qué ocurriría si se pusiera en marcha el complejo entramado del F.A.L. y luego fuera declarado inconstitucional?». El co-titular de la CGT Cristian Jerónimo declaró: «Esta es una presentación que hizo la CGT y, como lo habíamos dicho cuando se aprobó la ley, íbamos a ir a la justicia». Jerónimo calificó la cautelar como «muy fuerte y contundente» y afirmó que «esta ley, tal cual como está redactada, tiene una redacción maliciosa y va en contra de la Constitución Nacional». Entre los artículos suspendidos figuran: la exclusión de trabajadores de plataformas, la eliminación del principio in dubio pro operario, limitaciones a la responsabilidad solidaria, la exclusión del aguinaldo del cálculo indemnizatorio, la declaración de actividades esenciales limitando el derecho de huelga, la prioridad de convenios de ámbito menor, la restricción de la ultraactividad de convenios colectivos (la Ley 27.802 distingue: las cláusulas normativas continúan vigentes; las obligacionales, solo por acuerdo de partes) y la transferencia de la justicia nacional del trabajo a la Ciudad de Buenos Aires.",
+    "text": "30/03/2026 — El juez Ojeda suspende 81 artículos de la reforma laboral: «Podrían producir perjuicios inmediatos e irreparables»\nEl juez laboral suspende cautelarmente más de un tercio de la Ley 27.802, incluyendo el Fondo de Asistencia Laboral (FAL), la ultraactividad de convenios y el traspaso de la justicia laboral.\nEl juez Raúl Horacio Ojeda del Juzgado Nacional del Trabajo N°63 (fuero laboral) dictó una cautelar que suspendió 81 artículos de la Ley 27.802, de un total de 218. La cifra de 81 es la que surge de la resolución de la jueza Marra Giménez del 8 de mayo; en el expediente aparecen también cifras de 82 y 83, incluso en fuentes que describen la misma cautelar, pero las distintas resoluciones contabilizan de manera diferente. En esta cronología se mantiene la cifra de 81 al describir lo resuelto por Ojeda y Marra Giménez, y se distinguirá si se cita otra resolución con distinta contabilidad. El juez sostuvo que la aplicación de esos artículos «podría producir perjuicios inmediatos e irreparables» y que «en esta etapa corresponde emitir una prudente consideración que permita adoptar una decisión provisoria, para aguardar con paz social hasta la sentencia definitiva». Sobre el Fondo de Asistencia Laboral (FAL), el juez preguntó: «¿Qué ocurriría si se pusiera en marcha el complejo entramado del F.A.L. y luego fuera declarado inconstitucional?». El co-titular de la CGT Cristian Jerónimo declaró: «Esta es una presentación que hizo la CGT y, como lo habíamos dicho cuando se aprobó la ley, íbamos a ir a la justicia». Jerónimo calificó la cautelar como «muy fuerte y contundente» y afirmó que «esta ley, tal cual como está redactada, tiene una redacción maliciosa y va en contra de la Constitución Nacional». Entre los artículos suspendidos figuran: la exclusión de trabajadores de plataformas, la eliminación del principio in dubio pro operario, limitaciones a la responsabilidad solidaria, la exclusión del aguinaldo del cálculo indemnizatorio, la declaración de actividades esenciales limitando el derecho de huelga, la prioridad de convenios de ámbito menor, la restricción de la ultraactividad de convenios colectivos (la Ley 27.802 distingue: las cláusulas normativas continúan vigentes; las obligacionales, solo por acuerdo de partes) y la transferencia de la justicia nacional del trabajo a la Ciudad de Buenos Aires.",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -313,7 +332,7 @@
   },
   {
     "id": "dossier-reforma-019",
-    "text": "10/04/2025 — Tercer paro general contra Milei, con marcha de jubilados el día anterior\nLa CGT y las dos CTA convocaron un plan de 36 horas: movilización al Congreso el 9 de abril y paro general de 24 horas el 10. Fue el tercer paro contra Milei.\nLa CGT y las dos CTA (Autónoma y de los Trabajadores), con reuniones de coordinación entre las tres centrales, convocaron un plan de acción contra el gobierno de Javier Milei: una movilización al Congreso el 9 de abril y un paro general de 24 horas el 10 de abril. El 9 de abril, una movilización al Congreso reunió a sindicatos y organizaciones de jubilados. El 10 de abril se cumplió el paro general de 24 horas, el tercero desde la asunción de Milei —pasaron 334 días entre el segundo paro (9 de mayo de 2024) y este—. La medida expresó el rechazo a la política económica del Gobierno y reclamó la libertad de negociación paritaria y la homologación de los acuerdos salariales, un aumento de emergencia para jubilados, la actualización del bono previsional, la revisión de las asignaciones familiares, la reactivación de la obra pública y medidas de protección para la industria y la producción nacional. La CGT también vinculó la convocatoria con el repudio a la represión policial de la movilización de jubilados del 12 de marzo de 2025. El paro tuvo adhesión de numerosos gremios del transporte ferroviario, aéreo y de subterráneos, estatales, docentes, bancarios, industriales y de servicios. La UTA no adhirió al paro —justificó su decisión en la conciliación obligatoria vigente en el conflicto salarial del transporte automotor— y los colectivos funcionaron, lo que produjo un acatamiento desigual entre actividades y regiones. El Gobierno cuestionó la medida y anunció descuentos salariales para quienes no concurrieran a trabajar.",
+    "text": "10/04/2025 — Tercer paro general contra Milei, con marcha de jubilados el día anterior\nLa CGT y las dos CTA convocaron un plan de 36 horas: movilización al Congreso el 9 de abril y paro general de 24 horas el 10. Fue el tercer paro contra Milei.\nLa CGT y las dos CTA (Autónoma y de los Trabajadores), con reuniones de coordinación entre las tres centrales, convocaron un plan de acción contra el gobierno de Javier Milei: una movilización al Congreso el 9 de abril y un paro general de 24 horas el 10 de abril. El 9 de abril, una movilización al Congreso reunió a sindicatos y organizaciones de jubilados. El 10 de abril se cumplió el paro general de 24 horas, el tercero desde la asunción de Milei —pasaron 336 días entre el segundo paro (9 de mayo de 2024) y este—. La medida expresó el rechazo a la política económica del Gobierno y reclamó la libertad de negociación paritaria y la homologación de los acuerdos salariales, un aumento de emergencia para jubilados, la actualización del bono previsional, la revisión de las asignaciones familiares, la reactivación de la obra pública y medidas de protección para la industria y la producción nacional. La CGT también vinculó la convocatoria con el repudio a la represión policial de la movilización de jubilados del 12 de marzo de 2025. El paro tuvo adhesión de numerosos gremios del transporte ferroviario, aéreo y de subterráneos, estatales, docentes, bancarios, industriales y de servicios. La UTA no adhirió al paro —justificó su decisión en la conciliación obligatoria vigente en el conflicto salarial del transporte automotor— y los colectivos funcionaron, lo que produjo un acatamiento desigual entre actividades y regiones. El Gobierno cuestionó la medida y anunció descuentos salariales para quienes no concurrieran a trabajar.",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -388,8 +407,25 @@
     }
   },
   {
+    "id": "dossier-reforma-032",
+    "text": "12/06/2024 — El Senado sanciona la Ley Bases: la primera reforma laboral de Milei obtiene aprobación legislativa completa\nCon 36 votos a favor y 29 en contra, el Senado aprobó la Ley Bases con el capítulo laboral incluido. Completa el recorrido parlamentario de la primera reforma.\nEl Senado sancionó la Ley Bases con 36 votos a favor y 29 en contra, completando el recorrido parlamentario de la primera reforma laboral del gobierno de Milei. La ley ya había sido aprobada por Diputados el 30 de abril, cuando la UCR impulsó la incorporación del capítulo laboral. La votación en el Senado se produjo tras intensas negociaciones y modificaciones parciales respecto del texto de Diputados, lo que requirió que la Cámara baja ratificara los cambios. La sanción senatorial confirma por vía legislativa lo que el DNU 70/2023 había intentado imponer por decreto y que la Cámara del Trabajo había declarado inconstitucional. La ley fue promulgada el 8 de julio mediante el Decreto 592/2024.",
+    "metadata": {
+      "category": "actualidad",
+      "tipo": "clipping",
+      "tenant": "shared",
+      "source": "dossier-ley-bases",
+      "fecha": "2024-06-12",
+      "tags": [
+        "Ley-Bases",
+        "Senado",
+        "sanción",
+        "posicion-institucional"
+      ]
+    }
+  },
+  {
     "id": "dossier-reforma-011",
-    "text": "09/05/2024 — Segundo paro general contra Milei, coincidiendo con el avance de la Ley Bases\nLa CGT convocó un paro de 24 horas, el segundo en menos de cuatro meses. El anuncio se produjo el 11 de abril, cuando Diputados debatía el capítulo laboral de la Ley Bases.\nLa CGT convocó un paro general de 24 horas para el 9 de mayo de 2024, el segundo contra el gobierno de Milei. La convocatoria se anunció el 11 de abril, durante el debate del capítulo laboral de la Ley Bases en Diputados. Los motivos del paro incluyeron el rechazo a la reforma laboral (ahora tramitada como capítulo de la Ley Bases, tras la inconstitucionalidad del DNU 70) y a las políticas de ajuste. Es el segundo paro general en menos de cuatro meses: el primero fue el 24 de enero. El paro se realizó en un contexto de avance legislativo: el 30 de abril, Diputados había aprobado el capítulo laboral de la Ley Bases con 140 votos a favor.",
+    "text": "09/05/2024 — Segundo paro general contra Milei, coincidiendo con el avance de la Ley Bases\nLa CGT convocó un paro de 24 horas, el segundo en menos de cuatro meses. El anuncio se produjo el 11 de abril.\nLa CGT convocó un paro general de 24 horas para el 9 de mayo de 2024, el segundo contra el gobierno de Milei. La convocatoria se anunció el 11 de abril. Los motivos del paro incluyeron el rechazo a la reforma laboral (ahora tramitada como capítulo de la Ley Bases, tras la inconstitucionalidad del DNU 70) y a las políticas de ajuste. Es el segundo paro general en menos de cuatro meses: el primero fue el 24 de enero. El paro se realizó en un contexto de avance legislativo: el 30 de abril, Diputados había aprobado el capítulo laboral de la Ley Bases con 140 votos a favor.",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -406,8 +442,26 @@
     }
   },
   {
+    "id": "dossier-reforma-031",
+    "text": "09/05/2024 — El juez Ramonet declara inconstitucional el DNU 70 en un fallo que luego sería anulado\nEl juez del Juzgado N°69 declaró inconstitucional todo el Título IV, pero la Cámara anuló su fallo por defectos procesales. Otro recorrido judicial distinto al amparo de la CGT.\nEl juez José Ignacio Ramonet del Juzgado Nacional del Trabajo N°69 —el mismo juez que en diciembre de 2023 había rechazado la cautelar de la CGT porque el DNU aún no estaba en vigor— dictó un fallo que declaró inconstitucional todo el Título IV del DNU 70/2023. La particularidad: se trató de una causa independiente del amparo de la CGT, con un recorrido judicial propio. Sin embargo, la Cámara Nacional del Trabajo posteriormente anuló el fallo de Ramonet por defectos procesales, lo que muestra que la judicialización del DNU tuvo múltiples caminos con resultados dispares. El amparo de la CGT (que había generado la cautelar del 3 de enero y la declaración de inconstitucionalidad del 30 de enero) y los amparos de otros sindicatos (como la Asociación del Personal Aeronáutico, nota del 18 de abril) siguieron caminos judiciales paralelos, y no todos tuvieron la misma suerte procesal.",
+    "metadata": {
+      "category": "actualidad",
+      "tipo": "clipping",
+      "tenant": "shared",
+      "source": "dossier-ley-bases",
+      "fecha": "2024-05-09",
+      "tags": [
+        "DNU-70",
+        "Ramonet",
+        "inconstitucionalidad",
+        "nulidad",
+        "posicion-judicial"
+      ]
+    }
+  },
+  {
     "id": "dossier-reforma-012",
-    "text": "30/04/2024 — Diputados aprueba el capítulo laboral de la Ley Bases: 140 a favor, 111 en contra, tras más de 20 horas de debate\nLa UCR logra incluir la reforma laboral. El texto se reduce de 60 a 14 artículos (la versión definitiva tuvo 17) para conseguir los votos.\nTras la declaración de inconstitucionalidad del capítulo laboral del DNU 70/2023 (notas 15 y 17), el Gobierno envió esas mismas reformas por la vía legislativa como parte de la llamada «Ley Bases» (originalmente conocida como «ley ómnibus», un proyecto que agrupaba cientos de reformas en un solo paquete legislativo). El capítulo de modernización laboral de esa ley reproducía los puntos centrales del Título IV del DNU ya declarado inconstitucional. Diputados aprobó ese capítulo con 140 votos a favor, 111 en contra y 1 abstención, tras más de 20 horas de debate. La votación se realizó por capítulos para evitar repetir el fracaso del primer intento en febrero, cuando el proyecto completo fue devuelto al Ejecutivo. La UCR incorporó la reforma laboral; el capítulo original contenía 60 artículos y se redujo a 14 tras la negociación con Miguel Ángel Pichetto, titular del bloque Hacemos Coalición Federal. Tres pilares: período de prueba extendido (6, 8 o 12 meses según tamaño de la empresa), fondo de cese laboral (aporte de hasta 8% vía convenio colectivo), régimen simplificado de registro para empresas de hasta 20 empleados. La indemnización por despido no incluye el aguinaldo ni otros pagos semestrales o anuales. Obras sociales, cuotas solidarias y sindicatos quedaron fuera del capítulo.",
+    "text": "30/04/2024 — Diputados aprueba el capítulo laboral de la Ley Bases: 140 a favor, 111 en contra, tras más de 20 horas de debate\nLa UCR impulsa la incorporación de la reforma laboral. El texto original de 60 artículos se reduce tras la negociación parlamentaria. La ley definitiva contiene 17 artículos laborales (arts. 82 a 98).\nTras la declaración de inconstitucionalidad del capítulo laboral del DNU 70/2023 (notas 15 y 17), el Gobierno envió esas mismas reformas por la vía legislativa como parte de la llamada «Ley Bases» (originalmente conocida como «ley ómnibus», un proyecto que agrupaba cientos de reformas en un solo paquete legislativo). El capítulo de modernización laboral de esa ley reproducía los puntos centrales del Título IV del DNU ya declarado inconstitucional. Diputados aprobó ese capítulo con 140 votos a favor, 111 en contra y 1 abstención, tras más de 20 horas de debate. La votación se realizó por capítulos para evitar repetir el fracaso del primer intento en febrero, cuando el proyecto completo fue devuelto al Ejecutivo. La UCR impulsó la incorporación de la reforma laboral; el capítulo original contenía 60 artículos y se redujo tras la negociación con Miguel Ángel Pichetto, titular del bloque Hacemos Coalición Federal. El número exacto de artículos del texto votado ese 30 de abril requiere reconstruir la secuencia de los distintos dictámenes y versiones del proyecto; la ley sancionada definitivamente contiene 17 artículos laborales (arts. 82 a 98). Tres pilares: período de prueba extendido (6, 8 o 12 meses según tamaño de la empresa), fondo de cese laboral (aporte de hasta 8% vía convenio colectivo), régimen simplificado de registro para empresas de hasta 12 trabajadores inclusive (art. 82 de la ley definitiva; versiones anteriores del proyecto contemplaban un límite de hasta 20 empleados). La indemnización por despido no incluye el aguinaldo ni otros pagos semestrales o anuales. Obras sociales, cuotas solidarias y sindicatos quedaron fuera del capítulo.",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -443,6 +497,25 @@
     }
   },
   {
+    "id": "dossier-reforma-034",
+    "text": "03/04/2024 — La Corte recibe los expedientes sobre el DNU 70: la causa de la CGT y el planteo de La Rioja\nLa Corte Suprema recibe los expedientes sobre el DNU 70/2023. Dos caminos convergen: el amparo de la CGT y la presentación de la provincia de La Rioja.\nLa Corte Suprema recibió los expedientes sobre la constitucionalidad del DNU 70/2023. Por un lado, el recurso extraordinario del Gobierno contra la declaración de inconstitucionalidad del Título IV dictada por la Cámara Nacional del Trabajo en el amparo de la CGT. Por otro, la presentación de la provincia de La Rioja, que planteó la inconstitucionalidad del DNU por la vía del artículo 119 de la Constitución (intervención federal en las provincias). Ambos expedientes convergieron en la Corte, aunque con fundamentos distintos. El Gobierno había apelado la sentencia de la Cámara del Trabajo; la Cámara concedió el recurso con efecto devolutivo, manteniendo la suspensión del capítulo laboral. La Corte aún no había fijado fecha de tratamiento. Más tarde, el Gobierno intentaría un per saltum para que la Corte interviniera directamente en la causa sobre la Ley 27.802, pero el tribunal lo rechazó (7 de mayo de 2026). El dictamen del procurador Casal llegaría en septiembre de 2026.",
+    "metadata": {
+      "category": "actualidad",
+      "tipo": "clipping",
+      "tenant": "shared",
+      "source": "dossier-ley-bases",
+      "fecha": "2024-04-03",
+      "tags": [
+        "DNU-70",
+        "Corte-Suprema",
+        "CGT",
+        "La-Rioja",
+        "competencia",
+        "posicion-judicial"
+      ]
+    }
+  },
+  {
     "id": "dossier-reforma-014",
     "text": "14/03/2024 — El Senado rechaza el DNU 70: 42 votos contra 25, pero la norma permanece en vigor por la ley 26.122\nLa ley 26.122 exige que ambas cámaras rechacen el decreto. Con solo el Senado en contra, el DNU sigue en vigor.\nEl Senado rechazó el DNU 70/2023 con 42 votos en contra, 25 a favor y 4 abstenciones. Una moción de LLA para postergar el debate fue rechazada por 41 a 30. Sin embargo, el DNU permanece en vigor porque la ley 26.122 exige que ambas cámaras lo rechacen. En Diputados, no había mayoría para el rechazo. El DNU contiene más de 300 artículos que «deroga 100 leyes y modifica otras 300». El capítulo laboral ya estaba suspendido por la Cámara del Trabajo. Un senador provincial citado por iProfesional dijo que «la clave va a estar en que el Ejecutivo acepte buscar entendimientos tanto con gobernadores como con el Congreso, en lugar de seguir con la confrontación». Tras la votación, Milei republicó en X críticas a los senadores opositores, y el Gobierno envió un nuevo proyecto de ley ómnibus —la «Ley Bases»—, un texto que agrupaba múltiples reformas en un solo paquete legislativo.",
     "metadata": {
@@ -455,6 +528,23 @@
         "DNU-70",
         "Senado",
         "rechazo",
+        "posicion-institucional"
+      ]
+    }
+  },
+  {
+    "id": "dossier-reforma-030",
+    "text": "06/02/2024 — La Ley Bases vuelve a comisión: el primer intento de la reforma laboral por vía legislativa fracasa\nTras el rechazo del DNU 70 en el Senado y la presión de la calle, el Gobierno retira la ley ómnibus y la devuelve a comisiones. El capítulo laboral queda sin tratamiento.\nEl 6 de febrero de 2024, tras semanas de debate y con la oposición de diversos bloques, el oficialismo aceptó devolver a comisiones el proyecto de ley ómnibus —conocido luego como «Ley Bases»— que contenía, entre sus cientos de artículos, el capítulo de modernización laboral que reproducía por vía legislativa los puntos del DNU 70/2023 declarado inconstitucional por la Cámara del Trabajo. La vuelta a comisión fue el resultado de la incapacidad del Gobierno de conseguir los votos necesarios en la Cámara de Diputados, en un contexto de creciente conflictividad social: el primer paro general se había realizado el 24 de enero y la Cámara había declarado inconstitucional el DNU el 30 de enero. El proyecto fue rearmado y presentado nuevamente en abril con modificaciones sustanciales, entre ellas la incorporación impulsada por la UCR de la reforma laboral como capítulo específico. La vuelta a comisión de febrero muestra que la reforma laboral por vía legislativa no era un camino inevitable: dependió de la negociación parlamentaria y de los acuerdos con bloques opositores.",
+    "metadata": {
+      "category": "actualidad",
+      "tipo": "clipping",
+      "tenant": "shared",
+      "source": "dossier-ley-bases",
+      "fecha": "2024-02-06",
+      "tags": [
+        "Ley-Bases",
+        "Diputados",
+        "vuelta-a-comisión",
         "posicion-institucional"
       ]
     }
@@ -497,7 +587,7 @@
   },
   {
     "id": "dossier-reforma-017",
-    "text": "03/01/2024 — La Cámara del Trabajo suspende cautelarmente el capítulo laboral del DNU\nLos jueces Sudera y García Vior consideraron que no se acreditaba la necesidad ni la urgencia para eludir la intervención del Congreso. La suspensión se mantuvo durante la apelación del Gobierno.\nEl 27 de diciembre de 2023, la CGT presentó un amparo ante el Juzgado de Primera Instancia N°69 (juez Alejandro Ramonet). Ramonet reconoció la legitimación de la CGT pero rechazó la cautelar porque el DNU aún no estaba en vigor. La CGT apeló ante la Cámara Nacional del Trabajo. El 3 de enero de 2024, la Sala de Feria de la Cámara (jueces Pablo Sudera y Paula García Vior por mayoría) dictó la cautelar que suspendió el capítulo laboral del DNU. La jueza Dora González disintió. Los jueces sostuvieron que «no se evidenciaría objetivamente la 'necesidad' de adoptar tan numerosas medidas» ni que las razones alegadas constituyeran «urgencia para eludir la debida intervención del Poder Legislativo». El juez Pablo Sudera citó a Alberdi: «Lo peor del despotismo no es su dureza, sino su inconsecuencia, y solo la Constitución es inmutable» y afirmó que «las formas republicanas no son solo adornos, sino que constituyen la esencia misma del sistema». El propio DNU reconocía que el empleo formal estaba estancado desde hacía 12 años. Entre el 17 y el 18 de enero, la Sala concedió el recurso extraordinario del Gobierno con efecto devolutivo: la suspensión cautelar se mantuvo mientras se sustanció la apelación. Posteriormente, la Cámara amplió la declaración de inconstitucionalidad a todo el Título IV el 30 de enero (nota 21). Las disposiciones del Título IV fueron luego incorporadas a las leyes 27.742 y 27.802, y el dictamen del procurador Casal propuso declarar inoficioso el recurso sobre la mayoría de los artículos. Paralelamente, otros sindicatos presentaron amparos independientes ante otros juzgados (la Asociación Bancaria, la CTA, la Asociación del Personal Aeronáutico), que siguieron caminos judiciales propios y generaron fallos distintos sobre las mismas disposiciones del DNU.",
+    "text": "03/01/2024 — La Cámara del Trabajo suspende cautelarmente el capítulo laboral del DNU\nLos jueces Sudera y García Vior consideraron que no se acreditaba la necesidad ni la urgencia para eludir la intervención del Congreso. La suspensión se mantuvo durante la apelación del Gobierno.\nEl 27 de diciembre de 2023, la CGT presentó un amparo ante el Juzgado Nacional del Trabajo N°69, a cargo del juez José Ignacio Ramonet. Ramonet reconoció la legitimación de la CGT pero rechazó la cautelar porque el DNU aún no estaba en vigor. La CGT apeló ante la Cámara Nacional del Trabajo. El 3 de enero de 2024, la Sala de Feria de la Cámara (jueces José Alejandro Sudera y Andrea García Vior por mayoría) dictó la cautelar que suspendió el capítulo laboral del DNU. La jueza Dora González disintió y propuso remitir la cuestión de competencia al fuero contencioso administrativo. Los jueces sostuvieron que «no se evidenciaría objetivamente la 'necesidad' de adoptar tan numerosas medidas» ni que las razones alegadas constituyeran «urgencia para eludir la debida intervención del Poder Legislativo». El juez Pablo Sudera citó a Alberdi: «Lo peor del despotismo no es su dureza, sino su inconsecuencia, y solo la Constitución es inmutable» y afirmó que «las formas republicanas no son solo adornos, sino que constituyen la esencia misma del sistema». El propio DNU reconocía que el empleo formal estaba estancado desde hacía 12 años. Entre el 17 y el 18 de enero, la Sala concedió el recurso extraordinario del Gobierno con efecto devolutivo: la suspensión cautelar se mantuvo mientras se sustanció la apelación. Posteriormente, la Cámara amplió la declaración de inconstitucionalidad a todo el Título IV el 30 de enero (nota 21). Las disposiciones del Título IV fueron luego incorporadas a las leyes 27.742 y 27.802, y el dictamen del procurador Casal propuso declarar inoficioso el recurso sobre la mayoría de los artículos. Paralelamente, otros sindicatos presentaron amparos independientes ante otros juzgados (la Asociación Bancaria, la CTA, la Asociación del Personal Aeronáutico), que siguieron caminos judiciales propios y generaron fallos distintos sobre las mismas disposiciones del DNU.",
     "metadata": {
       "category": "actualidad",
       "tipo": "clipping",
@@ -511,6 +601,25 @@
         "Sudera",
         "García-Vior",
         "posicion-judicial"
+      ]
+    }
+  },
+  {
+    "id": "dossier-reforma-000",
+    "text": "Dossier: la reforma laboral del gobierno de Milei\nCronología de las tres ofensivas normativas contra el marco laboral argentino, la conflictividad sindical que generaron y la disputa judicial por su constitucionalidad.\nEste dossier documenta el proceso de transformación del marco laboral argentino bajo el gobierno de Javier Milei, desde diciembre de 2023 hasta diciembre de 2026. Recoge tres procesos interrelacionados: la reforma normativa (el DNU 70/2023, la Ley Bases 27.742 y la Ley de Modernización Laboral 27.802), la judicialización de esas reformas (amparos, cautelares, declaraciones de inconstitucionalidad y recursos ante la Corte Suprema) y la conflictividad sindical (cuatro paros generales, movilizaciones y jornadas de protesta). Las notas están ordenadas de la más reciente a la más antigua. Cada entrada identifica la fecha del hecho que documenta, sin adelantar eventos posteriores. Las fuentes son verificables y preferentemente primarias (texto legal, resoluciones judiciales) o periodísticas cuando la fuente institucional no está disponible. El dossier se enmarca dentro del sistema de clipping del Ecosistema Hornero.",
+    "metadata": {
+      "category": "actualidad",
+      "tipo": "clipping",
+      "tenant": "shared",
+      "source": "dossier-ley-bases",
+      "fecha": "2023-12-20",
+      "tags": [
+        "dossier",
+        "reforma-laboral",
+        "Milei",
+        "DNU-70",
+        "Ley-Bases",
+        "Ley-27.802"
       ]
     }
   },

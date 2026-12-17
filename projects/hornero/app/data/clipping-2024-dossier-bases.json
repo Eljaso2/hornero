@@ -9,26 +9,6 @@
   },
   "noticias": [
     {
-      "id": "dossier-reforma-000",
-      "fecha": "2023-12-20",
-      "tags": [
-        "dossier",
-        "reforma-laboral",
-        "Milei",
-        "DNU-70",
-        "Ley-Bases",
-        "Ley-27.802"
-      ],
-      "emoji": "📋",
-      "tipo_pieza": "informativa",
-      "titulo": "Dossier: la reforma laboral del gobierno de Milei",
-      "bajada": "Cronología de las tres ofensivas normativas contra el marco laboral argentino, la conflictividad sindical que generaron y la disputa judicial por su constitucionalidad.",
-      "desarrollo": "Este dossier documenta el proceso de transformación del marco laboral argentino bajo el gobierno de Javier Milei, desde diciembre de 2023 hasta diciembre de 2026. Recoge tres procesos interrelacionados: la reforma normativa (el DNU 70/2023, la Ley Bases 27.742 y la Ley de Modernización Laboral 27.802), la judicialización de esas reformas (amparos, cautelares, declaraciones de inconstitucionalidad y recursos ante la Corte Suprema) y la conflictividad sindical (cuatro paros generales, movilizaciones y jornadas de protesta). Las notas están ordenadas de la más reciente a la más antigua. Cada entrada identifica la fecha del hecho que documenta, sin adelantar eventos posteriores. Las fuentes son verificables y preferentemente primarias (texto legal, resoluciones judiciales) o periodísticas cuando la fuente institucional no está disponible. El dossier se enmarca dentro del sistema de clipping del Ecosistema Hornero.",
-      "fuente": "Ecosistema Hornero",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/8/82/Argentine_National_Congress_%28Pedestrians_digitally_removed%29_%288081437098%29.jpg",
-      "fuente_url": "https://hornero.com.ar"
-    },
-    {
       "id": "dossier-reforma-029",
       "fecha": "2026-12-17",
       "tags": [
@@ -203,6 +183,25 @@
       "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27802-405022"
     },
     {
+      "id": "dossier-reforma-033",
+      "fecha": "2026-04-28",
+      "tags": [
+        "Ley-27.802",
+        "competencia",
+        "fuero-laboral",
+        "contencioso-administrativo",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "28/04/2026 — Conflicto de competencia resuelto a favor del fuero contencioso administrativo",
+      "bajada": "La causa sobre la constitucionalidad de la Ley 27.802 pasa del fuero laboral al contencioso administrativo. No es un trámite menor: define qué tribunales intervienen.",
+      "desarrollo": "Se resolvió el conflicto de competencia planteado en la causa sobre la constitucionalidad de la Ley 27.802, y se declaró competente al fuero contencioso administrativo federal. Esta decisión no es un trámite menor: explica por qué la causa pasó del juez Ojeda (fuero laboral) a la jueza Marra Giménez (fuero contencioso administrativo), y por qué Marra Giménez debió pronunciarse sobre la cautelar de un juez que había sido declarado incompetente. El conflicto de competencia es un hito procesal relevante dentro de la secuencia judicial de la Ley 27.802: cautelar de Ojeda (30 de marzo) → efecto suspensivo de la apelación (23 de abril) → conflicto de competencia resuelto a favor del fuero contencioso administrativo (28 de abril) → Marra Giménez deja sin efecto la cautelar (8 de mayo) → la Sala IV ratifica la vigencia provisional (8 de julio).",
+      "fuente": "SAIJ, Ignacio Online",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Buenos_Aires-Center-P3050007.JPG",
+      "fuente_url": "https://ignacioonline.com.ar/"
+    },
+    {
       "id": "dossier-reforma-025",
       "fecha": "2026-04-23",
       "tags": [
@@ -220,6 +219,27 @@
       "desarrollo": "La Sala VIII de la Cámara Nacional de Apelaciones del Trabajo, integrada por las juezas María Dora González y Víctor Arturo Pesino, hizo lugar a la queja del Estado nacional y otorgó efecto suspensivo al recurso de apelación interpuesto contra la medida cautelar del juez Raúl Horacio Ojeda, que había suspendido la aplicación de 81 artículos de la Ley 27.802. El fallo tiene fecha 23 de abril de 2026. El tribunal aplicó el artículo 13, inciso 3, de la Ley 26.854, que establece, como regla, el efecto suspensivo de las apelaciones contra medidas cautelares que suspenden los efectos de una disposición legal. La decisión no revocó la cautelar ni resolvió la cuestión de fondo, pero dejó provisoriamente sin efecto su eficacia: los artículos alcanzados recuperaron su exigibilidad mientras se sustanciaba la apelación. Esto completa la secuencia judicial de la Ley 27.802: cautelar de Ojeda (30 de marzo) → efecto suspensivo de la apelación (23 de abril) → conflicto de competencia resuelto a favor del fuero contencioso administrativo (28 de abril) → la jueza Marra Giménez deja sin efecto la cautelar (8 de mayo) → la Sala IV ratifica la vigencia provisional de la reforma (8 de julio).",
       "fuente": "Ignacio Online",
       "foto": "https://classactionsargentina.com/wp-content/uploads/2024/01/image-4.png",
+      "fuente_url": "https://ignacioonline.com.ar/"
+    },
+    {
+      "id": "dossier-reforma-035",
+      "fecha": "2026-04-15",
+      "tags": [
+        "Ley-27.802",
+        "Ojeda",
+        "artículo-55",
+        "cautelar",
+        "revocación-parcial",
+        "actualización-créditos",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "15/04/2026 — Ojeda revoca parcialmente su propia cautelar: el artículo 55 (actualización de créditos laborales) recupera vigencia",
+      "bajada": "El juez dejó sin efecto la suspensión del artículo 55, que establece el régimen de actualización monetaria de los créditos laborales. El resto de la cautelar se mantiene.",
+      "desarrollo": "El juez Raúl Horacio Ojeda revocó parcialmente la medida cautelar que él mismo había dictado el 30 de marzo, y dejó sin efecto la suspensión del artículo 55 de la Ley 27.802, que establece el régimen de actualización monetaria de los créditos laborales. El resto de la cautelar —que suspendía otros 80 artículos— se mantuvo vigente. La revocación parcial respecto del artículo 55 es relevante porque afecta directamente el régimen de actualización de los créditos laborales en juicios en trámite. El artículo 55 establece un mecanismo de actualización basado en la tasa pasiva del Banco Central, con un techo equivalente al capital actualizado por IPC más un 3% anual y un piso del 67% de ese resultado. Posteriormente, el fallo «Cabana Opanasiuk» de la Corte Suprema (5 de noviembre de 2026) aplicaría este artículo a juicios en trámite, confirmando su operatividad. La cautelar de Ojeda sobre el resto de los artículos fue luego dejada sin efecto por Marra Giménez el 8 de mayo.",
+      "fuente": "SAIJ, Ignacio Online",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Palacio_de_justicia.JPG",
       "fuente_url": "https://ignacioonline.com.ar/"
     },
     {
@@ -418,6 +438,24 @@
       "fuente_url": "https://chequeado.com/el-explicador/que-dice-la-ley-bases-sobre-la-reforma-laboral/"
     },
     {
+      "id": "dossier-reforma-032",
+      "fecha": "2024-06-12",
+      "tags": [
+        "Ley-Bases",
+        "Senado",
+        "sanción",
+        "posicion-institucional"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "12/06/2024 — El Senado sanciona la Ley Bases: la primera reforma laboral de Milei obtiene aprobación legislativa completa",
+      "bajada": "Con 36 votos a favor y 29 en contra, el Senado aprobó la Ley Bases con el capítulo laboral incluido. Completa el recorrido parlamentario de la primera reforma.",
+      "desarrollo": "El Senado sancionó la Ley Bases con 36 votos a favor y 29 en contra, completando el recorrido parlamentario de la primera reforma laboral del gobierno de Milei. La ley ya había sido aprobada por Diputados el 30 de abril, cuando la UCR impulsó la incorporación del capítulo laboral. La votación en el Senado se produjo tras intensas negociaciones y modificaciones parciales respecto del texto de Diputados, lo que requirió que la Cámara baja ratificara los cambios. La sanción senatorial confirma por vía legislativa lo que el DNU 70/2023 había intentado imponer por decreto y que la Cámara del Trabajo había declarado inconstitucional. La ley fue promulgada el 8 de julio mediante el Decreto 592/2024.",
+      "fuente": "Ámbito, InfoLeg",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Senado_de_la_Naci%C3%B3n_DSCF1721.jpg",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/ley-27742-403842"
+    },
+    {
       "id": "dossier-reforma-011",
       "fecha": "2024-05-09",
       "tags": [
@@ -435,6 +473,25 @@
       "fuente": "El Economista, Chequeado",
       "foto": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Vista_a%C3%A9rea_de_Plaza_de_Mayo_03.jpg",
       "fuente_url": "https://chequeado.com/el-explicador/paro-general-del-9-de-mayo-en-vivo-todo-lo-que-tenes-que-saber-sobre-la-medida-de-fuerza-contra-la-gestion-de-javier-milei/"
+    },
+    {
+      "id": "dossier-reforma-031",
+      "fecha": "2024-05-09",
+      "tags": [
+        "DNU-70",
+        "Ramonet",
+        "inconstitucionalidad",
+        "nulidad",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "09/05/2024 — El juez Ramonet declara inconstitucional el DNU 70 en un fallo que luego sería anulado",
+      "bajada": "El juez del Juzgado N°69 declaró inconstitucional todo el Título IV, pero la Cámara anuló su fallo por defectos procesales. Otro recorrido judicial distinto al amparo de la CGT.",
+      "desarrollo": "El juez José Ignacio Ramonet del Juzgado Nacional del Trabajo N°69 —el mismo juez que en diciembre de 2023 había rechazado la cautelar de la CGT porque el DNU aún no estaba en vigor— dictó un fallo que declaró inconstitucional todo el Título IV del DNU 70/2023. La particularidad: se trató de una causa independiente del amparo de la CGT, con un recorrido judicial propio. Sin embargo, la Cámara Nacional del Trabajo posteriormente anuló el fallo de Ramonet por defectos procesales, lo que muestra que la judicialización del DNU tuvo múltiples caminos con resultados dispares. El amparo de la CGT (que había generado la cautelar del 3 de enero y la declaración de inconstitucionalidad del 30 de enero) y los amparos de otros sindicatos (como la Asociación del Personal Aeronáutico, nota del 18 de abril) siguieron caminos judiciales paralelos, y no todos tuvieron la misma suerte procesal.",
+      "fuente": "Palabras del Derecho",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Palacio_de_justicia.JPG",
+      "fuente_url": "https://palabrasdelderecho.com.ar/"
     },
     {
       "id": "dossier-reforma-012",
@@ -476,6 +533,26 @@
       "fuente_url": "https://diariodecuyo.com.ar/argentina/Reves-para-el-Gobierno-la-Camara-Laboral-volvio-a-decretar-la-inconstitucionalidad-del-capitulo-laboral-del-DNU-20240418-0014.html"
     },
     {
+      "id": "dossier-reforma-034",
+      "fecha": "2024-04-03",
+      "tags": [
+        "DNU-70",
+        "Corte-Suprema",
+        "CGT",
+        "La-Rioja",
+        "competencia",
+        "posicion-judicial"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "03/04/2024 — La Corte recibe los expedientes sobre el DNU 70: la causa de la CGT y el planteo de La Rioja",
+      "bajada": "La Corte Suprema recibe los expedientes sobre el DNU 70/2023. Dos caminos convergen: el amparo de la CGT y la presentación de la provincia de La Rioja.",
+      "desarrollo": "La Corte Suprema recibió los expedientes sobre la constitucionalidad del DNU 70/2023. Por un lado, el recurso extraordinario del Gobierno contra la declaración de inconstitucionalidad del Título IV dictada por la Cámara Nacional del Trabajo en el amparo de la CGT. Por otro, la presentación de la provincia de La Rioja, que planteó la inconstitucionalidad del DNU por la vía del artículo 119 de la Constitución (intervención federal en las provincias). Ambos expedientes convergieron en la Corte, aunque con fundamentos distintos. El Gobierno había apelado la sentencia de la Cámara del Trabajo; la Cámara concedió el recurso con efecto devolutivo, manteniendo la suspensión del capítulo laboral. La Corte aún no había fijado fecha de tratamiento. Más tarde, el Gobierno intentaría un per saltum para que la Corte interviniera directamente en la causa sobre la Ley 27.802, pero el tribunal lo rechazó (7 de mayo de 2026). El dictamen del procurador Casal llegaría en septiembre de 2026.",
+      "fuente": "Infobae, SAIJ",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/f/fb/ID_472_Palacio_de_Justicia_de_la_Naci%C3%B3n_5006.jpg",
+      "fuente_url": "https://www.infobae.com/judiciales/2026/10/04/la-corte-ya-puede-resolver-un-planteo-de-la-cgt-contra-el-dnu-702023-y-podria-fijar-un-criterio-sobre-la-necesidad-y-urgencia/"
+    },
+    {
       "id": "dossier-reforma-014",
       "fecha": "2024-03-14",
       "tags": [
@@ -492,6 +569,24 @@
       "fuente": "iProfesional",
       "foto": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Michelle_Bachelet_at_the_Argentine_Senate.jpg",
       "fuente_url": "https://www.iprofesional.com/politica/402072-cayo-el-dnu-de-javier-milei-en-senadores-los-proximos-pasos"
+    },
+    {
+      "id": "dossier-reforma-030",
+      "fecha": "2024-02-06",
+      "tags": [
+        "Ley-Bases",
+        "Diputados",
+        "vuelta-a-comisión",
+        "posicion-institucional"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "06/02/2024 — La Ley Bases vuelve a comisión: el primer intento de la reforma laboral por vía legislativa fracasa",
+      "bajada": "Tras el rechazo del DNU 70 en el Senado y la presión de la calle, el Gobierno retira la ley ómnibus y la devuelve a comisiones. El capítulo laboral queda sin tratamiento.",
+      "desarrollo": "El 6 de febrero de 2024, tras semanas de debate y con la oposición de diversos bloques, el oficialismo aceptó devolver a comisiones el proyecto de ley ómnibus —conocido luego como «Ley Bases»— que contenía, entre sus cientos de artículos, el capítulo de modernización laboral que reproducía por vía legislativa los puntos del DNU 70/2023 declarado inconstitucional por la Cámara del Trabajo. La vuelta a comisión fue el resultado de la incapacidad del Gobierno de conseguir los votos necesarios en la Cámara de Diputados, en un contexto de creciente conflictividad social: el primer paro general se había realizado el 24 de enero y la Cámara había declarado inconstitucional el DNU el 30 de enero. El proyecto fue rearmado y presentado nuevamente en abril con modificaciones sustanciales, entre ellas la incorporación impulsada por la UCR de la reforma laboral como capítulo específico. La vuelta a comisión de febrero muestra que la reforma laboral por vía legislativa no era un camino inevitable: dependió de la negociación parlamentaria y de los acuerdos con bloques opositores.",
+      "fuente": "Ámbito, Infobae",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/62/Recinto_de_la_C%C3%A1mara_de_Diputados_de_la_Naci%C3%B3n.jpg",
+      "fuente_url": "https://www.ambito.com/politica/ley-omnibus-paso-a-paso-que-pasa-ahora-que-volvio-comision-n5934652"
     },
     {
       "id": "dossier-reforma-015",
@@ -550,6 +645,26 @@
       "fuente": "Class Actions Argentina, Palabras del Derecho (palabrasdelderecho.com.ar)",
       "foto": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Buenos_Aires-Center-P3050007.JPG",
       "fuente_url": "https://classactionsargentina.com/2024/01/05/tutela-colectiva-del-derecho-de-trabajadoras-y-sindicatos-la-camara-nacional-del-trabajo-suspendio-cautelarmente-los-cambios-del-dnu-70-2023-en-materia-laboral-no-hay-necesidad-que-justifique-la/"
+    },
+    {
+      "id": "dossier-reforma-000",
+      "fecha": "2023-12-20",
+      "tags": [
+        "dossier",
+        "reforma-laboral",
+        "Milei",
+        "DNU-70",
+        "Ley-Bases",
+        "Ley-27.802"
+      ],
+      "emoji": "📋",
+      "tipo_pieza": "informativa",
+      "titulo": "Dossier: la reforma laboral del gobierno de Milei",
+      "bajada": "Cronología de las tres ofensivas normativas contra el marco laboral argentino, la conflictividad sindical que generaron y la disputa judicial por su constitucionalidad.",
+      "desarrollo": "Este dossier documenta el proceso de transformación del marco laboral argentino bajo el gobierno de Javier Milei, desde diciembre de 2023 hasta diciembre de 2026. Recoge tres procesos interrelacionados: la reforma normativa (el DNU 70/2023, la Ley Bases 27.742 y la Ley de Modernización Laboral 27.802), la judicialización de esas reformas (amparos, cautelares, declaraciones de inconstitucionalidad y recursos ante la Corte Suprema) y la conflictividad sindical (cuatro paros generales, movilizaciones y jornadas de protesta). Las notas están ordenadas de la más reciente a la más antigua. Cada entrada identifica la fecha del hecho que documenta, sin adelantar eventos posteriores. Las fuentes son verificables y preferentemente primarias (texto legal, resoluciones judiciales) o periodísticas cuando la fuente institucional no está disponible. El dossier se enmarca dentro del sistema de clipping del Ecosistema Hornero.",
+      "fuente": "Ecosistema Hornero",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/8/82/Argentine_National_Congress_%28Pedestrians_digitally_removed%29_%288081437098%29.jpg",
+      "fuente_url": "https://hornero.com.ar"
     },
     {
       "id": "dossier-reforma-018",
