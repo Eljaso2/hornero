@@ -1097,26 +1097,63 @@ class HorneroConsulta extends HoComponent {
       console.log(`[DIAG-3] POST /api/test/stream-post → ${r.status} CORS: ${results.ssePost.cors} chunks: ${results.ssePost.chunks}`);
     } catch(e) { results.ssePost = { error: e.message }; console.error('[DIAG-3] POST SSE FAILED:', e.message); }
 
-    // Test 4: POST /api/chat/stream (WITH auth — same as real chat)
+    // Test 4: POST /api/chat/stream WITHOUT auth (should return 401, not TypeError)
     try {
-      const headers = { 'Content-Type': 'application/json' };
-      if (token) headers['Authorization'] = 'Bearer ' + token;
-      console.log(`[DIAG-4] POST /api/chat/stream with token=${token ? token.substring(0,20)+'...' : 'NONE'}`);
+      console.log('[DIAG-4] POST /api/chat/stream WITHOUT auth');
       const r = await fetch(baseUrl + '/api/chat/stream', {
         method: 'POST',
-        headers,
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag-test' }),
       });
-      results.chatStream = { ok: r.ok, status: r.status, type: r.headers.get('content-type'), cors: r.headers.get('access-control-allow-origin') };
-      console.log(`[DIAG-4] POST /api/chat/stream → ${r.status} type: ${results.chatStream.type} CORS: ${results.chatStream.cors}`);
+      const errBody = await r.text();
+      results.chatStreamNoAuth = { ok: r.ok, status: r.status, body: errBody.substring(0, 100) };
+      console.log(`[DIAG-4] POST /api/chat/stream (no auth) → ${r.status} body: ${errBody.substring(0, 80)}`);
+    } catch(e) {
+      results.chatStreamNoAuth = { error: e.name, message: e.message };
+      console.error('[DIAG-4] POST /api/chat/stream (no auth) FAILED:', e.name, e.message);
+    }
+
+    // Test 5: POST /api/chat/stream WITH auth via interceptor (same as real chat)
+    try {
+      console.log(`[DIAG-5] POST /api/chat/stream via interceptor, token=${token ? token.substring(0,20)+'...' : 'NONE'}`);
+      const r = await fetch(baseUrl + '/api/chat/stream', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag-test' }),
+      });
+      results.chatStreamIntercepted = { ok: r.ok, status: r.status, type: r.headers.get('content-type') };
+      console.log(`[DIAG-5] POST /api/chat/stream (intercepted) → ${r.status}`);
       if (!r.ok) {
         const errBody = await r.text();
-        results.chatStream.body = errBody;
-        console.log(`[DIAG-4] Error body: ${errBody}`);
+        results.chatStreamIntercepted.body = errBody.substring(0, 100);
       }
     } catch(e) {
-      results.chatStream = { error: e.name, message: e.message };
-      console.error('[DIAG-4] POST /api/chat/stream FAILED:', e.name, e.message);
+      results.chatStreamIntercepted = { error: e.name, message: e.message };
+      console.error('[DIAG-5] POST /api/chat/stream (intercepted) FAILED:', e.name, e.message);
+    }
+
+    // Test 6: POST /api/chat/stream WITH auth, bypassing interceptor (originalFetch)
+    const rawFetch = window.horneroAuth ? window.horneroAuth.originalFetch : null;
+    if (rawFetch && token) {
+      try {
+        console.log('[DIAG-6] POST /api/chat/stream via originalFetch (bypass interceptor)');
+        const r = await rawFetch.call(window, baseUrl + '/api/chat/stream', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
+          body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag-test' }),
+        });
+        results.chatStreamRaw = { ok: r.ok, status: r.status, type: r.headers.get('content-type') };
+        console.log(`[DIAG-6] POST /api/chat/stream (raw) → ${r.status}`);
+        if (!r.ok) {
+          const errBody = await r.text();
+          results.chatStreamRaw.body = errBody.substring(0, 100);
+        }
+      } catch(e) {
+        results.chatStreamRaw = { error: e.name, message: e.message };
+        console.error('[DIAG-6] POST /api/chat/stream (raw) FAILED:', e.name, e.message);
+      }
+    } else {
+      results.chatStreamRaw = { skipped: rawFetch ? 'no token' : 'no originalFetch' };
     }
 
     // Summary — show in chat UI + console

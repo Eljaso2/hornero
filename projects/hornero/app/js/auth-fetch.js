@@ -174,7 +174,9 @@
     setRefreshToken: setRefreshToken,
     clearTokens: clearTokens,
     tryRefreshToken: tryRefreshToken,
-    triggerReauth: triggerReauth
+    triggerReauth: triggerReauth,
+    // Expose originalFetch for diagnostics (bypass interceptor)
+    originalFetch: originalFetch
   };
 
 })();
