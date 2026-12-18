@@ -4,12 +4,20 @@
 // - On 401: tries refresh token, retries once
 // - On 403 (email not confirmed): triggers re-auth
 // - If refresh fails: triggers re-auth (login popup)
+//
+// CRITICAL: tryRefreshToken() uses originalFetch (not the intercepted window.fetch)
+// to avoid a deadlock when both access + refresh tokens are expired:
+//   If the refresh request itself returned 401 and went through the interceptor,
+//   the interceptor would try to refresh again → circular dependency → deadlock.
 
 (function() {
   'use strict';
 
   // ===== Token storage =====
   var _accessToken = null;
+
+  // Capture original fetch BEFORE we intercept it — used by tryRefreshToken to bypass interceptor
+  var originalFetch = window.fetch;
 
   function getAccessToken() {
     if (_accessToken) return _accessToken;
@@ -59,12 +67,22 @@
   // ===== Refresh logic =====
   var _refreshing = null;  // singleton promise
 
+  function _getBaseUrl() {
+    if (typeof window.HorneroAPI === 'object' && typeof window.HorneroAPI.getBackendUrl === 'function') {
+      return window.HorneroAPI.getBackendUrl();
+    }
+    if (typeof _getChatSyncBaseUrl === 'function') return _getChatSyncBaseUrl();
+    return 'https://hornero-ia.onrender.com';
+  }
+
   function tryRefreshToken() {
     if (_refreshing) return _refreshing;
     _refreshing = getRefreshToken().then(function(refreshToken) {
       if (!refreshToken) return false;
-      var baseUrl = (typeof _getChatSyncBaseUrl === 'function') ? _getChatSyncBaseUrl() : '';
-      return fetch(baseUrl + '/api/auth/refresh', {
+      // CRITICAL: use originalFetch (NOT window.fetch) to bypass the interceptor.
+      // If we used the intercepted fetch, a 401 from /api/auth/refresh would
+      // trigger the interceptor's 401 handler → try refresh again → deadlock.
+      return originalFetch.call(window, _getBaseUrl() + '/api/auth/refresh', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ refresh_token: refreshToken })
@@ -97,7 +115,6 @@
   }
 
   // ===== Fetch interceptor =====
-  var originalFetch = window.fetch;
   var _refreshPromise = null;  // Shared refresh promise for concurrent requests
 
   window.fetch = function(url, options) {
@@ -105,6 +122,8 @@
 
     // Only intercept /api/* calls to the Hornero backend
     var isHorneroApi = typeof url === 'string' && url.indexOf('/api/') !== -1;
+    // Never retry 401 on the refresh endpoint itself — prevents deadlock
+    var isRefreshEndpoint = typeof url === 'string' && url.indexOf('/api/auth/refresh') !== -1;
 
     if (isHorneroApi && getAccessToken()) {
       options.headers = options.headers || {};
@@ -117,12 +136,13 @@
     // undefined in Promise handlers, causing "Illegal invocation" / NetworkError in Firefox
     return originalFetch.call(window, url, options).then(function(response) {
       // On 403 (email not confirmed), force re-auth
-      if (response.status === 403 && isHorneroApi) {
+      if (response.status === 403 && isHorneroApi && !isRefreshEndpoint) {
         triggerReauth('email_not_confirmed');
         return response;
       }
       // On 401, try refresh once (coalesced for concurrent requests)
-      if (response.status === 401 && isHorneroApi) {
+      // But NEVER on /api/auth/refresh itself — that would create a deadlock
+      if (response.status === 401 && isHorneroApi && !isRefreshEndpoint) {
         // Coalesce: if a refresh is already in progress, wait for it
         if (!_refreshPromise) {
           _refreshPromise = tryRefreshToken().then(function(refreshed) {
