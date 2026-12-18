@@ -1060,7 +1060,8 @@ class HorneroConsulta extends HoComponent {
       return { role: 'hornero', text: 'Cremonte es un investigador labour — analiza distribución del ingreso, salario mínimo y reforma laboral. Dice que "el salario mínimo no es un número abstracto — es el piso de lo que una persona necesita para reproducir su fuerza de trabajo" ("Valor y precio de la fuerza de trabajo", 2023).\n\n¿Querés que profundice en algo legal?', tags: ['cremonte', 'consulta'], persona: p, time: this._timeNow() };
     }
     const diag = errDetail ? `\n\n🔧 Error: ${errDetail}` : '';
-    return { role: 'hornero', sections: [{ title: 'Sin conexión al servidor', body: '⚠️ Sin conexión al servidor. No puedo acceder a la información histórica en este momento. Probá de nuevo en un minuto — si el servidor estaba en reposo, tarda unos segundos en arrancar.' + diag }], tags: ['consulta', 'offline'], persona: p, time: this._timeNow() };
+    const diagSummary = this._lastDiagSummary ? `\n\n📊 Diagnóstico:\n${this._lastDiagSummary}` : '';
+    return { role: 'hornero', sections: [{ title: 'Sin conexión al servidor', body: '⚠️ Sin conexión al servidor. No puedo acceder a la información histórica en este momento. Probá de nuevo en un minuto — si el servidor estaba en reposo, tarda unos segundos en arrancar.' + diag + diagSummary }], tags: ['consulta', 'offline'], persona: p, time: this._timeNow() };
   }
 
   async _runSseDiag() {
@@ -1118,13 +1119,16 @@ class HorneroConsulta extends HoComponent {
       console.error('[DIAG-4] POST /api/chat/stream FAILED:', e.name, e.message);
     }
 
-    // Summary — console only, never shown in chat UI
+    // Summary — show in chat UI + console
     const summary = Object.entries(results).map(([k,v]) => {
-      if (v.error) return `❌ ${k}: ${v.error} — ${v.message}`;
+      if (v.error) return `❌ ${k}: ${v.error} — ${v.message || ''}`;
       return `✅ ${k}: ${v.status} ${v.cors ? 'CORS✓' : 'CORS✗'}`;
     }).join('\n');
     console.log('[DIAG-SUMMARY]\n' + summary);
     console.log('[DIAG-RAW]', JSON.stringify(results, null, 2));
+    // Store results so _localResponse can show them to the user
+    this._lastDiagResults = results;
+    this._lastDiagSummary = summary;
   }
 
   _timeNow() {
