@@ -889,29 +889,29 @@
       ],
       "emoji": "🏛️",
       "tipo_pieza": "informativa",
-      "titulo": "11/12/2025 — El Gobierno envía al Senado el proyecto de Ley de Modernización Laboral",
-      "bajada": "La iniciativa, de 197 artículos, propone una reforma extensa de la legislación laboral. El Gobierno la incluyó entre los asuntos a tratar durante las sesiones extraordinarias convocadas del 10 al 30 de diciembre.",
-      "desarrollo": "El 11 de diciembre de 2025, el Poder Ejecutivo remitió al Senado el proyecto de Ley de Modernización Laboral, firmado por el presidente Javier Milei y acompañado por el jefe de Gabinete, Manuel Adorni, y los ministros Mariano Cúneo Libarona, Luis Caputo y Sandra Pettovello. El expediente ingresó como 0159-PE-2025. La iniciativa, que contiene 197 artículos, constituye una nueva etapa de la reforma laboral impulsada por el Gobierno, después del capítulo incorporado a la Ley Bases 27.742.\n\nEl proyecto propone modificaciones extensas a la Ley de Contrato de Trabajo y a otras normas laborales. Entre sus principales disposiciones figuran cambios en la definición y el ámbito de aplicación de la relación laboral, la registración del empleo, la presunción de existencia de un contrato de trabajo, el cálculo de las indemnizaciones y las condiciones de negociación colectiva. También crea un Fondo de Asistencia Laboral (FAL), destinado a contribuir al financiamiento de determinadas obligaciones indemnizatorias de los empleadores, sin sustituir el régimen indemnizatorio vigente. Incluye, además, un régimen específico para los servicios de movilidad y reparto prestados mediante plataformas tecnológicas, que define a sus prestadores como independientes.\n\nLa presentación se produjo en un contexto de conflictividad sindical. El 10 de abril de 2025, la CGT había realizado su tercer paro general contra el gobierno de Milei, con adhesión de las dos CTA. La medida se había convocado principalmente contra la política económica del Gobierno: reclamaba paritarias libres, aumentos para jubilados, defensa del empleo y la producción industrial, y la reactivación de la obra pública. Aunque el rechazo a las iniciativas de reforma laboral también formaba parte del conflicto con el Gobierno, el paro no tuvo como único objeto el proyecto que ingresó al Senado en diciembre.",
+      "titulo": "11/12/2025 — Tras un año de ajuste, pérdida de poder adquisitivo y conflictividad social, el Gobierno envía al Senado su proyecto de reforma laboral más amplio",
+      "bajada": "Después de un año marcado por la pérdida de poder adquisitivo, los reclamos de distintos sectores sociales y el tercer paro general de la CGT, el Gobierno presentó una iniciativa de 197 artículos para avanzar con una reforma integral de la legislación laboral. El proyecto fue incluido entre los asuntos a tratar durante las sesiones extraordinarias de diciembre.",
+      "desarrollo": "El 10 de abril de 2025, la CGT realizó su tercer paro general contra el gobierno de Javier Milei, con adhesión de las dos CTA. La huelga de 24 horas estuvo precedida por una movilización en apoyo a los reclamos de jubilados y jubiladas. Entre las demandas sindicales figuraban la defensa de las paritarias libres, aumentos para los haberes previsionales, la protección del empleo y de la industria nacional, la reactivación de la obra pública y el rechazo a las políticas de ajuste. La medida expresó el crecimiento de la conflictividad social frente al deterioro de los ingresos y las condiciones laborales.\n\nOcho meses después, el 11 de diciembre, el Poder Ejecutivo remitió al Senado el proyecto de Ley de Modernización Laboral, firmado por el presidente Javier Milei y acompañado por el jefe de Gabinete, Manuel Adorni, y los ministros Mariano Cúneo Libarona, Luis Caputo y Sandra Pettovello. El expediente ingresó como 0159-PE-2025. Con 197 artículos, la iniciativa constituyó el intento de reforma laboral más amplio impulsado hasta entonces por el Gobierno, luego del capítulo incluido en la Ley Bases 27.742.\n\nEl proyecto proponía modificaciones extensas a la Ley de Contrato de Trabajo y a otras normas laborales. Entre sus principales disposiciones figuraban cambios en la definición y el ámbito de aplicación de la relación laboral, la registración del empleo, la presunción de existencia de un contrato de trabajo, el cálculo de las indemnizaciones y las condiciones de negociación colectiva. También creaba un Fondo de Asistencia Laboral (FAL), destinado a contribuir al financiamiento de determinadas obligaciones indemnizatorias de los empleadores, e incluía un régimen específico para los servicios de movilidad y reparto prestados mediante plataformas tecnológicas, cuyos prestadores eran definidos como independientes.\n\nEl Gobierno incorporó el proyecto entre los asuntos a tratar durante las sesiones extraordinarias convocadas del 10 al 30 de diciembre. La iniciativa abría así una nueva etapa de la reforma laboral, esta vez mediante una ley integral sometida al debate parlamentario.",
       "fuentes": [
+        {
+          "nombre": "Página/12, paro 10/4/2025",
+          "url": "https://www.pagina12.com.ar/817106-se-realiza-el-tercer-paro-general-contra-las-politicas-de-aj/"
+        },
+        {
+          "nombre": "Infobae, paro 10/4/2025",
+          "url": "https://www.infobae.com/america/agencias/2025/04/10/milei-afronta-la-tercera-huelga-general-en-contra-de-su-programa-de-ajuste/"
+        },
         {
           "nombre": "Presidencia, proyecto 11/12/2025",
           "url": "https://www.argentina.gob.ar/noticias/el-presidente-milei-firmo-el-proyecto-de-modernizacion-laboral-que-el-gobierno-enviara-al"
         },
         {
           "nombre": "Proyecto PDF oficial (197 arts.)",
-          "url": "https://www.argentina.gob.ar/sites/default/files/2025/12/inleg-2025-136819284-apn-pte_1.pdf"
+          "url": "https://www.argentina.gob.ar/sites/default/files/proyecto_de_ley_de_modernizacion_laboral._vf.pdf"
         },
         {
           "nombre": "Senado, expediente 0159-PE-2025",
           "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/expediente.html?exp=0159-PE-2025"
-        },
-        {
-          "nombre": "BO, Decreto 865/2025 (sesiones extraordinarias)",
-          "url": "https://www.boletinoficial.gov.ar/detalleAviso/primera/335679/20251209?anexos=1"
-        },
-        {
-          "nombre": "Página/12, paro 10/4/2025",
-          "url": "https://www.pagina12.com.ar/817106-se-realiza-el-tercer-paro-general-contra-las-politicas-de-aj/"
         }
       ],
       "foto": "https://www.argentina.gob.ar/sites/default/files/2025/12/jm1112.jpg"
