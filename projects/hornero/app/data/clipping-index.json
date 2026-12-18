@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-14-v1",
+  "version": "2026-12-18-v1",
   "ediciones": [
     {
       "numero": 13,
-      "fecha": "2026-12-14",
-      "archivo": "data/clipping-2024-dossier-bases.json",
-      "semana": "DOSSIER ESPECIAL — Debate Ley Bases 27.742",
-      "noticias": 10
+      "fecha": "2026-12-18",
+      "archivo": "data/clipping-2026-12-18-dossier-bases.json",
+      "semana": "DOSSIER ESPECIAL — Tres años de reforma laboral bajo el gobierno de Milei",
+      "noticias": 12
     },
     {
       "numero": 12,
