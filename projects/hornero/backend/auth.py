@@ -1569,11 +1569,9 @@ def _cleanup_test_users():
     if not HORNERO_DB_URL:
         return
 
-    # Real accounts to KEEP (registered by actual users)
+    # Admin account to KEEP (seeded on every startup)
     KEEP_USERNAMES = {
-        "alejandro_jasinski",    # alejandro.jasinski@gmail.com
-        "jasinski_alejandro",    # jasinski.alejandro@gmail.com
-        "fedeavalos78",          # fedeavalos78@gmail.com (Federico Ávalos)
+        "eljaso",                # alejandro.jasinski@gmail.com — admin
     }
 
     try:
@@ -1596,43 +1594,45 @@ def _cleanup_test_users():
 
 
 def _seed_pilot_users():
-    """Ensure pilot users exist in DB. Called on every startup — idempotent (upsert).
-    Only creates users that don't already exist (by username).
-    DISABLED: pilot test users removed. Only real registered users remain."""
+    """Ensure admin user exists in DB. Called on every startup — idempotent (upsert).
+    Only creates the admin user if it doesn't already exist."""
     if not HORNERO_DB_URL:
         return
-    # No more pilot user seeding — all accounts created via /api/auth/register
-    # Clean up: delete leftover test accounts (seeded pilot users + test registrations)
+
+    # Clean up: delete accounts not in KEEP_USERNAMES
     _cleanup_test_users()
-    logger.info("[SEED] No pilot users to seed — accounts created via register flow")
+
+    # Admin user — seeded on every startup if missing
+    ADMIN_USER = {
+        "username": "eljaso",
+        "password": "hornero2026",
+        "grade": "G3",
+        "sector": "hornero",
+        "nombre": "Alejandro Jasinski",
+        "email": "alejandro.jasinski@gmail.com",
+        "category": "tester",
+        "is_tester": True,
+    }
 
     try:
         with _get_conn() as conn:
-            created = 0
-            for u in PILOT_USERS:
-                # Check if user exists
-                existing = conn.execute(
-                    "SELECT id FROM users WHERE username = %s", (u["username"],)
-                ).fetchone()
-                if existing:
-                    continue  # User already exists — skip
-
-                user_id = f"pilot-{u['username']}"
-                password_hash = _hash_password(u["password"])
+            existing = conn.execute(
+                "SELECT id FROM users WHERE username = %s", (ADMIN_USER["username"],)
+            ).fetchone()
+            if not existing:
+                user_id = f"pilot-{ADMIN_USER['username']}"
+                password_hash = _hash_password(ADMIN_USER["password"])
                 conn.execute("""
                     INSERT INTO users (id, email, username, password_hash, nombre, grade, sector, category, is_tester, email_confirmed, active)
                     VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, TRUE, TRUE)
-                """, (user_id, u["email"], u["username"], password_hash, u["nombre"],
-                      u["grade"], u["sector"], u["category"], u["is_tester"]))
-                created += 1
-
-            if created > 0:
+                """, (user_id, ADMIN_USER["email"], ADMIN_USER["username"], password_hash, ADMIN_USER["nombre"],
+                      ADMIN_USER["grade"], ADMIN_USER["sector"], ADMIN_USER["category"], ADMIN_USER["is_tester"]))
                 conn.commit()
-                logger.info(f"[SEED] Created {created} pilot users")
+                logger.info(f"[SEED] Created admin user: {ADMIN_USER['username']}")
             else:
-                logger.info("[SEED] All pilot users already exist")
+                logger.info(f"[SEED] Admin user already exists: {ADMIN_USER['username']}")
     except Exception as e:
-        logger.error(f"[SEED] Failed to seed pilot users: {e}")
+        logger.error(f"[SEED] Failed to seed admin user: {e}")
 
 
 def init_auth():
