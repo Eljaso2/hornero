@@ -8,7 +8,7 @@
 
 El 20 de diciembre de 2023, Javier Milei firmó el DNU 70/2023, cuyo Título IV (arts. 53 a 97) modificaba el régimen laboral. La CGT presentó un amparo y, el 3 de enero de 2024, la Sala de Feria de la Cámara Nacional del Trabajo suspendió ese capítulo. El 30 de enero, la Cámara declaró su invalidez constitucional, al considerar que no se acreditaban las circunstancias excepcionales que justificaran el uso de un decreto de necesidad y urgencia en una materia propia del Congreso. El Gobierno apeló ante la Corte Suprema, pero la suspensión se mantuvo. El 14 de marzo, el Senado rechazó el DNU. Como Diputados no votó su rechazo, el decreto continuó vigente en los términos de la Ley 26.122, aunque su capítulo laboral permaneció sujeto a las decisiones judiciales.
 
-La reforma volvió por la vía legislativa. La UCR impulsó la incorporación de un capítulo laboral en la nueva versión de la Ley Bases, que Diputados aprobó el 30 de abril (media sanción). El Senado aprobó el proyecto en general el 12 de junio, por 36 votos contra 36, con el desempate de Victoria Villarruel, y lo trató luego en particular con modificaciones. Diputados lo sancionó definitivamente el 27 de junio. La Ley 27.742 fue promulgada el 8 de julio e incluyó 17 artículos laborales, luego de una negociación que redujo el alcance del proyecto original. Entre enero de 2024 y abril de 2025, la CGT realizó tres paros generales: el 24 de enero y el 9 de mayo de 2024, y el 10 de abril de 2025.
+La reforma volvió por la vía legislativa. La UCR impulsó la incorporación de un capítulo laboral en la nueva versión de la Ley Bases, que Diputados aprobó el 30 de abril (media sanción). El Senado aprobó el proyecto en general el 12 de junio, por 36 votos contra 36, con el desempate de Victoria Villarruel, y lo trató luego en particular con modificaciones. Diputados lo sancionó definitivamente el 27 de junio. La Ley 27.742 fue promulgada el 5 de julio y publicada el 8 e incluyó 17 artículos laborales, luego de una negociación que redujo el alcance del proyecto original. Entre enero de 2024 y abril de 2025, la CGT realizó tres paros generales: el 24 de enero y el 9 de mayo de 2024, y el 10 de abril de 2025.
 
 La reforma integral llegó con el proyecto de Modernización Laboral, presentado en el Senado el 11 de diciembre de 2025. Obtuvo media sanción en el Senado antes del cuarto paro general de la CGT (19 de febrero) y fue sancionado definitivamente el 27 de febrero. La Ley 27.802 fue promulgada el 5 de marzo y publicada el 6 de marzo. La CGT volvió a la Justicia: el 30 de marzo, el juez Raúl Horacio Ojeda suspendió cautelarmente 81 artículos. Tras el desplazamiento de la causa al fuero contencioso administrativo, la jueza Macarena Marra Giménez dejó sin efecto esa cautelar en mayo. El 8 de julio, la Sala IV rechazó el planteo de la CGT para suspender los artículos cuestionados. La constitucionalidad de fondo de la reforma continúa sin resolverse.
 
@@ -205,9 +205,9 @@ La presentación se produjo en un contexto de conflictividad sindical. El 10 de 
 
 ---
 
-## Nota 9 — 🏛️ 2026-02-11
+## Nota 9 — 🏛️ 2026-02-12
 
-**11/2 al 6/3/2026 — El Congreso sanciona la Ley de Modernización Laboral: cuarto paro general y aprobación de la Ley 27.802**
+**12/2 al 6/3/2026 — El Congreso sanciona la Ley de Modernización Laboral: cuarto paro general y aprobación de la Ley 27.802**
 
 *El 12 de febrero, el Senado otorgó media sanción al proyecto. El 19, mientras Diputados debatía, la CGT realizó su cuarto paro general. El 27, el Senado aceptó las modificaciones de Diputados y sancionó la ley. La norma fue promulgada el 5 de marzo y publicada el 6.*
 
