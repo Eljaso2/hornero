@@ -1603,9 +1603,15 @@ def _seed_pilot_users():
     _cleanup_test_users()
 
     # Admin user — seeded on every startup if missing
+    # Password from env var (never hardcode in source for public repos)
+    _admin_password = os.getenv("ADMIN_PASSWORD", "").strip()
+    if not _admin_password:
+        logger.warning("[SEED] ADMIN_PASSWORD env var not set — admin user NOT seeded")
+        return
+
     ADMIN_USER = {
         "username": "eljaso",
-        "password": "hornero2026",
+        "password": _admin_password,
         "grade": "G3",
         "sector": "hornero",
         "nombre": "Alejandro Jasinski",
