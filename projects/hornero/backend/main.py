@@ -141,12 +141,15 @@ async def startup_event():
 
 # CORS — allow app origin + localhost (any port) + VSCode webview
 # Using regex so VSCode embedded browser (vscode-cdn.net) and any localhost port work
+# IMPORTANT: allow_headers MUST list explicit headers (not "*") when allow_credentials=True.
+# Per CORS spec (RFC 6454), wildcard "*" in Access-Control-Allow-Headers is NOT valid
+# with credentials — browsers reject the preflight → "NetworkError when attempting to fetch resource".
 app.add_middleware(
     CORSMiddleware,
     allow_origin_regex=r"https://eljaso2\.github\.io|http://localhost(:\d+)?|https://[a-z0-9-]+\.vscode-cdn\.net|vscode-webview://.*",
     allow_credentials=True,
     allow_methods=["POST", "GET", "DELETE", "OPTIONS"],
-    allow_headers=["*"],
+    allow_headers=["Content-Type", "Authorization"],
 )
 
 # ===== Auth router =====
