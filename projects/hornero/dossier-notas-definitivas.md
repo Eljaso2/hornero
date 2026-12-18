@@ -180,3 +180,170 @@ La Ley 27.742 fue promulgada el 5 de julio mediante el Decreto 592/2024 y public
 - [PD, Diputados aprobó 28/6/2024](https://www.palabrasdelderecho.com.ar/articulo/5184/Diputados-aprobo-la-Ley-Bases-y-el-Paquete-Fiscal)
 
 ---
+
+## Nota 8 — 🏛️ 2025-12-11
+
+**11/12/2025 — El Gobierno envía al Senado el proyecto de Ley de Modernización Laboral**
+
+*La iniciativa, de 197 artículos, propone una reforma extensa de la legislación laboral. El Gobierno la incluyó entre los asuntos a tratar durante las sesiones extraordinarias convocadas del 10 al 30 de diciembre.*
+
+El 11 de diciembre de 2025, el Poder Ejecutivo remitió al Senado el proyecto de Ley de Modernización Laboral, firmado por el presidente Javier Milei y acompañado por el jefe de Gabinete, Manuel Adorni, y los ministros Mariano Cúneo Libarona, Luis Caputo y Sandra Pettovello. El expediente ingresó como 0159-PE-2025. La iniciativa, que contiene 197 artículos, constituye una nueva etapa de la reforma laboral impulsada por el Gobierno, después del capítulo incorporado a la Ley Bases 27.742.
+
+El proyecto propone modificaciones extensas a la Ley de Contrato de Trabajo y a otras normas laborales. Entre sus principales disposiciones figuran cambios en la definición y el ámbito de aplicación de la relación laboral, la registración del empleo, la presunción de existencia de un contrato de trabajo, el cálculo de las indemnizaciones y las condiciones de negociación colectiva. También crea un Fondo de Asistencia Laboral (FAL), destinado a contribuir al financiamiento de determinadas obligaciones indemnizatorias de los empleadores, sin sustituir el régimen indemnizatorio vigente. Incluye, además, un régimen específico para los servicios de movilidad y reparto prestados mediante plataformas tecnológicas, que define a sus prestadores como independientes.
+
+La presentación se produjo en un contexto de conflictividad sindical. El 10 de abril de 2025, la CGT había realizado su tercer paro general contra el gobierno de Milei, con adhesión de las dos CTA. La medida se había convocado principalmente contra la política económica del Gobierno: reclamaba paritarias libres, aumentos para jubilados, defensa del empleo y la producción industrial, y la reactivación de la obra pública. Aunque el rechazo a las iniciativas de reforma laboral también formaba parte del conflicto con el Gobierno, el paro no tuvo como único objeto el proyecto que ingresó al Senado en diciembre.
+
+**Tags:** posicion-institucional, Ley-27.802, Senado, proyecto, Milei
+
+**Fuentes (5):**
+
+- [Presidencia, proyecto 11/12/2025](https://www.argentina.gob.ar/noticias/el-presidente-milei-firmo-el-proyecto-de-modernizacion-laboral-que-el-gobierno-enviara-al)
+- [Proyecto PDF oficial (197 arts.)](https://www.argentina.gob.ar/sites/default/files/2025/12/inleg-2025-136819284-apn-pte_1.pdf)
+- [Senado, expediente 0159-PE-2025](https://www.senado.gob.ar/parlamentario/parlamentaria/expediente.html?exp=0159-PE-2025)
+- [BO, Decreto 865/2025 (sesiones extraordinarias)](https://www.boletinoficial.gov.ar/detalleAviso/primera/335679/20251209?anexos=1)
+- [Página/12, paro 10/4/2025](https://www.pagina12.com.ar/817106-se-realiza-el-tercer-paro-general-contra-las-politicas-de-aj/)
+
+---
+
+## Nota 9 — 🏛️ 2026-02-11
+
+**11/2 al 6/3/2026 — El Congreso sanciona la Ley de Modernización Laboral: cuarto paro general y aprobación de la Ley 27.802**
+
+*El 12 de febrero, el Senado otorgó media sanción al proyecto. El 19, mientras Diputados debatía, la CGT realizó su cuarto paro general. El 27, el Senado aceptó las modificaciones de Diputados y sancionó la ley. La norma fue promulgada el 5 de marzo y publicada el 6.*
+
+El 12 de febrero de 2026, el Senado otorgó media sanción al proyecto de Ley de Modernización Laboral enviado por el Poder Ejecutivo en diciembre de 2025. La votación en general fue de 42 votos afirmativos y 30 negativos. El texto, que había recibido modificaciones durante el tratamiento en comisión y en el recinto, pasó a la Cámara de Diputados.
+
+El 19 de febrero, mientras Diputados debatía la iniciativa, la CGT realizó su cuarto paro general contra el gobierno de Javier Milei. La huelga, de 24 horas y sin movilización convocada por la central, fue acompañada por sindicatos de las dos CTA y tuvo un impacto especialmente fuerte en el transporte público. El rechazo a la reforma laboral se sumó a los reclamos contra la política económica del Gobierno.
+
+En la sesión que comenzó ese día y concluyó durante la madrugada del 20, Diputados aprobó el proyecto en general por 135 votos a favor y 115 en contra, sin abstenciones. Sin embargo, introdujo modificaciones al texto remitido por el Senado y eliminó, entre otras disposiciones, el artículo 44, que modificaba el régimen de remuneración durante las licencias por enfermedades y accidentes inculpables. Por ese cambio, el proyecto debió regresar a la Cámara de origen.
+
+El 27 de febrero, el Senado aceptó las modificaciones introducidas por Diputados y sancionó definitivamente la iniciativa, con 42 votos afirmativos, 28 negativos y dos abstenciones. De ese modo, se convirtió en la Ley 27.802, denominada Ley de Modernización Laboral. El texto definitivo quedó integrado por 218 artículos, frente a los 197 del proyecto original enviado por el Ejecutivo.
+
+La norma introdujo modificaciones a la Ley de Contrato de Trabajo y a otras disposiciones laborales, sindicales y procesales. Entre sus principales ejes se encuentran los cambios en las reglas de contratación y extinción del vínculo laboral, la creación del Fondo de Asistencia Laboral (FAL) para contribuir al pago de determinadas obligaciones indemnizatorias, modificaciones en la negociación colectiva y un régimen específico para trabajadores de plataformas digitales. También incorporó medidas de incentivo a la registración laboral.
+
+La sanción de la Ley 27.802 constituyó una nueva etapa del proceso de reforma laboral impulsado por el gobierno de Javier Milei desde su llegada al poder. La iniciativa había comenzado con el capítulo laboral del DNU 70/2023, cuya aplicación quedó suspendida por la Justicia, y continuó con las modificaciones incorporadas en el Título V de la Ley de Bases 27.742, sancionada en julio de 2024. La nueva ley retomó y amplió esa agenda, incorporando modificaciones que habían quedado fuera de las normas anteriores y avanzando sobre otros aspectos de las relaciones laborales, la negociación colectiva y la organización sindical.
+
+El Poder Ejecutivo promulgó la ley el 5 de marzo mediante el Decreto 137/2026, y fue publicada en el Boletín Oficial el 6 de marzo.
+
+**Tags:** posicion-institucional, posicion-movimiento-obrero, Ley-27.802, Senado, Diputados, CGT, paro-general
+
+**Fuentes (8):**
+
+- [BCN, dossier 330 debate parlamentario](https://bcn.gob.ar/uploads/adjuntos/Dossier-330-Modernizacion-Laboral-Debate-Parlamentario.pdf)
+- [Dipudata, Senado 27/2/2026](https://dipudata.com/votaciones/S2678)
+- [ElDiarioAR, Senado 12/2/2026](https://www.eldiarioar.com/politica/reforma-laboral-bullrich-confia-numero-aprobar-proyecto-tambalean-articulos_1_12983814.html)
+- [ElDiarioAR, CGT paro 18/2/2026](https://www.eldiarioar.com/politica/cgt-ratifica-paro-general-24-horas-movilizacion-diputados-vote-reforma-laboral_1_13001526.amp.html)
+- [Letra P, paro 19/2/2026](https://www.letrap.com.ar/politica/el-mapa-del-paro-gremio-gremio-los-alcances-la-huelga-contra-la-reforma-laboral-n5421966)
+- [Ley 27.802, texto oficial](https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto)
+- [Decreto 137/2026, promulgación](https://www.argentina.gob.ar/normativa/nacional/norma-423686/texto)
+- [BO, publicación 6/3/2026](https://www.boletinoficial.gov.ar/detalleAviso/primera/339128/20260306)
+
+---
+
+## Nota 10 — ⚖️ 2026-03-30
+
+**30/3 al 8/7/2026 — La Justicia deja sin efecto la cautelar de la CGT contra la reforma laboral**
+
+*La Ley 27.802 entró en vigor el 6 de marzo. El 30 de marzo, el juez Ojeda suspendió 81 artículos. La Sala VIII dio efecto suspensivo a la apelación del Estado, la jueza Marra Giménez dejó sin efecto la cautelar y la Sala IV rechazó la apelación de la CGT. La constitucionalidad de fondo continúa pendiente.*
+
+La Ley 27.802, promulgada el 5 de marzo de 2026 mediante el Decreto 137/2026 y publicada en el Boletín Oficial al día siguiente, entró en vigor, como regla general, el 6 de marzo. Así lo estableció su artículo 217, que dispuso la vigencia desde la publicación, salvo para aquellas disposiciones que fijaran una fecha diferente. De este modo, la reforma comenzó a regir antes de que se iniciara la disputa judicial que llevaría a la CGT a solicitar la suspensión cautelar de una parte sustancial de sus disposiciones.
+
+El 30 de marzo de 2026, el juez Raúl Horacio Ojeda, a cargo del Juzgado Nacional del Trabajo N.º 63, hizo lugar a una medida cautelar solicitada por la Confederación General del Trabajo (CGT) y suspendió provisionalmente la aplicación de 81 artículos de la ley. La central obrera había promovido una acción declarativa de inconstitucionalidad y solicitado que se frenara la aplicación de los artículos cuestionados mientras se resolvía la cuestión de fondo.
+
+El Estado nacional apeló la medida. El 23 de abril, la Sala VIII de la Cámara Nacional de Apelaciones del Trabajo resolvió que el recurso debía tener efecto suspensivo, en aplicación del artículo 13, inciso 3, de la Ley 26.854. Esto significó que la cautelar dejara de producir efectos mientras se tramitaba la apelación y que los artículos suspendidos recuperaran su vigencia. La Cámara no había revocado todavía la medida ni resuelto la constitucionalidad de la ley: había modificado los efectos del recurso presentado por el Gobierno.
+
+En paralelo, se abrió una controversia sobre el fuero competente para tramitar la demanda. El 28 de abril, la Sala IV de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal resolvió que la causa debía continuar en ese fuero y no en la Justicia Nacional del Trabajo. La disputa por la competencia derivó en el traslado del expediente al Juzgado Contencioso Administrativo Federal N.º 12.
+
+El 7 de mayo, la Corte Suprema rechazó el recurso de per saltum presentado por el Gobierno para que interviniera directamente en el caso. El máximo tribunal consideró que no estaban reunidos los requisitos legales para saltear las instancias judiciales ordinarias y no se pronunció sobre la validez constitucional de la reforma.
+
+Al día siguiente, la jueza federal Macarena Marra Giménez, a cargo del Juzgado Contencioso Administrativo Federal N.º 12, dejó sin efecto la medida cautelar dictada por Ojeda. Consideró que la amplitud y complejidad de los planteos de la CGT exigían un examen más profundo, incompatible con el alcance provisional de una cautelar, y que resolver en esa instancia supondría adelantar una decisión sobre el fondo del litigio.
+
+Finalmente, el 8 de julio, la Sala IV de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal rechazó la apelación de la CGT contra la decisión de Marra Giménez. Los camaristas entendieron que no se habían acreditado los requisitos necesarios para mantener la suspensión cautelar de la ley. La resolución dejó firme el levantamiento de la medida provisoria, pero no constituyó una sentencia definitiva sobre la constitucionalidad de la Ley 27.802, cuestión que continuaba pendiente de resolución.
+
+**Tags:** posicion-judicial, Ley-27.802, CGT, cautelar, Cámara-del-Trabajo, Corte-Suprema
+
+**Fuentes (8):**
+
+- [Ley 27.802, art. 217 (vigencia)](https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto)
+- [BO, publicación 6/3/2026](https://www.boletinoficial.gov.ar/detalleAviso/primera/339128/20260306)
+- [Ojeda, cautelar (PDF)](https://www.ambito.com/adjuntos/239/documentos/043/322/0043322464.pdf)
+- [ClassActions, Sala VIII 23/4/2026](https://classactionsargentina.com/2026/04/24/causa-cgt-medida-cautelar-contra-la-reforma-laboral-la-camara-no-la-revoco-precisiones-necesarias-frente-a-una-errada-lectura-nac/)
+- [ElDiarioAR, competencia 28/4/2026](https://www.eldiarioar.com/politica/justicia-resolvio-causa-reforma-laboral-seguira-fuero-contencioso-administrativo_1_13180504.amp.html)
+- [Infobae, per saltum 7/5/2026](https://www.infobae.com/judiciales/2026/05/07/la-corte-suprema-rechazo-el-per-saltum-presentado-por-el-gobierno-para-definir-la-validez-de-la-reforma-laboral/)
+- [PD, cautelar sin efecto 8/5/2026](https://www.palabrasdelderecho.com.ar/articulo/6741/La-Justicia-dejo-sin-efecto-la-cautelar-que-suspendia-gran-parte-de-la-reforma-laboral)
+- [TN, apelación CGT 8/7/2026](https://tn.com.ar/politica/2026/07/08/reforma-laboral-la-justicia-rechazo-un-pedido-de-la-cgt-y-la-ley-sigue-plenamente-vigente/)
+
+---
+
+## Nota 11 — ⚖️ 2026-11-05
+
+**5/11/2026 — La Corte aplica la reforma laboral a ocho juicios por despido y abre la puerta a indemnizaciones menores para los trabajadores**
+
+*La Corte resolvió que debía aplicarse el artículo 55 de la Ley 27.802 en ocho causas por despido sin sentencia firme. El nuevo mecanismo de actualización puede arrojar montos inferiores a los reconocidos por la Cámara laboral.*
+
+El 5 de noviembre de 2026, la Corte Suprema de Justicia de la Nación resolvió que debía aplicarse el artículo 55 de la Ley 27.802, de Modernización Laboral, en ocho causas por despido que todavía no contaban con sentencia definitiva firme. El pronunciamiento, dictado en el expediente «Cabana Opanasiuk, Leonardo c/ UNIR S.A. y otros s/ despido» y otros siete procesos, dejó sin efecto las sentencias apeladas en lo relativo al cálculo de los créditos laborales y ordenó dictar nuevos fallos de acuerdo con las pautas establecidas por la nueva ley.
+
+Se trataba de demandas en las que trabajadores reclamaban indemnizaciones y otros conceptos derivados de sus despidos. Aunque ya contaban con sentencias de la Sala II de la Cámara Nacional de Apelaciones del Trabajo, estas habían sido recurridas por las empresas demandadas y todavía no estaban firmes. La discusión que llegó a la Corte no se centraba en el reconocimiento de esos derechos, sino en cómo debían actualizarse las sumas adeudadas durante los años de tramitación de los juicios, frente a la pérdida de valor de la moneda por efecto de la inflación.
+
+La Sala II había declarado inconstitucionales las leyes 23.928 y 25.561 en cuanto impedían la actualización monetaria de las deudas. En consecuencia, había dispuesto que los créditos laborales se reajustaran mediante el Índice de Precios al Consumidor (IPC), más una tasa de interés del 3% anual. Las empresas demandadas recurrieron esas decisiones ante la Corte Suprema.
+
+Al resolver, los jueces Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti consideraron que correspondía atender a la legislación vigente al momento de dictar sentencia, incluso cuando hubiera sido sancionada después de iniciados los procesos. En ese sentido, señalaron que la Ley 27.802, vigente desde el 6 de marzo de 2026, había establecido en su artículo 55 un régimen específico para actualizar los créditos provenientes de relaciones individuales de trabajo en juicios que, a esa fecha, aún no contaran con sentencia definitiva, incluidos los recursos de queja pendientes.
+
+El artículo 55 establece que los créditos deben actualizarse mediante intereses moratorios calculados según la tasa pasiva determinada por el Banco Central de la República Argentina (BCRA) para el período correspondiente. A la vez, fija un límite máximo: el resultado no puede superar el importe que surge de actualizar el capital histórico por el IPC y agregarle un interés del 3% anual. También establece un piso equivalente al 67% de ese cálculo. La norma dispone que esos criterios son de orden público y deben aplicarse de oficio o a pedido de parte.
+
+La aplicación de este mecanismo podía resultar perjudicial para los trabajadores demandantes respecto del criterio que había establecido la Cámara laboral. Hasta entonces, la Sala II había dispuesto actualizar los créditos mediante el IPC más un interés del 3% anual. El artículo 55 mantuvo ese cálculo como límite máximo, pero permitió que el monto resultante de aplicar la tasa pasiva del Banco Central fuera inferior, siempre que no quedara por debajo del 67% de aquel parámetro. Por lo tanto, los trabajadores podían terminar cobrando menos de lo que les habría correspondido con el criterio anterior. La diferencia concreta dependía de la evolución de las tasas y de la liquidación de cada expediente.
+
+La Corte consideró que, ante la existencia de ese régimen legal sobreviniente, resultaba inoficioso pronunciarse sobre la inconstitucionalidad de las normas que prohibían la actualización monetaria. Por eso dejó sin efecto las sentencias apeladas en lo pertinente y ordenó que se dictaran nuevos pronunciamientos conforme al artículo 55, con costas por su orden.
+
+El fallo no declaró la constitucionalidad del artículo 55 ni resolvió de manera general la controversia sobre la validez de ese régimen. Su alcance inmediato fue disponer su aplicación en los ocho expedientes examinados. Sin embargo, el pronunciamiento tuvo consecuencias concretas para los trabajadores involucrados: sus créditos debían volver a calcularse con el mecanismo de la nueva ley, que podía arrojar montos inferiores a los reconocidos por la Cámara laboral.
+
+**Tags:** posicion-judicial, Ley-27.802, Corte-Suprema, indemnización, artículo-55
+
+**Fuentes (4):**
+
+- [Fallo Corte, 5/11/2026 (PDF)](https://partedepesca.com.ar/d/wp-content/uploads/2026/11/FALLO-CORTE-SUPREMA.pdf)
+- [PD, Corte art. 55](https://www.palabrasdelderecho.com.ar/articulo/7093/La-Corte-Suprema-ordeno-aplicar-la-reforma-laboral-para-actualizar-indemnizaciones-en-juicios-en-tramite)
+- [SADL, fallo Cabana](https://sadl.com.ar/fallo-de-la-csjn-cabana-opanasiuk-leonardo-c-unir-sa-y-otros-5-11-2026-actualizacion-de-creditos-ley-aplicable-art-55-ley-27-802/)
+- [Ley 27.802, art. 55](https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto)
+
+---
+
+## Nota 12 — ⚡ 2026-12-01
+
+**1/12 al 21/12/2026 — Entra en vigencia el FAL, cuestionado por los sindicatos, y crecen las críticas a la estrategia de protesta de la CGT**
+
+*El Fondo de Asistencia Laboral comenzó a regir el 1 de diciembre. Las centrales obreras lo consideran una transferencia de recursos previsionales hacia las empresas. La CGT convocó un cese de cuatro horas para el 21/12, cuestionado por Aceiteros y el FreSU. ATE convocó un paro de 24 horas.*
+
+El 1 de diciembre de 2026 comenzó a regir el Fondo de Asistencia Laboral (FAL), creado por la Ley 27.802 de Modernización Laboral. Su puesta en marcha abrió un nuevo frente de conflicto con las organizaciones sindicales, que denuncian que el mecanismo desvía recursos destinados al sistema previsional para financiar obligaciones que corresponden a los empleadores. Para las centrales obreras, no se trata de una modificación administrativa, sino de una transferencia de recursos de la seguridad social hacia las empresas, que puede abaratar los despidos y debilitar el financiamiento de jubilaciones y pensiones.
+
+El FAL establece fondos constituidos con una parte de las contribuciones patronales que antes se destinaban al Sistema Integrado Previsional Argentino (SIPA). Los recursos se acumulan en cuentas vinculadas a cada empleador y pueden utilizarse para afrontar determinadas obligaciones derivadas de la extinción de las relaciones laborales. El régimen contempla una alícuota del 1% para las grandes empresas y del 2,5% para las micro, pequeñas y medianas empresas y las entidades sin fines de lucro. El mecanismo no elimina la responsabilidad del empleador por el pago de las indemnizaciones, pero modifica el origen de los recursos con los que puede afrontarlas.
+
+La CGT rechazó la puesta en funcionamiento del fondo y advirtió que la reducción de contribuciones patronales destinadas a la seguridad social puede afectar los ingresos del sistema jubilatorio. La CTA Autónoma y la CTA de los Trabajadores fueron todavía más explícitas: en un comunicado conjunto calificaron al FAL como una «reedición de las AFJP» y sostuvieron que los trabajadores activos y jubilados terminarán financiando, con recursos previsionales, los despidos decididos por las empresas. También señalaron que el mecanismo alcanza determinados retiros voluntarios y renuncias anticipadas, y reclamaron la derogación de la legislación que lo establece.
+
+El cuestionamiento sindical apunta, por lo tanto, al núcleo del sistema: mientras las indemnizaciones constituyen una obligación patronal, el FAL permite que una parte de los recursos que financiaban el sistema previsional se redirija a fondos destinados a cubrir esas obligaciones empresarias. Desde esta perspectiva, el costo de las desvinculaciones deja de recaer exclusivamente sobre las empresas y se traslada, al menos parcialmente, al conjunto de la sociedad y a los recursos que sostienen las jubilaciones.
+
+La entrada en vigencia del FAL coincidió con un nuevo conflicto en torno a la estrategia de la CGT frente al Gobierno. El 3 de diciembre, la central anunció una jornada nacional de protesta para el lunes 21, con un cese de actividades de cuatro horas —entre las 10 y las 14— y asambleas en los lugares de trabajo, pero sin una movilización centralizada. La conducción justificó la convocatoria por la pérdida de puestos de trabajo, el cierre de empresas, el deterioro del poder adquisitivo y la situación de las obras sociales sindicales.
+
+La modalidad recibió fuertes críticas de sectores sindicales que reclamaban una respuesta de mayor alcance. Daniel Yofra, secretario general de la Federación de Trabajadores Aceiteros y Desmotadores de Algodón e integrante del Frente de Sindicatos Unidos (FreSU), calificó el cese de cuatro horas como «una burla para la clase trabajadora» y reclamó una huelga por tiempo indeterminado o un plan de lucha progresivo que avanzara en esa dirección. Cuestionó también que la CGT no hubiera convocado a una medida más contundente ni a una movilización. Pese a sus críticas, confirmó que Aceiteros participaría de la jornada.
+
+Los cuestionamientos también se expresaron en un encuentro de fin de año del FreSU, que reunió a representantes de distintas organizaciones sindicales. Allí, Rodolfo Aguiar, secretario general de ATE, sintetizó la crítica al alcance de la convocatoria: «Cuatro horas no frenan los despidos, no frenan el ajuste, cuatro horas no frenan a Milei». Pablo Biró, titular de la Asociación de Pilotos de Líneas Aéreas (APLA), y otros dirigentes del espacio reivindicaron la huelga como herramienta central de lucha y cuestionaron la falta de una estrategia de confrontación sostenida. Las intervenciones expresaron una diferencia política y metodológica con la conducción cegetista: frente a una reforma que consideran un ataque a los derechos laborales y sindicales, reclamaban un plan de lucha más prolongado y capaz de interrumpir efectivamente la actividad económica.
+
+En ese contexto, ATE convocó por su parte a un paro nacional de 24 horas para el 21 de diciembre, acompañado de movilizaciones, en rechazo a la política económica del Gobierno y a la reforma laboral. La organización reclamó también la eliminación del FAL, al que considera un mecanismo de desfinanciamiento previsional y de transferencia del costo de los despidos a los trabajadores y jubilados. De este modo, la jornada del 21 reunirá modalidades diferentes de protesta: el cese de cuatro horas dispuesto por la CGT, cuestionado por sectores que reclaman una huelga más extensa y movilización, y el paro de 24 horas convocado por ATE.
+
+Al 18 de diciembre, las medidas todavía no se habían realizado. La discusión que las precedía, sin embargo, ya mostraba dos conflictos relacionados: el rechazo sindical al FAL, por sus efectos sobre el financiamiento previsional y la responsabilidad patronal frente a los despidos, y las diferencias dentro del movimiento obrero sobre la intensidad y continuidad de las acciones necesarias para enfrentar la reforma laboral y la política económica del Gobierno.
+
+**Tags:** posicion-movimiento-obrero, Ley-27.802, FAL, CGT, CTA, aceiteros, ATE
+
+**Fuentes (9):**
+
+- [Ley 27.802, texto oficial](https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto)
+- [CTA, comunicado FAL 2/12/2026](https://ctaa.org.ar/comunicado-de-las-cta-contra-el-fondo-de-asistencia-laboral/)
+- [Página/12, CGT FAL 2/12/2026](https://www.pagina12.com.ar/2026/12/02/la-cgt-denuncio-que-el-fal-desfinancia-las-jubilaciones-para-pagar-despidos/)
+- [Datagremial, 3 centrales](https://www.datagremial.com/informacion-general/las-tres-centrales-obreras-rechazan-la-puesta-en-marcha-del-fal-incentiva-la-ruptura-de-contratos-202612313470)
+- [APF, Yofra huelga 10/12/2026](https://www.apfdigital.com.ar/noticias/2026/12/10/482418-aceiteros-marco-su-diferencia-con-el-paro-de-cuatro-horas-de-la-cgt-y-pidio-huelga-por-tiempo-indeterminado)
+- [Ámbito, Aceiteros 7/12/2026](https://www.ambito.com/politica/el-gremio-aceiteros-cruzo-la-cgt-el-paro-cuatro-horas-y-reclamo-una-huelga-tiempo-indeterminado-n6353395/amp)
+- [Cronista, FreSU críticas](https://www.cronista.com/economia-politica/el-paro-de-cuatro-horas-de-la-cgt-bajo-fuego-que-cuestionan-los-gremios-mas-combativos-y-como-se-preparan-para-el-21/)
+- [Infobae, tensiones 15/12/2026](https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/)
+- [ATE, paro 24h (PDF)](https://ate.org.ar/wp-content/uploads/2026/12/20261221-Paro-Nacional-1.pdf)
+
+---
