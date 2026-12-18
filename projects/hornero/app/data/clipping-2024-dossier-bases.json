@@ -29,43 +29,43 @@
       "fuente_url": "https://www.infobae.com/judiciales/2026/10/04/la-corte-ya-puede-resolver-un-planteo-de-la-cgt-contra-el-dnu-702023-y-podria-fijar-un-criterio-sobre-la-necesidad-y-urgencia/",
       "fuentes": [
         {
-          "nombre": "Boletín Oficial",
+          "nombre": "Boletín Oficial, DNU 70/2023",
           "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/301122/20231221"
         },
         {
-          "nombre": "Infobae, 30/1/2024",
+          "nombre": "Infobae, Cámara inconstitucional 30/1/2024",
           "url": "https://www.infobae.com/judiciales/2024/01/30/la-camara-del-trabajo-resolvio-el-planteo-de-la-cgt-y-determino-que-la-reforma-laboral-es-inconstitucional/"
         },
         {
-          "nombre": "iProfesional, 14/3/2024",
+          "nombre": "iProfesional, Senado rechaza DNU 14/3/2024",
           "url": "https://www.iprofesional.com/politica/402072-cayo-el-dnu-de-javier-milei-en-senadores-los-proximos-pasos"
         },
         {
-          "nombre": "El Economista, 12/6/2024",
+          "nombre": "El Economista, Senado 36-36 12/6/2024",
           "url": "https://eleconomista.com.ar/politica/el-senado-aprobo-general-ley-bases-victoria-villarruel-tuvo-voto-definitivo-n74616/amp"
         },
         {
-          "nombre": "Infobae, 6/3/2026",
+          "nombre": "Infobae, promulgación Ley 27.802 6/3/2026",
           "url": "https://www.infobae.com/politica/2026/03/06/el-gobierno-promulgo-la-ley-de-modernizacion-laboral-a-una-semana-de-su-aprobacion-en-el-senado/"
         },
         {
-          "nombre": "Infobae, 8/5/2026",
+          "nombre": "Infobae, reforma vigencia 8/5/2026",
           "url": "https://www.infobae.com/politica/2026/05/08/un-nuevo-fallo-ratifico-la-vigencia-de-la-reforma-laboral/"
         },
         {
-          "nombre": "Infobae, 8/7/2026",
+          "nombre": "Infobae, Sala IV 8/7/2026",
           "url": "https://www.infobae.com/politica/2026/07/08/la-justicia-rechazo-el-pedido-de-la-cgt-para-frenar-la-aplicacion-de-la-reforma-laboral-impulsada-por-el-gobierno/"
         },
         {
-          "nombre": "Infobae, 5/11/2026",
+          "nombre": "Infobae, Corte art. 55 5/11/2026",
           "url": "https://www.infobae.com/judiciales/2026/11/05/la-corte-suprema-ordeno-aplicar-la-ley-de-modernizacion-laboral-para-los-creditos-laborales/"
         },
         {
-          "nombre": "Infobae, 4/10/2026",
+          "nombre": "Infobae, Corte DNU 70 4/10/2026",
           "url": "https://www.infobae.com/judiciales/2026/10/04/la-corte-ya-puede-resolver-un-planteo-de-la-cgt-contra-el-dnu-702023-y-podria-fijar-un-criterio-sobre-la-necesidad-y-urgencia/"
         },
         {
-          "nombre": "Diario Panorama, 21/12/2026",
+          "nombre": "Diario Panorama, jornada 21/12/2026",
           "url": "https://diariopanorama.com/noticia/575063/cgt-anuncio-paro-para-lunes-21-diciembre-cuatro-horas-sin-movilizacion"
         }
       ]
@@ -594,44 +594,6 @@
       "fuente_url": "https://diariodecuyo.com.ar/argentina/Reves-para-el-Gobierno-la-Camara-Laboral-volvio-a-decretar-la-inconstitucionalidad-del-capitulo-laboral-del-DNU-20240418-0014.html"
     },
     {
-      "id": "dossier-reforma-014",
-      "fecha": "2024-03-14",
-      "tags": [
-        "DNU-70",
-        "Senado",
-        "rechazo",
-        "posicion-institucional"
-      ],
-      "emoji": "🏛️",
-      "tipo_pieza": "informativa",
-      "titulo": "14/03/2024 — El Senado rechaza el DNU 70: 42 votos contra 25, pero la norma permanece en vigor por la ley 26.122",
-      "bajada": "La ley 26.122 exige que ambas cámaras rechacen el decreto. Con solo el Senado en contra, el DNU sigue en vigor.",
-      "desarrollo": "El Senado rechazó el DNU 70/2023 con 42 votos en contra, 25 a favor y 4 abstenciones. Una moción de LLA para postergar el debate fue rechazada por 41 a 30. Sin embargo, el DNU permanece en vigor porque la ley 26.122 exige que ambas cámaras lo rechacen. En Diputados, no había mayoría para el rechazo. El DNU contiene más de 300 artículos que «deroga 100 leyes y modifica otras 300». El capítulo laboral ya estaba suspendido por la Cámara del Trabajo. Un senador provincial citado por iProfesional dijo que «la clave va a estar en que el Ejecutivo acepte buscar entendimientos tanto con gobernadores como con el Congreso, en lugar de seguir con la confrontación». Tras la votación, Milei republicó en X críticas a los senadores opositores, y el Gobierno envió un nuevo proyecto de ley ómnibus —la «Ley Bases»—, un texto que agrupaba múltiples reformas en un solo paquete legislativo.",
-      "fuente": "iProfesional",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Michelle_Bachelet_at_the_Argentine_Senate.jpg",
-      "fuente_url": "https://www.iprofesional.com/politica/402072-cayo-el-dnu-de-javier-milei-en-senadores-los-proximos-pasos"
-    },
-    {
-      "id": "dossier-reforma-034",
-      "fecha": "2024-03-12",
-      "tags": [
-        "DNU-70",
-        "Corte-Suprema",
-        "CGT",
-        "La-Rioja",
-        "competencia",
-        "posicion-judicial"
-      ],
-      "emoji": "⚖️",
-      "tipo_pieza": "informativa",
-      "titulo": "12/03/2024 — La causa de la CGT llega a la Corte Suprema; La Rioja había presentado su demanda en diciembre",
-      "bajada": "Dos recorridos institucionales distintos convergen en la Corte: el amparo de la CGT y la demanda de La Rioja, que invocó la competencia originaria de la Corte (art. 117). El procurador Casal dictaminó a favor de esa competencia el 29/1/2024.",
-      "desarrollo": "El 12 de marzo de 2024, la causa de la CGT contra el DNU 70/2023 llegó formalmente a la Corte Suprema, tras el recurso extraordinario del Gobierno contra la declaración de inconstitucionalidad del Título IV dictada por la Cámara Nacional del Trabajo. La Cámara había concedido el recurso con efecto devolutivo, manteniendo la suspensión del capítulo laboral. Paralelamente, la provincia de La Rioja había presentado su propia demanda a fines de diciembre de 2023, invocando la competencia originaria de la Corte Suprema conforme al artículo 117 de la Constitución (no el artículo 119, que trata de la intervención federal). El procurador general Eduardo Casal dictaminó el 29 de enero de 2024 a favor de la competencia originaria de la Corte en el caso de La Rioja. Son dos recorridos institucionales distintos, aunque ambos confluyen en la Corte. La Corte aún no había fijado fecha de tratamiento para ninguno de los dos expedientes.",
-      "fuente": "Tiempo Argentino, Palabras del Derecho",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/f/fb/ID_472_Palacio_de_Justicia_de_la_Naci%C3%B3n_5006.jpg",
-      "fuente_url": "https://www.infobae.com/judiciales/2026/10/04/la-corte-ya-puede-resolver-un-planteo-de-la-cgt-contra-el-dnu-702023-y-podria-fijar-un-criterio-sobre-la-necesidad-y-urgencia/"
-    },
-    {
       "id": "dossier-reforma-030",
       "fecha": "2024-02-06",
       "tags": [
@@ -648,64 +610,6 @@
       "fuente": "Ámbito, Infobae",
       "foto": "https://upload.wikimedia.org/wikipedia/commons/6/62/Recinto_de_la_C%C3%A1mara_de_Diputados_de_la_Naci%C3%B3n.jpg",
       "fuente_url": "https://www.ambito.com/politica/ley-omnibus-paso-a-paso-que-pasa-ahora-que-volvio-comision-n5934652"
-    },
-    {
-      "id": "dossier-reforma-015",
-      "fecha": "2024-01-30",
-      "tags": [
-        "DNU-70",
-        "Cámara-del-Trabajo",
-        "inconstitucionalidad",
-        "Título-IV",
-        "posicion-judicial"
-      ],
-      "emoji": "⚖️",
-      "tipo_pieza": "informativa",
-      "titulo": "30/01/2024 — La Cámara declara inconstitucional todo el capítulo laboral del DNU: «No se evidencia la necesidad ni la urgencia»",
-      "bajada": "La Sala de Feria declara inconstitucionales los 45 artículos del Título IV. El Congreso estaba en funciones y podía legislar.",
-      "desarrollo": "La Sala de Feria de la Cámara Nacional del Trabajo declaró inconstitucional todo el Título IV del DNU 70/2023 (artículos 53 a 97: 45 artículos), en la apelación del amparo de la CGT contra el fallo de la jueza Rodríguez Fernández del 24 de enero. Firmaron los jueces Manuel Diez Selva, Héctor Guisado y Mario Fera. La Cámara amplió el fallo de primera instancia, que había invalidado solo 6 artículos, y revocó la distinción entre derechos colectivos e individuales, caracterizándolos como «derechos de incidencia colectiva referentes a intereses individuales homogéneos». La Cámara sostuvo que «no se registraba impedimento para la reunión de las cámaras del Congreso», que estaba «convocado, en funciones, y con facultades para examinar el contenido de las reformas» desde el 27 de diciembre de 2023. El tribunal afirmó que «no se evidencia objetivamente la 'necesidad' de adoptar tan numerosas medidas» ni «urgencia para eludir la debida intervención del Poder Legislativo». La Cámara agregó que «el texto de la Constitución Nacional no habilita a elegir discrecionalmente entre la sanción de una ley o la imposición más rápida». El Gobierno apeló ante la Corte; la Cámara concedió el recurso con efecto devolutivo, manteniendo la suspensión.",
-      "fuente": "Infobae",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Palacio_de_justicia.JPG",
-      "fuente_url": "https://www.infobae.com/judiciales/2024/01/30/la-camara-del-trabajo-resolvio-el-planteo-de-la-cgt-y-determino-que-la-reforma-laboral-es-inconstitucional/"
-    },
-    {
-      "id": "dossier-reforma-016",
-      "fecha": "2024-01-24",
-      "tags": [
-        "CGT",
-        "paro-general",
-        "DNU-70",
-        "Rodríguez-Fernández",
-        "posicion-movimiento-obrero"
-      ],
-      "emoji": "✊",
-      "tipo_pieza": "denuncia-comunicado",
-      "titulo": "24/01/2024 — Primer paro general contra Milei, durante el rechazo al DNU y la ley ómnibus",
-      "bajada": "El primer paro general se realizó 45 días después de la asunción de Milei. El mismo día, la jueza Rodríguez Fernández declaró inválidos 6 artículos del DNU.",
-      "desarrollo": "El 24 de enero de 2024, la CGT convocó el primer paro general contra el gobierno de Milei, 45 días después de la asunción de Milei. Fue un paro de 12 horas desde el mediodía, con marcha al Congreso. En rechazo al DNU y a la ley ómnibus (un proyecto que agrupaba cientos de reformas en un solo texto). El mismo día, en el amparo que la CGT había presentado ante la jueza Liliana Rodríguez Fernández, la magistrada declaró inválidos 6 artículos del DNU 70/2023 (arts. 73, 79, 86, 87, 88 y 97), vinculados al derecho colectivo: cuotas sindicales, negociación colectiva, validez de cláusulas convencionales, asambleas en el lugar de trabajo, bloqueos durante huelgas y servicios esenciales (50–75% del personal). Se trató del mismo amparo de la CGT cuyo recorrido judicial comenzó con la cautelar de la Cámara del 3 de enero. Rodríguez Fernández declaró inválidos solo los artículos que afectaban directamente los intereses de la CGT; los restantes, según la jueza, «corresponden al ámbito del derecho individual». Ambas partes apelaron: la CGT para que cayera todo el DNU, el Estado para defenderlo.",
-      "fuente": "Ámbito Financiero, Infobae",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/CGT_Exterior_2.jpg",
-      "fuente_url": "https://www.ambito.com/masiva-marcha-al-congreso-rechazo-al-dnu-y-la-ley-omnibus-del-gobierno-n5929446"
-    },
-    {
-      "id": "dossier-reforma-017",
-      "fecha": "2024-01-03",
-      "tags": [
-        "DNU-70",
-        "cautelar",
-        "Cámara-del-Trabajo",
-        "Sudera",
-        "García-Vior",
-        "posicion-judicial"
-      ],
-      "emoji": "⚖️",
-      "tipo_pieza": "informativa",
-      "titulo": "03/01/2024 — La Cámara del Trabajo suspende cautelarmente el capítulo laboral del DNU",
-      "bajada": "Los jueces Sudera y García Vior consideraron que no se acreditaba la necesidad ni la urgencia para eludir la intervención del Congreso. La suspensión se mantuvo durante la apelación del Gobierno.",
-      "desarrollo": "El 27 de diciembre de 2023, la CGT presentó un amparo ante el Juzgado Nacional del Trabajo N°69, a cargo del juez José Ignacio Ramonet. Ramonet reconoció la legitimación de la CGT pero rechazó la cautelar porque el DNU aún no estaba en vigor. La CGT apeló ante la Cámara Nacional del Trabajo. El 3 de enero de 2024, la Sala de Feria de la Cámara (jueces José Alejandro Sudera y Andrea García Vior por mayoría) dictó la cautelar que suspendió el capítulo laboral del DNU. La jueza Dora González disintió. Los jueces sostuvieron que «no se evidenciaría objetivamente la 'necesidad' de adoptar tan numerosas medidas» ni que las razones alegadas constituyeran «urgencia para eludir la debida intervención del Poder Legislativo». José Alejandro Sudera citó a Alberdi: «Lo peor del despotismo no es su dureza, sino su inconsecuencia, y solo la Constitución es inmutable» y afirmó que «las formas republicanas no son solo adornos, sino que constituyen la esencia misma del sistema». El propio DNU reconocía que el empleo formal estaba estancado desde hacía 12 años. Entre el 17 y el 18 de enero, la Sala concedió el recurso extraordinario del Gobierno con efecto devolutivo: la suspensión cautelar se mantuvo mientras se sustanció la apelación. Posteriormente, la Cámara amplió la declaración de inconstitucionalidad a todo el Título IV el 30 de enero. Las disposiciones del Título IV fueron luego incorporadas a las leyes 27.742 y 27.802. Paralelamente, otros sindicatos presentaron amparos independientes ante otros juzgados (la Asociación Bancaria, la CTA, la Asociación del Personal Aeronáutico), que siguieron caminos judiciales propios y generaron fallos distintos sobre las mismas disposiciones del DNU.",
-      "fuente": "Class Actions Argentina, Palabras del Derecho (palabrasdelderecho.com.ar)",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Buenos_Aires-Center-P3050007.JPG",
-      "fuente_url": "https://classactionsargentina.com/2024/01/05/tutela-colectiva-del-derecho-de-trabajadoras-y-sindicatos-la-camara-nacional-del-trabajo-suspendio-cautelarmente-los-cambios-del-dnu-70-2023-en-materia-laboral-no-hay-necesidad-que-justifique-la/"
     },
     {
       "id": "dossier-reforma-018",
@@ -741,6 +645,231 @@
         {
           "nombre": "Código Civil, art. 5",
           "url": "https://www.argentina.gob.ar/normativa/nacional/235975/texto"
+        }
+      ]
+    },
+    {
+      "id": "dossier-reforma-036",
+      "fecha": "2023-12-26",
+      "tags": [
+        "posicion-judicial",
+        "DNU-70",
+        "CGT",
+        "cautelar",
+        "Cámara-del-Trabajo"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "26/12/2023 al 18/1/2024 — La CGT impugna el DNU 70 en la Justicia y la Cámara del Trabajo suspende su capítulo laboral",
+      "bajada": "Un juez rechazó la cautelar porque el decreto todavía no había entrado en vigencia. El 3 de enero, la Sala de Feria de la Cámara del Trabajo revocó esa decisión y suspendió el Título IV. El 18 de enero concedió el recurso extraordinario del Gobierno, pero con efecto devolutivo, por lo que la suspensión continuó vigente.",
+      "desarrollo": "El 26 de diciembre de 2023, la CGT presentó un amparo ante la Justicia Nacional del Trabajo. Solicitó la declaración de inconstitucionalidad del Título IV del DNU 70/2023 (arts. 53 a 97) y, como medida cautelar, la suspensión de su aplicación. Al día siguiente, mientras la central se movilizaba a Tribunales, el juez José Ignacio Ramonet, del Juzgado Nacional del Trabajo N.º 69, desestimó la cautelar interina porque el decreto todavía no regía. Sin embargo, asumió la competencia para tramitar la demanda y dio tres días a la Jefatura de Gabinete para responder.\n\nEl 3 de enero de 2024, la Sala de Feria de la Cámara Nacional de Apelaciones del Trabajo revocó esa decisión y suspendió la aplicación del Título IV hasta que se dictara sentencia definitiva. La mayoría estuvo integrada por los jueces José Alejandro Sudera y Andrea García Vior. Sudera sostuvo que no se evidenciaba objetivamente la necesidad de adoptar tantas medidas por decreto ni una urgencia que justificara eludir la intervención del Congreso. María Dora González votó en disidencia: propuso remitir las actuaciones a la Cámara en lo Contencioso Administrativo Federal para resolver un conflicto de competencia, porque un juzgado de ese fuero había admitido un planteo del Estado y reclamaba la causa.\n\nEl 18 de enero, la Sala de Feria concedió el recurso extraordinario del Estado contra la cautelar y dispuso elevar la causa a la Corte Suprema. Lo hizo con efecto devolutivo, aunque el Estado había pedido efecto suspensivo, de modo que la suspensión del capítulo laboral continuó vigente mientras se esperaba la intervención del máximo tribunal.",
+      "fuente": "Cámara Nacional del Trabajo, Diario de Cuyo, Cronista, Ámbito, La Nación",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Buenos_Aires-Center-P3050007.JPG",
+      "fuente_url": "https://cijur.mpba.gov.ar/files/articles/5236/doc1410410968-1.pdf",
+      "fuentes": [
+        {
+          "nombre": "Cámara del Trabajo, sentencia 3/1/2024",
+          "url": "https://cijur.mpba.gov.ar/files/articles/5236/doc1410410968-1.pdf"
+        },
+        {
+          "nombre": "Diario de Cuyo, 27/12/2023",
+          "url": "https://diariodecuyo.com.ar/argentina/La-Justicia-rechazo-la-precautelar-de-la-CGT-contra-el-DNU-porque-aun-no-esta-vigente-20231227-0032.html"
+        },
+        {
+          "nombre": "Cronista, 26/12/2023",
+          "url": "https://www.cronista.com/economia-politica/la-estrategia-en-la-justicia-contra-la-reforma-laboral-por-dnu-de-milei-y-cuando-se-puede-definir"
+        },
+        {
+          "nombre": "La Capital MDP, Ramonet",
+          "url": "https://www.lacapitalmdp.com/juzgado-del-trabajo-rechaza-dictar-cautelar-para-suspender-dnu-en-demanda-de-la-cgt/"
+        },
+        {
+          "nombre": "Ámbito, 27/12/2023",
+          "url": "https://www.ambito.com/politica/la-justicia-rechazo-el-amparo-la-cgt-contra-el-dnu-javier-milei-n5908509"
+        },
+        {
+          "nombre": "Cronista, Sala y votación",
+          "url": "https://www.cronista.com/economia-politica/la-cgt-y-la-cta-celebraron-el-freno-al-dnu-que-pasa-con-los-otros-amparos"
+        },
+        {
+          "nombre": "Tiempo Argentino, recurso devolutivo",
+          "url": "https://www.tiempoar.com.ar/ta_article/justicia-gobierno-amparo-dnu-corte/"
+        },
+        {
+          "nombre": "La Nación, 18/1/2024",
+          "url": "https://www.lanacion.com.ar/politica/la-justicia-laboral-concedio-el-recurso-extraordinario-al-gobierno-y-la-corte-revisara-la-reforma-nid18012024/"
+        },
+        {
+          "nombre": "Resolución 18/1/2024 (PDF)",
+          "url": "https://aldiaargentina.microjuris.com/wp-content/uploads/2024/01/doc1411230102.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dossier-reforma-037",
+      "fecha": "2024-01-24",
+      "tags": [
+        "posicion-judicial",
+        "posicion-movimiento-obrero",
+        "DNU-70",
+        "CGT",
+        "paro-general",
+        "Cámara-del-Trabajo"
+      ],
+      "emoji": "⚖️",
+      "tipo_pieza": "informativa",
+      "titulo": "24 al 30/1/2024 — Primer paro general contra Milei y declaración de invalidez del capítulo laboral del DNU",
+      "bajada": "La CGT realizó un paro general de doce horas con movilización al Congreso, en rechazo al DNU 70/2023 y al proyecto de ley ómnibus. Ese mismo día, una jueza laboral declaró inválidos seis artículos del decreto. El 30 de enero, la Cámara del Trabajo extendió la decisión a todo el Título IV.",
+      "desarrollo": "El 24 de enero de 2024, la CGT llevó adelante el primer paro general contra el gobierno de Javier Milei. La medida se extendió durante doce horas, desde el mediodía hasta la medianoche, e incluyó una movilización al Congreso y un acto central en la Plaza de los Dos Congresos. La protesta expresó el rechazo al DNU 70/2023 y al proyecto de Ley de Bases y Puntos de Partida para la Libertad de los Argentinos, conocido como ley ómnibus. La convocatoria tuvo alcance nacional y reunió a organizaciones sindicales, sociales y políticas.\n\nEse mismo día, la jueza laboral de feria Liliana Rodríguez Fernández hizo lugar parcialmente al amparo de la CGT y declaró la invalidez de seis artículos del DNU: 73, 79, 86, 87, 88 y 97. La decisión alcanzó disposiciones sobre retenciones de cuotas sindicales, negociación colectiva, vigencia de cláusulas convencionales, regulación de las asociaciones sindicales y servicios esenciales. La magistrada consideró que no estaban acreditadas las condiciones constitucionales de necesidad y urgencia para que el Poder Ejecutivo legislara sobre esas materias. No obstante, limitó su decisión a los artículos que entendió directamente vinculados con los derechos colectivos cuya representación invocaba la CGT.\n\nEl 30 de enero, la Sala de Feria de la Cámara Nacional de Apelaciones del Trabajo modificó esa sentencia y declaró la invalidez constitucional de la totalidad del Título IV (arts. 53 a 97) del DNU 70/2023, por considerarlo contrario al artículo 99, inciso 3, de la Constitución Nacional. El tribunal sostuvo que no se habían acreditado circunstancias excepcionales que hicieran imposible recurrir al trámite legislativo ordinario y que no se justificaba la urgencia para eludir la intervención del Congreso, que se encontraba en funciones. De ese modo, la declaración judicial dejó de limitarse a seis artículos y comprendió todo el capítulo laboral del decreto.",
+      "fuentes": [
+        {
+          "nombre": "PJN, Rodríguez Fernández 24/1/2024",
+          "url": "https://scw.pjn.gov.ar/scw/viewer.seam?cid=66979&id=lQcroKGlfgevisKgnbVbbMKpXIaeHNGOJEIs3S9aVeA%3D&tipoDoc=despacho"
+        },
+        {
+          "nombre": "Microjuris, Cámara 30/1/2024",
+          "url": "https://aldiaargentina.microjuris.com/2024/01/31/fallos-la-cnat-declaro-la-inconstitucionalidad-del-titulo-laboral-del-dnu-n-70-2023/"
+        },
+        {
+          "nombre": "PD, Cámara 30/1/2024",
+          "url": "https://www.palabrasdelderecho.com.ar/articulo/4785/La-Camara-Nacional-del-Trabajo-declaro-la-inconstitucionalidad-del-tramo-laboral-del-mega-DNU"
+        },
+        {
+          "nombre": "PD, Rodríguez Fernández 24/1/2024",
+          "url": "https://www.palabrasdelderecho.com.ar/articulo/4776"
+        },
+        {
+          "nombre": "La Fraternidad, orden de paro",
+          "url": "https://sindicatolafraternidad.org/wp-content/uploads/2024/01/No2-ORDEN-DE-PARO-DIA-24-ENERO.pdf"
+        },
+        {
+          "nombre": "Cronista, paro 24/1/2024",
+          "url": "https://www.cronista.com/economia-politica/luego-del-acto-y-la-movilizacion-de-la-cgt-frente-al-congreso-se-realiza-el-paro-de-transporte-publico-en-todo-el-pais/"
+        }
+      ]
+    },
+    {
+      "id": "dossier-reforma-038",
+      "fecha": "2024-03-14",
+      "tags": [
+        "posicion-institucional",
+        "DNU-70",
+        "Senado",
+        "Ley-26.122",
+        "Corte-Suprema"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "14/3/2024 — El Senado rechaza el DNU 70/2023, pero el decreto continúa vigente",
+      "bajada": "La Cámara alta rechazó el decreto por 42 votos contra 25, con cuatro abstenciones. Como la Ley 26.122 exige el rechazo de ambas cámaras para derogarlo, el DNU siguió vigente. Dos días antes, el expediente de la CGT había llegado a la Corte Suprema.",
+      "desarrollo": "El 14 de marzo de 2024, el Senado rechazó el DNU 70/2023, firmado por Javier Milei en diciembre del año anterior. La votación terminó con 42 votos negativos, 25 afirmativos y cuatro abstenciones. \n\nSin embargo, la decisión no implicó la derogación del decreto. El artículo 24 de la Ley 26.122 establece que el rechazo de ambas cámaras del Congreso es necesario para que un DNU quede derogado. La Cámara de Diputados todavía no se había pronunciado, por lo que el decreto continuó vigente en términos generales. En materia laboral, no obstante, el Título IV (arts. 53 a 97) permanecía suspendido por las decisiones judiciales dictadas en el amparo de la CGT.\n\nEn paralelo, el 12 de marzo, el expediente iniciado por la CGT contra el capítulo laboral del DNU llegó a la Corte Suprema de Justicia de la Nación. El máximo tribunal debía examinar los recursos extraordinarios presentados por el Estado contra las decisiones de la Cámara Nacional del Trabajo, que había suspendido cautelarmente el Título IV y declarado su invalidez constitucional. La llegada del expediente a la Corte abrió una nueva instancia del litigio, pero no implicó todavía una decisión sobre el fondo.",
+      "fuentes": [
+        {
+          "nombre": "Chequeado, 15/3/2024",
+          "url": "https://chequeado.com/el-explicador/el-senado-trata-el-dnu-presidencial-de-javier-milei-que-puede-pasar-si-lo-rechaza/"
+        },
+        {
+          "nombre": "Senado, sesión 14/3/2024",
+          "url": "https://www.senado.gob.ar/parlamentario/sesiones/busqueda"
+        },
+        {
+          "nombre": "Ley 26.122, arts. 22-24",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-118261/texto"
+        },
+        {
+          "nombre": "Tiempo Argentino, expediente CGT 12/3",
+          "url": "https://www.tiempoar.com.ar/ta_article/la-corte-lleva-un-ano-y-nueve-meses-sin-tratar-el-capitulo-laboral-del-dnu-702023/"
+        },
+        {
+          "nombre": "PJN, sentencia 9/5/2024 (ref. 12/3)",
+          "url": "https://www.infogremiales.com.ar/wp-content/uploads/2024/05/SENTENCIA-ACCION-DECLARATIVA-DE-CERTEZA-TRANSPORTES.-C.UTA_.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dossier-reforma-039",
+      "fecha": "2024-04-30",
+      "tags": [
+        "posicion-institucional",
+        "posicion-movimiento-obrero",
+        "Ley-Bases",
+        "UCR",
+        "CGT",
+        "paro-general",
+        "Diputados"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "30/4 al 9/5/2024 — Diputados aprueba la reforma laboral de la Ley Bases y la CGT realiza el segundo paro general",
+      "bajada": "La UCR impulsó la incorporación de un capítulo de Modernización Laboral al proyecto de Ley Bases. Tras una negociación con otros bloques, el texto original de 60 artículos se redujo a 14. El 9 de mayo, la CGT realizó su segundo paro general contra el gobierno de Milei, en rechazo al ajuste y a las reformas.",
+      "desarrollo": "Después del fracaso del primer proyecto de Ley Bases, que volvió a comisión el 6 de febrero de 2024, el Gobierno retomó su tratamiento con una nueva versión. A pedido de la Unión Cívica Radical (UCR), se incorporó un capítulo de «Modernización Laboral», inicialmente compuesto por 60 artículos. La propuesta generó resistencias entre los bloques dialoguistas. Miguel Ángel Pichetto, jefe de Hacemos Coalición Federal, cuestionó su amplitud y reclamó un debate más profundo. Finalmente, tras la negociación parlamentaria, el capítulo se redujo a 14 artículos, concentrados en la promoción del empleo registrado y en modificaciones de la legislación laboral. Quedaron afuera las disposiciones sobre obras sociales, cuotas solidarias y organizaciones sindicales.\n\nEl 30 de abril, después de más de veinte horas de debate, la Cámara de Diputados aprobó la Ley Bases en general y votó sus capítulos en particular. El Título V, «Modernización Laboral», obtuvo aprobación mediante votaciones separadas. Entre sus disposiciones se encontraban la extensión del período de prueba —a seis meses como regla general, con posibilidad de ampliación según el tamaño de la empresa—, la creación de un sistema de cese laboral optativo mediante convenio colectivo, la simplificación de la registración del empleo y la figura del trabajador independiente con colaboradores. La reforma recuperaba algunos de los principales ejes del capítulo laboral del DNU 70/2023, cuya aplicación había sido suspendida por la Justicia, pero mediante un texto negociado y considerablemente reducido.\n\nEl 9 de mayo, la CGT realizó su segundo paro general contra el gobierno de Milei. La huelga, de 24 horas, había sido anunciada el 11 de abril y contó con la adhesión de las dos CTA y de numerosos sindicatos del transporte, la industria, la educación, la banca y el sector público. La central obrera fundamentó la medida en el rechazo al ajuste económico, la pérdida del poder adquisitivo, los despidos estatales, las dificultades en las negociaciones paritarias y las reformas incluidas en la Ley Bases. La protesta se desarrolló mientras el proyecto, con media sanción de Diputados, esperaba su tratamiento en el Senado.",
+      "fuentes": [
+        {
+          "nombre": "HCDN, Anuario 2024",
+          "url": "https://www3.hcdn.gob.ar/institucional/balances_de_gestion/anuario_2024_compressed.pdf"
+        },
+        {
+          "nombre": "Chequeado, reforma laboral 28/6/2024",
+          "url": "https://chequeado.com/el-explicador/que-dice-la-ley-bases-sobre-la-reforma-laboral/"
+        },
+        {
+          "nombre": "Letra P, debate 30/4/2024",
+          "url": "https://www.letrap.com.ar/politica/debate-la-ley-omnibus-xs-diputados-n5408195"
+        },
+        {
+          "nombre": "CORTA, paro 11/4/2024",
+          "url": "https://corta.com/politica/paritarias-ajuste-reforma-laboral-motivos-2-paro-general-cgt-6-meses-n23084"
+        },
+        {
+          "nombre": "Página/12, paro 12/4/2024",
+          "url": "https://www.pagina12.com.ar/728552-la-cgt-anuncio-para-el-9-de-mayo-el-segundo-paro-general-contra-el-ajuste"
+        },
+        {
+          "nombre": "EFE, paro 9/5/2024",
+          "url": "https://es-us.finanzas.yahoo.com/noticias/paro-frase-milei-huelga-general-152723275.html"
+        }
+      ]
+    },
+    {
+      "id": "dossier-reforma-040",
+      "fecha": "2024-06-12",
+      "tags": [
+        "posicion-institucional",
+        "Ley-Bases",
+        "Senado",
+        "Diputados",
+        "Ley-27.742",
+        "promulgación"
+      ],
+      "emoji": "🏛️",
+      "tipo_pieza": "informativa",
+      "titulo": "12/6 al 8/7/2024 — El Congreso sanciona la Ley Bases: 17 artículos de reforma laboral",
+      "bajada": "El Senado aprobó la Ley Bases con el voto de desempate de Victoria Villarruel e introdujo modificaciones al capítulo laboral. Diputados aceptó esos cambios el 27 de junio y convirtió el proyecto en ley. La norma fue promulgada el 5 de julio y publicada el 8.",
+      "desarrollo": "El 12 de junio de 2024, el Senado aprobó en general el proyecto de Ley Bases por 36 votos a favor y 36 en contra. El empate fue resuelto por la vicepresidenta Victoria Villarruel, que votó afirmativamente. En la votación en particular, la Cámara alta introdujo modificaciones al texto que Diputados había aprobado el 30 de abril, por lo que el proyecto volvió a la Cámara de origen.\n\nEn materia laboral, el Senado mantuvo la ampliación del período de prueba —seis meses como regla general, con posibilidad de extenderlo por convenio colectivo a ocho meses en empresas de entre 6 y 100 trabajadores y hasta un año en las de hasta cinco— y la posibilidad de establecer fondos o sistemas de cese laboral mediante convenios colectivos. También incorporó nuevamente una disposición que considera la participación activa en bloqueos o tomas de establecimientos como posible causal de despido. El texto final estableció, además, un régimen simplificado de registración para empresas de hasta doce trabajadores y habilitó a los trabajadores independientes a contar con hasta tres colaboradores independientes.\n\nEl 27 de junio, la Cámara de Diputados aceptó las modificaciones introducidas por el Senado y dio sanción definitiva a la Ley de Bases, con 147 votos afirmativos, 107 negativos y 2 abstenciones. La norma quedó conformada por 238 artículos. El capítulo de Modernización Laboral, incluido en el Título V, quedó integrado por los artículos 82 a 98: 17 disposiciones que modificaron la Ley de Contrato de Trabajo y otras normas laborales. Entre sus medidas también se incluyó un agravamiento indemnizatorio para los despidos motivados por actos discriminatorios.\n\nLa Ley 27.742 fue promulgada el 5 de julio mediante el Decreto 592/2024 y publicada en el Boletín Oficial el 8 de julio. De este modo, parte de la reforma laboral que el Gobierno había intentado imponer mediante el DNU 70/2023 —cuyo capítulo laboral había sido declarado inconstitucional por la Cámara Nacional del Trabajo— obtuvo sanción legislativa a través de un texto negociado y sustancialmente más acotado.",
+      "fuentes": [
+        {
+          "nombre": "BCN, dossier Senado junio 2024",
+          "url": "https://bcn.gob.ar/uploads/adjuntos/Dossier-294-Ley-Bases-Sancion-del-Senado-como-camara-jun-2024.pdf"
+        },
+        {
+          "nombre": "Boletín Oficial, Ley 27.742",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/310189/20240708"
+        },
+        {
+          "nombre": "Boletín Oficial, Decreto 592/2024",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/310190/1"
+        },
+        {
+          "nombre": "Chequeado, cómo votó 28/6/2024",
+          "url": "https://chequeado.com/ultimas-noticias/diputados-sanciono-la-ley-bases-y-el-paquete-fiscal-como-voto-cada-bloque/"
+        },
+        {
+          "nombre": "Chequeado, qué dice 28/6/2024",
+          "url": "https://chequeado.com/el-explicador/diputados-aprobo-la-ley-bases-que-dice-sobre-reforma-laboral-facultades-delegadas-y-privatizaciones/"
+        },
+        {
+          "nombre": "PD, Diputados aprobó 28/6/2024",
+          "url": "https://www.palabrasdelderecho.com.ar/articulo/5184/Diputados-aprobo-la-Ley-Bases-y-el-Paquete-Fiscal"
         }
       ]
     }

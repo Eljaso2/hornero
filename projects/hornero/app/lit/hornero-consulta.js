@@ -594,14 +594,17 @@ class HorneroConsulta extends HoComponent {
     // Try streaming first, fallback to non-streaming, then retry after cold-start buffer
     this._callBackendStream(text, urls, pdfData, pdfName).catch((err) => {
       console.warn('Consulta: stream failed, trying non-streaming:', err);
-      // DIAGNOSTIC: run SSE connectivity test on first failure
-      if (!this._sseDiagRun) { this._sseDiagRun = true; this._runSseDiag(); }
       this._callBackend(text, urls, pdfData, pdfName).catch((err2) => {
         console.warn('Consulta: non-streaming failed, retrying after cold-start buffer:', err2);
         setTimeout(() => {
-          this._callBackendStream(text, urls, pdfData, pdfName).catch((err3) => {
-            console.warn('Consulta: retry failed, using offline fallback:', err3);
+          this._callBackendStream(text, urls, pdfData, pdfName).catch(async (err3) => {
+            console.warn('Consulta: retry failed, running diagnostics:', err3);
             const errMsg = [err, err2, err3].map(e => e?.message || e || '?').join(' | ');
+            // Run diagnostics and WAIT for them before showing error
+            if (!this._sseDiagRun) {
+              this._sseDiagRun = true;
+              await this._runSseDiag();
+            }
             this._addWithProgressiveReveal(this._localResponse(text, errMsg));
             this.iaStep++;
             this._typing = false; this._greetingRequested = false;
@@ -1065,105 +1068,64 @@ class HorneroConsulta extends HoComponent {
   }
 
   async _runSseDiag() {
-    /** Comprehensive connectivity test: GET, POST, POST+auth, POST+auth+SSE */
+    /** Targeted connectivity test to isolate why chat fails */
     const baseUrl = window.HorneroAPI ? window.HorneroAPI.getBackendUrl() : 'https://hornero-ia.onrender.com';
     const token = window.horneroAuth ? window.horneroAuth.getAccessToken() : null;
+    const rawFetch = window.horneroAuth ? window.horneroAuth.originalFetch : null;
     const results = {};
 
-    // Test 1: GET /api/health (no auth, simple GET)
+    // Test 1: health (quick sanity check)
     try {
       const r = await fetch(baseUrl + '/api/health');
-      results.health = { ok: r.ok, status: r.status, cors: r.headers.get('access-control-allow-origin') };
-      console.log(`[DIAG-1] GET /api/health → ${r.status} CORS: ${results.health.cors}`);
-    } catch(e) { results.health = { error: e.message }; console.error('[DIAG-1] GET /api/health FAILED:', e.message); }
+      results['1-health'] = r.ok ? '✅ ' + r.status : '❌ ' + r.status;
+    } catch(e) { results['1-health'] = '❌ ' + e.message; }
 
-    // Test 2: GET /api/test/stream (no auth, SSE)
+    // Test 2: POST /api/chat/stream via intercepted fetch (same as real chat)
+    // The interceptor will add Authorization if token exists
     try {
-      const r = await fetch(baseUrl + '/api/test/stream');
-      const body = await r.text();
-      results.sseGet = { ok: r.ok, status: r.status, chunks: body.includes('Chunk'), cors: r.headers.get('access-control-allow-origin') };
-      console.log(`[DIAG-2] GET /api/test/stream → ${r.status} CORS: ${results.sseGet.cors} chunks: ${results.sseGet.chunks}`);
-    } catch(e) { results.sseGet = { error: e.message }; console.error('[DIAG-2] GET SSE FAILED:', e.message); }
-
-    // Test 3: POST /api/test/stream-post (no auth, POST+SSE)
-    try {
-      const r = await fetch(baseUrl + '/api/test/stream-post', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: '{}',
-      });
-      const body = await r.text();
-      results.ssePost = { ok: r.ok, status: r.status, chunks: body.includes('Chunk'), cors: r.headers.get('access-control-allow-origin') };
-      console.log(`[DIAG-3] POST /api/test/stream-post → ${r.status} CORS: ${results.ssePost.cors} chunks: ${results.ssePost.chunks}`);
-    } catch(e) { results.ssePost = { error: e.message }; console.error('[DIAG-3] POST SSE FAILED:', e.message); }
-
-    // Test 4: POST /api/chat/stream WITHOUT auth (should return 401, not TypeError)
-    try {
-      console.log('[DIAG-4] POST /api/chat/stream WITHOUT auth');
       const r = await fetch(baseUrl + '/api/chat/stream', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag-test' }),
+        body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag' }),
       });
-      const errBody = await r.text();
-      results.chatStreamNoAuth = { ok: r.ok, status: r.status, body: errBody.substring(0, 100) };
-      console.log(`[DIAG-4] POST /api/chat/stream (no auth) → ${r.status} body: ${errBody.substring(0, 80)}`);
-    } catch(e) {
-      results.chatStreamNoAuth = { error: e.name, message: e.message };
-      console.error('[DIAG-4] POST /api/chat/stream (no auth) FAILED:', e.name, e.message);
-    }
+      const body = await r.text();
+      results['2-chat-intercepted'] = '✅ ' + r.status + ' ' + body.substring(0, 60);
+    } catch(e) { results['2-chat-intercepted'] = '❌ ' + e.name + ': ' + e.message; }
 
-    // Test 5: POST /api/chat/stream WITH auth via interceptor (same as real chat)
-    try {
-      console.log(`[DIAG-5] POST /api/chat/stream via interceptor, token=${token ? token.substring(0,20)+'...' : 'NONE'}`);
-      const r = await fetch(baseUrl + '/api/chat/stream', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag-test' }),
-      });
-      results.chatStreamIntercepted = { ok: r.ok, status: r.status, type: r.headers.get('content-type') };
-      console.log(`[DIAG-5] POST /api/chat/stream (intercepted) → ${r.status}`);
-      if (!r.ok) {
-        const errBody = await r.text();
-        results.chatStreamIntercepted.body = errBody.substring(0, 100);
-      }
-    } catch(e) {
-      results.chatStreamIntercepted = { error: e.name, message: e.message };
-      console.error('[DIAG-5] POST /api/chat/stream (intercepted) FAILED:', e.name, e.message);
-    }
-
-    // Test 6: POST /api/chat/stream WITH auth, bypassing interceptor (originalFetch)
-    const rawFetch = window.horneroAuth ? window.horneroAuth.originalFetch : null;
-    if (rawFetch && token) {
+    // Test 3: POST /api/chat/stream via originalFetch (bypass interceptor entirely)
+    if (rawFetch) {
       try {
-        console.log('[DIAG-6] POST /api/chat/stream via originalFetch (bypass interceptor)');
+        const headers = { 'Content-Type': 'application/json' };
+        if (token) headers['Authorization'] = 'Bearer ' + token;
         const r = await rawFetch.call(window, baseUrl + '/api/chat/stream', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
-          body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag-test' }),
+          headers,
+          body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag' }),
         });
-        results.chatStreamRaw = { ok: r.ok, status: r.status, type: r.headers.get('content-type') };
-        console.log(`[DIAG-6] POST /api/chat/stream (raw) → ${r.status}`);
-        if (!r.ok) {
-          const errBody = await r.text();
-          results.chatStreamRaw.body = errBody.substring(0, 100);
-        }
-      } catch(e) {
-        results.chatStreamRaw = { error: e.name, message: e.message };
-        console.error('[DIAG-6] POST /api/chat/stream (raw) FAILED:', e.name, e.message);
-      }
+        const body = await r.text();
+        results['3-chat-rawFetch'] = (token ? '✅' : '⚠️ no token') + ' ' + r.status + ' ' + body.substring(0, 60);
+      } catch(e) { results['3-chat-rawFetch'] = '❌ ' + e.name + ': ' + e.message; }
     } else {
-      results.chatStreamRaw = { skipped: rawFetch ? 'no token' : 'no originalFetch' };
+      results['3-chat-rawFetch'] = '⚠️ originalFetch not available';
     }
 
-    // Summary — show in chat UI + console
-    const summary = Object.entries(results).map(([k,v]) => {
-      if (v.error) return `❌ ${k}: ${v.error} — ${v.message || ''}`;
-      return `✅ ${k}: ${v.status} ${v.cors ? 'CORS✓' : 'CORS✗'}`;
-    }).join('\n');
+    // Test 4: POST /api/chat/stream via originalFetch WITHOUT Authorization
+    // This tests CORS alone — should get 401, not TypeError
+    if (rawFetch) {
+      try {
+        const r = await rawFetch.call(window, baseUrl + '/api/chat/stream', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: 'test', formato: 'consulta', history: [], grade: 'G1', sector: 'aceiteros', session_id: 'diag' }),
+        });
+        const body = await r.text();
+        results['4-chat-noAuth'] = '✅ ' + r.status + ' ' + body.substring(0, 60);
+      } catch(e) { results['4-chat-noAuth'] = '❌ ' + e.name + ': ' + e.message; }
+    }
+
+    // Summary
+    const summary = Object.entries(results).map(([k,v]) => `${k}: ${v}`).join('\n');
     console.log('[DIAG-SUMMARY]\n' + summary);
-    console.log('[DIAG-RAW]', JSON.stringify(results, null, 2));
-    // Store results so _localResponse can show them to the user
     this._lastDiagResults = results;
     this._lastDiagSummary = summary;
   }
