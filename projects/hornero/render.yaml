@@ -23,3 +23,12 @@ services:
           name: hornero-ia
           type: web
           property: hostUrl
+      # ===== Auth =====
+      - key: JWT_SECRET
+        sync: false  # Set manually in Render dashboard
+      - key: HORNERO_DB_URL
+        sync: false  # Postgres connection string
+      - key: ADMIN_PASSWORD
+        sync: false  # Admin user password (seeded on startup)
+      - key: ADMIN_EMAILS
+        sync: false  # Comma-separated admin emails for auto-upgrade to B.d
