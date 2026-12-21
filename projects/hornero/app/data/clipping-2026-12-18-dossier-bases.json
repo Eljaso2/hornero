@@ -86,7 +86,7 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "Infobae, «La Cámara del Trabajo resolvió el planteo de la CGT», 30/1/2024 (imagen correspondiente a la nota fuente, no al período completo del índice)"
+      "foto_fuente": "Infobae, «La Cámara del Trabajo resolvió el planteo de la CGT», 30/1/2024 (imagen correspondiente a la nota fuente, no al período completo del índice) (imagen ilustrativa: imagen del evento judicial, no del índice cronológico)"
     },
     {
       "id": "dossier-reforma-018",
@@ -132,7 +132,7 @@
           "tipo": "primaria"
         }
       ],
-      "foto_fuente": "TN, «Milei firmó el DNU de desregulación de la economía», 20/12/2023"
+      "foto_fuente": "TN, «Milei firmó el DNU de desregulación de la economía», 20/12/2023 (imagen ilustrativa: imagen del anuncio en cadena nacional, no del Boletín Oficial)"
     },
     {
       "id": "dossier-reforma-036",
@@ -225,7 +225,7 @@
       "tipo_pieza": "informativa",
       "titulo": "24 al 30/1/2024 — Primer paro general contra Milei y declaración de invalidez del capítulo laboral del DNU",
       "bajada": "La CGT realizó un paro general de doce horas con movilización al Congreso, en rechazo al DNU 70/2023 y al proyecto de ley ómnibus. Ese mismo día, una jueza laboral declaró inválidos seis artículos del decreto. El 30 de enero, la Cámara del Trabajo extendió la decisión a todo el Título IV.",
-      "desarrollo": "El 24 de enero de 2024, la CGT llevó adelante el primer paro general contra el gobierno de Javier Milei. La medida se extendió durante doce horas, desde el mediodía hasta la medianoche, e incluyó una movilización al Congreso y un acto central en la Plaza de los Dos Congresos. La CGT convocó la protesta en rechazo al DNU 70/2023 y al proyecto de Ley de Bases y Puntos de Partida para la Libertad de los Argentinos, conocido como ley ómnibus. La convocatoria, con alcance nacional, según reportes de prensa, contó con la adhesión de las dos CTA y de organizaciones sindicales, sociales y políticas.\n\nEse mismo día, la jueza de feria Liliana Rodríguez Fernández (Cámara Nacional del Trabajo), en sentencia de primera instancia, hizo lugar parcialmente al amparo de la CGT y declaró la invalidez de seis artículos del DNU: 73, 79, 86, 87, 88 y 97. La decisión alcanzó disposiciones sobre retenciones de cuotas sindicales, negociación colectiva, vigencia de cláusulas convencionales, regulación de las asociaciones sindicales y servicios esenciales. La magistrada consideró que no estaban acreditadas las condiciones constitucionales de necesidad y urgencia para que el Poder Ejecutivo legislara sobre esas materias. No obstante, limitó su decisión a los artículos que entendió directamente vinculados con los derechos colectivos cuya representación invocaba la CGT.\n\nEl 30 de enero, la Sala de Feria de la Cámara Nacional de Apelaciones del Trabajo, en sentencia de segunda instancia, modificó esa decisión y declaró la invalidez constitucional de la totalidad del Título IV (arts. 53 a 97) del DNU 70/2023, por considerarlo contrario al artículo 99, inciso 3, de la Constitución Nacional. El tribunal sostuvo que no se habían acreditado circunstancias excepcionales que hicieran imposible recurrir al trámite legislativo ordinario y que no se justificaba la urgencia para eludir la intervención del Congreso, que se encontraba en funciones. De ese modo, la declaración judicial (alcance erga omnes sobre el Título IV, apelada ante la Corte) dejó de limitarse a seis artículos y comprendió todo el capítulo laboral del decreto.",
+      "desarrollo": "El 24 de enero de 2024, la CGT llevó adelante el primer paro general contra el gobierno de Javier Milei. La medida se extendió durante doce horas, desde el mediodía hasta la medianoche, e incluyó una movilización al Congreso y un acto central en la Plaza de los Dos Congresos. La CGT convocó la protesta en rechazo al DNU 70/2023 y al proyecto de Ley de Bases y Puntos de Partida para la Libertad de los Argentinos, conocido como ley ómnibus. La convocatoria, con alcance nacional, según la CGT, contó con la adhesión de las dos CTA y de organizaciones sindicales, sociales y políticas.\n\nEse mismo día, la jueza de feria Liliana Rodríguez Fernández (Cámara Nacional del Trabajo), en sentencia de primera instancia, hizo lugar parcialmente al amparo de la CGT y declaró la invalidez de seis artículos del DNU: 73, 79, 86, 87, 88 y 97. La decisión alcanzó disposiciones sobre retenciones de cuotas sindicales, negociación colectiva, vigencia de cláusulas convencionales, regulación de las asociaciones sindicales y servicios esenciales. La magistrada consideró que no estaban acreditadas las condiciones constitucionales de necesidad y urgencia para que el Poder Ejecutivo legislara sobre esas materias. No obstante, limitó su decisión a los artículos que entendió directamente vinculados con los derechos colectivos cuya representación invocaba la CGT.\n\nEl 30 de enero, la Sala de Feria de la Cámara Nacional de Apelaciones del Trabajo, en sentencia de segunda instancia, modificó esa decisión y declaró la invalidez constitucional de la totalidad del Título IV (arts. 53 a 97) del DNU 70/2023, por considerarlo contrario al artículo 99, inciso 3, de la Constitución Nacional. El tribunal sostuvo que no se habían acreditado circunstancias excepcionales que hicieran imposible recurrir al trámite legislativo ordinario y que no se justificaba la urgencia para eludir la intervención del Congreso, que se encontraba en funciones. De ese modo, la declaración judicial (alcance erga omnes sobre el Título IV, apelada ante la Corte) dejó de limitarse a seis artículos y comprendió todo el capítulo laboral del decreto.",
       "fuentes": [
         {
           "nombre": "PJN, Rodríguez Fernández 24/1/2024",
@@ -315,7 +315,7 @@
         }
       ],
       "foto": "https://chequeado.com/wp-content/uploads/2024/03/Villarruel-sesion-DNU3.png",
-      "foto_fuente": "Chequeado, «El Senado trata el DNU presidencial», 15/3/2024"
+      "foto_fuente": "Chequeado, «El Senado trata el DNU presidencial», 15/3/2024 (imagen ilustrativa: imagen del debate senatorial, no del rechazo mismo)"
     },
     {
       "id": "dossier-reforma-039",
@@ -430,7 +430,7 @@
         }
       ],
       "foto": "https://statics.eleconomista.com.ar/2024/06/666a5d716ea84.jpeg",
-      "foto_fuente": "El Economista, «El Senado aprobó la Ley Bases», 12/6/2024"
+      "foto_fuente": "El Economista, «El Senado aprobó la Ley Bases», 12/6/2024 (imagen ilustrativa: imagen de la votación en Senado, no de la promulgación)"
     },
     {
       "id": "dossier-reforma-041",
@@ -480,7 +480,7 @@
         }
       ],
       "foto": "https://www.argentina.gob.ar/sites/default/files/2025/12/jm1112.jpg",
-      "foto_fuente": "Presidencia de la Nación, «Milei firmó el proyecto de Modernización Laboral», 11/12/2025"
+      "foto_fuente": "Presidencia de la Nación, «Milei firmó el proyecto de Modernización Laboral», 11/12/2025 (imagen ilustrativa: imagen del acto de firma, no del proyecto en el Senado)"
     },
     {
       "id": "dossier-reforma-042",
@@ -550,7 +550,7 @@
         }
       ],
       "foto": "https://static.eldiario.es/clip/39b5f1c6-d4a9-4da9-9ce4-c93a1ca45b20_facebook-eldiarioar-watermarked-aspect-ratio-1200-675_default_0.jpg",
-      "foto_fuente": "ElDiarioAR, «Reforma laboral: Bullrich confía en el número», 12/2/2026"
+      "foto_fuente": "ElDiarioAR, «Reforma laboral: Bullrich confía en el número», 12/2/2026 (imagen ilustrativa: imagen de la sesión, no del paro)"
     },
     {
       "id": "dossier-reforma-043",
@@ -663,7 +663,7 @@
         }
       ],
       "foto": "https://palabrasdelderecho.com.ar/upload/WhatsApp%20Image%202026-11-06%20at%2010.05.40.jpeg",
-      "foto_fuente": "Palabras del Derecho, «La Corte ordenó aplicar la reforma laboral», 6/11/2026"
+      "foto_fuente": "Palabras del Derecho, «La Corte ordenó aplicar la reforma laboral», 6/11/2026 (imagen ilustrativa: imagen de la sentencia, no del evento específico)"
     },
     {
       "id": "dossier-reforma-045",
