@@ -392,6 +392,11 @@ class HorneroClipping extends HoComponent {
         display: flex; align-items: center; justify-content: center; }
 
       .popup-img { width: 100%; height: 180px; object-fit: cover; object-position: top center; display: block; }
+      .popup-img-wrap { position: relative; }
+      .popup-img-credit { position: absolute; bottom: 6px; right: 8px; font-size: 0.65rem; color: #fff; background: rgba(0,0,0,0.55); padding: 2px 6px; border-radius: 3px; max-width: 85%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .popup-fuente span:first-child { font-weight: 600; margin-right: 4px; }
+      .popup-fuente a { color: var(--ho-accent, #B91C1C); text-decoration: none; font-weight: 500; }
+      .popup-fuente a:hover { text-decoration: underline; }
       .popup-body { padding: 14px 16px 32px; }
       .popup-title-line { display: flex; align-items: baseline; gap: 6px; }
       .popup-emoji { font-size: 1rem; }
@@ -494,13 +499,14 @@ class HorneroClipping extends HoComponent {
     return '<div class="popup-overlay" id="popupOverlay">' +
       '<div class="popup-content">' +
         '<button class="popup-close" id="popupClose">✕</button>' +
-        (item.foto ? '<img class="popup-img" src="' + item.foto + '" alt="" loading="lazy">' : '') +
+        (item.foto ? '<div class="popup-img-wrap"><img class="popup-img" src="' + item.foto + '" alt="" loading="lazy">' +
+          (item.foto_fuente ? '<span class="popup-img-credit">' + item.foto_fuente + '</span>' : '') + '</div>' : '') +
         '<div class="popup-body">' +
           '<div class="popup-title-line">' +
           (item.emoji ? '<span class="popup-emoji">' + item.emoji + '</span>' : '') +
           '<span class="popup-titulo">' + (item.titulo || '') + '</span></div>' +
           '<div class="popup-desarrollo">' + (item.desarrollo || '') + '</div>' +
-          (item.fuente ? '<div class="popup-fuente">Fuente: ' + this._renderFuentes(item.fuente, item.fuente_url) + '</div>' : '') +
+          (item.fuentes ? '<div class="popup-fuente"><span>Fuentes:</span> ' + item.fuentes.map(f => '<a href="' + f.url + '" target="_blank" rel="noopener">' + f.nombre + '</a>').join(' &nbsp;') + '</div>' : (item.fuente ? '<div class="popup-fuente">Fuente: ' + this._renderFuentes(item.fuente, item.fuente_url) + '</div>' : '')) +
           (tagsHtml ? '<div class="popup-tags">' + tagsHtml + '</div>' : '') +
         '</div>' +
       '</div>' +
