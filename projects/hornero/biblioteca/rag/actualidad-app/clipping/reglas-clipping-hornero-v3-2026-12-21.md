@@ -135,6 +135,8 @@ V5.3. **Un dato que aparece en una sola fuente se presenta como tal** ("según [
 - «Según el sindicato, la empresa despidió a 120 trabajadores» (versión de parte atribuida);
 - «La empresa no respondió a la consulta sobre el despido de 120 trabajadores» (la no respuesta es un hecho, pero no confirma el despido).
 
+**Modo de auditoría para versiones de parte:** cuando una interpretación o versión de parte se presenta como hecho sin atribución, el auditor la marca con el veredicto `VERSION DE PARTE COMO HECHO` y la lista en el informe, **pero no la corrige automáticamente**. La decisión de corregir o dejar pasar es del editor. El auditor solo debe **decir dónde están** (nota, párrafo, frase) para que el editor decida.
+
 V5.4. **Fuentes que reproducen una misma fuente primaria** no cuentan como confirmación independiente. Si dos medios citan el mismo comunicado, es una sola fuente.
 
 ## V6. Hechos vs. versiones
@@ -264,7 +266,10 @@ Una ley puede haber sido sancionada y no estar promulgada; puede estar publicada
 
 ## V7. Contracara y acusaciones
 
-V7.1. **Toda nota con acusaciones** (a empresas, al Gobierno o a gremios) incluye la respuesta de la parte señalada, o aclara "se buscó respuesta y no se halló" / "no respondió a la consulta". No solo en corrupción sindical. **La contracara obligatoria (V7.1) prevalece sobre el bajo ranking de corrupción sindical (E5): si no hay contracara posible, la nota se descarta, no se publica sin ella.**
+V7.1. **Contracara: regla diferenciada según el tipo de pieza.**
+- **Notas `informativa` y `analisis`**: se busca la contracara de la parte señalada. Si no se halla, se aclara "se buscó respuesta y no se halló" / "no respondió a la consulta".
+- **Notas `denuncia-comunicado`** (fuente de parte): la contracara **no es obligatoria**. La nota puede publicarse con una sola parte sindical u obrera. Se indica visiblemente "Fuente de parte: [gremio/organización]" y el tag `fuente-de-parte`. Si hay forma de incluir la voz del Gobierno o de la empresa, **se incluye**, pero se presenta como **la voz de la parte señalada / del contrincante**, no como fuente equilibrada ni como confirmación independiente.
+- **Corrupción sindical (E5)**: se mantiene la exigencia de contracara. Si no hay contracara posible, se descarta.
 
 V7.2. En acusaciones a personas o empresas con nombre y apellido se distingue **denuncia / imputación / procesamiento / condena** y se usa atribución clara o condicional para lo no comprobado.
 
@@ -390,6 +395,14 @@ Cada edición lleva un registro interno breve:
 - **Descartadas:** noticia y motivo (duplicada, fuera de ventana, sin fuente verificable, relevancia insuficiente, sin contracara, fuera de prioridad).
 
 Esto permite auditar no solo la redacción, sino también la selección editorial.
+
+## E9. Índice cronológico / sumario (excepción de formato)
+
+Una pieza de navegación que cubre todo el período del dossier (índice, sumario, cronología) se trata como `tipo_pieza: indice`. No se le aplican V2.4 (sin adelantos) ni V2.5 (no corregir retrospectivamente), porque su función es cubrir el período completo. **Sí se le aplican** V4.2 (trazabilidad), V4.3 (citas), V4.4 (verbos), V4.5 (números), V5 (fusión), V6 (hechos vs. versiones) y V7.1 (contracara según tipo de pieza) en cada entrada. Lleva nota editorial visible al inicio: "Este índice cubre el período [fecha] a [fecha] y se actualiza con cada edición; no es una nota de la edición, es una pieza de navegación."
+
+## E10. Dossier retrospectivo (pieza especial)
+
+Una pieza que cubre un período largo (más de una ventana bisemanal) se trata como `tipo_pieza: dossier-retrospectivo`. No se le aplican V2.4/V2.5. V6.2 (medidas de fuerza) se aplica con "estado al cierre del período [fecha]". V6.6/V6.7 (jerarquía y alcance judicial) se aplican con más rigor. V7.1 (contracara) se aplica según V7.1 nueva (diferenciada por tipo de pieza). V4.5 (números) se aplica. E7 (extensión) se flexibiliza: las notas pueden superar 400 palabras si se justifica (más hechos, más fuentes), y la justificación va en la nota editorial.
 
 ---
 

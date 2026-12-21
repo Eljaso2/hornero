@@ -31,6 +31,11 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Lo agregado por mí aparece como "Nota editorial:" y no contiene datos nuevos (V4.9).
 - [ ] La nota no narra eventos posteriores a su fecha; si hay referencia a una nota posterior, es solo de navegación ("ver nota X"), sin describir qué pasó después (V2.4).
 - [ ] No se usa información posterior para corregir retrospectivamente el estado de conocimiento de la nota (V2.5).
+- [ ] Versiones de parte presentadas como hechos: listadas por el auditor para decisión del editor (no bloquean la aprobación) (V5.3).
+
+### Piezas especiales (E9, E10)
+- [ ] Si es índice/sumario: `tipo_pieza: indice`, nota editorial de navegación ("Este índice cubre el período..."), no se le aplican V2.4/V2.5 (E9).
+- [ ] Si es dossier retrospectivo: `tipo_pieza: dossier-retrospectivo`, estado al cierre del período, extensión justificada en nota editorial si supera 400 palabras (E10).
 
 ### Medidas de fuerza (si aplica) (V6.2, V6.3, V6.4)
 - [ ] **Estado de la medida** declarado por separado: anunciada / ratificada / suspendida / levantada / iniciada / realizada (V6.2, dimensión A).
@@ -49,7 +54,7 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Si la nota trata sobre una norma: se distingue sanción, promulgación (total o parcial; veto total o parcial), publicación en Boletín Oficial, entrada en vigencia y reglamentación, según corresponda; no se usan como sinónimos (V6.8).
 
 ### Acusaciones y riesgo legal (V7)
-- [ ] Contracara incluida o "se buscó respuesta y no se halló" / "no respondió a la consulta" (V7.1).
+- [ ] Contracara según tipo de pieza (V7.1): `informativa`/`analisis` → contracara obligatoria o "se buscó respuesta y no se halló"; `denuncia-comunicado` → contracara no obligatoria, se indica "Fuente de parte: [gremio]" + tag `fuente-de-parte`; si hay contracara (Gobierno/empresa), se incluye como voz de la parte señalada / del contrincante, no como equilibrio.
 - [ ] Si no hay contracara posible en nota de corrupción sindical, se descartó (V7.1 prevalece sobre E5).
 - [ ] Distinguido denuncia / imputación / procesamiento / condena (V7.2).
 - [ ] Si hay acusación nominal, se indica el estado procesal (denuncia / imputación / procesamiento / condena) (V7.2).
@@ -98,7 +103,7 @@ id: AAAA-MM-DD-edicion-N-slug
 ventana_edicion: "AAAA-MM-DD a AAAA-MM-DD"
 titulo: ""
 bajada: ""            # ~3 líneas
-tipo_pieza: informativa | denuncia-comunicado | analisis
+tipo_pieza: informativa | denuncia-comunicado | analisis | indice | dossier-retrospectivo
 tags: []              # posicion-*, mirada-empresarial, fuente-de-parte
 fecha_publicacion: ""      # metadato del artículo fuente
 fecha_actualizacion: ""    # si existe
