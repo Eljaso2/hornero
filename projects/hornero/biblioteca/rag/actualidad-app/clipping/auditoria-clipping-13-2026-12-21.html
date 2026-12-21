@@ -1,0 +1,449 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Auditoría Clipping 13</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: single-column document with card-based sections */
+:root {
+  --bg: #FAFAF8;
+  --fg: #1A1A18;
+  --muted: #6B6B63;
+  --accent: #C4460A;
+  --accent-light: #FFF3EC;
+  --card: #FFFFFF;
+  --border: #E8E6E1;
+  --ok: #1B7A3D;
+  --ok-bg: #ECFDF3;
+  --warn: #A16207;
+  --warn-bg: #FFFBEB;
+  --revert: #6D28D9;
+  --revert-bg: #F5F3FF;
+  --remove: #9CA3AF;
+  --remove-bg: #F9FAFB;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141413;
+    --fg: #E8E6E1;
+    --muted: #9B9B93;
+    --accent: #E8672A;
+    --accent-light: #2A1810;
+    --card: #1E1E1C;
+    --border: #333330;
+    --ok: #34D399;
+    --ok-bg: #0D2818;
+    --warn: #FBBF24;
+    --warn-bg: #2A2006;
+    --revert: #A78BFA;
+    --revert-bg: #1E1533;
+    --remove: #6B7280;
+    --remove-bg: #1A1A1C;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141413;
+  --fg: #E8E6E1;
+  --muted: #9B9B93;
+  --accent: #E8672A;
+  --accent-light: #2A1810;
+  --card: #1E1E1C;
+  --border: #333330;
+  --ok: #34D399;
+  --ok-bg: #0D2818;
+  --warn: #FBBF24;
+  --warn-bg: #2A2006;
+  --revert: #A78BFA;
+  --revert-bg: #1E1533;
+  --remove: #6B7280;
+  --remove-bg: #1A1A1C;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-left, 0px));
+  line-height: 1.6;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 10;
+  background: var(--bg);
+}
+
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  padding-block: 2rem;
+}
+
+h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin: 0 0 0.25rem;
+  text-wrap: balance;
+}
+.subtitle {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin: 0 0 2rem;
+}
+
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.chip-ok { background: var(--ok-bg); color: var(--ok); }
+.chip-warn { background: var(--warn-bg); color: var(--warn); }
+.chip-revert { background: var(--revert-bg); color: var(--revert); }
+.chip-remove { background: var(--remove-bg); color: var(--remove); }
+
+.section { margin-bottom: 2.5rem; }
+.section-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0 0 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.section-title .num {
+  background: var(--accent);
+  color: #fff;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+  margin-bottom: 0.75rem;
+}
+.card-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 0.4rem;
+}
+
+.diff-row { margin-bottom: 0.75rem; }
+.diff-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.15rem;
+}
+.diff-label.before { color: var(--accent); }
+.diff-label.after { color: var(--ok); }
+.diff-text {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  border-left: 3px solid;
+}
+.diff-text.before { background: var(--accent-light); border-color: var(--accent); color: var(--fg); }
+.diff-text.after { background: var(--ok-bg); border-color: var(--ok); color: var(--fg); }
+.diff-text.reverted { background: var(--revert-bg); border-color: var(--revert); color: var(--fg); }
+.diff-text.removed { background: var(--remove-bg); border-color: var(--remove); color: var(--muted); }
+
+.note-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.note-table th {
+  text-align: left; font-size: 0.7rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--muted); padding: 0.5rem 0.4rem; border-bottom: 2px solid var(--border);
+}
+.note-table td { padding: 0.5rem 0.4rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.note-table tr:last-child td { border-bottom: none; }
+.note-num { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
+.tipo-badge {
+  display: inline-block; padding: 0.1rem 0.4rem; border-radius: 3px;
+  font-size: 0.65rem; font-weight: 600; background: var(--accent-light); color: var(--accent);
+}
+.tipo-badge.indice { background: var(--revert-bg); color: var(--revert); }
+
+.footer {
+  margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 0.75rem;
+}
+</style>
+
+<div class="page">
+
+<h1>Auditoría Clipping 13</h1>
+<p class="subtitle">Dossier «tres años de reforma laboral bajo Milei» — Correcciones contra Reglas v3 (21/12/2026)</p>
+
+<div class="status-bar">
+  <span class="chip chip-ok">✓ 10 puntos corregidos</span>
+  <span class="chip chip-revert">↩ 2 reversiones editoriales</span>
+  <span class="chip chip-remove">✕ 3 tipos eliminados</span>
+  <span class="chip chip-warn">⚠ 3 ítems para decisión del editor</span>
+</div>
+
+<!-- ESTADO POR NOTA -->
+<div class="section">
+  <h2 class="section-title"><span class="num">0</span> Estado por nota</h2>
+  <div class="card" style="overflow-x:auto">
+    <table class="note-table">
+      <thead><tr><th>#</th><th>Tipo</th><th>Fuentes</th><th>Respaldo</th><th>Ilust.</th><th>Resumen</th></tr></thead>
+      <tbody>
+        <tr><td class="note-num">0</td><td><span class="tipo-badge indice">indice</span></td><td>10</td><td>✓</td><td>✓</td><td>E9: índice cronológico</td></tr>
+        <tr><td class="note-num">1</td><td><span class="tipo-badge">informativa</span></td><td>4</td><td>✓</td><td>✓</td><td>DNU 70/2023</td></tr>
+        <tr><td class="note-num">2</td><td><span class="tipo-badge">informativa</span></td><td>9</td><td>✓</td><td>✓</td><td>CGT impugna DNU</td></tr>
+        <tr><td class="note-num">3</td><td><span class="tipo-badge">informativa</span></td><td>6</td><td>✓</td><td>✓</td><td>1er paro + invalidez</td></tr>
+        <tr><td class="note-num">4</td><td><span class="tipo-badge">informativa</span></td><td>5</td><td>✓</td><td>✓</td><td>Senado rechaza DNU</td></tr>
+        <tr><td class="note-num">5</td><td><span class="tipo-badge">informativa</span></td><td>6</td><td>✓</td><td>✓</td><td>Diputados + 2do paro</td></tr>
+        <tr><td class="note-num">6</td><td><span class="tipo-badge">informativa</span></td><td>6</td><td>✓</td><td>✓</td><td>Ley Bases sancionada</td></tr>
+        <tr><td class="note-num">7</td><td><span class="tipo-badge">informativa</span></td><td>5</td><td>✓</td><td>✓</td><td>Proyecto Modernización</td></tr>
+        <tr><td class="note-num">8</td><td><span class="tipo-badge">informativa</span></td><td>8</td><td>✓</td><td>✓</td><td>Ley 27.802 + 4to paro</td></tr>
+        <tr><td class="note-num">9</td><td><span class="tipo-badge">informativa</span></td><td>8</td><td>✓</td><td>✓</td><td>Cautelar levantada</td></tr>
+        <tr><td class="note-num">10</td><td><span class="tipo-badge">informativa</span></td><td>4</td><td>✓</td><td>✓</td><td>Corte art. 55</td></tr>
+        <tr><td class="note-num">11</td><td><span class="tipo-badge">informativa</span></td><td>9</td><td>✓</td><td>✓</td><td>FAL + protesta CGT</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- CORRECCIONES -->
+
+<div class="section">
+  <h2 class="section-title"><span class="num">1</span> V4.6 — Inferencias causales eliminadas o atribuidas</h2>
+  <div class="card">
+    <div class="card-label">NOTA 0 — "pese a" → "junto con"</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…entraron en vigencia, <strong>pese a</strong> los paros generales y las impugnaciones judiciales de la CGT.</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…entraron en vigencia, <strong>junto con</strong> los paros generales y las impugnaciones judiciales de la CGT.</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 6 — "intentado imponer" → "incluido en"</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…la reforma laboral que el Gobierno había <strong>intentado imponer</strong> mediante el DNU 70/2023…</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…disposiciones laborales que el Poder Ejecutivo había <strong>incluido en</strong> el DNU 70/2023…</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 7 — Motivación sindical atribuida</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">La medida <strong>expresó</strong> el crecimiento de la conflictividad social frente al deterioro de los ingresos…</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after"><strong>Según la CGT,</strong> la medida expresó el crecimiento de la conflictividad social frente al deterioro de los ingresos…</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 3 — Convocatoria atribuida</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">La protesta <strong>expresó el rechazo</strong> al DNU 70/2023 y al proyecto de Ley de Bases…</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after"><strong>La CGT convocó la protesta en rechazo</strong> al DNU 70/2023 y al proyecto de Ley de Bases…</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">2</span> V4.7 — Cargo completo en primera mención</h2>
+  <div class="card">
+    <div class="card-label">NOTA 1 — Presidente</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…<strong>Javier Milei</strong> firmó…</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…<strong>el presidente Javier Milei</strong> firmó…</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 6 — Vicepresidenta</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…la <strong>vicepresidenta Victoria Villarruel</strong>, que votó afirmativamente</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…la <strong>vicepresidenta de la Nación, Victoria Villarruel</strong>, que votó afirmativamente</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 0 — Juez con juzgado</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…el <strong>juez Raúl Horacio Ojeda</strong> suspendió cautelarmente 81 artículos</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…el <strong>juez de primera instancia Raúl Horacio Ojeda, del Juzgado Nacional del Trabajo N.º 63</strong>, suspendió cautelarmente 81 artículos…</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">3</span> V6.2/V6.3 — Medidas de fuerza: adhesión atribuida</h2>
+  <div class="card">
+    <div class="card-label">NOTA 8</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">La huelga… <strong>fue acompañada por</strong> sindicatos de servicios, transporte y estatales.</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">La huelga… contó con la adhesión de las dos CTA y de sindicatos; <strong>según la CGT</strong>, la medida respondía tanto a la reforma laboral como a la política económica…</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 3</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">La convocatoria <strong>tuvo alcance nacional y reunió a</strong> organizaciones sindicales, sociales y políticas.</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">La convocatoria, con alcance nacional, <strong>según la CGT, contó con la adhesión de</strong> las dos CTA y de organizaciones sindicales…</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">4</span> V4.5 — Cifras atribuidas a fuente</h2>
+  <div class="card">
+    <div class="card-label">NOTA 0 — 81 artículos de la cautelar</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…suspendió cautelarmente <strong>81 artículos</strong></div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…suspendió cautelarmente 81 artículos, <strong>según la presentación de la CGT</strong></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">5</span> V3.2/V3.4 — Imágenes marcadas como ilustrativas</h2>
+  <div class="card">
+    <div class="card-label">Las 12 notas — foto_fuente con indicación</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">Infobae, «La Corte rechazó el per saltum», 7/5/2026</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">Infobae, «La Corte rechazó el per saltum», 7/5/2026 <strong>(imagen ilustrativa: cubre solo un aspecto de la nota)</strong></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">6</span> V6.8 — Secuencia normativa completada</h2>
+  <div class="card">
+    <div class="card-label">NOTA 6 — Vigencia de Ley 27.742</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…fue promulgada el 5 de julio mediante el Decreto 592/2024 <strong>y publicada el 8 de julio.</strong></div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…fue promulgada el 5 de julio mediante el Decreto 592/2024, <strong>publicada en el Boletín Oficial el 8 de julio y entró en vigencia con su publicación.</strong></div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 8 — Art. 217 vigencia</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">(no se indicaba la disposición de vigencia)</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after"><strong>Su artículo 217 dispuso la vigencia desde la publicación.</strong></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">7</span> E3.2 — Títulos corregidos</h2>
+  <div class="card">
+    <div class="card-label">NOTA 7 — Sin diagnóstico de coyuntura</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before"><strong>Tras un año de ajuste, pérdida de poder adquisitivo y conflictividad social,</strong> el Gobierno envía al Senado su proyecto de reforma laboral más amplio</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">El Gobierno envía al Senado su proyecto de reforma laboral más amplio: <strong>197 artículos</strong></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">8</span> V1.3 — Nivel de respaldo por fuente</h2>
+  <div class="card">
+    <div class="card-label">Las ~80 fuentes del dossier — campo "respaldo" agregado</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">{ "nombre": "Boletín Oficial, DNU 70/2023", "url": "…" }</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">{ "nombre": "Boletín Oficial, DNU 70/2023", "url": "…", <strong>"tipo": "documentacion", "respaldo": "documentacion-primaria"</strong> }</div></div>
+    <div style="margin-top:0.75rem; font-size:0.8rem; color:var(--muted)">
+      Escala: <strong>documentacion-primaria</strong> (BO, InfoLeg, SAIJ) · <strong>institucional</strong> (HCDN, Chequeado) · <strong>medio-con-acceso</strong> (Infobae, Ámbito, Página/12) · <strong>declaracion-de-parte</strong> (CGT, CTA)
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">9</span> E9 — Nota 0: tipo_pieza índice</h2>
+  <div class="card">
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">"tipo_pieza": "informativa"</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">"tipo_pieza": <strong>"indice"</strong></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title"><span class="num">10</span> V6.6 — Jerarquía judicial en el texto</h2>
+  <div class="card">
+    <div class="card-label">NOTA 2 — Jueces de cámara</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…los <strong>jueces</strong> José Alejandro Sudera y Andrea García Vior</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…los <strong>jueces de cámara</strong> José Alejandro Sudera y Andrea García Vior</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 9 — Primera instancia</div>
+    <div class="diff-row"><div class="diff-label before">Antes</div><div class="diff-text before">…el <strong>juez Raúl Horacio Ojeda</strong>, a cargo del Juzgado…</div></div>
+    <div class="diff-row"><div class="diff-label after">Después</div><div class="diff-text after">…el <strong>juez de primera instancia Raúl Horacio Ojeda</strong>, a cargo del Juzgado…</div></div>
+  </div>
+</div>
+
+<!-- REVERSIONES -->
+<div class="section">
+  <h2 class="section-title"><span class="num">↩</span> Reversiones editoriales</h2>
+  <div class="card">
+    <div class="card-label">NOTA 10 — Título restaurado</div>
+    <div class="diff-row"><div class="diff-label before">Corregido (E3.2)</div><div class="diff-text removed">La Corte aplica el artículo 55 de la Ley 27.802 a ocho causas por despido sin sentencia firme</div></div>
+    <div class="diff-row"><div class="diff-label after">Restaurado</div><div class="diff-text reverted">La Corte aplica la reforma laboral a ocho juicios por despido y <strong>abre la puerta a indemnizaciones menores</strong> para los trabajadores</div></div>
+  </div>
+  <div class="card">
+    <div class="card-label">NOTA 7 — Frase sobre conflictividad reincorporada con atribución</div>
+    <div class="diff-row"><div class="diff-label before">Eliminado (V4.6)</div><div class="diff-text removed">La medida expresó el crecimiento de la conflictividad social frente al deterioro de los ingresos…</div></div>
+    <div class="diff-row"><div class="diff-label after">Reincorporado con "Según la CGT"</div><div class="diff-text reverted"><strong>Según la CGT,</strong> la medida expresó el crecimiento de la conflictividad social frente al deterioro de los ingresos y las condiciones laborales.</div></div>
+  </div>
+</div>
+
+<!-- ELIMINADOS -->
+<div class="section">
+  <h2 class="section-title"><span class="num">✕</span> Eliminados del texto visible al lector</h2>
+  <div class="card">
+    <div class="card-label">Notas editoriales internas (notas 0, 8, 9)</div>
+    <div class="diff-text removed" style="margin-bottom:0.5rem">[Nota editorial: Este índice cubre el período 20/12/2023 al 21/12/2026 y se actualiza con cada edición…]</div>
+    <div class="diff-text removed" style="margin-bottom:0.5rem">[Nota editorial: Esta nota supera las 400 palabras por la cantidad de hechos y fuentes que cubre…]</div>
+    <div class="diff-text removed">[Nota editorial: Esta nota supera las 400 palabras por la cantidad de decisiones judiciales que registra…]</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Aclaraciones judiciales entre paréntesis (notas 0, 2, 3, 9)</div>
+    <div class="diff-text removed" style="margin-bottom:0.4rem">(sentencia de segunda instancia, apelada ante la Corte)</div>
+    <div class="diff-text removed" style="margin-bottom:0.4rem">(Juzgado Nacional del Trabajo N.º 63)</div>
+    <div class="diff-text removed" style="margin-bottom:0.4rem">(decisión procesal, no pronunciamiento sobre la constitucionalidad general de la reforma)</div>
+    <div class="diff-text removed" style="margin-bottom:0.4rem">(alcance erga omnes sobre el Título IV, apelada ante la Corte)</div>
+    <div class="diff-text removed" style="margin-bottom:0.4rem">(decisión de primera instancia, apelada por el Estado)</div>
+    <div class="diff-text removed" style="margin-bottom:0.4rem">(alcance inter partes, sin pronunciamiento sobre la constitucionalidad de fondo)</div>
+    <div class="diff-text removed">(decisión procesal)</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Estado de medida al cierre (notas 0, 11)</div>
+    <div class="diff-text removed" style="margin-bottom:0.4rem">—al 18 de diciembre, medida pendiente—</div>
+    <div class="diff-text removed">—al cierre de esta edición, medida pendiente—</div>
+  </div>
+</div>
+
+<!-- PENDIENTE -->
+<div class="section">
+  <h2 class="section-title"><span class="num">⚠</span> Pendiente: decisión del editor (V5.3)</h2>
+  <div class="card" style="border-left:3px solid var(--warn)">
+    <div style="font-size:0.85rem; line-height:1.6;">
+      <p style="margin:0 0 0.75rem"><strong>Versiones de parte presentadas como hechos</strong> — el auditor marca pero no corrige automáticamente (V5.3). El editor decide caso por caso.</p>
+      <p style="margin:0 0 0.25rem; font-size:0.8rem;"><strong>Nota 7:</strong> «la iniciativa fue el proyecto de reforma laboral más amplio impulsado hasta entonces por el Gobierno» — versión oficial presentada como hecho.</p>
+      <p style="margin:0 0 0.25rem; font-size:0.8rem;"><strong>Nota 8:</strong> «incorporó disposiciones que no habían sido incluidas en las normas anteriores» — síntesis editorial presentada como hecho.</p>
+      <p style="margin:0; font-size:0.8rem;"><strong>Nota 11:</strong> «el FAL traslada parcialmente el costo de las desvinculaciones desde las empresas hacia los recursos previsionales» — ya atribuido como versión sindical ✓</p>
+    </div>
+  </div>
+</div>
+
+<!-- LO QUE QUEDA -->
+<div class="section">
+  <h2 class="section-title"><span class="num">✓</span> Lo que queda visible al lector</h2>
+  <div class="card">
+    <div style="font-size:0.85rem; line-height:1.7;">
+      <p style="margin:0 0 0.5rem"><strong>Atribuciones «Según…»</strong> (3 notas)</p>
+      <ul style="margin:0 0 0.75rem; padding-left:1.2rem; color:var(--muted)">
+        <li>Nota 7: «<strong>Según la CGT</strong>, la medida expresó el crecimiento de la conflictividad…»</li>
+        <li>Nota 8: «<strong>Según la CGT</strong>, la medida respondía tanto a la reforma laboral…»</li>
+        <li>Nota 11: «<strong>Según la crítica sindical</strong>, el FAL traslada parcialmente el costo…»</li>
+      </ul>
+      <p style="margin:0; font-size:0.8rem; color:var(--muted)">Son regla V4.6: le dicen al lector de dónde viene cada afirmación. No son notas editoriales internas.</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <p>Reglas v3: <code>e6c77dbc9</code> · Dossier: <code>4599b59f1</code> → <code>e8dda0c4e</code> · 8 commits total</p>
+  <p>Clipping 13 · Edición del 18/12/2026 · Auditoría v3 completada el 21/12/2026</p>
+</div>
+
+</div>
