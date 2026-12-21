@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clipping 13 — Dossier Bases</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root { --bg: #FAFAF8; --fg: #1A1A18; --muted: #6B6B63; --accent: #C4460A; --accent-light: #FFF3EC; --card: #FFFFFF; --border: #E8E6E1; font-family: 'Inter', system-ui, sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #141413; --fg: #E8E6E1; --muted: #9B9B93; --accent: #E8672A; --accent-light: #2A1810; --card: #1E1E1C; --border: #333330; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg: #141413; --fg: #E8E6E1; --muted: #9B9B93; --accent: #E8672A; --accent-light: #2A1810; --card: #1E1E1C; --border: #333330; color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); margin: 0; padding: 1rem 1.25rem; line-height: 1.6; }
+.page { max-width: 720px; margin: 0 auto; }
+.header { margin-bottom: 2.5rem; }
+.edicion { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin: 0 0 0.25rem; }
+.header h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1.2; margin: 0 0 0.5rem; }
+.header-desc { color: var(--muted); font-size: 0.875rem; margin: 0; }
+.header-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.meta-chip { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.25rem 0.6rem; border-radius: 5px; font-size: 0.7rem; font-weight: 600; background: var(--accent-light); color: var(--accent); }
+.nota { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.35rem; margin-bottom: 1.25rem; }
+.nota-indice { border-left: 3px solid var(--accent); }
+.nota-header { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; }
+.tipo-badge { padding: 0.15rem 0.45rem; border-radius: 3px; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; background: var(--accent-light); color: var(--accent); }
+.tipo-indice { background: #F5F3FF; color: #6D28D9; }
+.nota-fecha { font-size: 0.75rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.nota-titulo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.05rem; line-height: 1.35; margin: 0 0 0.5rem; }
+.nota-bajada { color: var(--muted); font-size: 0.85rem; margin: 0 0 0.75rem; line-height: 1.5; }
+.nota-desarrollo { font-size: 0.9rem; line-height: 1.7; }
+.nota-img { margin: 0.75rem 0; }
+.nota-img img { width: 100%; border-radius: 6px; }
+.nota-img figcaption { font-size: 0.7rem; color: var(--muted); margin-top: 0.3rem; }
+.nota-footer { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border); }
+.nota-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.5rem; }
+.tag { padding: 0.1rem 0.4rem; border-radius: 3px; font-size: 0.65rem; font-weight: 500; background: var(--bg); color: var(--muted); border: 1px solid var(--border); }
+.fuentes-detail { font-size: 0.8rem; }
+.fuentes-detail summary { cursor: pointer; color: var(--accent); font-weight: 500; }
+.fuentes-list { padding-left: 1.2rem; margin: 0.5rem 0 0; }
+.fuentes-list li { margin-bottom: 0.2rem; font-size: 0.75rem; color: var(--muted); }
+.fuentes-list a { color: var(--accent); text-decoration: none; }
+.fuentes-list a:hover { text-decoration: underline; }
+.nav-toc { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 2rem; }
+.nav-toc h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.9rem; margin: 0 0 0.75rem; }
+.toc-list { list-style: none; padding: 0; margin: 0; }
+.toc-list li { margin-bottom: 0.35rem; }
+.toc-list a { font-size: 0.8rem; color: var(--fg); text-decoration: none; line-height: 1.4; }
+.toc-list a:hover { color: var(--accent); }
+.toc-date { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 0.7rem; }
+.footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.75rem; text-align: center; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="header">
+  <p class="edicion">Clipping Edición 13 · 18 de diciembre de 2026</p>
+  <h1>Tres años de reforma laboral bajo el gobierno de Milei</h1>
+  <p class="header-desc">Dossier retrospectivo: del DNU 70/2023 a la Ley 27.802 y el Fondo de Asistencia Laboral</p>
+  <div class="header-meta">
+    <span class="meta-chip">12 notas</span>
+    <span class="meta-chip">20/12/2023 – 21/12/2026</span>
+    <span class="meta-chip">Dossier</span>
+  </div>
+</header>
+<nav class="nav-toc">
+  <h2>Índice</h2>
+  <ul class="toc-list">
+    <li><a href="#nota-0"><span class="toc-date"></span> Dossier cronológico: tres años de reforma laboral bajo el gobierno de </a></li>
+    <li><a href="#nota-1"><span class="toc-date">20/12/2023</span> Milei firma el DNU 70/2023, que incluye una reforma laboral en 45 artí</a></li>
+    <li><a href="#nota-2"><span class="toc-date">26/12/2023 al 18/1/2024</span> La CGT impugna el DNU 70 en la Justicia y la Cámara del Trabajo suspen</a></li>
+    <li><a href="#nota-3"><span class="toc-date">24 al 30/1/2024</span> Primer paro general contra Milei y declaración de invalidez del capítu</a></li>
+    <li><a href="#nota-4"><span class="toc-date">14/3/2024</span> El Senado rechaza el DNU 70/2023, pero el decreto continúa vigente</a></li>
+    <li><a href="#nota-5"><span class="toc-date">30/4 al 9/5/2024</span> Diputados aprueba la reforma laboral de la Ley Bases y la CGT realiza </a></li>
+    <li><a href="#nota-6"><span class="toc-date">12/6 al 8/7/2024</span> El Congreso sanciona la Ley Bases: 17 artículos de reforma laboral</a></li>
+    <li><a href="#nota-7"><span class="toc-date">11/12/2025</span> El Gobierno envía al Senado su proyecto de reforma laboral más amplio:</a></li>
+    <li><a href="#nota-8"><span class="toc-date">12/2 al 6/3/2026</span> El Congreso sanciona la Ley de Modernización Laboral: cuarto paro gene</a></li>
+    <li><a href="#nota-9"><span class="toc-date">30/3 al 8/7/2026</span> La Justicia deja sin efecto la cautelar de la CGT contra la reforma la</a></li>
+    <li><a href="#nota-10"><span class="toc-date">5/11/2026</span> La Corte aplica la reforma laboral a ocho juicios por despido y abre l</a></li>
+    <li><a href="#nota-11"><span class="toc-date">1/12 al 21/12/2026</span> Entra en vigencia el FAL, rechazado por las centrales obreras, y secto</a></li>
+  </ul>
+</nav>
+
+
+    <article class="nota nota-indice" id="nota-0">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-indice">📋 Índice</span>
+        <span class="nota-fecha">2026-12-18</span>
+      </div>
+      <h3 class="nota-titulo">📋 Dossier cronológico: tres años de reforma laboral bajo el gobierno de Milei</h3>
+      <p class="nota-bajada">En tres años, el Gobierno impulsó la reforma del régimen laboral por tres vías: un decreto de necesidad y urgencia, una reforma parcial incluida en la Ley Bases y una ley integral de modernización laboral. Las dos leyes lograron sanción legislativa y entraron en vigencia; la CGT realizó cuatro paros generales e impugnó ambas normas ante la Justicia. El capítulo laboral del DNU, en cambio, quedó suspendido por la Justicia.</p>
+      <figure class="nota-img"><img src="https://www.infobae.com/resizer/v2/5H6ILPTW6VCNDMKDCMXJMRDOCA.jpg?auth=14f475f8d91c3f3e0a264446817086fbc71e97b3e0086df711087750b9cdcdd7&smart=true&width=1200&height=630&quality=85" alt="" loading="lazy"><figcaption>Infobae, «La Cámara del Trabajo resolvió el planteo de la CGT», 30/1/2024 (imagen correspondiente a la nota fuente, no al período completo del índice) (imagen ilustrativa: imagen del evento judicial, no del índice cronológico)</figcaption></figure>
+      <div class="nota-desarrollo">El 20 de diciembre de 2023, el presidente Javier Milei firmó el DNU 70/2023, cuyo Título IV (arts. 53 a 97) modificaba el régimen laboral. La CGT presentó un amparo y, el 3 de enero de 2024, la Sala de Feria de la Cámara Nacional del Trabajo suspendió cautelarmente ese capítulo. El 30 de enero, la Cámara declaró su invalidez constitucional, al considerar que no se acreditaban las circunstancias excepcionales que justificaran el uso de un decreto de necesidad y urgencia en una materia propia del Congreso. El Gobierno apeló ante la Corte Suprema, pero la suspensión cautelar se mantuvo. El 14 de marzo, el Senado rechazó el DNU. Como Diputados no votó su rechazo, el decreto continuó vigente en los términos de la Ley 26.122, aunque su capítulo laboral permaneció sujeto a las decisiones judiciales.
+
+La reforma volvió por la vía legislativa. La Unión Cívica Radical (UCR) impulsó la incorporación de un capítulo laboral en la nueva versión de la Ley Bases, que Diputados aprobó el 30 de abril (media sanción). El Senado aprobó el proyecto en general el 12 de junio, por 36 votos contra 36, con el desempate de la vicepresidenta Victoria Villarruel, y lo trató luego en particular con modificaciones. Diputados lo sancionó definitivamente el 27 de junio. La Ley 27.742 fue promulgada el 5 de julio y publicada el 8 e incluyó 17 artículos laborales, luego de una negociación que redujo el alcance del proyecto original. Entre enero de 2024 y abril de 2025, la CGT, con adhesión de las dos CTA, realizó tres paros generales: el 24 de enero y el 9 de mayo de 2024, y el 10 de abril de 2025.
+
+La reforma integral llegó con el proyecto de Modernización Laboral, presentado en el Senado el 11 de diciembre de 2025. Obtuvo media sanción en el Senado antes del cuarto paro general de la CGT (19 de febrero) y fue sancionado definitivamente el 27 de febrero. La Ley 27.802, que modifica la Ley de Contrato de Trabajo (20.744) y otras normas laborales, fue promulgada el 5 de marzo y publicada el 6 de marzo. La CGT volvió a la Justicia: el 30 de marzo, el juez de primera instancia Raúl Horacio Ojeda suspendió cautelarmente 81 artículos, según la presentación de la CGT. Tras el desplazamiento de la causa al fuero contencioso administrativo, la jueza federal de primera instancia Macarena Marra Giménez dejó sin efecto esa cautelar en mayo. El 8 de julio, la Sala IV de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal rechazó el planteo de la CGT para suspender los artículos cuestionados. La constitucionalidad de fondo de la reforma continúa sin resolverse.
+
+El 5 de noviembre, la Corte Suprema ordenó aplicar el artículo 55 de la Ley 27.802 a ocho causas laborales en trámite. Por otra parte, la causa de la CGT contra el capítulo laboral del DNU 70/2023 continúa en la Corte, que quedó en condiciones de resolverla a comienzos de octubre. Para el 21 de diciembre, la CGT convocó  una jornada de protesta con un cese de actividades de cuatro horas, sin movilización.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">dossier</span><span class="tag">reforma-laboral</span><span class="tag">Milei</span><span class="tag">DNU-70</span><span class="tag">Ley-Bases</span><span class="tag">Ley-27.802</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (10)</summary><ul class="fuentes-list"><li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/301122/20231221" target="_blank">Boletín Oficial, DNU 70/2023</a></li>
+<li><a href="https://www.infobae.com/judiciales/2024/01/30/la-camara-del-trabajo-resolvio-el-planteo-de-la-cgt-y-determino-que-la-reforma-laboral-es-inconstitucional/" target="_blank">Infobae, Cámara inconstitucional 30/1/2024</a></li>
+<li><a href="https://www.iprofesional.com/politica/402072-cayo-el-dnu-de-javier-milei-en-senadores-los-proximos-pasos" target="_blank">iProfesional, Senado rechaza DNU 14/3/2024</a></li>
+<li><a href="https://eleconomista.com.ar/politica/el-senado-aprobo-general-ley-bases-victoria-villarruel-tuvo-voto-definitivo-n74616/amp" target="_blank">El Economista, Senado 36-36 12/6/2024</a></li>
+<li><a href="https://www.infobae.com/politica/2026/03/06/el-gobierno-promulgo-la-ley-de-modernizacion-laboral-a-una-semana-de-su-aprobacion-en-el-senado/" target="_blank">Infobae, promulgación Ley 27.802 6/3/2026</a></li>
+<li><a href="https://www.infobae.com/politica/2026/05/08/un-nuevo-fallo-ratifico-la-vigencia-de-la-reforma-laboral/" target="_blank">Infobae, reforma vigencia 8/5/2026</a></li>
+<li><a href="https://www.infobae.com/politica/2026/07/08/la-justicia-rechazo-el-pedido-de-la-cgt-para-frenar-la-aplicacion-de-la-reforma-laboral-impulsada-por-el-gobierno/" target="_blank">Infobae, Sala IV 8/7/2026</a></li>
+<li><a href="https://www.infobae.com/judiciales/2026/11/05/la-corte-suprema-ordeno-aplicar-la-ley-de-modernizacion-laboral-para-los-creditos-laborales/" target="_blank">Infobae, Corte art. 55 5/11/2026</a></li>
+<li><a href="https://www.infobae.com/judiciales/2026/10/04/la-corte-ya-puede-resolver-un-planteo-de-la-cgt-contra-el-dnu-702023-y-podria-fijar-un-criterio-sobre-la-necesidad-y-urgencia/" target="_blank">Infobae, Corte DNU 70 4/10/2026</a></li>
+<li><a href="https://diariopanorama.com/noticia/575063/cgt-anuncio-paro-para-lunes-21-diciembre-cuatro-horas-sin-movilizacion" target="_blank">Diario Panorama, jornada 21/12/2026</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-1">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2023-12-20</span>
+      </div>
+      <h3 class="nota-titulo">📝 20/12/2023 — Milei firma el DNU 70/2023, que incluye una reforma laboral en 45 artículos</h3>
+      <p class="nota-bajada">El decreto se publicó el 21 de diciembre y entró en vigencia el 29. Su Título IV (arts. 53 a 97) modifica la Ley de Contrato de Trabajo y otras normas sobre registración laboral, convenios colectivos, asociaciones sindicales y regímenes especiales.</p>
+      <figure class="nota-img"><img src="https://tn.com.ar/resizer/v2/javier-milei-y-su-gabinete-en-el-mensaje-grabado-por-cadena-nacional-foto-presidencia-K7E2YUM5GJCL5HB3VA45SECK54.jpg?auth=6f88f983516c6260eab485612df78cd486ac9e074cea5fe7c7aef6abf0b9bf4f&width=1023" alt="" loading="lazy"><figcaption>TN, «Milei firmó el DNU de desregulación de la economía», 20/12/2023 (imagen ilustrativa: imagen del anuncio en cadena nacional, no del Boletín Oficial)</figcaption></figure>
+      <div class="nota-desarrollo">El 20 de diciembre de 2023, el presidente Javier Milei firmó, en acuerdo general de ministros, el Decreto de Necesidad y Urgencia 70/2023, «Bases para la Reconstrucción de la Economía Argentina». Lo anunció esa noche en cadena nacional. Se publicó en el Boletín Oficial el 21 de diciembre y entró a regir el 29. El decreto tiene 366 artículos, declara la emergencia pública en distintas materias hasta el 31 de diciembre de 2025 y deroga y modifica numerosas leyes, desde la desregulación económica hasta la reforma del Estado y la salud. Según la Ley 26.122, permanece vigente mientras no sea rechazado expresamente por ambas cámaras del Congreso.
+
+El Título IV, «Trabajo» (arts. 53 a 97), contiene la reforma laboral. Modifica la Ley de Contrato de Trabajo (20.744) y otras normas relativas al registro laboral (Ley 24.013), los convenios colectivos (Ley 14.250), las asociaciones sindicales (Ley 23.551), el trabajo agrario y el régimen del viajante de comercio, entre otras disposiciones.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-institucional</span><span class="tag">DNU-70</span><span class="tag">Milei</span><span class="tag">reforma-laboral</span><span class="tag">decreto</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (4)</summary><ul class="fuentes-list"><li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primaria/301122/20231221" target="_blank">Boletín Oficial</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/decreto-70-2023-395521/texto" target="_blank">DNU 70/2023 (InfoLeg)</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/ley-26122-118261/texto" target="_blank">Ley 26.122</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/235975/texto" target="_blank">Código Civil, art. 5</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-2">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2023-12-26</span>
+      </div>
+      <h3 class="nota-titulo">⚖️ 26/12/2023 al 18/1/2024 — La CGT impugna el DNU 70 en la Justicia y la Cámara del Trabajo suspende su capítulo laboral</h3>
+      <p class="nota-bajada">Un juez rechazó la cautelar porque el decreto todavía no había entrado en vigencia. El 3 de enero, la Sala de Feria de la Cámara del Trabajo revocó esa decisión y suspendió el Título IV. El 18 de enero concedió el recurso extraordinario del Gobierno, pero con efecto devolutivo, por lo que la suspensión continuó vigente.</p>
+      <figure class="nota-img"><img src="https://www.lanacion.com.ar/resizer/v2/asuncion-de-javier-milei-jueces-de-la-suprema-PDPP5QKHANGY5HLM4M7SBM7MSA.JPG?auth=1b212045b9083c014665ad051382cbef8c824365cbbd05654d67671e8e43dfb9&width=1200&height=800&quality=70&smart=true" alt="" loading="lazy"><figcaption>La Nación, «La Corte revisará la reforma laboral», 18/1/2024 (imagen ilustrativa: muestra la Sala de la Corte Suprema, no a los jueces del caso)</figcaption></figure>
+      <div class="nota-desarrollo">El 26 de diciembre de 2023, la CGT presentó un amparo ante la Justicia Nacional del Trabajo. Solicitó la declaración de inconstitucionalidad del Título IV del DNU 70/2023 (arts. 53 a 97) y, como medida cautelar, la suspensión de su aplicación. Al día siguiente, mientras la central se movilizaba a Tribunales, el juez de primera instancia José Ignacio Ramonet, del Juzgado Nacional del Trabajo N.º 69, desestimó la cautelar interina porque el decreto todavía no regía. Sin embargo, asumió la competencia para tramitar la demanda y dio tres días a la Jefatura de Gabinete para responder.
+
+El 3 de enero de 2024, la Sala de Feria de la Cámara Nacional de Apelaciones del Trabajo revocó esa decisión y suspendió cautelarmente la aplicación del Título IV hasta que se dictara sentencia definitiva. La mayoría estuvo integrada por los jueces de cámara José Alejandro Sudera y Andrea García Vior. Sudera sostuvo que no se evidenciaba objetivamente la necesidad de adoptar tantas medidas por decreto ni una urgencia que justificara eludir la intervención del Congreso. la camarista María Dora González votó en disidencia: propuso remitir las actuaciones a la Cámara en lo Contencioso Administrativo Federal para resolver un conflicto de competencia, porque un juzgado de ese fuero había admitido un planteo del Estado y reclamaba la causa.
+
+El 18 de enero, la Sala de Feria concedió el recurso extraordinario del Estado contra la cautelar y dispuso elevar la causa a la Corte Suprema. Lo hizo con efecto devolutivo, aunque el Estado había pedido efecto suspensivo, de modo que la suspensión del capítulo laboral continuó vigente mientras se esperaba la intervención del máximo tribunal.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-judicial</span><span class="tag">DNU-70</span><span class="tag">CGT</span><span class="tag">cautelar</span><span class="tag">Cámara-del-Trabajo</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (9)</summary><ul class="fuentes-list"><li><a href="https://cijur.mpba.gov.ar/files/articles/5236/doc1410410968-1.pdf" target="_blank">Cámara del Trabajo, sentencia 3/1/2024</a></li>
+<li><a href="https://diariodecuyo.com.ar/argentina/La-Justicia-rechazo-la-precautelar-de-la-CGT-contra-el-DNU-porque-aun-no-esta-vigente-20231227-0032.html" target="_blank">Diario de Cuyo, 27/12/2023</a></li>
+<li><a href="https://www.cronista.com/economia-politica/la-estrategia-en-la-justicia-contra-la-reforma-laboral-por-dnu-de-milei-y-cuando-se-puede-definir" target="_blank">Cronista, 26/12/2023</a></li>
+<li><a href="https://www.lacapitalmdp.com/juzgado-del-trabajo-rechaza-dictar-cautelar-para-suspender-dnu-en-demanda-de-la-cgt/" target="_blank">La Capital MDP, Ramonet</a></li>
+<li><a href="https://www.ambito.com/politica/la-justicia-rechazo-el-amparo-la-cgt-contra-el-dnu-javier-milei-n5908509" target="_blank">Ámbito, 27/12/2023</a></li>
+<li><a href="https://www.cronista.com/economia-politica/la-cgt-y-la-cta-celebraron-el-freno-al-dnu-que-pasa-con-los-otros-amparos" target="_blank">Cronista, Sala y votación</a></li>
+<li><a href="https://www.tiempoar.com.ar/ta_article/justicia-gobierno-amparo-dnu-corte/" target="_blank">Tiempo Argentino, recurso devolutivo</a></li>
+<li><a href="https://www.lanacion.com.ar/politica/la-justicia-laboral-concedio-el-recurso-extraordinario-al-gobierno-y-la-corte-revisara-la-reforma-nid18012024/" target="_blank">La Nación, 18/1/2024</a></li>
+<li><a href="https://aldiaargentina.microjuris.com/wp-content/uploads/2024/01/doc1411230102.pdf" target="_blank">Resolución 18/1/2024 (PDF)</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-3">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2024-01-24</span>
+      </div>
+      <h3 class="nota-titulo">⚖️ 24 al 30/1/2024 — Primer paro general contra Milei y declaración de invalidez del capítulo laboral del DNU</h3>
+      <p class="nota-bajada">La CGT realizó un paro general de doce horas con movilización al Congreso, en rechazo al DNU 70/2023 y al proyecto de ley ómnibus. Ese mismo día, una jueza laboral declaró inválidos seis artículos del decreto. El 30 de enero, la Cámara del Trabajo extendió la decisión a todo el Título IV.</p>
+      <figure class="nota-img"><img src="https://www.cronista.com/resizer/v2/M7BIQTX7LFE6VHBOADTDVZQOPY.jpg?auth=4342d7fd502f74fc271c70071d557a4f17ab3b02b18e97f0d3b9adafd14f0306&height=630&width=1200&quality=70&smart=true" alt="" loading="lazy"><figcaption>Cronista, «Movilización de la CGT frente al Congreso», 24/1/2024 (imagen ilustrativa: cubre solo el paro, no la resolución judicial)</figcaption></figure>
+      <div class="nota-desarrollo">El 24 de enero de 2024, la CGT llevó adelante el primer paro general contra el gobierno de Javier Milei. La medida se extendió durante doce horas, desde el mediodía hasta la medianoche, e incluyó una movilización al Congreso y un acto central en la Plaza de los Dos Congresos. La CGT convocó la protesta en rechazo al DNU 70/2023 y al proyecto de Ley de Bases y Puntos de Partida para la Libertad de los Argentinos, conocido como ley ómnibus. La convocatoria, según la CGT, con alcance nacional, contó con la adhesión de las dos CTA y de organizaciones sindicales, sociales y políticas.
+
+Ese mismo día, la jueza de feria Liliana Rodríguez Fernández, en sentencia de primera instancia, hizo lugar parcialmente al amparo de la CGT y declaró la invalidez de seis artículos del DNU: 73, 79, 86, 87, 88 y 97. La decisión alcanzó disposiciones sobre retenciones de cuotas sindicales, negociación colectiva, vigencia de cláusulas convencionales, regulación de las asociaciones sindicales y servicios esenciales. La magistrada consideró que no estaban acreditadas las condiciones constitucionales de necesidad y urgencia para que el Poder Ejecutivo legislara sobre esas materias. No obstante, limitó su decisión a los artículos que entendió directamente vinculados con los derechos colectivos cuya representación invocaba la CGT.
+
+El 30 de enero, la Sala de Feria de la Cámara Nacional de Apelaciones del Trabajo, en sentencia de segunda instancia, modificó esa decisión y declaró la invalidez constitucional de la totalidad del Título IV (arts. 53 a 97) del DNU 70/2023, por considerarlo contrario al artículo 99, inciso 3, de la Constitución Nacional. El tribunal sostuvo que no se habían acreditado circunstancias excepcionales que hicieran imposible recurrir al trámite legislativo ordinario y que no se justificaba la urgencia para eludir la intervención del Congreso, que se encontraba en funciones. De ese modo, la declaración judicial dejó de limitarse a seis artículos y comprendió todo el capítulo laboral del decreto.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-judicial</span><span class="tag">posicion-movimiento-obrero</span><span class="tag">DNU-70</span><span class="tag">CGT</span><span class="tag">paro-general</span><span class="tag">Cámara-del-Trabajo</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (6)</summary><ul class="fuentes-list"><li><a href="https://scw.pjn.gov.ar/scw/viewer.seam?cid=66979&id=lQcroKGlfgevisKgnbVbbMKpXIaeHNGOJEIs3S9aVeA%3D&tipoDoc=despacho" target="_blank">PJN, Rodríguez Fernández 24/1/2024</a></li>
+<li><a href="https://aldiaargentina.microjuris.com/2024/01/31/fallos-la-cnat-declaro-la-inconstitucionalidad-del-titulo-laboral-del-dnu-n-70-2023/" target="_blank">Microjuris, Cámara 30/1/2024</a></li>
+<li><a href="https://www.palabrasdelderecho.com.ar/articulo/4785/La-Camara-Nacional-del-Trabajo-declaro-la-inconstitucionalidad-del-tramo-laboral-del-mega-DNU" target="_blank">PD, Cámara 30/1/2024</a></li>
+<li><a href="https://www.palabrasdelderecho.com.ar/articulo/4776" target="_blank">PD, Rodríguez Fernández 24/1/2024</a></li>
+<li><a href="https://sindicatolafraternidad.org/wp-content/uploads/2024/01/No2-ORDEN-DE-PARO-DIA-24-ENERO.pdf" target="_blank">La Fraternidad, orden de paro</a></li>
+<li><a href="https://www.cronista.com/economia-politica/luego-del-acto-y-la-movilizacion-de-la-cgt-frente-al-congreso-se-realiza-el-paro-de-transporte-publico-en-todo-el-pais/" target="_blank">Cronista, paro 24/1/2024</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-4">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2024-03-14</span>
+      </div>
+      <h3 class="nota-titulo">🏛️ 14/3/2024 — El Senado rechaza el DNU 70/2023, pero el decreto continúa vigente</h3>
+      <p class="nota-bajada">La Cámara alta rechazó el decreto por 42 votos contra 25, con cuatro abstenciones. Como la Ley 26.122 exige el rechazo de ambas cámaras para derogarlo, el DNU siguió vigente. Dos días antes, el expediente de la CGT había llegado a la Corte Suprema.</p>
+      <figure class="nota-img"><img src="https://chequeado.com/wp-content/uploads/2024/03/Villarruel-sesion-DNU3.png" alt="" loading="lazy"><figcaption>Chequeado, «El Senado trata el DNU presidencial», 15/3/2024 (imagen ilustrativa: imagen del debate senatorial, no del rechazo mismo)</figcaption></figure>
+      <div class="nota-desarrollo">El 14 de marzo de 2024, el Senado rechazó el DNU 70/2023, firmado por el presidente Javier Milei en diciembre del año anterior. La votación terminó con 42 votos negativos, 25 afirmativos y cuatro abstenciones.
+
+Sin embargo, la decisión no implicó la derogación del decreto. El artículo 24 de la Ley 26.122 establece que el rechazo de ambas cámaras del Congreso es necesario para que un DNU quede derogado. La Cámara de Diputados todavía no se había pronunciado, por lo que el decreto continuó vigente en términos generales. En materia laboral, no obstante, el Título IV (arts. 53 a 97) permanecía suspendido por las decisiones judiciales dictadas en el amparo de la CGT.
+
+El 12 de marzo, el expediente iniciado por la CGT contra el capítulo laboral del DNU llegó a la Corte Suprema de Justicia de la Nación. El máximo tribunal debía examinar los recursos extraordinarios presentados por el Estado contra las decisiones de la Cámara Nacional del Trabajo, que había suspendido cautelarmente el Título IV y declarado su invalidez constitucional. La llegada del expediente a la Corte abrió una nueva instancia del litigio, pero no implicó todavía una decisión sobre el fondo.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-institucional</span><span class="tag">DNU-70</span><span class="tag">Senado</span><span class="tag">Ley-26.122</span><span class="tag">Corte-Suprema</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (5)</summary><ul class="fuentes-list"><li><a href="https://chequeado.com/el-explicador/el-senado-trata-el-dnu-presidencial-de-javier-milei-que-puede-pasar-si-lo-rechaza/" target="_blank">Chequeado, 15/3/2024</a></li>
+<li><a href="https://www.senado.gob.ar/parlamentario/sesiones/busqueda" target="_blank">Senado, sesión 14/3/2024</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/norma-118261/texto" target="_blank">Ley 26.122, arts. 22-24</a></li>
+<li><a href="https://www.tiempoar.com.ar/ta_article/la-corte-lleva-un-ano-y-nueve-meses-sin-tratar-el-capitulo-laboral-del-dnu-702023/" target="_blank">Tiempo Argentino, expediente CGT 12/3</a></li>
+<li><a href="https://www.infogremiales.com.ar/wp-content/uploads/2024/05/SENTENCIA-ACCION-DECLARATIVA-DE-CERTEZA-TRANSPORTES.-C.UTA_.pdf" target="_blank">PJN, sentencia 9/5/2024 (ref. 12/3)</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-5">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2024-04-30</span>
+      </div>
+      <h3 class="nota-titulo">🏛️ 30/4 al 9/5/2024 — Diputados aprueba la reforma laboral de la Ley Bases y la CGT realiza el segundo paro general</h3>
+      <p class="nota-bajada">La Unión Cívica Radical (UCR) impulsó la incorporación de un capítulo de Modernización Laboral al proyecto de Ley Bases. Tras una negociación con otros bloques, el texto original de 60 artículos se redujo a 14. El 9 de mayo, la CGT realizó su segundo paro general contra el gobierno de Milei, en rechazo al ajuste y a las reformas.</p>
+      <figure class="nota-img"><img src="https://www.pagina12.com.ar/resizer/v2/MJTGMYJTGQYDMOJVGVSGMMTBGI.jpg?smart=true&auth=90a506abad6fb4efb14a3f9db92edab984a563d5579a341b9a870d6171b1a03e&width=1200&height=630" alt="" loading="lazy"><figcaption>Página/12, «La CGT anunció el segundo paro general contra el ajuste», 12/4/2024 (imagen ilustrativa: cubre solo la huelga, no el debate legislativo)</figcaption></figure>
+      <div class="nota-desarrollo">Después del fracaso del primer proyecto de Ley Bases, que volvió a comisión el 6 de febrero de 2024, el Gobierno retomó su tratamiento con una nueva versión. A pedido de la Unión Cívica Radical (UCR), se incorporó un capítulo de «Modernización Laboral», inicialmente compuesto por 60 artículos. La propuesta generó resistencias entre los bloques dialoguistas. Miguel Ángel Pichetto, jefe de Hacemos Coalición Federal, cuestionó su amplitud y reclamó un debate más profundo. Finalmente, tras la negociación parlamentaria, el capítulo se redujo a 14 artículos, concentrados en la promoción del empleo registrado y en modificaciones de la legislación laboral. Quedaron afuera las disposiciones sobre obras sociales, cuotas solidarias y organizaciones sindicales.
+
+El 30 de abril, después de más de veinte horas de debate, la Cámara de Diputados aprobó la Ley Bases en general y votó sus capítulos en particular. El Título V, «Modernización Laboral», obtuvo aprobación mediante votaciones separadas. Entre sus disposiciones se encontraban la extensión del período de prueba —a seis meses como regla general, con posibilidad de ampliación según el tamaño de la empresa—, la creación de un sistema de cese laboral optativo mediante convenio colectivo, la simplificación de la registración del empleo y la figura del trabajador independiente con colaboradores. El texto coincidió en varios puntos con el capítulo laboral del DNU 70/2023 —cuya aplicación había sido suspendida por la Justicia—, aunque con un alcance más acotado.
+
+El 9 de mayo, la CGT realizó su segundo paro general contra el gobierno de Milei. La huelga, de 24 horas, había sido anunciada el 11 de abril y contó con la adhesión de las dos CTA y de sindicatos del transporte, la industria, la educación, la banca y el sector público. La central obrera fundamentó la medida en el rechazo al ajuste económico, la pérdida del poder adquisitivo, los despidos estatales, las dificultades en las negociaciones paritarias y las reformas incluidas en la Ley Bases. La protesta se desarrolló mientras el proyecto, con media sanción de Diputados, esperaba su tratamiento en el Senado.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-institucional</span><span class="tag">posicion-movimiento-obrero</span><span class="tag">Ley-Bases</span><span class="tag">UCR</span><span class="tag">CGT</span><span class="tag">paro-general</span><span class="tag">Diputados</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (6)</summary><ul class="fuentes-list"><li><a href="https://www3.hcdn.gob.ar/institucional/balances_de_gestion/anuario_2024_compressed.pdf" target="_blank">HCDN, Anuario 2024</a></li>
+<li><a href="https://chequeado.com/el-explicador/que-dice-la-ley-bases-sobre-la-reforma-laboral/" target="_blank">Chequeado, reforma laboral 28/6/2024</a></li>
+<li><a href="https://www.letrap.com.ar/politica/debate-la-ley-omnibus-xs-diputados-n5408195" target="_blank">Letra P, debate 30/4/2024</a></li>
+<li><a href="https://corta.com/politica/paritarias-ajuste-reforma-laboral-motivos-2-paro-general-cgt-6-meses-n23084" target="_blank">CORTA, paro 11/4/2024</a></li>
+<li><a href="https://www.pagina12.com.ar/728552-la-cgt-anuncio-para-el-9-de-mayo-el-segundo-paro-general-contra-el-ajuste" target="_blank">Página/12, paro 12/4/2024</a></li>
+<li><a href="https://es-us.finanzas.yahoo.com/noticias/paro-frase-milei-huelga-general-152723275.html" target="_blank">EFE, paro 9/5/2024</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-6">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2024-06-12</span>
+      </div>
+      <h3 class="nota-titulo">🏛️ 12/6 al 8/7/2024 — El Congreso sanciona la Ley Bases: 17 artículos de reforma laboral</h3>
+      <p class="nota-bajada">El Senado aprobó la Ley Bases con el voto de desempate de la vicepresidenta Victoria Villarruel e introdujo modificaciones al capítulo laboral. Diputados aceptó esos cambios el 27 de junio y convirtió el proyecto en ley. La norma fue promulgada el 5 de julio y publicada el 8.</p>
+      <figure class="nota-img"><img src="https://statics.eleconomista.com.ar/2024/06/666a5d716ea84.jpeg" alt="" loading="lazy"><figcaption>El Economista, «El Senado aprobó la Ley Bases», 12/6/2024 (imagen ilustrativa: imagen de la votación en Senado, no de la promulgación)</figcaption></figure>
+      <div class="nota-desarrollo">El 12 de junio de 2024, el Senado aprobó en general el proyecto de Ley Bases por 36 votos a favor y 36 en contra. El empate fue resuelto por la vicepresidenta de la Nación, Victoria Villarruel, que votó afirmativamente. En la votación en particular, la Cámara alta introdujo modificaciones al texto que Diputados había aprobado el 30 de abril, por lo que el proyecto volvió a la Cámara de origen.
+
+En materia laboral, el Senado mantuvo la ampliación del período de prueba —seis meses como regla general, con posibilidad de extenderlo por convenio colectivo a ocho meses en empresas de entre 6 y 100 trabajadores y hasta un año en las de hasta cinco— y la posibilidad de establecer fondos o sistemas de cese laboral mediante convenios colectivos. También incorporó nuevamente una disposición que considera la participación activa en bloqueos o tomas de establecimientos como posible causal de despido. El texto final estableció, además, un régimen simplificado de registración para empresas de hasta doce trabajadores y habilitó a los trabajadores independientes a contar con hasta tres colaboradores independientes.
+
+El 27 de junio, la Cámara de Diputados aceptó las modificaciones introducidas por el Senado y dio sanción definitiva a la Ley de Bases, con 147 votos afirmativos, 107 negativos y 2 abstenciones. La norma quedó conformada por 238 artículos. El capítulo de Modernización Laboral, incluido en el Título V, quedó integrado por los artículos 82 a 98: 17 disposiciones que modificaron la Ley de Contrato de Trabajo (20.744) y otras normas laborales. Entre sus medidas también se incluyó un agravamiento indemnizatorio para los despidos motivados por actos discriminatorios.
+
+La Ley 27.742 fue promulgada el 5 de julio mediante el Decreto 592/2024, publicada en el Boletín Oficial el 8 de julio y entró en vigencia con su publicación. De este modo, disposiciones laborales que el Poder Ejecutivo había incluido en el DNU 70/2023 —cuyo capítulo laboral había sido declarado inconstitucional por la Cámara Nacional del Trabajo— obtuvieron sanción legislativa mediante un texto negociado y de alcance más acotado.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-institucional</span><span class="tag">Ley-Bases</span><span class="tag">Senado</span><span class="tag">Diputados</span><span class="tag">Ley-27.742</span><span class="tag">promulgación</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (6)</summary><ul class="fuentes-list"><li><a href="https://bcn.gob.ar/uploads/adjuntos/Dossier-294-Ley-Bases-Sancion-del-Senado-como-camara-jun-2024.pdf" target="_blank">BCN, dossier Senado junio 2024</a></li>
+<li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/310189/20240708" target="_blank">Boletín Oficial, Ley 27.742</a></li>
+<li><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/310190/1" target="_blank">Boletín Oficial, Decreto 592/2024</a></li>
+<li><a href="https://chequeado.com/ultimas-noticias/diputados-sanciono-la-ley-bases-y-el-paquete-fiscal-como-voto-cada-bloque/" target="_blank">Chequeado, cómo votó 28/6/2024</a></li>
+<li><a href="https://chequeado.com/el-explicador/diputados-aprobo-la-ley-bases-que-dice-sobre-reforma-laboral-facultades-delegadas-y-privatizaciones/" target="_blank">Chequeado, qué dice 28/6/2024</a></li>
+<li><a href="https://www.palabrasdelderecho.com.ar/articulo/5184/Diputados-aprobo-la-Ley-Bases-y-el-Paquete-Fiscal" target="_blank">PD, Diputados aprobó 28/6/2024</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-7">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2025-12-11</span>
+      </div>
+      <h3 class="nota-titulo">🏛️ 11/12/2025 — El Gobierno envía al Senado su proyecto de reforma laboral más amplio: 197 artículos</h3>
+      <p class="nota-bajada">El Gobierno presentó una iniciativa de 197 artículos para avanzar con una reforma integral de la legislación laboral, en un contexto de pérdida de poder adquisitivo, tras el tercer paro general de la CGT y con reclamos de distintos sectores sociales. El proyecto fue incluido entre los asuntos a tratar durante las sesiones extraordinarias de diciembre.</p>
+      <figure class="nota-img"><img src="https://www.argentina.gob.ar/sites/default/files/2025/12/jm1112.jpg" alt="" loading="lazy"><figcaption>Presidencia de la Nación, «Milei firmó el proyecto de Modernización Laboral», 11/12/2025 (imagen ilustrativa: imagen del acto de firma, no del proyecto en el Senado)</figcaption></figure>
+      <div class="nota-desarrollo">El 10 de abril de 2025, la CGT realizó su tercer paro general contra el gobierno del presidente Javier Milei, con adhesión de las dos CTA. La huelga de 24 horas estuvo precedida por una movilización en apoyo a los reclamos de jubilados y jubiladas. Entre las demandas sindicales figuraban la defensa de las paritarias libres, aumentos para los haberes previsionales, la protección del empleo y de la industria nacional, la reactivación de la obra pública y el rechazo a las políticas de ajuste. Según la CGT, la medida expresó el crecimiento de la conflictividad social frente al deterioro de los ingresos y las condiciones laborales.
+
+Ocho meses después, el 11 de diciembre, el Poder Ejecutivo remitió al Senado el proyecto de Ley de Modernización Laboral, firmado por el presidente Javier Milei y acompañado por el jefe de Gabinete de Ministros, Manuel Adorni, y los ministros de Justicia, Mariano Cúneo Libarona; de Economía, Luis Caputo; y de Salud, Sandra Pettovello. El expediente ingresó como 0159-PE-2025. Con 197 artículos, la iniciativa fue el proyecto de reforma laboral más amplio impulsado hasta entonces por el Gobierno, luego del capítulo incluido en la Ley Bases 27.742.
+
+El proyecto proponía modificaciones extensas a la Ley de Contrato de Trabajo (20.744) y a otras normas laborales. Entre sus principales disposiciones figuraban cambios en la definición y el ámbito de aplicación de la relación laboral, la registración del empleo, la presunción de existencia de un contrato de trabajo, el cálculo de las indemnizaciones y las condiciones de negociación colectiva. También creaba un Fondo de Asistencia Laboral (FAL), destinado a contribuir al financiamiento de determinadas obligaciones indemnizatorias de los empleadores, e incluía un régimen específico para los servicios de movilidad y reparto prestados mediante plataformas tecnológicas, cuyos prestadores eran definidos como independientes.
+
+El Gobierno incorporó el proyecto entre los asuntos a tratar durante las sesiones extraordinarias convocadas del 10 al 30 de diciembre.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-institucional</span><span class="tag">Ley-27.802</span><span class="tag">Senado</span><span class="tag">proyecto</span><span class="tag">Milei</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (5)</summary><ul class="fuentes-list"><li><a href="https://www.pagina12.com.ar/817106-se-realiza-el-tercer-paro-general-contra-las-politicas-de-aj/" target="_blank">Página/12, paro 10/4/2025</a></li>
+<li><a href="https://www.infobae.com/america/agencias/2025/04/10/milei-afronta-la-tercera-huelga-general-en-contra-de-su-programa-de-ajuste/" target="_blank">Infobae, paro 10/4/2025</a></li>
+<li><a href="https://www.argentina.gob.ar/noticias/el-presidente-milei-firmo-el-proyecto-de-modernizacion-laboral-que-el-gobierno-enviara-al" target="_blank">Presidencia, proyecto 11/12/2025</a></li>
+<li><a href="https://www.argentina.gob.ar/sites/default/files/proyecto_de_ley_de_modernizacion_laboral._vf.pdf" target="_blank">Proyecto PDF oficial (197 arts.)</a></li>
+<li><a href="https://www.senado.gob.ar/parlamentario/parlamentaria/expediente.html?exp=0159-PE-2025" target="_blank">Senado, expediente 0159-PE-2025</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-8">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2026-02-12</span>
+      </div>
+      <h3 class="nota-titulo">🏛️ 12/2 al 6/3/2026 — El Congreso sanciona la Ley de Modernización Laboral: cuarto paro general y aprobación de la Ley 27.802</h3>
+      <p class="nota-bajada">El 12 de febrero, el Senado otorgó media sanción al proyecto. El 19, mientras Diputados debatía, la CGT realizó su cuarto paro general. El 27, el Senado aceptó las modificaciones de Diputados y sancionó la ley. La norma fue promulgada el 5 de marzo y publicada el 6.</p>
+      <figure class="nota-img"><img src="https://static.eldiario.es/clip/39b5f1c6-d4a9-4da9-9ce4-c93a1ca45b20_facebook-eldiarioar-watermarked-aspect-ratio-1200-675_default_0.jpg" alt="" loading="lazy"><figcaption>ElDiarioAR, «Reforma laboral: Bullrich confía en el número», 12/2/2026 (imagen ilustrativa: imagen de la sesión, no del paro)</figcaption></figure>
+      <div class="nota-desarrollo">El 12 de febrero de 2026, el Senado otorgó media sanción al proyecto de Ley de Modernización Laboral enviado por el Poder Ejecutivo en diciembre de 2025. La votación en general fue de 42 votos afirmativos y 30 negativos. El texto, que había recibido modificaciones durante el tratamiento en comisión y en el recinto, pasó a la Cámara de Diputados.
+
+El 19 de febrero, mientras Diputados debatía la iniciativa, la CGT realizó su cuarto paro general contra el gobierno del presidente Javier Milei. La huelga, de 24 horas y sin movilización, contó con la adhesión de las dos CTA y de sindicatos; según la cobertura periodística, la huelga afectó especialmente el transporte público. Según la CGT, la medida respondía tanto a la reforma laboral como a la política económica del Gobierno.
+
+En la sesión que comenzó ese día y concluyó durante la madrugada del 20, Diputados aprobó el proyecto en general por 135 votos a favor y 115 en contra, sin abstenciones. Sin embargo, introdujo modificaciones al texto remitido por el Senado y eliminó, entre otras disposiciones, el artículo 44, que modificaba el régimen de remuneración durante las licencias por enfermedades y accidentes inculpables. Por ese cambio, el proyecto debió regresar a la Cámara de origen.
+
+El 27 de febrero, el Senado aceptó las modificaciones introducidas por Diputados y sancionó definitivamente la iniciativa, con 42 votos afirmativos, 28 negativos y dos abstenciones. De ese modo, se convirtió en la Ley 27.802, denominada Ley de Modernización Laboral. El texto definitivo quedó integrado por 218 artículos, frente a los 197 del proyecto original enviado por el Ejecutivo.
+
+La norma introdujo modificaciones a la Ley de Contrato de Trabajo (20.744) y a otras disposiciones laborales, sindicales y procesales. Entre sus principales ejes se encuentran los cambios en las reglas de contratación y extinción del vínculo laboral, la creación del Fondo de Asistencia Laboral (FAL) para contribuir al pago de determinadas obligaciones indemnizatorias, modificaciones en la negociación colectiva y un régimen específico para trabajadores de plataformas digitales. También incorporó medidas de incentivo a la registración laboral.
+
+La iniciativa se originó en el capítulo laboral del DNU 70/2023, cuya aplicación quedó suspendida cautelarmente por la Justicia, y fue seguida por las modificaciones incorporadas en el Título V de la Ley de Bases 27.742, sancionada en julio de 2024. La nueva ley incorporó disposiciones que no habían sido incluidas en las normas anteriores y modificó otros aspectos de las relaciones laborales, la negociación colectiva y la organización sindical.
+
+El Poder Ejecutivo promulgó la ley el 5 de marzo mediante el Decreto 137/2026, y fue publicada en el Boletín Oficial el 6 de marzo. Su artículo 217 dispuso la vigencia desde la publicación.
+
+E10 permite extensión justificada en dossier retrospectivo.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-institucional</span><span class="tag">posicion-movimiento-obrero</span><span class="tag">Ley-27.802</span><span class="tag">Senado</span><span class="tag">Diputados</span><span class="tag">CGT</span><span class="tag">paro-general</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (8)</summary><ul class="fuentes-list"><li><a href="https://bcn.gob.ar/uploads/adjuntos/Dossier-330-Modernizacion-Laboral-Debate-Parlamentario.pdf" target="_blank">BCN, dossier 330 debate parlamentario</a></li>
+<li><a href="https://dipudata.com/votaciones/S2678" target="_blank">Dipudata, Senado 27/2/2026</a></li>
+<li><a href="https://www.eldiarioar.com/politica/reforma-laboral-bullrich-confia-numero-aprobar-proyecto-tambalean-articulos_1_12983814.html" target="_blank">ElDiarioAR, Senado 12/2/2026</a></li>
+<li><a href="https://www.eldiarioar.com/politica/cgt-ratifica-paro-general-24-horas-movilizacion-diputados-vote-reforma-laboral_1_13001526.amp.html" target="_blank">ElDiarioAR, CGT paro 18/2/2026</a></li>
+<li><a href="https://www.letrap.com.ar/politica/el-mapa-del-paro-gremio-gremio-los-alcances-la-huelga-contra-la-reforma-laboral-n5421966" target="_blank">Letra P, paro 19/2/2026</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto" target="_blank">Ley 27.802, texto oficial</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/norma-423686/texto" target="_blank">Decreto 137/2026, promulgación</a></li>
+<li><a href="https://www.boletinoficial.gov.ar/detalleAviso/primera/339128/20260306" target="_blank">BO, publicación 6/3/2026</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-9">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2026-03-30</span>
+      </div>
+      <h3 class="nota-titulo">⚖️ 30/3 al 8/7/2026 — La Justicia deja sin efecto la cautelar de la CGT contra la reforma laboral</h3>
+      <p class="nota-bajada">La Ley 27.802 entró en vigor el 6 de marzo. El 30 de marzo, el juez Ojeda suspendió 81 artículos. La Sala VIII dio efecto suspensivo a la apelación del Estado, la jueza Marra Giménez dejó sin efecto la cautelar y la Sala IV rechazó la apelación de la CGT. La constitucionalidad de fondo continúa pendiente.</p>
+      <figure class="nota-img"><img src="https://www.infobae.com/resizer/v2/JHGPSBOZKVFBZLRORCYUT4PJ7A.png?auth=a5cb7ebb0a5a04e30bbd890b4459e60f352d13e79ee5ce5078182832d640ba84&smart=true&width=1200&height=630&quality=85" alt="" loading="lazy"><figcaption>Infobae, «La Corte rechazó el per saltum», 7/5/2026 (imagen ilustrativa: cubre solo un aspecto de la cronología judicial)</figcaption></figure>
+      <div class="nota-desarrollo">La Ley 27.802, promulgada el 5 de marzo de 2026 mediante el Decreto 137/2026 y publicada en el Boletín Oficial al día siguiente, entró en vigor, como regla general, el 6 de marzo. Así lo estableció su artículo 217, que dispuso la vigencia desde la publicación, salvo para aquellas disposiciones que fijaran una fecha diferente. De este modo, la reforma comenzó a regir antes de que se iniciara la disputa judicial que llevaría a la CGT a solicitar la suspensión cautelar de una parte sustancial de sus disposiciones.
+
+El 30 de marzo de 2026, el juez de primera instancia Raúl Horacio Ojeda, a cargo del Juzgado Nacional del Trabajo N.º 63, hizo lugar a una medida cautelar solicitada por la Confederación General del Trabajo (CGT) y suspendió provisionalmente la aplicación de 81 artículos de la ley. La central obrera había promovido una acción declarativa de inconstitucionalidad y solicitado que se frenara la aplicación de los artículos cuestionados mientras se resolvía la cuestión de fondo.
+
+El Estado nacional apeló la medida. El 23 de abril, la Sala VIII de la Cámara Nacional de Apelaciones del Trabajo resolvió que el recurso debía tener efecto suspensivo, en aplicación del artículo 13, inciso 3, de la Ley 26.854. Esto significó que la cautelar dejara de producir efectos mientras se tramitaba la apelación y que los artículos suspendidos recuperaran su vigencia. La Cámara no había revocado todavía la medida ni resuelto la constitucionalidad de la ley: había modificado los efectos del recurso presentado por el Gobierno.
+
+Se abrió además una controversia sobre el fuero competente para tramitar la demanda. El 28 de abril, la Sala IV de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal resolvió que la causa debía continuar en ese fuero y no en la Justicia Nacional del Trabajo (decisión sobre competencia, no sobre el fondo). La disputa por la competencia derivó en el traslado del expediente al Juzgado Contencioso Administrativo Federal N.º 12.
+
+El 7 de mayo, la Corte Suprema rechazó el recurso de per saltum presentado por el Gobierno para que interviniera directamente en el caso. El máximo tribunal consideró que no estaban reunidos los requisitos legales para saltear las instancias judiciales ordinarias y no se pronunció sobre la validez constitucional de la reforma.
+
+Al día siguiente, la jueza federal de primera instancia Macarena Marra Giménez, a cargo del Juzgado Contencioso Administrativo Federal N.º 12, dejó sin efecto la medida cautelar dictada por Ojeda. Consideró que la amplitud y complejidad de los planteos de la CGT exigían un examen más profundo, incompatible con el alcance provisional de una cautelar, y que resolver en esa instancia supondría adelantar una decisión sobre el fondo del litigio.
+
+Finalmente, el 8 de julio, la Sala IV de la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal rechazó la apelación de la CGT contra la decisión de Marra Giménez. Los camaristas entendieron que no se habían acreditado los requisitos necesarios para mantener la suspensión cautelar de la ley. La resolución dejó firme el levantamiento de la medida provisoria, pero no constituyó una sentencia definitiva sobre la constitucionalidad de la Ley 27.802, cuestión que continuaba pendiente de resolución.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-judicial</span><span class="tag">Ley-27.802</span><span class="tag">CGT</span><span class="tag">cautelar</span><span class="tag">Cámara-del-Trabajo</span><span class="tag">Corte-Suprema</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (8)</summary><ul class="fuentes-list"><li><a href="https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto" target="_blank">Ley 27.802, art. 217 (vigencia)</a></li>
+<li><a href="https://www.boletinoficial.gov.ar/detalleAviso/primera/339128/20260306" target="_blank">BO, publicación 6/3/2026</a></li>
+<li><a href="https://www.ambito.com/adjuntos/239/documentos/043/322/0043322464.pdf" target="_blank">Ojeda, cautelar (PDF)</a></li>
+<li><a href="https://classactionsargentina.com/2026/04/24/causa-cgt-medida-cautelar-contra-la-reforma-laboral-la-camara-no-la-revoco-precisiones-necesarias-frente-a-una-errada-lectura-nac/" target="_blank">ClassActions, Sala VIII 23/4/2026</a></li>
+<li><a href="https://www.eldiarioar.com/politica/justicia-resolvio-causa-reforma-laboral-seguira-fuero-contencioso-administrativo_1_13180504.amp.html" target="_blank">ElDiarioAR, competencia 28/4/2026</a></li>
+<li><a href="https://www.infobae.com/judiciales/2026/05/07/la-corte-suprema-rechazo-el-per-saltum-presentado-por-el-gobierno-para-definir-la-validez-de-la-reforma-laboral/" target="_blank">Infobae, per saltum 7/5/2026</a></li>
+<li><a href="https://www.palabrasdelderecho.com.ar/articulo/6741/La-Justicia-dejo-sin-efecto-la-cautelar-que-suspendia-gran-parte-de-la-reforma-laboral" target="_blank">PD, cautelar sin efecto 8/5/2026</a></li>
+<li><a href="https://tn.com.ar/politica/2026/07/08/reforma-laboral-la-justicia-rechazo-un-pedido-de-la-cgt-y-la-ley-sigue-plenamente-vigente/" target="_blank">TN, apelación CGT 8/7/2026</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-10">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2026-11-05</span>
+      </div>
+      <h3 class="nota-titulo">⚖️ 5/11/2026 — La Corte aplica la reforma laboral a ocho juicios por despido y abre la puerta a indemnizaciones menores para los trabajadores</h3>
+      <p class="nota-bajada">La Corte resolvió que debía aplicarse el artículo 55 de la Ley 27.802 en ocho causas por despido sin sentencia firme. El nuevo mecanismo establece un rango entre el 67% y el 100% del cálculo previo (IPC + 3% anual), con lo que los montos pueden resultar inferiores a los reconocidos por la Cámara laboral.</p>
+      <figure class="nota-img"><img src="https://palabrasdelderecho.com.ar/upload/WhatsApp%20Image%202026-11-06%20at%2010.05.40.jpeg" alt="" loading="lazy"><figcaption>Palabras del Derecho, «La Corte ordenó aplicar la reforma laboral», 6/11/2026 (imagen ilustrativa: imagen de la sentencia, no del evento específico)</figcaption></figure>
+      <div class="nota-desarrollo">El 5 de noviembre de 2026, la Corte Suprema de Justicia de la Nación resolvió que debía aplicarse el artículo 55 de la Ley 27.802, de Modernización Laboral, en ocho causas por despido que todavía no contaban con sentencia definitiva firme. El pronunciamiento, dictado en el expediente «Cabana Opanasiuk, Leonardo c/ UNIR S.A. y otros s/ despido» y otros siete procesos, dejó sin efecto las sentencias apeladas en lo relativo al cálculo de los créditos laborales y ordenó dictar nuevos fallos de acuerdo con las pautas de la nueva ley.
+
+Las demandas correspondían a trabajadores que reclamaban indemnizaciones por despido. En sentencia de cámara, la Sala II de la Cámara Nacional de Apelaciones del Trabajo había declarado inconstitucionales las leyes 23.928 y 25.561 en cuanto impedían la actualización monetaria y había dispuesto que los créditos se reajustaran mediante el Índice de Precios al Consumidor (IPC), más un interés del 3% anual. Las empresas demandadas recurrieron ante la Corte.
+
+Los ministros de la Corte Suprema Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti consideraron que correspondía aplicar la legislación vigente al momento de dictar sentencia. El artículo 55 de la Ley 27.802 establece que los créditos laborales en juicios sin sentencia firme deben actualizarse mediante intereses moratorios calculados según la tasa pasiva del Banco Central. El resultado no puede superar el importe de actualizar por IPC más 3% anual, ni quedar por debajo del 67% de ese cálculo. La norma es de orden público y de aplicación de oficio.
+
+El fallo no declaró la constitucionalidad del artículo 55 ni resolvió la controversia general sobre la validez de ese régimen. Su alcance se limitó a disponer su aplicación en los ocho expedientes. Con costas por su orden, la Corte dejó sin efecto las sentencias apeladas en lo pertinente y ordenó nuevos pronunciamientos conforme al artículo 55.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-judicial</span><span class="tag">Ley-27.802</span><span class="tag">Corte-Suprema</span><span class="tag">indemnización</span><span class="tag">artículo-55</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (4)</summary><ul class="fuentes-list"><li><a href="https://partedepesca.com.ar/d/wp-content/uploads/2026/11/FALLO-CORTE-SUPREMA.pdf" target="_blank">Fallo Corte, 5/11/2026 (PDF)</a></li>
+<li><a href="https://www.palabrasdelderecho.com.ar/articulo/7093/La-Corte-Suprema-ordeno-aplicar-la-reforma-laboral-para-actualizar-indemnizaciones-en-juicios-en-tramite" target="_blank">PD, Corte art. 55</a></li>
+<li><a href="https://sadl.com.ar/fallo-de-la-csjn-cabana-opanasiuk-leonardo-c-unir-sa-y-otros-5-11-2026-actualizacion-de-creditos-ley-aplicable-art-55-ley-27-802/" target="_blank">SADL, fallo Cabana</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto" target="_blank">Ley 27.802, art. 55</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+    <article class="nota nota-informativa" id="nota-11">
+      <div class="nota-header">
+        <span class="tipo-badge tipo-informativa">📰 Informativa</span>
+        <span class="nota-fecha">2026-12-01</span>
+      </div>
+      <h3 class="nota-titulo">⚡ 1/12 al 21/12/2026 — Entra en vigencia el FAL, rechazado por las centrales obreras, y sectores sindicales cuestionan la estrategia de protesta de la CGT</h3>
+      <p class="nota-bajada">El Fondo de Asistencia Laboral comenzó a regir el 1 de diciembre. Las centrales obreras lo consideran una transferencia de recursos previsionales hacia las empresas. La CGT convocó un cese de cuatro horas para el 21/12, cuestionado por Aceiteros y el FreSU. ATE convocó un paro de 24 horas.</p>
+      <figure class="nota-img"><img src="https://www.pagina12.com.ar/resizer/v2/GERCBW5LZRGSXMYDHWCFLLESKY.jpg?smart=true&auth=51f9e26681a3e8697d42df926b867cd09e0992730a98efa8cc148043c190a4b6&width=1200&height=630" alt="" loading="lazy"><figcaption>Página/12, «La CGT denunció que el FAL desfinancia las jubilaciones para pagar despidos», 2/12/2026 (imagen ilustrativa: cubre solo el FAL, no las medidas de fuerza)</figcaption></figure>
+      <div class="nota-desarrollo">El 1 de diciembre de 2026 comenzó a regir el Fondo de Asistencia Laboral (FAL), creado por la Ley 27.802 de Modernización Laboral. El mecanismo constituye fondos con una parte de las contribuciones patronales que antes se destinaban al Sistema Integrado Previsional Argentino (SIPA): el 1% para grandes empresas y el 2,5% para micro, pequeñas y medianas empresas y entidades sin fines de lucro. Los recursos se acumulan en cuentas vinculadas a cada empleador y pueden utilizarse para obligaciones derivadas de la extinción del vínculo laboral. El régimen no elimina la responsabilidad patronal por el pago de indemnizaciones, pero modifica el origen de los recursos.
+
+Las tres centrales obreras rechazaron la puesta en marcha del FAL. La CGT advirtió que la reducción de contribuciones patronales destinadas a la seguridad social puede afectar los ingresos del sistema jubilatorio. La CTA Autónoma y la CTA de los Trabajadores, en un comunicado conjunto, lo calificaron como una «reedición de las AFJP» y sostuvieron que los trabajadores activos y jubilados terminarán financiando los despidos empresarios. Según la crítica sindical, el FAL traslada parcialmente el costo de las desvinculaciones desde las empresas hacia los recursos previsionales.
+
+El 3 de diciembre, la CGT anunció una jornada nacional de protesta para el 21 de diciembre, con un cese de actividades de cuatro horas y asambleas en los lugares de trabajo, sin movilización centralizada. La modalidad recibió críticas internas: Daniel Yofra, secretario general de la Federación de Trabajadores Aceiteros e integrante del Frente de Sindicatos Unidos (FreSU), la calificó como «una burla para la clase trabajadora» y reclamó una huelga por tiempo indeterminado. En un encuentro del FreSU, Rodolfo Aguiar, secretario general de ATE, sostuvo que «cuatro horas no frenan los despidos, no frenan el ajuste, cuatro horas no frenan a Milei», y Pablo Biró, titular de APLA, reivindicó la huelga como herramienta central de lucha. Pese a las diferencias, Aceiteros confirmó su participación.
+
+ATE convocó por su parte un paro nacional de 24 horas para el 21 de diciembre, con movilizaciones, en rechazo a la política económica y a la reforma laboral, y reclamó la eliminación del FAL. La jornada del 21 reunirá así dos modalidades diferentes de protesta: el cese de cuatro horas de la CGT y el paro de 24 horas de ATE.
+
+E10 permite extensión justificada en dossier retrospectivo.</div>
+      <div class="nota-footer">
+        <div class="nota-tags"><span class="tag">posicion-movimiento-obrero</span><span class="tag">Ley-27.802</span><span class="tag">FAL</span><span class="tag">CGT</span><span class="tag">CTA</span><span class="tag">aceiteros</span><span class="tag">ATE</span></div>
+        <details class="fuentes-detail"><summary>Fuentes (9)</summary><ul class="fuentes-list"><li><a href="https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto" target="_blank">Ley 27.802, texto oficial</a></li>
+<li><a href="https://ctaa.org.ar/comunicado-de-las-cta-contra-el-fondo-de-asistencia-laboral/" target="_blank">CTA, comunicado FAL 2/12/2026</a></li>
+<li><a href="https://www.pagina12.com.ar/2026/12/02/la-cgt-denuncio-que-el-fal-desfinancia-las-jubilaciones-para-pagar-despidos/" target="_blank">Página/12, CGT FAL 2/12/2026</a></li>
+<li><a href="https://www.datagremial.com/informacion-general/las-tres-centrales-obreras-rechazan-la-puesta-en-marcha-del-fal-incentiva-la-ruptura-de-contratos-202612313470" target="_blank">Datagremial, 3 centrales</a></li>
+<li><a href="https://www.apfdigital.com.ar/noticias/2026/12/10/482418-aceiteros-marco-su-diferencia-con-el-paro-de-cuatro-horas-de-la-cgt-y-pidio-huelga-por-tiempo-indeterminado" target="_blank">APF, Yofra huelga 10/12/2026</a></li>
+<li><a href="https://www.ambito.com/politica/el-gremio-aceiteros-cruzo-la-cgt-el-paro-cuatro-horas-y-reclamo-una-huelga-tiempo-indeterminado-n6353395/amp" target="_blank">Ámbito, Aceiteros 7/12/2026</a></li>
+<li><a href="https://www.cronista.com/economia-politica/el-paro-de-cuatro-horas-de-la-cgt-bajo-fuego-que-cuestionan-los-gremios-mas-combativos-y-como-se-preparan-para-el-21/" target="_blank">Cronista, FreSU críticas</a></li>
+<li><a href="https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/" target="_blank">Infobae, tensiones 15/12/2026</a></li>
+<li><a href="https://ate.org.ar/wp-content/uploads/2026/12/20261221-Paro-Nacional-1.pdf" target="_blank">ATE, paro 24h (PDF)</a></li>
+</ul></details>
+      </div>
+    </article>
+    
+<div class="footer">
+  <p>Clipping Hornero · Edición 13 · 18/12/2026</p>
+  <p>Dossier: tres años de reforma laboral bajo el gobierno de Milei</p>
+</div>
+</div>
+</body>
+</html>
