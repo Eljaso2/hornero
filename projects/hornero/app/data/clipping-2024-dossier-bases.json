@@ -68,7 +68,8 @@
           "nombre": "Diario Panorama, jornada 21/12/2026",
           "url": "https://diariopanorama.com/noticia/575063/cgt-anuncio-paro-para-lunes-21-diciembre-cuatro-horas-sin-movilizacion"
         }
-      ]
+      ],
+      "foto_fuente": "Infobae, «La Cámara del Trabajo resolvió el planteo de la CGT», 30/1/2024"
     },
     {
       "id": "dossier-reforma-029",
@@ -646,7 +647,8 @@
           "nombre": "Código Civil, art. 5",
           "url": "https://www.argentina.gob.ar/normativa/nacional/235975/texto"
         }
-      ]
+      ],
+      "foto_fuente": "TN, «Milei firmó el DNU de desregulación de la economía», 20/12/2023"
     },
     {
       "id": "dossier-reforma-036",
@@ -703,7 +705,8 @@
           "nombre": "Resolución 18/1/2024 (PDF)",
           "url": "https://aldiaargentina.microjuris.com/wp-content/uploads/2024/01/doc1411230102.pdf"
         }
-      ]
+      ],
+      "foto_fuente": "La Nación, «La Corte revisará la reforma laboral», 18/1/2024"
     },
     {
       "id": "dossier-reforma-037",
@@ -747,7 +750,8 @@
           "url": "https://www.cronista.com/economia-politica/luego-del-acto-y-la-movilizacion-de-la-cgt-frente-al-congreso-se-realiza-el-paro-de-transporte-publico-en-todo-el-pais/"
         }
       ],
-      "foto": "https://www.cronista.com/resizer/v2/M7BIQTX7LFE6VHBOADTDVZQOPY.jpg?auth=4342d7fd502f74fc271c70071d557a4f17ab3b02b18e97f0d3b9adafd14f0306&height=630&width=1200&quality=70&smart=true"
+      "foto": "https://www.cronista.com/resizer/v2/M7BIQTX7LFE6VHBOADTDVZQOPY.jpg?auth=4342d7fd502f74fc271c70071d557a4f17ab3b02b18e97f0d3b9adafd14f0306&height=630&width=1200&quality=70&smart=true",
+      "foto_fuente": "Cronista, «Movilización de la CGT frente al Congreso», 24/1/2024"
     },
     {
       "id": "dossier-reforma-038",
@@ -786,7 +790,8 @@
           "url": "https://www.infogremiales.com.ar/wp-content/uploads/2024/05/SENTENCIA-ACCION-DECLARATIVA-DE-CERTEZA-TRANSPORTES.-C.UTA_.pdf"
         }
       ],
-      "foto": "https://chequeado.com/wp-content/uploads/2024/03/Villarruel-sesion-DNU3.png"
+      "foto": "https://chequeado.com/wp-content/uploads/2024/03/Villarruel-sesion-DNU3.png",
+      "foto_fuente": "Chequeado, «El Senado trata el DNU presidencial», 15/3/2024"
     },
     {
       "id": "dossier-reforma-039",
@@ -831,7 +836,8 @@
           "url": "https://es-us.finanzas.yahoo.com/noticias/paro-frase-milei-huelga-general-152723275.html"
         }
       ],
-      "foto": "https://www.pagina12.com.ar/resizer/v2/MJTGMYJTGQYDMOJVGVSGMMTBGI.jpg?smart=true&auth=90a506abad6fb4efb14a3f9db92edab984a563d5579a341b9a870d6171b1a03e&width=1200&height=630"
+      "foto": "https://www.pagina12.com.ar/resizer/v2/MJTGMYJTGQYDMOJVGVSGMMTBGI.jpg?smart=true&auth=90a506abad6fb4efb14a3f9db92edab984a563d5579a341b9a870d6171b1a03e&width=1200&height=630",
+      "foto_fuente": "Página/12, «La CGT anunció el segundo paro general contra el ajuste», 12/4/2024"
     },
     {
       "id": "dossier-reforma-040",
@@ -875,7 +881,8 @@
           "url": "https://www.palabrasdelderecho.com.ar/articulo/5184/Diputados-aprobo-la-Ley-Bases-y-el-Paquete-Fiscal"
         }
       ],
-      "foto": "https://statics.eleconomista.com.ar/2024/06/666a5d716ea84.jpeg"
+      "foto": "https://statics.eleconomista.com.ar/2024/06/666a5d716ea84.jpeg",
+      "foto_fuente": "El Economista, «El Senado aprobó la Ley Bases», 12/6/2024"
     },
     {
       "id": "dossier-reforma-041",
@@ -914,7 +921,8 @@
           "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/expediente.html?exp=0159-PE-2025"
         }
       ],
-      "foto": "https://www.argentina.gob.ar/sites/default/files/2025/12/jm1112.jpg"
+      "foto": "https://www.argentina.gob.ar/sites/default/files/2025/12/jm1112.jpg",
+      "foto_fuente": "Presidencia de la Nación, «Milei firmó el proyecto de Modernización Laboral», 11/12/2025"
     },
     {
       "id": "dossier-reforma-042",
@@ -967,7 +975,8 @@
           "url": "https://www.boletinoficial.gov.ar/detalleAviso/primera/339128/20260306"
         }
       ],
-      "foto": "https://static.eldiario.es/clip/39b5f1c6-d4a9-4da9-9ce4-c93a1ca45b20_facebook-eldiarioar-watermarked-aspect-ratio-1200-675_default_0.jpg"
+      "foto": "https://static.eldiario.es/clip/39b5f1c6-d4a9-4da9-9ce4-c93a1ca45b20_facebook-eldiarioar-watermarked-aspect-ratio-1200-675_default_0.jpg",
+      "foto_fuente": "ElDiarioAR, «Reforma laboral: Bullrich confía en el número», 12/2/2026"
     },
     {
       "id": "dossier-reforma-043",
@@ -1019,7 +1028,8 @@
           "url": "https://tn.com.ar/politica/2026/07/08/reforma-laboral-la-justicia-rechazo-un-pedido-de-la-cgt-y-la-ley-sigue-plenamente-vigente/"
         }
       ],
-      "foto": "https://www.infobae.com/resizer/v2/JHGPSBOZKVFBZLRORCYUT4PJ7A.png?auth=a5cb7ebb0a5a04e30bbd890b4459e60f352d13e79ee5ce5078182832d640ba84&smart=true&width=1200&height=630&quality=85"
+      "foto": "https://www.infobae.com/resizer/v2/JHGPSBOZKVFBZLRORCYUT4PJ7A.png?auth=a5cb7ebb0a5a04e30bbd890b4459e60f352d13e79ee5ce5078182832d640ba84&smart=true&width=1200&height=630&quality=85",
+      "foto_fuente": "Infobae, «La Corte rechazó el per saltum», 7/5/2026"
     },
     {
       "id": "dossier-reforma-044",
@@ -1054,7 +1064,8 @@
           "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto"
         }
       ],
-      "foto": "https://palabrasdelderecho.com.ar/upload/WhatsApp%20Image%202026-11-06%20at%2010.05.40.jpeg"
+      "foto": "https://palabrasdelderecho.com.ar/upload/WhatsApp%20Image%202026-11-06%20at%2010.05.40.jpeg",
+      "foto_fuente": "Palabras del Derecho, «La Corte ordenó aplicar la reforma laboral», 6/11/2026"
     },
     {
       "id": "dossier-reforma-045",
@@ -1111,7 +1122,8 @@
           "url": "https://ate.org.ar/wp-content/uploads/2026/12/20261221-Paro-Nacional-1.pdf"
         }
       ],
-      "foto": "https://www.cronista.com/resizer/v2/S3G7WL3GUJG47E4LJCNTBI7PUE.jpg?auth=b13e6cf3"
+      "foto": "https://www.cronista.com/resizer/v2/S3G7WL3GUJG47E4LJCNTBI7PUE.jpg?auth=b13e6cf3",
+      "foto_fuente": "Cronista, «El paro de cuatro horas de la CGT bajo fuego», 12/2026"
     }
   ]
 }
