@@ -18,6 +18,8 @@ Referencia operativa para V8. Cada fuente registra: **tipo**, **posición editor
 | Página/12 | secundaria | movimiento-obrero (crítica) | media-alta | Verificar cifras y citas |
 | Tiempo Argentino | secundaria | movimiento-obrero (crítica) | media | Verificar cifras y citas |
 | La Izquierda Diario | de-parte (PTS) | movimiento-obrero | media | Tratar como fuente de parte; tag `fuente-de-parte` |
+| SiTraRePA | de-parte | movimiento-obrero | media | Fuente de parte. Producción irregular vía Instagram (@sitrarepa); se cita cuando aparece en medios o en su IG. Complementar con InfoGremiales/MundoGremial cuando haya cobertura. Verificar cuenta oficial (V1.6); guardar captura. Sin sitio web propio. |
+| ATE Santa Fe | de-parte (regional) | movimiento-obrero | media | Sitio propio: ate.org (Consejo Directivo Provincial Santa Fe). Comunicados propios sobre paritarias jurisdiccionales, conflictos estatales provincia. Tag `fuente-de-parte`. Cobertura litoral / Santa Fe. |
 | Ámbito Financiero | empresarial | empresarial | media | Advertencia E6; tag `mirada-empresarial` |
 | La Nación | empresarial | empresarial | media-alta | Advertencia E6; tag `mirada-empresarial` |
 | El Cronista | empresarial | empresarial | media | Advertencia E6; tag `mirada-empresarial` |
