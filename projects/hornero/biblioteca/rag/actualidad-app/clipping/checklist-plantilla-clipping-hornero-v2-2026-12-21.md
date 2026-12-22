@@ -80,6 +80,7 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 
 ### Sintaxis y gramática (P3)
 - [ ] Revisión de sintaxis y gramática corrida (P3): mayúscula después de punto, concordancia de número y género, palabras duplicadas, puntuación, artículos/preposiciones correctas, oraciones completas.
+- [ ] Nombres de medios en cursiva en el cuerpo (*InfoGremiales*, *Página/12*, etc.); no en cursiva sindicatos, empresas, organismos, leyes, personas; no se aplica en campos `fuente`/`fuentes`/metadatos (P3.1).
 
 ## Parte B. Checklist de edición completa
 

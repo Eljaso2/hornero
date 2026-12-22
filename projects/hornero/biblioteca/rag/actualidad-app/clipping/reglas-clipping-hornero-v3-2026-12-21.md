@@ -442,6 +442,8 @@ Antes de mostrar al usuario, se revisa cada nota para:
 - Artículos y preposiciones correctas ("del asumir" → "de asumir").
 - Oraciones completas: si al quitar una atribución queda un fragmento inconexo, reescribir la oración completa.
 
+P3.1. **Cursiva en nombres de medios.** En el cuerpo (desarrollo, bajada, título) de las notas, los nombres de medios de comunicación van en cursiva (*InfoGremiales*, *Página/12*, *Pilar a Diario*, *Ámbito Financiero*, etc.). No van en cursiva: sindicatos, empresas, organismos, leyes, decretos, fallos, nombres de personas, consultoras. En los campos `fuente`, `fuentes` y otros metadatos, no se aplica cursiva.
+
 ## P4. Respuestas del asistente (consultas, no clipping)
 
 Cada respuesta sustantiva a una consulta cita la fuente y, si es posible, la página o sección del artículo. Esta regla es independiente de las notas del clipping, que siguen V1-V11, E1-E8 y P1-P3.
