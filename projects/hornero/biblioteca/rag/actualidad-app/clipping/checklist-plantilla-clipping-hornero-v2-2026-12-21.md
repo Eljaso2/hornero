@@ -55,6 +55,7 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 
 ### Acusaciones y riesgo legal (V7)
 - [ ] Contracara según tipo de pieza (V7.1): `informativa`/`analisis` → contracara obligatoria o "se buscó respuesta y no se halló"; `denuncia-comunicado` → contracara no obligatoria, se indica "Fuente de parte: [gremio]" + tag `fuente-de-parte`; si hay contracara (Gobierno/empresa), se incluye como voz de la parte señalada / del contrincante, no como equilibrio.
+- [ ] Si no hay contracara: se indica dónde se buscó (fuentes consultadas) y si se consultó directamente a la parte señalada; si no se pudo consultar, se declara el motivo (V7.1.1).
 - [ ] Si no hay contracara posible en nota de corrupción sindical, se descartó (V7.1 prevalece sobre E5).
 - [ ] Distinguido denuncia / imputación / procesamiento / condena (V7.2).
 - [ ] Si hay acusación nominal, se indica el estado procesal (denuncia / imputación / procesamiento / condena) (V7.2).
@@ -161,6 +162,9 @@ contracara:
   estado: incluida | no-se-hallo | no-respondio | no-corresponde
   texto: ""
   fecha_consulta: ""
+  donde_se_busco: ""        # fuentes consultadas
+  consulta_directa: true | false | no-se-pudo
+  motivo_si_no_se_pudo: ""
 desarrollo: |
   ...
 nota_editorial: ""         # opcional, sin datos nuevos
