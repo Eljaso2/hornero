@@ -27,7 +27,7 @@
       "tipo_pieza": "informativa",
       "titulo": "La Cámara de San Isidro ordenó el desalojo de la planta de FATE y SUTNA convoca a los portones",
       "bajada": "La Sala 2 ordenó el desalojo de los trabajadores dentro de la planta de San Fernando. SUTNA denunció lockout y convocó un abrazo a la planta. El sindicato pidió a la CGT un paro general activo.",
-      "desarrollo": "La Sala 2 de la Cámara de Apelaciones y Garantías de San Isidro ordenó el desalojo de los trabajadores dentro de la planta de FATE en San Fernando. El Sindicato Único de Trabajadores Neumáticos (SUTNA) convocó a los trabajadores a los portones de la planta desde la noche del 18 de septiembre de 2026. Para las 10 horas se programó un «abrazo» a la planta y una conferencia de prensa. Un día antes, la dirigencia del SUTNA se reunió con los triunviros de la CGT, Jorge Sola y Octavio Argüello, en la sede de Azopardo. El SUTNA comunicó a la CGT que considera necesario un paro general activo.\n\nEl secretario general del SUTNA, Alejandro Crespo, calificó la determinación judicial de «aberrante» y denunció que lo que ocurrió en la planta fue un lockout del empleador, calificado de «totalmente ilegal». No se halló respuesta pública de la empresa FATE ni del Gobierno sobre la orden judicial ni sobre las denuncias del sindicato.",
+      "desarrollo": "La Sala 2 de la Cámara de Apelaciones y Garantías de San Isidro ordenó el desalojo de los trabajadores dentro de la planta de FATE en San Fernando. El Sindicato Único de Trabajadores Neumáticos (SUTNA) convocó a los trabajadores a los portones de la planta desde la noche del 18 de septiembre de 2026. Para las 10 horas se programó un «abrazo» a la planta y una conferencia de prensa. Un día antes, la dirigencia del SUTNA se reunió con los triunviros de la CGT, Jorge Sola y Octavio Argüello, en la sede de Azopardo. El SUTNA comunicó a la CGT que considera necesario un paro general activo.\n\nEl secretario general del SUTNA, Alejandro Crespo, calificó la determinación judicial de «aberrante» y denunció que lo que ocurrió en la planta fue un lockout del empleador, calificado de «totalmente ilegal». No se halló respuesta pública de la empresa FATE ni del Gobierno en las fuentes consultadas (*InfoGremiales*). No se pudo consultar directamente a la empresa ni al Gobierno por limitaciones de acceso.",
       "fuente": "InfoGremiales",
       "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/07/fate-destacada-1.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/la-justicia-de-san-isidro-ordeno-el-desalojo-de-fate-y-los-trabajadores-del-neumatico-convocan-a-los-portones-de-la-planta-para-evitarlo/",
@@ -59,6 +59,14 @@
         "es_imagen_principal": true,
         "ilustrativa": false,
         "riesgo_trabajadores_identificables": "evaluar: imagen de planta FATE puede mostrar trabajadores en conflicto"
+      },
+      "contracara": {
+        "estado": "no-se-hallo",
+        "texto": "",
+        "donde_se_busco": "InfoGremiales",
+        "consulta_directa": "no-se-pudo",
+        "motivo_si_no_se_pudo": "limitaciones de acceso",
+        "es_respuesta_publica": true
       }
     },
     {
@@ -76,7 +84,7 @@
       "tipo_pieza": "informativa",
       "titulo": "Granja Tres Arroyos propuso pagar sueldos con pollos; más de 1.200 despidos y conciliaciones en curso",
       "bajada": "La empresa en concurso propuso pagar parte de los salarios adeudados con pollos en su planta de Pilar. Unos 1.200 telegramas de despido fueron enviados. Conciliaciones obligatorias de STIA (alimentación) y UATRE (rural) en curso.",
-      "desarrollo": "Granja Tres Arroyos, que atraviesa un concurso preventivo, propuso pagar parte de los salarios adeudados con pollos a los empleados de su planta La Lonja, en Pilar. La propuesta se conoce en septiembre de 2026 en medio de una crisis que incluye aproximadamente 1.200 telegramas de despido enviados en múltiples localidades de la provincia de Buenos Aires: unos 700 en Capitán Sarmiento, 450 en Esteban Echeverría y 50 en Pilar, según *InfoGremiales* citando a *Pilar a Diario*. En La Lonja (Pilar), los despidos fueron congelados por intervención del Ministerio de Trabajo de la provincia de Buenos Aires.\n\nDos conciliaciones obligatorias están en curso: la del Sindicato de Trabajadores de la Industria de la Alimentación (STIA), emitida el 4 de septiembre con vencimiento el 25 de septiembre (posible extensión al 2 de octubre), y la de la Unión Argentina de Trabajadores Rurales y Estibadores (UATRE), emitida el 10 de septiembre con vencimiento el 1 de octubre (posible extensión al 9 de octubre).\n\nSegún datos del BCRA, la empresa registra pasivos totales de US$ 350,9 millones, 6.702 cheques rechazados por $ 114.425 millones y deudas bancarias superiores a $ 41.827 millones. No se halló respuesta pública de Granja Tres Arroyos sobre la propuesta de pago con pollos ni sobre los despidos.",
+      "desarrollo": "Granja Tres Arroyos, que atraviesa un concurso preventivo, propuso pagar parte de los salarios adeudados con pollos a los empleados de su planta La Lonja, en Pilar. La propuesta se conoce en septiembre de 2026 en medio de una crisis que incluye aproximadamente 1.200 telegramas de despido enviados en múltiples localidades de la provincia de Buenos Aires: unos 700 en Capitán Sarmiento, 450 en Esteban Echeverría y 50 en Pilar, según *InfoGremiales* citando a *Pilar a Diario*. En La Lonja (Pilar), los despidos fueron congelados por intervención del Ministerio de Trabajo de la provincia de Buenos Aires.\n\nDos conciliaciones obligatorias están en curso: la del Sindicato de Trabajadores de la Industria de la Alimentación (STIA), emitida el 4 de septiembre con vencimiento el 25 de septiembre (posible extensión al 2 de octubre), y la de la Unión Argentina de Trabajadores Rurales y Estibadores (UATRE), emitida el 10 de septiembre con vencimiento el 1 de octubre (posible extensión al 9 de octubre).\n\nSegún datos del BCRA, la empresa registra pasivos totales de US$ 350,9 millones, 6.702 cheques rechazados por $ 114.425 millones y deudas bancarias superiores a $ 41.827 millones. No se halló respuesta pública de Granja Tres Arroyos en las fuentes consultadas (*InfoGremiales*). No se pudo consultar directamente a la empresa por limitaciones de acceso.",
       "fuente": "InfoGremiales",
       "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/crisis-en-granja-tres-arroyos-una-planta-paralizada-despidos-en-pilar-y-una-mesa-de-gobernadores-1846201060.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/la-crisis-de-granja-tres-arroyos-se-espiraliza-y-ahora-propone-pagar-el-sueldo-con-pollos-a-los-empleados-de-su-planta-de-pilar/",
@@ -113,6 +121,14 @@
         "es_imagen_principal": true,
         "ilustrativa": false,
         "riesgo_trabajadores_identificables": "evaluar: imagen de planta puede mostrar trabajadores despedidos"
+      },
+      "contracara": {
+        "estado": "no-se-hallo",
+        "texto": "",
+        "donde_se_busco": "InfoGremiales",
+        "consulta_directa": "no-se-pudo",
+        "motivo_si_no_se_pudo": "limitaciones de acceso",
+        "es_respuesta_publica": true
       }
     },
     {
@@ -192,7 +208,7 @@
       "tipo_pieza": "informativa",
       "titulo": "Según FEDUN, «casi total» el acatamiento al paro universitario del 22/9",
       "bajada": "FEDUN registró adhesión «casi total» al paro de 24 horas en las universidades nacionales. El plan de lucha continúa con 20 días de protestas hasta la 5ª Marcha Federal del 15 de octubre.",
-      "desarrollo": "Según FEDUN, el paro nacional de 24 horas del martes 22 de septiembre de 2026 se desarrolló con un acatamiento cercano al 100% en las universidades nacionales de todo el país. «La contundencia de la medida refleja la profundidad del conflicto salarial que atraviesan las y los docentes universitarios», sostuvo FEDUN. La federación exigió «una recomposición salarial que permita recuperar el poder adquisitivo perdido, la convocatoria a paritarias y el cumplimiento efectivo de la Ley de Financiamiento Universitario». «No vamos a naturalizar esta pérdida ni aceptar que se incumpla una ley vigente», declaró Daniel Ricci, secretario general de FEDUN.\n\nRicci anunció que los gremios llevarán adelante «medidas de fuerza, protesta y visibilización en todas las universidades nacionales durante los próximos 20 días», de cara a la 5ª Marcha Federal Universitaria. FEDUN reclama una recomposición del 33,4% de los salarios docentes. No se halló versión independiente sobre el grado de acatamiento ni respuesta del Gobierno sobre el resultado de la medida.\n\nFuente de parte: FEDUN (comunicado institucional).",
+      "desarrollo": "Según FEDUN, el paro nacional de 24 horas del martes 22 de septiembre de 2026 se desarrolló con un acatamiento cercano al 100% en las universidades nacionales de todo el país. «La contundencia de la medida refleja la profundidad del conflicto salarial que atraviesan las y los docentes universitarios», sostuvo FEDUN. La federación exigió «una recomposición salarial que permita recuperar el poder adquisitivo perdido, la convocatoria a paritarias y el cumplimiento efectivo de la Ley de Financiamiento Universitario». «No vamos a naturalizar esta pérdida ni aceptar que se incumpla una ley vigente», declaró Daniel Ricci, secretario general de FEDUN.\n\nRicci anunció que los gremios llevarán adelante «medidas de fuerza, protesta y visibilización en todas las universidades nacionales durante los próximos 20 días», de cara a la 5ª Marcha Federal Universitaria. FEDUN reclama una recomposición del 33,4% de los salarios docentes. No se halló versión independiente sobre el grado de acatamiento ni respuesta pública del Gobierno en las fuentes consultadas (*InfoGremiales*). No se pudo consultar directamente al Gobierno por limitaciones de acceso.\n\nFuente de parte: FEDUN (comunicado institucional).",
       "fuente": "InfoGremiales",
       "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/08/fedun.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/registran-que-fue-casi-total-la-adhesion-amal-paro-nacional-convocado-por-los-gremios-en-las-universidades/",
@@ -224,6 +240,14 @@
         "es_imagen_principal": true,
         "ilustrativa": true,
         "riesgo_trabajadores_identificables": "imagen ilustrativa: logo/referencia FEDUN, no del paro específico"
+      },
+      "contracara": {
+        "estado": "no-se-hallo",
+        "texto": "",
+        "donde_se_busco": "InfoGremiales",
+        "consulta_directa": "no-se-pudo",
+        "motivo_si_no_se_pudo": "limitaciones de acceso",
+        "es_respuesta_publica": true
       }
     },
     {
@@ -427,7 +451,7 @@
       "tipo_pieza": "informativa",
       "titulo": "La CGT en la agenda del Papa León XIV: mesa chica y encuentro con 300 dirigentes el 9 de noviembre",
       "bajada": "La CGT gestó el encuentro durante una visita al Vaticano. Mesa chica con núcleo de la dirigencia y encuentro ampliado en la UCA. G6 podría sumarse. UTEP esperada; CTA recibiría invitación.",
-      "desarrollo": "La CGT programó un encuentro con el Papa León XIV para el 9 de noviembre de 2026. El encuentro tiene dos formatos: una mesa chica con el núcleo de la dirigencia cegetista —con posible participación del G6 (las seis cámaras empresariales más influyentes del país)— y un encuentro ampliado en el auditorio de la UCA a las 16:10, con unos 300 dirigentes. La Unión de Trabajadores y Trabajadoras de la Economía Popular (UTEP) participaría; la CTA recibiría una invitación.\n\nEl encuentro se gestó durante una visita reciente de la CGT al Vaticano. El co-secretario general de la CGT, Cristian Jerónimo, y el secretario de Relaciones Internacionales, Gerardo Martínez, fueron recibidos por el Papa en Roma aproximadamente una semana antes del anuncio. «Esto fue parte de lo que hablamos en El Vaticano. La organización está completamente en sus manos. Nosotros vamos a pedir que la convocatoria sea amplia y que incluya a todos», señaló la CGT. La CGT no logró un diálogo social con el Gobierno libertario en casi tres años. No se halló respuesta pública del Vaticano ni del Gobierno sobre el encuentro programado.\n\nFuente de parte: CGT (comunicado institucional).",
+      "desarrollo": "La CGT programó un encuentro con el Papa León XIV para el 9 de noviembre de 2026. El encuentro tiene dos formatos: una mesa chica con el núcleo de la dirigencia cegetista —con posible participación del G6 (las seis cámaras empresariales más influyentes del país)— y un encuentro ampliado en el auditorio de la UCA a las 16:10, con unos 300 dirigentes. La Unión de Trabajadores y Trabajadoras de la Economía Popular (UTEP) participaría; la CTA recibiría una invitación.\n\nEl encuentro se gestó durante una visita reciente de la CGT al Vaticano. El co-secretario general de la CGT, Cristian Jerónimo, y el secretario de Relaciones Internacionales, Gerardo Martínez, fueron recibidos por el Papa en Roma aproximadamente una semana antes del anuncio. «Esto fue parte de lo que hablamos en El Vaticano. La organización está completamente en sus manos. Nosotros vamos a pedir que la convocatoria sea amplia y que incluya a todos», señaló la CGT. No se halló respuesta pública del Vaticano ni del Gobierno en las fuentes consultadas (*InfoGremiales*). No se pudo consultar directamente al Vaticano ni al Gobierno por limitaciones de acceso.\n\nFuente de parte: CGT (comunicado institucional).",
       "fuente": "InfoGremiales",
       "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/papa-cj.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/la-cgt-en-la-agenda-del-papa-leon-xiv-mesa-chica-y-encuentro-ampliado-en-el-auditorio-de-la-uca/",
@@ -450,6 +474,14 @@
         "es_imagen_principal": true,
         "ilustrativa": false,
         "riesgo_trabajadores_identificables": "sin trabajadores identificables"
+      },
+      "contracara": {
+        "estado": "no-se-hallo",
+        "texto": "",
+        "donde_se_busco": "InfoGremiales",
+        "consulta_directa": "no-se-pudo",
+        "motivo_si_no_se_pudo": "limitaciones de acceso",
+        "es_respuesta_publica": true
       }
     },
     {
