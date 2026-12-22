@@ -29,7 +29,7 @@
       "bajada": "La Sala 2 ordenó el desalojo de los trabajadores dentro de la planta de San Fernando. SUTNA denunció lockout y convocó un abrazo a la planta. El sindicato pidió a la CGT un paro general activo.",
       "desarrollo": "La Sala 2 de la Cámara de Apelaciones y Garantías de San Isidro ordenó el desalojo de los trabajadores dentro de la planta de FATE en San Fernando. El Sindicato Único de Trabajadores Neumáticos (SUTNA) convocó a los trabajadores a los portones de la planta desde la noche del 18 de septiembre de 2026. Para las 10 horas se programó un «abrazo» a la planta y una conferencia de prensa. Un día antes, la dirigencia del SUTNA se reunió con los triunviros de la CGT, Jorge Sola y Octavio Argüello, en la sede de Azopardo. El SUTNA comunicó a la CGT que considera necesario un paro general activo.\n\nEl secretario general del SUTNA, Alejandro Crespo, calificó la determinación judicial de «aberrante» y denunció que lo que ocurrió en la planta fue un lockout del empleador, calificado de «totalmente ilegal». No se halló respuesta de la empresa FATE ni del Gobierno sobre la orden judicial ni sobre las denuncias del sindicato.",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/07/fate-destacada-1.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/la-justicia-de-san-isidro-ordeno-el-desalojo-de-fate-y-los-trabajadores-del-neumatico-convocan-a-los-portones-de-la-planta-para-evitarlo/",
       "fuentes": [
         {
@@ -39,7 +39,27 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales",
+      "estado_medida": "anunciada",
+      "situacion_administrativa": "judicializada",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": {
+        "quien_convoca": "SUTNA (Sindicato Único de Trabajadores Neumáticos)",
+        "a_quien_alcanza": "Trabajadores de la planta FATE, San Fernando",
+        "fecha": "2026-09-18",
+        "horario": "desde la noche; 10:00 abrazo",
+        "duracion": "hasta nuevo aviso",
+        "lugar": "Portones de planta FATE, San Fernando, PBA",
+        "reclamo": "Rechazo al desalojo judicial; denuncia de lockout; pedido de paro general activo a la CGT",
+        "datos_omitidos": "hora exacta de la orden judicial"
+      },
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": false,
+        "riesgo_trabajadores_identificables": "evaluar: imagen de planta FATE puede mostrar trabajadores en conflicto"
+      }
     },
     {
       "id": "2026-09-20-ed14-granja-tres-arroyos",
@@ -58,7 +78,7 @@
       "bajada": "La empresa en concurso propuso pagar parte de los salarios adeudados con pollos en su planta de Pilar. Unos 1.200 telegramas de despido fueron enviados. Conciliaciones obligatorias de STIA (alimentación) y UATRE (rural) en curso.",
       "desarrollo": "Granja Tres Arroyos, que atraviesa un concurso preventivo, propuso pagar parte de los salarios adeudados con pollos a los empleados de su planta La Lonja, en Pilar. La propuesta se conoce en septiembre de 2026 en medio de una crisis que incluye aproximadamente 1.200 telegramas de despido enviados en múltiples localidades de la provincia de Buenos Aires: unos 700 en Capitán Sarmiento, 450 en Esteban Echeverría y 50 en Pilar, según InfoGremiales citando a Pilar a Diario. En La Lonja (Pilar), los despidos fueron congelados por intervención del Ministerio de Trabajo de la provincia de Buenos Aires.\n\nDos conciliaciones obligatorias están en curso: la del Sindicato de Trabajadores de la Industria de la Alimentación (STIA), emitida el 4 de septiembre con vencimiento el 25 de septiembre (posible extensión al 2 de octubre), y la de la Unión Argentina de Trabajadores Rurales y Estibadores (UATRE), emitida el 10 de septiembre con vencimiento el 1 de octubre (posible extensión al 9 de octubre).\n\nSegún datos del BCRA, la empresa registra pasivos totales de US$ 350,9 millones, 6.702 cheques rechazados por $ 114.425 millones y deudas bancarias superiores a $ 41.827 millones. No se halló respuesta de Granja Tres Arroyos sobre la propuesta de pago con pollos ni sobre los despidos.",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/crisis-en-granja-tres-arroyos-una-planta-paralizada-despidos-en-pilar-y-una-mesa-de-gobernadores-1846201060.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/la-crisis-de-granja-tres-arroyos-se-espiraliza-y-ahora-propone-pagar-el-sueldo-con-pollos-a-los-empleados-de-su-planta-de-pilar/",
       "fuentes": [
         {
@@ -68,7 +88,32 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales",
+      "estado_medida": "no-aplica",
+      "situacion_administrativa": "conciliacion-obligatoria",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": null,
+      "conciliaciones": [
+        {
+          "sindicato": "STIA (Sindicato de Trabajadores de la Industria de la Alimentación)",
+          "emitida": "2026-09-04",
+          "vencimiento": "2026-09-25",
+          "posible_extension": "2026-10-02"
+        },
+        {
+          "sindicato": "UATRE (Unión Argentina de Trabajadores Rurales y Estibadores)",
+          "emitida": "2026-09-10",
+          "vencimiento": "2026-10-01",
+          "posible_extension": "2026-10-09"
+        }
+      ],
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": false,
+        "riesgo_trabajadores_identificables": "evaluar: imagen de planta puede mostrar trabajadores despedidos"
+      }
     },
     {
       "id": "2026-09-22-ed14-universitario-conflicto",
@@ -89,7 +134,7 @@
       "bajada": "Las nueve organizaciones del Frente Sindical de Universidades Nacionales profundizan el plan de lucha por el cumplimiento de la Ley de Financiamiento. Cautelar vigente. Paro de 24 horas para el 22/9 y 5ª Marcha Federal el 15 de octubre.",
       "desarrollo": "El Frente Sindical de Universidades Nacionales —integrado por FEDUN, FATUN, CONADU, CONADU Histórica, FAGDUT, FUA, UDA, CTERA y CEA— profundizó el plan de lucha contra el incumplimiento de la Ley de Financiamiento Universitario (Ley 27.795). La medida cautelar que obliga al Estado a aplicar la Ley 27.795 sigue vigente; el juez federal Martín Cormick, del Juzgado Contencioso Administrativo Federal N° 11, rechazó el pedido del Poder Ejecutivo de levantarla.\n\nEn la paritaria del 18 de septiembre de 2026, el Gobierno mantuvo su oferta: 3% para septiembre y 3% para octubre. Los gremios del Frente la rechazaron. «El Gobierno vuelve a presentar una propuesta que está completamente alejada de lo que necesitamos para recuperar nuestros salarios», declaró Daniel Ricci, secretario general de FEDUN. «No vamos a naturalizar esta pérdida ni aceptar que se incumpla una ley vigente», añadió Ricci. FEDUN anunció paro de 24 horas para el 18/9 y otro para el 22/9, y 20 días de acciones de protesta hasta la 5ª Marcha Nacional Universitaria, el 15 de octubre.\n\nPara el 22/9, FEDUN convocó paro nacional de 24 horas en todas las universidades nacionales, junto con el Frente Sindical. Según un informe FEDUN/CIICTI, los salarios universitarios necesitan un aumento del 33,4% para recuperar el poder adquisitivo de noviembre de 2023 (base agosto 2026). Desde CONADU Histórica, su secretaria general Francisca Staiti señaló que la oferta del 3% está «muy lejos del 31,2% que se nos está adeudando», y su secretario adjunto, Oscar Vallejos, agregó que la paritaria se genera «a los únicos efectos de ganar tiempo en la Justicia». FEDUN exige el cumplimiento inmediato de la Ley de Financiamiento y de la cautelar.",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/05/4ta_MARCHA_FEDERAL-UNIVERSITARIA-FEDUN_RICCI_0192-1170x780-1.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/los-gremios-universitarios-rechazaron-la-oferta-salarial-del-3-del-gobierno-y-se-reactiva-el-conflicto-con-paro-y-una-nueva-marcha-federal/",
       "fuentes": [
         {
@@ -111,7 +156,27 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales / FEDUN (imagen ilustrativa: no corresponde al hecho específico)",
+      "estado_medida": "ratificada",
+      "situacion_administrativa": "judicializada",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": {
+        "quien_convoca": "FEDUN + Frente Sindical de Universidades Nacionales (9 organizaciones)",
+        "a_quien_alcanza": "Docentes y nodocentes de todas las universidades nacionales",
+        "fecha": "2026-09-22",
+        "horario": "24 horas",
+        "duracion": "24 horas",
+        "lugar": "Todas las universidades nacionales del país",
+        "reclamo": "Cumplimiento Ley de Financiamiento Universitario (Ley 27.795); recomposición salarial 33,4%; cumplimiento de la cautelar",
+        "datos_omitidos": "hora de inicio del paro"
+      },
+      "imagen": {
+        "credito": "InfoGremiales / FEDUN",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": true,
+        "riesgo_trabajadores_identificables": "imagen ilustrativa: marcha federal anterior, no del evento específico"
+      }
     },
     {
       "id": "2026-09-23-ed14-universitario-paro-resultado",
@@ -129,7 +194,7 @@
       "bajada": "FEDUN registró adhesión «casi total» al paro de 24 horas en las universidades nacionales. El plan de lucha continúa con 20 días de protestas hasta la 5ª Marcha Federal del 15 de octubre.",
       "desarrollo": "Según FEDUN, el paro nacional de 24 horas del martes 22 de septiembre de 2026 se desarrolló con un acatamiento cercano al 100% en las universidades nacionales de todo el país. «La contundencia de la medida refleja la profundidad del conflicto salarial que atraviesan las y los docentes universitarios», sostuvo FEDUN. La federación exigió «una recomposición salarial que permita recuperar el poder adquisitivo perdido, la convocatoria a paritarias y el cumplimiento efectivo de la Ley de Financiamiento Universitario». «No vamos a naturalizar esta pérdida ni aceptar que se incumpla una ley vigente», declaró Daniel Ricci, secretario general de FEDUN.\n\nRicci anunció que los gremios llevarán adelante «medidas de fuerza, protesta y visibilización en todas las universidades nacionales durante los próximos 20 días», de cara a la 5ª Marcha Federal Universitaria. FEDUN reclama una recomposición del 33,4% de los salarios docentes. No se halló versión independiente sobre el grado de acatamiento ni respuesta del Gobierno sobre el resultado de la medida.\n\nFuente de parte: FEDUN (comunicado institucional).",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/08/fedun.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/registran-que-fue-casi-total-la-adhesion-amal-paro-nacional-convocado-por-los-gremios-en-las-universidades/",
       "fuentes": [
         {
@@ -139,7 +204,27 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales / FEDUN (imagen ilustrativa: no corresponde al hecho específico)",
+      "estado_medida": "realizada",
+      "situacion_administrativa": "judicializada",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": {
+        "quien_convoca": "FEDUN + Frente Sindical de Universidades Nacionales",
+        "a_quien_alcanza": "Docentes y nodocentes de todas las universidades nacionales",
+        "fecha": "2026-09-22",
+        "horario": "24 horas",
+        "duracion": "24 horas",
+        "lugar": "Todas las universidades nacionales del país",
+        "reclamo": "Cumplimiento Ley de Financiamiento Universitario; recomposición salarial",
+        "datos_omitidos": "hora de inicio del paro; resultado independiente del acatamiento"
+      },
+      "imagen": {
+        "credito": "InfoGremiales / FEDUN",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": true,
+        "riesgo_trabajadores_identificables": "imagen ilustrativa: logo/referencia FEDUN, no del paro específico"
+      }
     },
     {
       "id": "2026-09-10-ed14-molinos-juicio",
@@ -158,7 +243,7 @@
       "bajada": "Emilio Parodi, ex gerente de Recursos Humanos y jefe de Personal de la planta Avellaneda, es juzgado como partícipe necesario en el secuestro de tres obreros aceiteros el 7 de julio de 1976. La Federación Aceitera pide que 16 otros gerentes y personal jerárquico sean citados a indagatoria.",
       "desarrollo": "El Tribunal Oral Federal 2 de La Plata inició el 10 de septiembre de 2026 el juicio oral y público contra Emilio Parodi, de 85 años, ex gerente de Recursos Humanos y jefe de Personal de la planta Avellaneda de Molinos Río de la Plata —entonces propiedad de Bunge & Born—. Parodi está imputado como partícipe necesario en el secuestro de tres trabajadores aceiteros el 7 de julio de 1976: Roberto José Rivolta, Santos Ojeda y Francisco Fernández. Los tres fueron secuestrados en la entrada de la fábrica; la represión en la planta afectó en total a 26 trabajadores y familiares, incluyendo una niña de 6 meses apropiada.\n\nLa Fiscalía sostiene que Parodi preparaba listas de trabajadores sindicalizados que fueron entregadas a las fuerzas represivas y facilitó el acceso de los captores a la planta. Al elevar la causa, el juez federal Ernesto Kreplak señaló que resulta imposible que los secuestros hayan pasado desapercibidos para el encartado y que los eventos investigados no se podrían haber ejecutado sin su colaboración.\n\nQuerellantes: familias de las víctimas, organismos de derechos humanos, sindicatos y la Subsecretaría de Derechos Humanos de la provincia de Buenos Aires. La Federación de Trabajadores del Complejo Industrial Oleaginoso, Desmotador y Almacenador y Afines (FTCIODyARA) y el Sindicato de Obreros y Empleados de la Industria Aceitera (SOEIA) aportaron documentación histórica, incluyendo registros internos y actas. Los sindicatos pidieron que 16 otros gerentes y personal jerárquico sean citados a indagatoria. Solo un imputado vivo enfrenta juicio.\n\nEl TOF 2 virtualizó la primera audiencia, lo que sorprendió a las familias y la Fiscalía; desde los sindicatos aceiteros no descartan movilizarse. «Para nosotros esos compañeros que están desaparecidos siguen siendo afiliados», declaró Daniel Yofra, secretario general de la Federación Aceitera.",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/emilio-parodi-exgerente-Molinos-Rio-de-la-Plata-ex-Bunge-Born.jpeg",
       "fuente_url": "https://www.infogremiales.com.ar/comienza-el-juicio-por-delitos-de-lesa-humanidad-en-molinos-rio-de-la-plata-un-exgerente-sera-juzgado-por-el-secuestro-de-tres-trabajadores/",
       "fuentes": [
         {
@@ -180,10 +265,30 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales",
+      "estado_medida": "no-aplica",
+      "situacion_administrativa": "judicializada",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": null,
+      "estado_procesal": "imputacion",
+      "decision_judicial": {
+        "tipo": "primera-instancia",
+        "disposicion_alcanzada": "Auto de elevación a juicio oral",
+        "respecto_de_quienes": "Emilio Parodi (partícipe necesario en secuestro 3 trabajadores)",
+        "alcance_territorial": "La Plata, PBA",
+        "apelada": false,
+        "efectos": "definitivos"
+      },
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": false,
+        "riesgo_trabajadores_identificables": "imagen del acusado, no de trabajadores"
+      }
     },
     {
-      "id": "2026-09-18-ed14-confianza-industrial",
+      "id": "2026-09-22-ed14-confianza-industrial",
       "fecha": "2026-09-22",
       "tags": [
         "posicion-debate",
@@ -198,7 +303,7 @@
       "bajada": "El indicador de la Encuesta de Tendencia Empresaria de INDEC registró su nivel más bajo desde diciembre de 2025. La producción industrial acumula una contracción del 2,6% entre enero y julio de 2026.",
       "desarrollo": "El indicador de confianza empresaria alcanzó -20,2% en agosto de 2026, su nivel más bajo desde diciembre de 2025, según la Encuesta de Tendencia Empresaria del INDEC. El 16,5% de las firmas industriales encuestadas planea reducir personal; solo el 3,7% prevé incorporar trabajadores. El 53,6% identificó la «demanda interna insuficiente» como el principal obstáculo.\n\nLa producción industrial registró una caída del 5% en julio respecto de junio y del 4,9% en términos interanual. Acumula una contracción del 2,6% entre enero y julio de 2026. Doce de las 16 divisiones industriales registraron caída interanual. El empleo es «la variable más castigada por las expectativas empresarias», según InfoGremiales.",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/HFTDSOJVGBRGIOBXGU3TIYLEMU.avif",
       "fuente_url": "https://www.infogremiales.com.ar/la-confianza-industrial-cayo-a-su-nivel-mas-bajo-del-ano-y-los-empresarios-ya-planifican-recortes-de-personal/",
       "fuentes": [
         {
@@ -208,7 +313,18 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales (imagen ilustrativa: no corresponde al hecho específico)",
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": true,
+        "riesgo_trabajadores_identificables": "sin trabajadores identificables"
+      },
+      "estado_medida": "no-aplica",
+      "situacion_administrativa": "no-aplica",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": null
     },
     {
       "id": "2026-09-18-ed14-pluriempleo",
@@ -227,7 +343,7 @@
       "bajada": "Una encuesta nacional de la consultora Sentimientos Públicos sobre 1.500 casos reveló que el 38,6% de la población activa combina diversas ocupaciones. Solo el 43% prefiere el empleo formal presencial.",
       "desarrollo": "Una encuesta nacional realizada sobre 1.500 casos en septiembre de 2026 por la consultora Sentimientos Públicos reveló que el 38,6% de la población activa combina diversas ocupaciones o changas, el 53,6% tiene un solo empleo y el 7,9% está desempleada. El pluriempleo fue calificado como «estructural» (no coyuntural) por InfoGremiales. Según la encuesta, el 88% de quienes tienen dos empleos además de changas o plataformas presenta deuda. Solo el 43% elegiría un empleo formal presencial si todas las opciones permitieran subsistir.\n\nLa consultora señaló que «algo cruje. Nuevas costumbres se superponen con viejas expectativas» y que «el problema de los deudores se produce en un contexto en el cual la experiencia argentina contemporánea tiene relaciones ambivalentes con el dinero».\n\nNota editorial: Los datos de composición de la fuerza laboral (pluriempleo, informalidad, preferencia por empleo formal) son relevantes para el análisis de la estructura de la clase obrera argentina y alimentan el RAG del actor sociólogo del sistema Hornero.",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2024/01/Vassalli-planta-industrial-Firmat-Santa-Fe.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/pluriempleo-estructural-ya-4-de-cada-10-trabajadores-buscan-un-complemento-para-sus-ingresos/",
       "fuentes": [
         {
@@ -237,7 +353,19 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales (imagen ilustrativa: no corresponde al hecho específico)",
+      "estado_medida": "no-aplica",
+      "situacion_administrativa": "no-aplica",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": null,
+      "sector": "informales, plataformas",
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": true,
+        "riesgo_trabajadores_identificables": "imagen ilustrativa: planta industrial genérica, no del estudio específico"
+      }
     },
     {
       "id": "2026-09-21-ed14-anmat-aranceles",
@@ -256,7 +384,7 @@
       "bajada": "La Disposición 5461/2026 establece un arancel de hasta 1,5% del valor FOB para importaciones médicas. ANMAT no aceptará pedidos de exención y no definió procedimiento de pago. Contradicción con la Resolución 1388/97.",
       "desarrollo": "La Disposición 5461/2026 de ANMAT establece un arancel de hasta el 1,5% del valor FOB para importaciones de productos médicos y medicamentos de alto costo, con una tasa reducida del 1,25% para operaciones de mayor valor. Los topes son de $ 5 millones para dispositivos y $ 12 millones para medicamentos. La disposición está vigente desde el 1 de septiembre de 2026.\nANMAT comunicó internamente que no aceptará pedidos de exención y que las otorgadas hasta ahora quedan sin efecto. Su normativa no prevé excepciones para organismos públicos, entidades del Estado ni particulares. Además, no se dictó el procedimiento ni el código de pago, con lo cual los trámites de importación carecen de vía de avance. La medida contradice la Resolución 1388/97 del Ministerio de Economía, que exime a personas con discapacidad de derechos y tasas aduaneras. Afecta a pacientes con Certificado Único de Discapacidad (CUD), obras sociales y prepagas. Se aplica a dispositivos de Clase III y IV (alto riesgo); las Clase I y II fueron desreguladas desde 2025. El sector advirtió que las obras sociales están en «crisis terminal».",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2025/09/discapacidad-en-emergencia.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/anmat-aplico-aranceles-a-medicamentos-y-dispositivos-de-alto-costo-obras-sociales-y-pacientes-con-discapacidad-sin-salida/",
       "fuentes": [
         {
@@ -266,7 +394,23 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales (imagen ilustrativa: no corresponde al hecho específico)",
+      "estado_medida": "no-aplica",
+      "situacion_administrativa": "no-aplica",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": null,
+      "norma": {
+        "estado": "vigente",
+        "boletin_oficial": "pendiente de verificar",
+        "fecha": "2026-09-01"
+      },
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": true,
+        "riesgo_trabajadores_identificables": "imagen ilustrativa: referencia discapacidad, no del arancel específico"
+      }
     },
     {
       "id": "2026-09-21-ed14-cgt-papa",
@@ -285,7 +429,7 @@
       "bajada": "La CGT gestó el encuentro durante una visita al Vaticano. Mesa chica con núcleo de la dirigencia y encuentro ampliado en la UCA. G6 podría sumarse. UTEP esperada; CTA recibiría invitación.",
       "desarrollo": "La CGT programó un encuentro con el Papa León XIV para el 9 de noviembre de 2026. El encuentro tiene dos formatos: una mesa chica con el núcleo de la dirigencia cegetista —con posible participación del G6 (las seis cámaras empresariales más influyentes del país)— y un encuentro ampliado en el auditorio de la UCA a las 16:10, con unos 300 dirigentes. La Unión de Trabajadores y Trabajadoras de la Economía Popular (UTEP) participaría; la CTA recibiría una invitación.\n\nEl encuentro se gestó durante una visita reciente de la CGT al Vaticano. El co-secretario general de la CGT, Cristian Jerónimo, y el secretario de Relaciones Internacionales, Gerardo Martínez, fueron recibidos por el Papa en Roma aproximadamente una semana antes del anuncio. «Esto fue parte de lo que hablamos en El Vaticano. La organización está completamente en sus manos. Nosotros vamos a pedir que la convocatoria sea amplia y que incluya a todos», señaló la CGT. La CGT no logró un diálogo social con el Gobierno libertario en casi tres años. No se halló respuesta del Vaticano ni del Gobierno sobre el encuentro programado.\n\nFuente de parte: CGT (comunicado institucional).",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/papa-cj.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/la-cgt-en-la-agenda-del-papa-leon-xiv-mesa-chica-y-encuentro-ampliado-en-el-auditorio-de-la-uca/",
       "fuentes": [
         {
@@ -295,7 +439,18 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales",
+      "estado_medida": "no-aplica",
+      "situacion_administrativa": "sin-intervencion",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": null,
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": false,
+        "riesgo_trabajadores_identificables": "sin trabajadores identificables"
+      }
     },
     {
       "id": "2026-09-11-ed14-atlas-intel",
@@ -313,7 +468,7 @@
       "bajada": "La encuestadora brasileña Atlas Intel, con una muestra de 2.193 casos, registró un 70% de evaluación negativa del mercado de trabajo. Solo el 14% lo consideró «Buena». Campo: 30/8 al 3/9.",
       "desarrollo": "La encuestadora Atlas Intel, de origen brasileño —conocida por haber anticipado la victoria de Milei en el balotaje de 2023 y los resultados de Hungría en 2026—, realizó una encuesta sobre percepción del mercado laboral argentino. La muestra fue de 2.193 casos, con un margen de error de +/- 2%, y el trabajo de campo se extendió del 30 de agosto al 3 de septiembre de 2026. La metodología es 100% digital, con algoritmos avanzados de post-estratificación. Su CEO es Andrei Roman.\n\nEl 70% de los encuestados calificó la situación del mercado de trabajo como «Mala»; solo el 14% la consideró «Buena». La encuesta también midió aprobación de Milei y evaluación del Gobierno, con una leve mejora en ambos indicadores, aunque la imagen personal del presidente cayó. El balance sobre la economía, la situación de las familias y las expectativas a seis meses fue negativo.",
       "fuente": "InfoGremiales",
-      "foto": "PENDIENTE",
+      "foto": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/1700412070231119698.jpg",
       "fuente_url": "https://www.infogremiales.com.ar/la-encuestadora-que-mejor-anticipo-el-fenomeno-milei-pregunto-por-la-situacion-del-mercado-de-trabajo-y-7-de-cada-10-le-respondieron-mala/",
       "fuentes": [
         {
@@ -323,7 +478,19 @@
           "tipo": "secundaria"
         }
       ],
-      "foto_fuente": "PENDIENTE"
+      "foto_fuente": "InfoGremiales",
+      "estado_medida": "no-aplica",
+      "situacion_administrativa": "no-aplica",
+      "estado_al": "2026-12-22 16:00",
+      "medida_fuerza": null,
+      "imagen": {
+        "credito": "InfoGremiales",
+        "verificada_200": true,
+        "es_imagen_principal": true,
+        "ilustrativa": false,
+        "riesgo_trabajadores_identificables": "sin trabajadores identificables"
+      }
     }
-  ]
+  ],
+  "nota_editorial_edicion": "Esta edición se basa en InfoGremiales por acceso restringido a otras fuentes. Las fuentes primarias citadas dentro de InfoGremiales se indican en cada nota."
 }
