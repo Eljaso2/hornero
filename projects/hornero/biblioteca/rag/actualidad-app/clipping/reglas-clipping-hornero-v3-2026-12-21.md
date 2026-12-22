@@ -467,6 +467,8 @@ Antes de mostrar al usuario, se revisa cada nota para:
 
 P3.1. **Cursiva en nombres de medios.** En el cuerpo (desarrollo, bajada, título) de las notas, los nombres de medios de comunicación van en cursiva (*InfoGremiales*, *Página/12*, *Pilar a Diario*, *Ámbito Financiero*, etc.). No van en cursiva: sindicatos, empresas, organismos, leyes, decretos, fallos, nombres de personas, consultoras. En los campos `fuente`, `fuentes` y otros metadatos, no se aplica cursiva.
 
+P3.2. **Extranjerismos en cursiva.** Las palabras o expresiones en otro idioma que no estén castellanizadas van en cursiva (por ejemplo, *lockout*, *lock-in*, *per saltum*, *home office*, *compliance*, *outsourcing*; "salario mínimo vital y móvil" no va porque es castellano). Las que ya están incorporadas al castellano (por ejemplo, "líder", "fútbol", "chalet", "carné") van en redonda. Ante la duda, se consulta el Diccionario de la Real Academia Española (DLE): si la palabra está en el DLE como castellana, va en redonda; si no, en cursiva. Los nombres propios de empresas, organismos, leyes y personas no se rigen por esta regla (van en redonda, salvo P3.1 para medios).
+
 ## P4. Respuestas del asistente (consultas, no clipping)
 
 Cada respuesta sustantiva a una consulta cita la fuente y, si es posible, la página o sección del artículo. Esta regla es independiente de las notas del clipping, que siguen V1-V11, E1-E8 y P1-P3.
