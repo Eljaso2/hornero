@@ -271,7 +271,13 @@ V7.1. **Contracara: regla diferenciada según el tipo de pieza.**
 - **Notas `denuncia-comunicado`** (fuente de parte): la contracara **no es obligatoria**. La nota puede publicarse con una sola parte sindical u obrera. Se indica visiblemente "Fuente de parte: [gremio/organización]" y el tag `fuente-de-parte`. Si hay forma de incluir la voz del Gobierno o de la empresa, **se incluye**, pero se presenta como **la voz de la parte señalada / del contrincante**, no como fuente equilibrada ni como confirmación independiente.
 - **Corrupción sindical (E5)**: se mantiene la exigencia de contracara. Si no hay contracara posible, se descarta.
 
-V7.1.1. **Método de búsqueda de contracara.** Cuando se aclara "se buscó respuesta y no se halló", se indica **dónde se buscó** (fuentes consultadas) y **si se consultó directamente** a la parte señalada. Si no se pudo consultar directamente, se declara el motivo (limitación de acceso, falta de contacto, etc.). La fórmula "no se halló respuesta" sin método no cumple V7.1.
+V7.1.1. **Método de búsqueda de contracara.** Cuando se aclara que no hay contracara, se indica:
+- **dónde se buscó** (fuentes consultadas);
+- **si se consultó directamente** a la parte señalada (sí / no / no se pudo);
+- **si no se pudo consultar**, el motivo (limitación de acceso, falta de contacto, etc.);
+- **la fórmula es "no se halló respuesta pública"**, no "no se halló respuesta" a secas. "Respuesta pública" acota la afirmación a lo que se buscó en fuentes accesibles y evita sugerir una búsqueda exhaustiva que no se hizo.
+
+La fórmula "no se halló respuesta" sin método ni la precisión "pública" no cumple V7.1.
 
 V7.2. En acusaciones a personas o empresas con nombre y apellido se distingue **denuncia / imputación / procesamiento / condena** y se usa atribución clara o condicional para lo no comprobado.
 
