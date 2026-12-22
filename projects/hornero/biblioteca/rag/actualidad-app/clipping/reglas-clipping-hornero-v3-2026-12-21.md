@@ -267,9 +267,9 @@ Una ley puede haber sido sancionada y no estar promulgada; puede estar publicada
 ## V7. Contracara y acusaciones
 
 V7.1. **Contracara: regla diferenciada según el tipo de pieza.**
-- **Notas `informativa` y `analisis`**: se busca la contracara de la parte señalada. Si no se halla, se aclara "se buscó respuesta y no se halló" / "no respondió a la consulta".
+- **Notas `informativa` y `analisis`**: se busca la contracara de la parte señalada. Si no se halla, se aclara con V7.1.1.
 - **Notas `denuncia-comunicado`** (fuente de parte): la contracara **no es obligatoria**. La nota puede publicarse con una sola parte sindical u obrera. Se indica visiblemente "Fuente de parte: [gremio/organización]" y el tag `fuente-de-parte`. Si hay forma de incluir la voz del Gobierno o de la empresa, **se incluye**, pero se presenta como **la voz de la parte señalada / del contrincante**, no como fuente equilibrada ni como confirmación independiente.
-- **Corrupción sindical (E5)**: se mantiene la exigencia de contracara. Si no hay contracara posible, se descarta.
+- **Corrupción sindical (E5)**: se mantiene la exigencia de contracara (V7.1 prevalece sobre E5). Si no hay contracara posible, se descarta.
 
 V7.1.1. **Método de búsqueda de contracara.** Cuando se aclara que no hay contracara, se indica:
 - **dónde se buscó** (fuentes consultadas);
@@ -411,6 +411,23 @@ Una pieza de navegación que cubre todo el período del dossier (índice, sumari
 ## E10. Dossier retrospectivo (pieza especial)
 
 Una pieza que cubre un período largo (más de una ventana bisemanal) se trata como `tipo_pieza: dossier-retrospectivo`. No se le aplican V2.4/V2.5. V6.2 (medidas de fuerza) se aplica con "estado al cierre del período [fecha]". V6.6/V6.7 (jerarquía y alcance judicial) se aplican con más rigor. V7.1 (contracara) se aplica según V7.1 nueva (diferenciada por tipo de pieza). V4.5 (números) se aplica. E7 (extensión) se flexibiliza: las notas pueden superar 400 palabras si se justifica (más hechos, más fuentes), y la justificación va en la nota editorial.
+
+## E11. Agrupación temática de noticias conexas
+
+Cuando en una ventana hay varias noticias que no son el mismo hecho (V5.2 no permite fusionarlas) pero comparten un eje temático (misma empresa, mismo sector, mismo conflicto, misma medida, mismo período), se pueden agrupar en una sola nota temática si se cumplen:
+
+1. Cada hecho se presenta por separado, con su fuente, su atribución y su capa; no se presentan como un solo hecho ni se infiere relación causal (V4.6).
+2. Cada hecho tiene su párrafo o sección.
+3. Título y bajada reflejan el eje temático, no uno solo de los hechos.
+4. No se usa para saltar la ventana (V9.1).
+5. No se usa para saltar V8.5.
+6. Extensión: puede superar 400 palabras si se justifica en `agrupacion.justificacion_extension`.
+7. Tipo de pieza: el de la fuente principal.
+8. Tags: los de cada hecho + `eje-<tema>`.
+
+**Cuándo conviene:** varias noticias del mismo conflicto en distintos momentos, del mismo sector o empresa, o que comparten eje y por separado quedarían muy cortas.
+
+**Cuándo NO conviene:** hechos de sectores distintos sin eje real; cuando uno es mucho más relevante (nota separada + breves); cuando obliga a inferir relaciones causales (V4.6); cuando se usa para saltar ventana o cobertura.
 
 ---
 

@@ -33,9 +33,10 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] No se usa información posterior para corregir retrospectivamente el estado de conocimiento de la nota (V2.5).
 - [ ] Versiones de parte presentadas como hechos: listadas por el auditor para decisión del editor (no bloquean la aprobación) (V5.3).
 
-### Piezas especiales (E9, E10)
+### Piezas especiales (E9, E10, E11)
 - [ ] Si es índice/sumario: `tipo_pieza: indice`, nota editorial de navegación ("Este índice cubre el período..."), no se le aplican V2.4/V2.5 (E9).
 - [ ] Si es dossier retrospectivo: `tipo_pieza: dossier-retrospectivo`, estado al cierre del período, extensión justificada en nota editorial si supera 400 palabras (E10).
+- [ ] Si la nota agrupa varios hechos conexos (E11): cada hecho tiene su párrafo, su fuente y su atribución; no se presentan como un solo hecho; no hay inferencia causal entre ellos; extensión justificada en `agrupacion.justificacion_extension`.
 
 ### Medidas de fuerza (si aplica) (V6.2, V6.3, V6.4)
 - [ ] **Estado de la medida** declarado por separado: anunciada / ratificada / suspendida / levantada / iniciada / realizada (V6.2, dimensión A).
@@ -54,7 +55,8 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Si la nota trata sobre una norma: se distingue sanción, promulgación (total o parcial; veto total o parcial), publicación en Boletín Oficial, entrada en vigencia y reglamentación, según corresponda; no se usan como sinónimos (V6.8).
 
 ### Acusaciones y riesgo legal (V7)
-- [ ] Contracara según tipo de pieza (V7.1): `informativa`/`analisis` → contracara obligatoria o "se buscó respuesta y no se halló"; `denuncia-comunicado` → contracara no obligatoria, se indica "Fuente de parte: [gremio]" + tag `fuente-de-parte`; si hay contracara (Gobierno/empresa), se incluye como voz de la parte señalada / del contrincante, no como equilibrio.
+- [ ] Contracara según tipo de pieza (V7.1): `informativa`/`analisis` → contracara obligatoria o se aclara con V7.1.1; `denuncia-comunicado` → contracara no obligatoria, se indica "Fuente de parte: [gremio]" + tag `fuente-de-parte`; si hay contracara (Gobierno/empresa), se incluye como voz de la parte señalada / del contrincante, no como equilibrio.
+- [ ] En notas `denuncia-comunicado`: se indica "Fuente de parte: [gremio/organización]" y tag `fuente-de-parte`; si hay contracara, se marca como voz del contrincante, no como equilibrio.
 - [ ] Si no hay contracara: se indica dónde se buscó (fuentes consultadas), si se consultó directamente a la parte señalada, motivo si no se pudo consultar; la fórmula es "no se halló respuesta pública", no "no se halló respuesta" (V7.1.1).
 - [ ] Si no hay contracara posible en nota de corrupción sindical, se descartó (V7.1 prevalece sobre E5).
 - [ ] Distinguido denuncia / imputación / procesamiento / condena (V7.2).
@@ -95,6 +97,7 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Todas las notas con auditoría y checklist completados (P1.2).
 - [ ] Si una nota publicada cambió de estado, se publicó nota nueva y se agregó aviso "Actualización [fecha]: ver nota X" en la original (V9.4).
 - [ ] Aprobación del usuario registrada; si no aprobó dentro de la ventana, no se publicó y se registró el estado (P1.3).
+- [ ] Si hay notas agrupadas: se registra el eje temático y los hechos que agrupa (E11).
 
 ## Parte C. Plantilla de nota con trazabilidad
 
@@ -166,6 +169,11 @@ contracara:
   donde_se_busco: ""        # fuentes consultadas
   consulta_directa: true | false | no-se-pudo
   motivo_si_no_se_pudo: ""
+  es_respuesta_publica: true | false
+agrupacion:                    # si la nota agrupa varios hechos conexos (E11)
+  eje_tematico: ""
+  hechos: []
+  justificacion_extension: ""
 desarrollo: |
   ...
 nota_editorial: ""         # opcional, sin datos nuevos
