@@ -192,6 +192,16 @@
         "es_imagen_principal": true,
         "ilustrativa": true,
         "riesgo_trabajadores_identificables": "imagen ilustrativa: marcha federal anterior, no del evento específico"
+      },
+      "agrupacion": {
+        "eje_tematico": "Conflicto universitario: rechazo salarial, paro y cautelar",
+        "hechos": [
+          "Paritaria 18/9: Gobierno ofrece 3%, Frente Sindical rechaza",
+          "FEDUN convoca paro 22/9 + 20 días de acciones",
+          "Cautelar Ley 27.795 vigente; juez Cormick rechaza levantamiento",
+          "CONADU Histórica: 3% lejos del 31,2% adeudado; paritaria para ganar tiempo"
+        ],
+        "justificacion_extension": "4 hechos conexos del mismo eje (conflicto universitario) que por separado quedarían muy cortos"
       }
     },
     {
