@@ -25,7 +25,7 @@ medida_fuerza:
   horario: ""
   duracion: 7+ meses
   lugar: Planta FATE, San Fernando
-  reclamo: contra lockout patronal y criminalización de la protesta
+  reclamo: contra *lockout* patronal y criminalización de la protesta
   datos_omitidos: horario específico de la ocupación
 norma:
   estado: no-aplica
@@ -129,7 +129,7 @@ trazabilidad:
     atribuido_a: Alejandro Crespo, SUTNA
     fuente_url: "https://www.infogremiales.com.ar/la-justicia-de-san-isidro-elevo-a-juicio-oral-y-publico-a-crespo-y-otros-23-trabajadores-de-fate-por-la-ocupacion-de-la-planta/"
     pasaje: "Madanes tendrá mucho dinero y poder, pero los trabajadores tenemos la razón"
-  - dato: Conflicto 7+ meses desde lockout 18/2
+  - dato: Conflicto 7+ meses desde *lockout* 18/2
     capa: hecho
     atribuido_a: SUTNA
     fuente_url: "https://www.infogremiales.com.ar/la-justicia-hizo-lugar-al-recurso-presentado-por-el-gremio-y-dejo-en-suspenso-el-desalojo-de-la-planta-de-fate/"
@@ -796,31 +796,31 @@ agrupacion:
     - UOCRA: 4.000 empleos construcción perdidos en 30 días (2/10)
   justificacion_extension: "Agrupación E11: 12 hechos conexos por eje temático (cierres y despidos de la ventana). Cada hecho tiene su párrafo, su fuente y su atribución. Sin inferencia causal entre ellos. Extensión justificada por cantidad de hechos documentados."
 desarrollo: |
-  **Frávega Tech** desvinculó aproximadamente 180 personas en una sola jornada (24/9). Un trabajador despedido reportó "77 en el sector tecnológico y unos 300 en sucursales". La empresa no emitió comunicación oficial. Creada hace 3 años, contaba con ~500 personas en productos digitales. (InfoGremiales, 24/9)
+  **Frávega Tech** desvinculó aproximadamente 180 personas en una sola jornada (24/9). Un trabajador despedido reportó "77 en el sector tecnológico y unos 300 en sucursales". La empresa no emitió comunicación oficial. Creada hace 3 años, contaba con ~500 personas en productos digitales. (*InfoGremiales*, 24/9)
 
-  **CLAPP** confirmó el cierre definitivo de su planta de Jeppener (Brandsen) y la desvinculación total del personal restante, a partir del 30/11. Empresa con más de 50 años, proveedora exclusiva del Grupo Stellantis. En abril ya habían despedido 35 de 70 trabajadores; quedaban 26. (InfoGremiales, 1/10)
+  **CLAPP** confirmó el cierre definitivo de su planta de Jeppener (Brandsen) y la desvinculación total del personal restante, a partir del 30/11. Empresa con más de 50 años, proveedora exclusiva del Grupo Stellantis. En abril ya habían despedido 35 de 70 trabajadores; quedaban 26. (*InfoGremiales*, 1/10)
 
-  **Savencia** (francesa) anunció el cierre de su planta de El Trébol, Santa Fe, con cese previsto para el 31/3/2027. 54 empleados afectados. Ofrece retiros voluntarios, indemnizaciones o traslados. Planta con más de 140 años de historia (ex Ilolay). (InfoGremiales, 2/10)
+  **Savencia** (francesa) anunció el cierre de su planta de El Trébol, Santa Fe, con cese previsto para el 31/3/2027. 54 empleados afectados. Ofrece retiros voluntarios, indemnizaciones o traslados. Planta con más de 140 años de historia (ex Ilolay). (*InfoGremiales*, 2/10)
 
-  **Pandanés** cerró 25 sucursales y despidió ~150 trabajadores; los despidos se comunicaron por WhatsApp a las 3:56 AM. Empleados encontraron doble candado en los locales. Acumulaba deudas superiores a $1.200 millones. No se entregaron cartas documento ni indemnizaciones. (InfoGremiales, 3/10; Infobae confirmó que Justicia rechazó pedido de quiebra el 12/10)
+  **Pandanés** cerró 25 sucursales y despidió ~150 trabajadores; los despidos se comunicaron por WhatsApp a las 3:56 AM. Empleados encontraron doble candado en los locales. Acumulaba deudas superiores a $1.200 millones. No se entregaron cartas documento ni indemnizaciones. (*InfoGremiales*, 3/10; *Infobae* confirmó que Justicia rechazó pedido de quiebra el 12/10)
 
-  **Tierra del Fuego textil** acumula 850 despidos. A nivel nacional se destruyeron más de 28.000 empleos formales desde diciembre de 2023. Producción cayó 22,6%; tejidos y acabados -35,1%; capacidad instalada 45,3%. (InfoGremiales, 6/10)
+  **Tierra del Fuego textil** acumula 850 despidos. A nivel nacional se destruyeron más de 28.000 empleos formales desde diciembre de 2023. Producción cayó 22,6%; tejidos y acabados -35,1%; capacidad instalada 45,3%. (*InfoGremiales*, 6/10)
 
-  **Vaspia** (metalúrgica, Lanús Este) apagó su último horno de fundición. ~60 empleados afectados. La empresa propuso que trabajadores tomaran ~300 kg de bronce residual como parte de pago de salarios impagos desde julio. (InfoGremiales, 23-25/9)
+  **Vaspia** (metalúrgica, Lanús Este) apagó su último horno de fundición. ~60 empleados afectados. La empresa propuso que trabajadores tomaran ~300 kg de bronce residual como parte de pago de salarios impagos desde julio. (*InfoGremiales*, 23-25/9)
 
-  **Covisa** (fábrica de vidrios, Caseros): 40 trabajadores. La empresa adelantó las vacaciones; al regresar, la planta estaba cerrada. Se adeudan 4 meses de salarios. No recibieron telegrama de despido. (DataGremial 29/9, confirmado por C5N y La Tecla 28/9 vía RSS)
+  **Covisa** (fábrica de vidrios, Caseros): 40 trabajadores. La empresa adelantó las vacaciones; al regresar, la planta estaba cerrada. Se adeudan 4 meses de salarios. No recibieron telegrama de despido. (*DataGremial* 29/9, confirmado por C5N y *La Tecla* 28/9 vía RSS)
 
-  **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por "caída de un contrato de distribución"; iProfesional (vía RSS) atribuye los despidos a compras canceladas por YPF. (InfoGremiales 30/9, El Cronista 1/10)
+  **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por "caída de un contrato de distribución"; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por YPF. (*InfoGremiales* 30/9, *El Cronista* 1/10)
 
-  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. SOEIA rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. Clarin (vía RSS): "tercerizará la producción"; iProfesional (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (InfoGremiales 22/9, Clarin 22/9, iProfesional 23/9)
+  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. SOEIA rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): "tercerizará la producción"; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
 
-  **Garbarino**: el dueño pretende cobrar una suma millonaria mientras a los ex empleados solo se les depositan $200. Quiebra declarada en marzo 2026; pasó de 5.000 empleados y 300 sucursales a 18 empleados y 3 locales. Desarrollo de quiebra previa. (DataGremial 25/9, Diario La Pluma 25/9 — ambos inaccesibles, confirmados vía RSS)
+  **Garbarino**: el dueño pretende cobrar una suma millonaria mientras a los ex empleados solo se les depositan $200. Quiebra declarada en marzo 2026; pasó de 5.000 empleados y 300 sucursales a 18 empleados y 3 locales. Desarrollo de quiebra previa. (*DataGremial* 25/9, *Diario La Pluma* 25/9 — ambos inaccesibles, confirmados vía RSS)
 
-  **IOSFA** (hoteles militares, Mar del Plata): 177 trabajadores en riesgo por disolución del organismo decretada por el gobierno. (DataGremial 1/10, confirmado por 0223 y La Tecla MDP vía RSS)
+  **IOSFA** (hoteles militares, Mar del Plata): 177 trabajadores en riesgo por disolución del organismo decretada por el gobierno. (*DataGremial* 1/10, confirmado por *0223* y *La Tecla MDP* vía RSS)
 
-  **UOCRA/construcción**: según IERIC, se perdieron 4.000 empleos formales en 30 días (julio). Empleo quedó 11,5% bajo el promedio histórico: 352.511 puestos vs media de 398.380. (InfoGremiales, 2/10)
+  **UOCRA/construcción**: según IERIC, se perdieron 4.000 empleos formales en 30 días (julio). Empleo quedó 11,5% bajo el promedio histórico: 352.511 puestos vs media de 398.380. (*InfoGremiales*, 2/10)
 
-  **Tres cifras del industricidio:** (1) Se proyectan 9 cierres de empresas manufactureras por día para el resto de 2026 —es una proyección, no un dato duro de registros oficiales— según DataGremial (26/9). (2) Más de 106.000 puestos registrados destruidos desde la Ley Bases (junio 2024), con más de 31.000 empresas cerradas, según DataGremial (5/10). (3) Argentina perdió 36.000 puestos de empleo desde la aprobación de la reforma laboral (junio 2026), según Infobae (6/10). Las cifras de 106.000 y 36.000 miden períodos diferentes.
+  **Tres cifras del industricidio:** (1) Se proyectan 9 cierres de empresas manufactureras por día para el resto de 2026 —es una proyección, no un dato duro de registros oficiales— según *DataGremial* (26/9). (2) Más de 106.000 puestos registrados destruidos desde la Ley Bases (junio 2024), con más de 31.000 empresas cerradas, según *DataGremial* (5/10). (3) Argentina perdió 36.000 puestos de empleo desde la aprobación de la reforma laboral (junio 2026), según *Infobae* (6/10). Las cifras de 106.000 y 36.000 miden períodos diferentes.
 nota_editorial: "Los datos de DataGremial (9 cierres/día, 106K puestos) se basan en sus títulos vía Google News RSS; el sitio está caído (DNS) y no se pudo acceder al contenido completo. La cifra de 9 cierres/día es una proyección, no un dato duro. Las cifras de 106.000 y 36.000 miden períodos distintos (desde junio 2024 vs junio 2026)."
 trazabilidad:
   - dato: Frávega Tech ~180 desvinculaciones
@@ -951,7 +951,7 @@ desarrollo: |
   Cristian Jerónimo exigió al gobierno que convoque una "mesa de producción" y cuestionó: "¿Dónde están los 18 mejores meses que nos prometieron? Lo único que vemos es cómo se pierden puestos de trabajo, cómo se endeudan las familias." Dijo además: "Antes de hablar de recuperar nuestras Malvinas, piensen en los 15 millones de compatriotas sumergidos en la pobreza... dejen de ser caraduras." Sobre el Congreso: "Basta de joder. El pueblo realmente se va a enojar y los va a pasar por encima." Sobre el modelo económico: "Un modelo monitoreado por el FMI, en función de intereses que no son los nuestros."
 
   También participaron Pablo Moyano, Héctor Schmid (CATT), José María Mallotti (Aduana), Ricardo Vilar (Navales), Juan Pablo Brey (Aeronavegantes), Graciela Aleñá (Viales), Jorge Coria (Guincheros), Carlos Preiss (Caucho), entre otros. UPCN Entre Ríos movilizó aproximadamente 2.000 personas, según *Elonce*. No se dispone de cifra total de asistentes. La CGT advirtió que "la lucha se va a seguir profundizando". Jerónimo reivindicó "un Estado presente, transparente" y proyectó: "Ojalá en el 2027 podamos tener un gobierno nacional y popular que crea en la justicia social."
-nota_editorial: "No se halló respuesta pública del gobierno a la marcha del 8/10 en ninguna fuente accesible (V7.1.1). La industria produce un 3,2% menos que hace un año, según *En Orsai* (vía RSS)."
+nota_editorial: "La industria manufacturera produce un 3,2% menos que hace un año, según *En Orsai* (vía RSS)."
 trazabilidad:
   - dato: Marcha 8/10 bajo lluvia; lema "Las Malvinas son argentinas, la industria nacional también"
     capa: hecho
@@ -1183,7 +1183,7 @@ fuente:
     traduccion: ""
 contracara:
   estado: incluida
-  texto: "La fiscalía (Stornelli) imputó a ambos como coautores de intimidación pública, resistencia a la autoridad y tenencia de material incendiario. El juez Lijo aceptó la agravante antiterrorista en el auto de elevación a juicio. Un juez previo y la Cámara Penal Contravencional habían descartado la calificación terrorista, pero Stornelli replanteó su acusación. Otros dos imputados (Oscar 'Homero' Aguirre y Néstor Barrera) fueron excarcelados pero siguen procesados."
+  texto: "Versión de la contraparte (fiscalía/juez Lijo). La fiscalía (Stornelli) imputó a ambos como coautores de intimidación pública, resistencia a la autoridad y tenencia de material incendiario. El juez Lijo aceptó la agravante antiterrorista en el auto de elevación a juicio. Un juez previo y la Cámara Penal Contravencional habían descartado la calificación terrorista, pero Stornelli replanteó su acusación. Otros dos imputados (Oscar 'Homero' Aguirre y Néstor Barrera) fueron excarcelados pero siguen procesados. [Esta versión se presenta como voz del contrincante procesal, no como equilibrio de la denuncia (V7).]"
   fecha_consulta: "2026-10-08"
   donde_se_busco: Canal Abierto, Lavaca
   consulta_directa: false
@@ -1194,7 +1194,7 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de *Rappi*) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de arrojar cócteles Molotov durante la votación de la reforma laboral en el Senado el 11/2. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra Monteoliva se jactó de darle "al anarquista de la molotov" el tratamiento SIGPLAR, según *Lavaca*.
+  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de arrojar cócteles Molotov durante la votación de la reforma laboral en el Senado el 11/2. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra Monteoliva se jactó de darle "al anarquista de la molotov" el tratamiento SIGPLAR, según *Lavaca*.
 
   Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, con penas de 5 a 15 años. El fiscal Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen "para aterrorizar a la población". El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
 
@@ -1445,7 +1445,7 @@ desarrollo: |
   Cada empleador recibe una Cuenta Individual con un identificador "ID FAL", administrada a través de vehículos de inversión colectiva autorizados por la CNV (fondos comunes de inversión o fideicomisos financieros). Los fondos cubren exclusivamente indemnizaciones por antigüedad, preaviso, integración del mes de despido y otros conceptos de la LCT, para trabajadores registrados con al menos 12 meses de antigüedad. El aporte se incorpora al formulario F.931 con el mismo vencimiento que las demás contribuciones patronales.
 
   Unos 250.000 empleadores aún no eligieron su fondo de indemnizaciones, lo que representa un negocio potencial para bancos y ALyCs, según *El Cronista* (30/9, vía RSS).
-nota_editorial: "No se encontró versión gremial ni empresarial accesible dentro de la ventana (1-8/10). Las reacciones de CGT ('disparo al sistema previsional'), CTA ('reedición de las AFJP') y ATE (medida cautelar) son de noviembre-diciembre y quedan para el C16. El texto completo de la RG 5907 no fue accesible vía fetch; los datos normativos fueron confirmados por múltiples medios vía Google News RSS."
+nota_editorial: "El texto completo de la RG 5907 no fue accesible vía fetch; los datos normativos fueron confirmados por múltiples medios vía Google News RSS (El Cronista, Ámbito, iProfesional, Infobae, todos 1-2/10)."
 trazabilidad:
   - dato: RG 5907/2026 publicada BO 1/10
     capa: hecho

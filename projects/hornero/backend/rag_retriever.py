@@ -674,6 +674,26 @@ def retrieve_for_query(query: str, formato: str, grade: str = "A",
 
     # Return top N after filtering (historiador gets 6 for richer research context, reduced from 8 to cut prompt size)
     result_limit = 6 if formato == 'historia' else 5
+
+    # Prioritize primary sources (ley, decreto, CCT) over secondary (opinion, prensa)
+    # This ensures legal queries get law text first, not commentary
+    def _source_priority(chunk):
+        tipo = chunk.get("tipo", "")
+        category = chunk.get("category", "")
+        if tipo in ("ley", "decreto", "cct"):
+            return 0  # Primary source — highest priority
+        if tipo in ("articulo", "documento"):
+            return 1  # Analysis/academic — secondary
+        if tipo in ("opinion", "prensa", "audiovisual"):
+            return 2  # Opinion/press — lowest priority
+        if not tipo or not category:
+            return 3  # Chunks without tipo/category (dossier etc) — lowest
+        return 1  # Default
+
+    filtered.sort(key=lambda c: (c.get("_score", 0), _source_priority(c)), reverse=True)
+    # Re-sort: within same score, primary sources come first
+    filtered.sort(key=lambda c: (-c.get("_score", 0), _source_priority(c)))
+
     return filtered[:result_limit]
 
 

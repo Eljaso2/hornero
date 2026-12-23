@@ -1029,6 +1029,8 @@ def get_chunks_text(chunk_ids: list, max_chars_per_chunk: int = 6000) -> str:
         return ""
 
     lines = ["=== FUENTES RELEVANTES ===", ""]
+    lines.append("Cada fuente indica si es TEXTO LEGAL (primaria) o ANÁLISIS/PRENSA (secundaria). Ante consultas sobre normas, citá primero las fuentes primarias y reproducí fielmente su texto. Las secundarias sirven como complemento, no como fundamento.")
+    lines.append("")
 
     # Category → citation icon map (shown in chunk header so AI knows how to cite)
     CATEGORY_ICONS = {
@@ -1036,18 +1038,36 @@ def get_chunks_text(chunk_ids: list, max_chars_per_chunk: int = 6000) -> str:
         'fuentes': '📄',
         'actualidad': '📰',
     }
+    # Tipo → source type label (so AI distinguishes primary vs secondary sources)
+    TIPO_LABELS = {
+        'ley': 'TEXTO LEGAL (fuente primaria)',
+        'decreto': 'TEXTO LEGAL (fuente primaria)',
+        'cct': 'CONVENIO COLECTIVO (fuente primaria)',
+        'articulo': 'ANÁLISIS ACADÉMICO (fuente secundaria)',
+        'documento': 'DOCUMENTO (fuente secundaria)',
+        'opinion': 'OPINIÓN (fuente secundaria)',
+        'prensa': 'PRENSA (fuente secundaria)',
+        'audiovisual': 'AUDIOVISUAL (fuente secundaria)',
+        'entrevista': 'ENTREVISTA (fuente secundaria)',
+        'organizacion': 'DOCUMENTO GREMIAL (fuente secundaria)',
+        'efemeride': 'EFEMÉRIDE (fuente secundaria)',
+    }
 
     for chunk in chunks:
         cat = chunk.get('category', 'fuentes')
+        tipo = chunk.get('tipo', '')
         icon = CATEGORY_ICONS.get(cat, '📄')
+        tipo_label = TIPO_LABELS.get(tipo, '')
         book = chunk.get('book_ref', '')
         chapter = chunk.get('chapter', '')
         # Show book_ref so the AI can distinguish between sources
         # (e.g., "Revuelta obrera y masacre" 2013 vs "El encanto del tanino" 2023)
+        header = f"[{icon} FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}] ({cat})"
+        if tipo_label:
+            header += f" — {tipo_label}"
         if book:
-            lines.append(f"[{icon} FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}] ({cat}) Libro: {book}")
-        else:
-            lines.append(f"[{icon} FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}] ({cat})")
+            header += f" Libro: {book}"
+        lines.append(header)
 
         # Truncate chunk text to max_chars_per_chunk to prevent prompt bloat
         text = chunk.get("text","").strip()
