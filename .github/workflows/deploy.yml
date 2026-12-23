@@ -25,10 +25,15 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Build
+        run: |
+          # Copy app to a staging directory so we can upload it as the Pages site
+          mkdir -p _site
+          cp -r projects/hornero/app/* _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: 'projects/hornero/app'
+          path: '_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
