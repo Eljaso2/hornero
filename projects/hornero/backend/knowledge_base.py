@@ -928,12 +928,14 @@ def get_system_prompt_rag(formato: str, chunk_ids: list = None, clipping_items: 
         from rag_retriever import clipping_search  # avoid circular import
         clip_lines = [
             "=== NOTICIAS RELEVANTES A TU CONSULTA (del Clipping Hornero) ===",
-            "Estas noticias del clipping están directamente relacionadas con lo que el trabajador pregunta. USALAS primero — citá siempre la fuente y fecha:",
+            "Estas noticias del clipping están directamente relacionadas con lo que el trabajador pregunta. USALAS primero — citá siempre la fuente y fecha. Reproducí los datos del clipping fielmente; no los reconstruyas de memoria ni los mezcles con otros conocimientos.",
+            "REGLA V6.1 (hechos vs. versiones): distinguí siempre hechos de versiones/opiniones. Si algo es la versión de un actor (CGT, gobierno, empresarios), decilo explícitamente ('Según la CGT...' / 'El gobierno sostiene que...'). No presentes versiones como hechos.",
             ""
         ]
         for item in relevant_clipping:
             titulo = item.get("titulo", "").strip()
             bajada = item.get("bajada", "").strip()
+            desarrollo = item.get("desarrollo", "").strip()
             fuente = item.get("fuente", "").strip()
             fecha = item.get("fecha", "").strip()
             tags = ", ".join(item.get("tags", [])[:5])
@@ -941,9 +943,13 @@ def get_system_prompt_rag(formato: str, chunk_ids: list = None, clipping_items: 
             fuente_url = item.get("fuente_url", "").strip()
             entry = f"[NOTICIA: {titulo}"
             if bajada:
-                short_bajada = bajada[:150] + "..." if len(bajada) > 150 else bajada
+                short_bajada = bajada[:200] + "..." if len(bajada) > 200 else bajada
                 entry += f" — {short_bajada}"
             entry += f". Fuente: {fuente}, Fecha: {fecha}]"
+            # Include desarrollo excerpt so LLM can cite faithfully instead of reconstructing
+            if desarrollo:
+                short_desarrollo = desarrollo[:1000] + "..." if len(desarrollo) > 1000 else desarrollo
+                entry += f"\nTexto: {short_desarrollo}"
             if tags:
                 entry += f" Tags: {tags}"
             if foto:

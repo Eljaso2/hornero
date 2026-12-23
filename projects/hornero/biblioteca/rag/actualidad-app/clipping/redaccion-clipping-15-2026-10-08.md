@@ -1198,7 +1198,7 @@ desarrollo: |
 
   Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, con penas de 5 a 15 años. El fiscal Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen "para aterrorizar a la población". El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
 
-  La propia ley antiterrorista establece que la agravante no debe aplicarse cuando los hechos ocurren "en ocasión del ejercicio de derechos humanos y/o sociales". CORREPI y la Gremial de Abogados sostienen que "es inconcebible que enfrenten una amenaza de pena de 10 a 30 años por haber participado de una movilización masiva". La Coordinadora por la Libertad de los Presos Políticos calificó la prisión preventiva como "mecanismo de castigo anticipado" y "decisión política del Ministerio de Seguridad".
+  La propia ley antiterrorista establece que la agravante no debe aplicarse cuando los hechos ocurren "en ocasión del ejercicio de derechos humanos y/o sociales". CORREPI y la Gremial de Abogados sostienen que "es inconcebible que enfrenten una amenaza de pena de 10 a 30 años por haber participado de una movilización masiva". La Coordinadora por la Libertad de los Presos Políticos calificó la prisión preventiva como "mecanismo de castigo anticipado" y "decisión política del Ministerio de Seguridad". No se pudo verificar en las fuentes accesibles de octubre el método utilizado para identificar a Eneas Gallo; según la cobertura anterior (Canal Abierto, abril 2026), habría sido mediante ciberpatrullaje en redes sociales.
 
   Eva del Rosario, pareja de Milton: "Dudo mucho que un terrorista se levante todos los días a las cinco de la mañana para ir a trabajar." Vanessa Polini, pareja de Eneas: "¿Desde cuándo gritar en la calle es pecado?" Milton, en un audio desde prisión: "Soy un pluriempleado precarizado más."
 
@@ -1312,9 +1312,9 @@ fuente:
     traduccion: ""
 contracara:
   estado: incluida
-  texto: "Sturzenegger (discurso propio): 'Si hago el convenio por empresa no le tengo que pagar nada a nadie, no hay cosas sindicales, nada.' 'Pueden armar el régimen laboral que ustedes quieran.' 'No digo que sea sencillo, es complejo, pero esa puerta quedó abierta.' CGT: el convenio por empresa vacía la negociación colectiva, fragmenta el poder de negociación, debilita el financiamiento gremial y permite imponer condiciones por debajo de conquistas históricas por asimetría de poder."
+  texto: "Sturzenegger (discurso propio): 'Si hago el convenio por empresa no le tengo que pagar nada a nadie, no hay cosas sindicales, nada.' 'Pueden armar el régimen laboral que ustedes quieran.' 'No digo que sea sencillo, es complejo, pero esa puerta quedó abierta.' CGT: el convenio por empresa vacía la negociación colectiva, fragmenta el poder de negociación, debilita el financiamiento gremial y permite imponer condiciones por debajo de conquistas históricas por asimetría de poder. No se halló declaración gremial nominal en fuentes accesibles dentro de la ventana; DataGremial (30/9, inaccesible) cita a los gremios calificando los convenios como 'propaganda política'. No se encontró ejemplo concreto de convenio por empresa firmado al 28/9."
   fecha_consulta: "2026-10-08"
-  donde_se_busco: InfoGremiales (citas directas del discurso + posición CGT)
+  donde_se_busco: InfoGremiales (citas directas del discurso + posición CGT), DataGremial (30/9, título vía RSS)
   consulta_directa: false
   motivo_si_no_se_pudo: ""
   es_respuesta_publica: true
@@ -1328,7 +1328,7 @@ desarrollo: |
   La CGT rechazó la iniciativa y sostuvo que el convenio por empresa es un mecanismo para vaciar de contenido la negociación colectiva, fragmentar el poder de negociación de los trabajadores y debilitar el financiamiento gremial —cuotas solidarias y contribuciones patronales—. Según la central, la asimetría de poder entre un empleador individual y un trabajador permite imponer condiciones por debajo de las conquistas históricas.
 
   En un discurso anterior en Madrid (3/11/2025), ante la CEOE y la embajada argentina, Sturzenegger había sido explícito: "Cuando el convenio por empresa prevalece sobre el convenio sindical nacional, se desarticula toda la estructura gremial." "El orden de prelación cambia el poder."
-nota_editorial: "No se encontró ejemplo concreto de convenio por empresa firmado al 28/9. DataGremial (inaccesible) publicó el 30/9: 'Para los gremios, los convenios por empresa que promueve Sturzenegger son propaganda política'. No se dispone de declaraciones nominales de gremios accesibles dentro de la ventana."
+nota_editorial: "El discurso de Sturzenegger en Madrid (3/11/2025) es anterior a la ventana pero se incluye como contexto directamente vinculante: en él explicitó el objetivo de desarticular la estructura gremial, lo que ilumina el significado de sus palabras en Córdoba."
 trazabilidad:
   - dato: Discurso Bolsa Comercio Córdoba 26/9
     capa: hecho
