@@ -160,7 +160,19 @@ async def startup_event():
 import re as _re
 _CORS_ORIGIN_REGEX = r"https://eljaso2\.github\.io|http://localhost(:\d+)?|https://[a-z0-9-]+\.vscode-cdn\.net|vscode-webview://.*|null"
 
-# PNA middleware must be added FIRST (outermost) so it runs before CORSMiddleware
+# CRITICAL: middleware order in FastAPI is INSIDE-OUT — the LAST middleware added
+# becomes the OUTERMOST layer (first to process requests).
+# So we add CORS first, then PNA — PNA becomes outermost and can intercept
+# PNA preflights before CORS returns 400.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origin_regex=_CORS_ORIGIN_REGEX,
+    allow_credentials=False,
+    allow_methods=["POST", "GET", "DELETE", "OPTIONS"],
+    allow_headers=["*"],
+)
+
+# PNA middleware added AFTER CORS → becomes outermost → runs FIRST on requests
 @app.middleware("http")
 async def private_network_access_middleware(request: Request, call_next):
     # Handle PNA preflight BEFORE CORS middleware can reject it with 400
@@ -182,14 +194,6 @@ async def private_network_access_middleware(request: Request, call_next):
                 },
             )
     return await call_next(request)
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origin_regex=_CORS_ORIGIN_REGEX,
-    allow_credentials=False,
-    allow_methods=["POST", "GET", "DELETE", "OPTIONS"],
-    allow_headers=["*"],
-)
 
 # ===== Auth router =====
 app.include_router(auth_router, prefix="/api/auth", tags=["auth"])
