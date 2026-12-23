@@ -100,9 +100,18 @@ app = FastAPI(
 async def global_exception_handler(request: Request, exc: Exception):
     logger.error(f"Unhandled exception: {type(exc).__name__}: {str(exc)}", exc_info=True)
     from fastapi.responses import JSONResponse
+    origin = request.headers.get("origin", "")
+    headers = {}
+    # Add CORS headers so the browser doesn't block the error response.
+    # Without this, a 500 error → no CORS headers → "NetworkError" in the browser,
+    # hiding the actual error message and making debugging impossible.
+    if origin and _re.fullmatch(_CORS_ORIGIN_REGEX, origin):
+        headers["Access-Control-Allow-Origin"] = origin
+        headers["Vary"] = "Origin"
     return JSONResponse(
         status_code=500,
         content={"detail": f"Server error: {type(exc).__name__}: {str(exc)[:200]}"},
+        headers=headers,
     )
 
 @app.on_event("startup")
