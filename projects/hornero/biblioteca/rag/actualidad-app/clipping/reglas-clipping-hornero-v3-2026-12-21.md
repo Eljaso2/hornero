@@ -469,6 +469,18 @@ P3.1. **Cursiva en nombres de medios.** En el cuerpo (desarrollo, bajada, títul
 
 P3.2. **Extranjerismos en cursiva.** Las palabras o expresiones en otro idioma que no estén castellanizadas van en cursiva con `<em>` (por ejemplo, `<em>lockout</em>`, `<em>lock-in</em>`, `<em>per saltum</em>`, `<em>home office</em>`, `<em>compliance</em>`, `<em>outsourcing</em>`). Las que ya están incorporadas al castellano (por ejemplo, "líder", "fútbol", "chalet", "carné") van en redonda. Ante la duda, se consulta el Diccionario de la Real Academia Española (DLE): si la palabra está en el DLE como castellana, va en redonda; si no, en cursiva con `<em>`. Los nombres propios de empresas, organismos, leyes y personas no se rigen por esta regla (van en redonda, salvo P3.1 para medios).
 
+## V12. Acceso a fuentes y métodos de búsqueda
+
+V12.1. Al escanear fuentes, probar en este orden: (1) fetch directo; (2) RSS; (3) API de WordPress; (4) Google News RSS; (5) user-agent de navegador; (6) Wayback Machine; (7) redes sociales vía espejos (Nitter, Imginn) o búsqueda en Google; (8) sitios de sindicatos y cámaras; (9) buscadores alternativos (DuckDuckGo, Bing, Brave); (10) si ninguno funciona, registrar la limitación y seguir.
+
+V12.2. Si las fuentes del catálogo no alcanzan, se puede buscar en fuentes fuera del catálogo, verificando con V1 y declarando `fuera_de_catalogo: true`.
+
+V12.3. Redes sociales: se usan como fuente de parte (V1.6), con captura y verificación de cuenta oficial. Si no se puede acceder, se intenta con espejos; si no, se registra la limitación.
+
+V12.4. Si una fuente del catálogo no se puede acceder, se registra en la edición: fuente, método intentado, motivo, impacto.
+
+V12.5. El catálogo registra si cada fuente es accesible vía WebFetch, RSS, WordPress API o solo navegador. Las accesibles se priorizan.
+
 ## P4. Respuestas del asistente (consultas, no clipping)
 
-Cada respuesta sustantiva a una consulta cita la fuente y, si es posible, la página o sección del artículo. Esta regla es independiente de las notas del clipping, que siguen V1-V11, E1-E8 y P1-P3.
+Cada respuesta sustantiva a una consulta cita la fuente y, si es posible, la página o sección del artículo. Esta regla es independiente de las notas del clipping, que siguen V1-V12, E1-E8 y P1-P3.

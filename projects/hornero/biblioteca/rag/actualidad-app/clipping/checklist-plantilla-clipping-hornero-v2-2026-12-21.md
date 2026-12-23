@@ -97,6 +97,9 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Registro de descartes completado: noticia y motivo (duplicada, fuera de ventana, sin fuente verificable, relevancia insuficiente, sin contracara, fuera de prioridad) (E8).
 - [ ] Todas las notas con auditoría y checklist completados (P1.2).
 - [ ] Si una nota publicada cambió de estado, se publicó nota nueva y se agregó aviso "Actualización [fecha]: ver nota X" en la original (V9.4).
+- [ ] Si una fuente no se pudo acceder: se registró la limitación (V12.4).
+- [ ] Si se usaron fuentes fuera del catálogo: se verificaron con V1 y se declaró `fuera_de_catalogo` (V12.2).
+- [ ] Si se usaron redes sociales: se verificó cuenta oficial, se guardó captura, se trató como fuente de parte (V12.3).
 - [ ] Aprobación del usuario registrada; si no aprobó dentro de la ventana, no se publicó y se registró el estado (P1.3).
 - [ ] Si hay notas agrupadas: se registra el eje temático y los hechos que agrupa (E11).
 
@@ -152,6 +155,8 @@ fuente:
     tipo: primaria | secundaria | de-parte | empresarial | institucional
     posicion_editorial: ""   # si corresponde
     respaldo: documentacion-primaria | medio-con-acceso | declaracion-de-parte | no-verificable
+    fuera_de_catalogo: false
+    metodo_acceso: ""            # fetch | rss | wordpress-api | google-news-rss | wayback | espejo-red-social | sitio-sindical | buscador-alternativo
     fuente_primaria_accesible: true | false | no-aplica
     nota_si_no_accesible: ""
     fecha_publicacion: ""
@@ -200,4 +205,5 @@ sector: ""                  # si aplica: informales, plataformas, rurales, casas
 nota_anterior: ""           # id de nota relacionada, si aplica
 estado_procesal: ""           # denuncia | imputación | procesamiento | condena | no-aplica
 justificacion_datos_personales: ""   # motivo informativo, consentimiento evaluado, etc.
+limitaciones_acceso: []       # {fuente, metodo_intentado, motivo, impacto} (V12.4)
 ```
