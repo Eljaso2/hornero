@@ -992,7 +992,7 @@ def rebuild_knowledge_base_string() -> str:
     # Source chunks
     source_chunks = [c for c in KB_CHUNKS if c["category"] not in ("organizacion",) and c["id"] not in ("kb-org-yofra", "kb-org-cremonte")]
     for chunk in source_chunks:
-        lines.append(f"[FUENTE: {chunk['title']}]")
+        lines.append(f"[FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}]")
         lines.append(chunk["text"].strip())
         for q in chunk.get("quotes", []):
             lines.append(f"Quote: \"{q['text']}\"")
@@ -1045,9 +1045,9 @@ def get_chunks_text(chunk_ids: list, max_chars_per_chunk: int = 6000) -> str:
         # Show book_ref so the AI can distinguish between sources
         # (e.g., "Revuelta obrera y masacre" 2013 vs "El encanto del tanino" 2023)
         if book:
-            lines.append(f"[{icon} FUENTE: {chunk['title']}] ({cat}) Libro: {book}")
+            lines.append(f"[{icon} FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}] ({cat}) Libro: {book}")
         else:
-            lines.append(f"[{icon} FUENTE: {chunk['title']}] ({cat})")
+            lines.append(f"[{icon} FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}] ({cat})")
 
         # Truncate chunk text to max_chars_per_chunk to prevent prompt bloat
         text = chunk["text"].strip()
