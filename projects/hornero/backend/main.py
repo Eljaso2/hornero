@@ -164,45 +164,43 @@ async def startup_event():
 # Access-Control-Request-Private-Network: true in CORS preflight when crossing
 # network boundaries. Starlette's CORSMiddleware doesn't handle this header and
 # returns 400, which blocks ALL API requests → "Failed to fetch" on every chat.
-# We handle it with a custom middleware that intercepts PNA preflights BEFORE
-# the CORS middleware can reject them.
+# We handle it with a pure ASGI middleware (NOT BaseHTTPMiddleware which breaks
+# StreamingResponse/SSE) that intercepts PNA preflights BEFORE the CORS middleware.
 import re as _re
 _CORS_ORIGIN_REGEX = r"https://eljaso2\.github\.io|http://localhost(:\d+)?|https://[a-z0-9-]+\.vscode-cdn\.net|vscode-webview://.*|null"
 
+# Pure ASGI PNA middleware — does NOT use BaseHTTPMiddleware which breaks SSE streaming.
 # CRITICAL: middleware order in FastAPI is INSIDE-OUT — the LAST middleware added
-# becomes the OUTERMOST layer (first to process requests).
-# So we add CORS first, then PNA — PNA becomes outermost and can intercept
-# PNA preflights before CORS returns 400.
-app.add_middleware(
-    CORSMiddleware,
-    allow_origin_regex=_CORS_ORIGIN_REGEX,
-    allow_credentials=False,
-    allow_methods=["POST", "GET", "DELETE", "OPTIONS"],
-    allow_headers=["*"],
-)
+# becomes the OUTERMOST layer. Added AFTER CORS → PNA is outermost → runs FIRST.
+class _PNAPreflightMiddleware:
+    """Intercept PNA preflight OPTIONS and return 200 before CORS rejects with 400."""
+    def __init__(self, app):
+        self.app = app
 
-# PNA middleware added AFTER CORS → becomes outermost → runs FIRST on requests
-@app.middleware("http")
-async def private_network_access_middleware(request: Request, call_next):
-    # Handle PNA preflight BEFORE CORS middleware can reject it with 400
-    if (request.method == "OPTIONS"
-        and request.headers.get("access-control-request-private-network") == "true"
-        and request.headers.get("origin")):
-        origin = request.headers.get("origin")
-        if _re.fullmatch(_CORS_ORIGIN_REGEX, origin):
-            # Return a valid 200 preflight response with PNA header
-            return Response(
-                status_code=200,
-                headers={
-                    "Access-Control-Allow-Origin": origin,
-                    "Access-Control-Allow-Methods": "POST, GET, DELETE, OPTIONS",
-                    "Access-Control-Allow-Headers": "*",
-                    "Access-Control-Allow-Private-Network": "true",
-                    "Access-Control-Max-Age": "600",
-                    "Vary": "Origin",
-                },
-            )
-    return await call_next(request)
+    async def __call__(self, scope, receive, send):
+        if scope["type"] == "http" and scope.get("method") == "OPTIONS":
+            # Peek at headers to check for PNA preflight
+            headers = dict(scope.get("headers", []))
+            pna = headers.get(b"access-control-request-private-network", b"").decode()
+            origin = headers.get(b"origin", b"").decode()
+            if pna == "true" and origin and _re.fullmatch(_CORS_ORIGIN_REGEX, origin):
+                # Return 200 with CORS + PNA headers — bypass everything else
+                response_headers = [
+                    [b"access-control-allow-origin", origin.encode()],
+                    [b"access-control-allow-methods", b"POST, GET, DELETE, OPTIONS"],
+                    [b"access-control-allow-headers", b"*"],
+                    [b"access-control-allow-private-network", b"true"],
+                    [b"access-control-max-age", b"600"],
+                    [b"vary", b"Origin"],
+                    [b"content-length", b"0"],
+                ]
+                await send({"type": "http.response.start", "status": 200, "headers": response_headers})
+                await send({"type": "http.response.body", "body": b""})
+                return
+        await self.app(scope, receive, send)
+
+app.add_middleware(CORSMiddleware, allow_origin_regex=_CORS_ORIGIN_REGEX, allow_credentials=False, allow_methods=["POST", "GET", "DELETE", "OPTIONS"], allow_headers=["*"])
+app.add_middleware(_PNAPreflightMiddleware)
 
 # ===== Auth router =====
 app.include_router(auth_router, prefix="/api/auth", tags=["auth"])
