@@ -542,8 +542,8 @@ class HorneroContenido extends HoComponent {
     this._stopProgressiveReveal();
     this._progressiveRevealFull = fullText;
     this._progressiveRevealIndex = 0;
-    const chunkSize = 1;
-    const interval = 25;
+    const chunkSize = 3;
+    const interval = 15;
     this._progressiveRevealTimer = setInterval(() => {
       this._progressiveRevealIndex += chunkSize;
       if (this._progressiveRevealIndex >= this._progressiveRevealFull.length) {
@@ -686,12 +686,11 @@ class HorneroContenido extends HoComponent {
               streamingText += content;
               this._typing = false; // Hide typing dots once we have text
               if (chatEl) {
-                // Always use progressive reveal for typewriter effect
+                // Show streamed tokens directly — no typewriter delay for SSE
                 if (this._progressiveRevealTimer) {
-                  this._progressiveRevealFull = streamingText;
-                } else {
-                  this._startProgressiveReveal(streamingText, chatEl, streamingPersona);
+                  this._stopProgressiveReveal();
                 }
+                chatEl.updateStreamingText(streamingText);
               }
             }
           }
@@ -715,21 +714,14 @@ class HorneroContenido extends HoComponent {
         source_url: data.source_url || '',
                   time: data.time || this._timeNow(),
                 };
-                // Always use typewriter reveal — if none running, start one
+                // Show full text + finalize immediately — no typewriter for SSE
                 this._pendingFinalizeMsg = reportMsg;
                 this._streamAbortController = null; // Stream completed normally
-                if (!this._progressiveRevealTimer) {
-                  const fullText = data.text || streamingText;
-                  if (chatEl && fullText) {
-                    this._startProgressiveReveal(fullText, chatEl, 'periodista');
-                  } else {
-                    this._stopProgressiveReveal();
-                    this.iaStep++;
-                    this._typing = false; this._greetingRequested = false;
-                    this._saveChatHistory();
-                    if (chatEl) chatEl.finalizeStreamingMessage(reportMsg);
-                  }
-                }
+                this._stopProgressiveReveal();
+                this.iaStep++;
+                this._typing = false; this._greetingRequested = false;
+                this._saveChatHistory();
+                if (chatEl) chatEl.finalizeStreamingMessage(reportMsg);
                 return;
               }
               if (data.message) {

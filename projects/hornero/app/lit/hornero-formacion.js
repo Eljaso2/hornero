@@ -649,8 +649,8 @@ class HorneroFormacion extends HoComponent {
     chatEl._streamingPersona = persona;
 
     let index = 0;
-    const chunkSize = 1;
-    const interval = 25;
+    const chunkSize = 3;
+    const interval = 15;
 
     this._revealTimer = setInterval(() => {
       index += chunkSize;
@@ -711,8 +711,8 @@ class HorneroFormacion extends HoComponent {
     this._stopProgressiveReveal();
     this._progressiveRevealFull = fullText;
     this._progressiveRevealIndex = 0;
-    const chunkSize = 1;
-    const interval = 25;
+    const chunkSize = 3;
+    const interval = 15;
     this._progressiveRevealTimer = setInterval(() => {
       this._progressiveRevealIndex += chunkSize;
       if (this._progressiveRevealIndex >= this._progressiveRevealFull.length) {
@@ -815,13 +815,11 @@ class HorneroFormacion extends HoComponent {
               streamingText += content;
               this._typing = false;
               if (chatEl) {
-                if (content.length > 50 && !this._progressiveRevealTimer) {
-                  this._startProgressiveReveal(streamingText, chatEl, streamingPersona);
-                } else {
-                  chatEl.streamingText = streamingText;
-                  chatEl._streamingPersona = streamingPersona;
-                  chatEl.updateStreamingText(streamingText);
+                // Show streamed tokens directly — no typewriter delay for SSE
+                if (this._progressiveRevealTimer) {
+                  this._stopProgressiveReveal();
                 }
+                chatEl.updateStreamingText(streamingText);
               }
             }
           }

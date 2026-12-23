@@ -1562,8 +1562,8 @@ class HorneroGremial extends HoComponent {
     this._stopProgressiveReveal(); // Clear any existing timer
     this._progressiveRevealFull = fullText;
     this._progressiveRevealIndex = 0;
-    const chunkSize = 1;
-    const interval = 25;
+    const chunkSize = 3;
+    const interval = 15;
     this._progressiveRevealTimer = setInterval(() => {
       this._progressiveRevealIndex += chunkSize;
       if (this._progressiveRevealIndex >= this._progressiveRevealFull.length) {
@@ -1716,12 +1716,11 @@ class HorneroGremial extends HoComponent {
               streamingText += content;
               this._typing = false; // Hide typing dots once we have text
               if (chatEl) {
-                // Always use progressive reveal for typewriter effect
+                // Show streamed tokens directly — no typewriter delay for SSE
                 if (this._progressiveRevealTimer) {
-                  this._progressiveRevealFull = streamingText;
-                } else {
-                  this._startProgressiveReveal(streamingText, chatEl, streamingPersona);
+                  this._stopProgressiveReveal();
                 }
+                chatEl.updateStreamingText(streamingText);
               }
             }
           }
@@ -1754,20 +1753,13 @@ class HorneroGremial extends HoComponent {
         source_url: data.source_url || '',
                       time: data.time || this._timeNow(),
                     };
-                    // Always use typewriter reveal — if none running, start one
+                    // Show full text + finalize immediately — no typewriter for SSE
                     this._pendingFinalizeMsg = reportMsg;
-                    if (!this._progressiveRevealTimer) {
-                      const fullText = data.text || streamingText;
-                      if (chatEl && fullText) {
-                        this._startProgressiveReveal(fullText, chatEl, 'companero');
-                      } else {
-                        this._stopProgressiveReveal();
-                        this._typing = false;
-                        this._saveChatHistory();
-                        if (chatEl) chatEl.finalizeStreamingMessage(reportMsg);
-                        else { this.messages = [...this.messages, reportMsg]; this.render(); }
-                      }
-                    }
+                    this._stopProgressiveReveal();
+                    this._typing = false;
+                    this._saveChatHistory();
+                    if (chatEl) chatEl.finalizeStreamingMessage(reportMsg);
+                    else { this.messages = [...this.messages, reportMsg]; this.render(); }
                     // Auto-save as draft so user can view in Mis Reportes
                     this._autoSaveReporteDraft(reportMsg);
                     return;
@@ -1785,20 +1777,13 @@ class HorneroGremial extends HoComponent {
         source_url: data.source_url || '',
                   time: data.time || this._timeNow(),
                 };
-                // Always use typewriter reveal — if none running, start one
+                // Show full text + finalize immediately — no typewriter for SSE
                 this._pendingFinalizeMsg = reportMsg;
-                if (!this._progressiveRevealTimer) {
-                  const fullText = data.text || streamingText;
-                  if (chatEl && fullText) {
-                    this._startProgressiveReveal(fullText, chatEl, 'companero');
-                  } else {
-                    this._stopProgressiveReveal();
-                    this._typing = false;
-                    this._saveChatHistory();
-                    if (chatEl) chatEl.finalizeStreamingMessage(reportMsg);
-                    else { this.messages = [...this.messages, reportMsg]; this.render(); }
-                  }
-                }
+                this._stopProgressiveReveal();
+                this._typing = false;
+                this._saveChatHistory();
+                if (chatEl) chatEl.finalizeStreamingMessage(reportMsg);
+                else { this.messages = [...this.messages, reportMsg]; this.render(); }
                 // Auto-save as draft if this is a reporte-generado
                 if (responseTags.includes('reporte-generado')) {
                   this._autoSaveReporteDraft(reportMsg);
