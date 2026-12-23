@@ -158,6 +158,20 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
+# Private Network Access: browsers send Access-Control-Request-Private-Network: true
+# in CORS preflight when the request crosses network boundaries (public→private etc).
+# Starlette's CORSMiddleware doesn't handle this header, causing a 400 response
+# which blocks ALL cross-origin API requests → "Failed to fetch" in the app.
+# This middleware adds the required Access-Control-Allow-Private-Network response header.
+@app.middleware("http")
+async def private_network_access_middleware(request: Request, call_next):
+    response = await call_next(request)
+    # If this is a CORS preflight that requested private network access, allow it
+    if request.method == "OPTIONS" and request.headers.get("access-control-request-private-network") == "true":
+        response.headers["Access-Control-Allow-Private-Network"] = "true"
+    return response
+
 # ===== Auth router =====
 app.include_router(auth_router, prefix="/api/auth", tags=["auth"])
 
