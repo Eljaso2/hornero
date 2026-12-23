@@ -1,330 +1,260 @@
-# Seminario Intensivo de Maestría — Control y Violencia Empresarial en América Latina (siglos XIX-XX)
+# Seminario de Posgrado — Control laboral y violencia empresarial en América Latina (siglos XIX-XX)
 
-**Universidad de la República (UDELAR), Montevideo**  
-**Mayo 2027**  
-**Profesor:** Alejandro Jasinski (UBA/INDEAL)  
-**Duración:** 5 clases de 4 horas  
+**Maestría en Ciencias Humanas, opción Historia Rioplatense**
+**Facultad de Humanidades y Ciencias de la Educación — Universidad de la República (UDELAR)**
+
+**Profesor:** Dr. Alejandro Jasinski (UBA/INDEAL)
+**Fecha:** Mayo 2027 — lunes a viernes de 18 a 22 h (20 horas)
 
 ---
 
 ## Fundamentación
 
-Las violencias ejercidas por empresas contra trabajadores, comunidades y poblaciones enteras constituyen un fenómeno recurrente y estructural en la historia de América Latina, desde la era del caucho y las plantaciones esclavistas hasta la complicidad empresarial con las dictaduras del Cono Sur. Sin embargo, la categoría "violencia empresarial" no tiene aún un lugar consolidado en la historiografía del continente. Los estudios sobre violencia se han centrado preponderantemente en el Estado —sus guerras, sus represiones, sus genocidios—, mientras que la violencia desplegada por actores privados con fines de acumulación ha permanecido en una zona de penumbra conceptual y narrativa.
+En su formación y desarrollo, el capital procuró históricamente acceder a una fuerza de trabajo disciplinada, flexible, dócil e incluso experta de ser necesario (Harvey, 2010). Este proceso implicó para el productor independiente, luego proletarizado, una severa reestructuración de los hábitos de trabajo y nuevas disciplinas: una nueva naturaleza humana (Gramsci, 1999, p. 196; Thompson, 1984, p. 241). El camino para el capital, sin embargo, no estuvo exento de obstáculos, que ralentizaron la proletarización y la mercantilización de la fuerza de trabajo o que pusieron condiciones para su "alquiler". Así, empresarios y trabajadores entran en conflicto para definir las condiciones y características del consumo de la fuerza de trabajo en el proceso laboral.
 
-Este seminario propone una interrogación historiográfica sobre esa penumbra. No parte de la definición de un concepto cerrado, sino de un problema: ¿qué formas adopta la violencia cuando el agente que la ejerce es una empresa —o un conjunto de empresas—, y qué condiciones históricas hacen que esa violencia se naturalice, se dispute o se convierta en objeto de justicia? La pregunta no es solo sobre el pasado: en 2025, más de cinco millones de personas sufren esclavitud moderna en América Latina, y al mismo tiempo, tribunales de la región condenan a Volkswagen por esclavitud durante la dictadura brasileña, a directivos de Chiquita Brands por financiar paramilitares en Colombia, y el Estado argentino reconoce la Masacre de Napalpí como crimen de lesa humanidad. La violencia empresarial no es un fenómeno del pasado, y la justicia por la violencia empresarial no es un fenómeno exclusivo del presente. Ambas temporalidades se cruzan.
+Desde las clases trabajadoras, acciones organizadas y espontáneas, individuales y colectivas, desde el trabajo a desgano y los sabotajes a la transacción y "domesticación" (Lopes, 2011), cubriendo una gran variedad de prácticas de conflicto abierto o resistencia subterránea (Scott, 1990), en escalas de rebelión en las que pueden identificarse parados parciales y totales y diferentes tipos de huelga en convergencia con trabajadores de otras plantas y sectores (Iñigo Carrera, 2008). Del lado empresarial, desde estrategias paternalistas (Sierra Álvarez, 1990) y de "despotismo hegemónico" (Burawoy, 2014), hasta técnicas de control objetivadas (De Gaudemar, 1991), entre otras, que ponen en tensión las llamadas "frontera de control", es decir, quién y cómo determina la cantidad y calidad de trabajo realizado (Edwards & Scullion, 1987; Hyman, 1981).
 
-El seminario se organiza en cinco sesiones que avanzan del marco conceptual al análisis comparado de casos, y de los casos al problema de la memoria, los archivos y la justicia. La progresión no es cronológica sino analítica: cada clase introduce una dimensión del problema y la ilustra con casos que permiten el contraste. Se prioriza la profundización en un número limitado de casos (Putumayo, La Forestal, Liebig's/Fray Bentos, bananeras, automotrices y dictaduras) por sobre la cobertura enciclopédica, y se dedica una atención especial a la relación entre violencia empresarial y violencia estatal, y a los problemas que enfrenta el historiador cuando su investigación se cruza con la demanda de justicia.
+En este marco, desde mediados del siglo XX, a la luz de las innovaciones tecnológicas y organizacionales en los procesos de trabajo, una extensa literatura especializada ha interpretado como agotado el ciclo de las violencias para la explotación y la dominación. En el campo mismo del marxismo penetró también esta tendencia, dejando una profunda huella (Jasinski, 2018, 2023), que sólo más tarde fue revisada (Burawoy, 2014; Burawoy & Wright, 1990). No obstante, existieron estudios que no dejaron de advertir, desde distintas disciplinas y sobre distintos fenómenos, la vinculación específica entre el capital y la violencia (Hirsch, 1974; Marsili & Radyna, 2020; Naucke, 2015; Iñigo Carrera, 1979; Campos et al., 2020; Secretaría de Derechos Humanos de la Nación et al., 2015; Gilly, 1990; Jasinski, 2013, 2023; Peláez, 2020, 2021). Pero, ¿de qué tipo de violencia hablamos?, ¿se puede hablar de una violencia empresarial?, ¿quiénes y por qué la ejercen?, ¿en qué territorios se despliega?, ¿contra quiénes?, ¿en qué condiciones históricas?
 
-A lo largo del seminario se incorporan referencias al caso uruguayo como contrapunto y como puente analítico: el enclave frigorífico de Liebig's Extract of Meat Company en Fray Bentos como company town de capital británico; el batllismo como experiencia estatal que limitó —sin eliminar— el paternalismo empresarial; y la posición de Uruguay en los procesos de justicia transicional del Cono Sur, donde la ausencia de juicios penales por crímenes económicos durante la dictadura contrasta con la tradición jurídica y memorial del país.
+Atentos a estos problemas conceptuales e historiográficos, la intención de este seminario es atravesar la historia latinoamericana del siglo XX, deteniéndose en distintos desarrollos empresariales, analizando estrategias para la movilización productiva y laboral y los diferentes elementos de sus modelos de control y disciplinamiento, comprendiendo los diferentes y complejos contextos históricos en que se han situado, y las distintas respuestas dadas por los trabajadores y sus organizaciones sindicales y políticas. La selección de casos responde a un criterio específico: se busca poner la lupa en los momentos en que, por distintas razones, las estrategias de control y disciplinamiento fallan, la conflictividad crece, los dominios se cuestionan, las agencias salen de los parámetros admitidos o consensuados, la violencia se hace explícita y, finalmente, se rearman las estrategias obreras y empresariales. Cada unidad histórica se estructura en torno a un caso fundamental, acompañado de otros casos que permiten la comparación y el contraste.
+
+A lo largo del seminario se incorporan referencias al caso uruguayo como contrapunto y puente analítico: el enclave frigorífico de Liebig's en Fray Bentos como *company town* de capital británico; el batllismo como experiencia estatal que limitó el paternalismo empresarial; y la posición de Uruguay en los procesos de justicia transicional del Cono Sur.
+
+En dicho proceso, se prestará especial atención a las prácticas historiográficas e investigativas que han sido utilizadas para analizar y reconstruir los procesos históricos, a fin de que los estudiantes puedan plantear sus propios desafíos: diseñar e iniciar procesos de investigación.
 
 ---
 
 ## Objetivos
 
-- **Interrogar** la categoría "violencia empresarial" desde la historiografía, distinguiéndola de —y articulándola con— los campos de la responsabilidad social empresaria (RSE), los negocios y derechos humanos (BHR), la justicia transicional y la sociología del trabajo.
-- **Analizar** casos concretos de violencia empresarial en América Latina, con énfasis en las formas de control territorial (company towns, enclaves, plantaciones), las modalidades de la coerción (desde el despotismo hasta el paternalismo, desde la violencia física hasta la violencia estructural) y las respuestas obreras y comunitarias.
-- **Reflexionar** sobre los problemas metodológicos, éticos y políticos que plantea la investigación histórica de la violencia empresarial: acceso a archivos, producción de evidencia traducible en términos judiciales, posición del historiador entre academia y justicia.
+- **Adentrarse** en los principales problemas relacionados con la configuración histórica de la clase trabajadora y las relaciones de explotación y dominación en el capitalismo latinoamericano.
+- **Adentrarse** en las principales conceptualizaciones sobre desarrollos y estrategias empresariales, tomando elementos de la sociología laboral, la antropología del trabajo y la historia social.
+- **Adentrarse** conceptualmente en las problemáticas de la violencia y el control en el marco del conflicto entre capital y trabajo.
+- **Analizar** distintos casos de relaciones laborales en América Latina durante los siglos XIX y XX, identificando el contexto y el proceso histórico en que están insertos, desde una mirada que reconozca la complejidad, la multicausalidad y la integralidad.
+- **Trazar** un enfoque comparativo en el estudio de los casos analizados, identificando patrones de similitud y diferencias.
+- **Interrogar** la categoría "violencia empresarial" desde la historiografía, distinguiéndola de —y articulándola con— la responsabilidad social empresaria, los negocios y derechos humanos, la justicia transicional y la sociología del trabajo.
 - **Comparar** los casos en una matriz analítica que permita identificar las condiciones bajo las cuales la violencia empresarial se naturaliza, se disputa o se judicializa.
+- **Reflexionar** sobre los problemas metodológicos, éticos y políticos que plantea la investigación histórica de la violencia empresarial: acceso a archivos, producción de evidencia, posición del historiador entre academia y justicia.
+- Que los estudiantes logren **identificar** las estrategias y técnicas de investigación contenidas en cada texto, discutirlos y desmenuzarlos en función de poder plantear proyectos de investigación propios, diseñando estrategias de investigación en función de archivos y fuentes posibles de rastrear.
 
 ---
 
 ## Contenidos
 
-### Clase 1 — La violencia empresarial como problema historiográfico
+### Unidad 1 — Las relaciones de explotación y dominación en el capitalismo
 
-**4 horas**
+El capitalismo y una tipicidad en las relaciones de producción. Tecnología y técnicas para la explotación de la fuerza de trabajo. La proletarización. Formas de trabajo típicamente capitalistas. Otras formas en el capitalismo: relaciones no consensuadas, serviles y de esclavitud. Los modelos productivos y de desarrollo, las estrategias de rentabilidad y las "soluciones" del capital frente a las crisis. Tipos de dominación: enclaves, *company towns*, fábrica con villa obrera, hegemonía empresarial. Discusiones en torno al paternalismo industrial. La disputa por la frontera de control y la violencia en las empresas. El rol del Estado. Aportes de la teoría de la reproducción social.
 
-¿Existe una "violencia empresarial" como categoría específica? ¿O es solo una extensión de la violencia estatal, la violencia de clase o la violencia colonial? Esta clase construye el marco conceptual del seminario: recorre cómo distintas disciplinas (RSE, BHR, derecho laboral, justicia transicional, sociología industrial) han pensado las violencias del capital, identifica sus aportes y sus límites, y propone una definición operativa de violencia empresarial en cinco dimensiones: estructural, del trabajo, represiva, cultural y silente. Se discute la relación entre violencia empresarial y violencia estatal, y se introduce la pregunta que organiza el seminario: ¿bajo qué condiciones la violencia empresarial se hace visible, se nombra y se convierte en objeto de justicia?
+**Lectura Obligatoria:**
 
-**Momentos:**
+**Otros Casos:**
 
-1. **Anclaje contemporáneo** — Las violencias del presente: trabajo esclavo en Brasil, clausura por trabajo forzado en Colombia, rescate de trabajadores sin contrato en Argentina. Las violencias del presente vinculadas al pasado: condena a VW, condena a Chiquita, reconocimiento de Napalpí. La simultaneidad como problema.
+**Referencia Generales:**
 
-2. **Recorrido disciplinar** — RSE (Carroll, Schrempf-Stirling), BHR (Wettstein, Ruggie), violencia laboral (OIT Convenio 190), crimen económico (Sutherland, Naucke), empresas y dictaduras (justicia transicional), sociología del control (Burawoy, Edwards). Aportes y límites de cada campo.
+- Burawoy, Michael y Wright Erik Olin (1990). «Coercion and consent in contested exchange». *Politics & Society* 18, n.o 2, pp. 251-66.
+- Hyman, Richard. (1981). *Relaciones industriales. Una introducción marxista*. 1975.a ed. Madrid: H. Blume Ediciones. Selección (Cap. 4, pp. 111-137).
+- Edwards, Paul K. (1990). *El conflicto en el trabajo. Un análisis materialista de las relaciones laborales en la empresa*. Madrid: Centro de Publicaciones, Ministerio de Trabajo y Seguridad Social de España, (Cap. 1, pp. 1-46).
+- De Faria, José Henrique y Meneghetti, Francis Kanashiro (2007). «A instituição da violência nas relações de trabalho». *Análise crítica das teorias e práticas organizacionais* 1, pp. 278-98.
+- De Gaudemar, Jean Paul. (1991). *El orden y la producción. Nacimiento y formas de la disciplina de fábrica*. Madrid: Trotta.
+- Nash, June. (2015). *Hegemonía empresaria en Estados Unidos. Claves para una etnografía de los ciclos industriales en las comunidades urbanas*. 1989.a ed. Grupo de Antropología del Trabajo. Buenos Aires: Antropofagia.
+- Vergara, Ángela. (2013). «Paternalismo industrial, empresa extranjera y campamentos mineros en América Latina: un esfuerzo de historia laboral y transnacional». *Avances del Cesor*, ISHI-Conicet-UNR, 10 (10).
+- Arruzza, Cinzia, y Tithi Bhattacharya (2020). «Teoría de la reproducción social. Elementos fundamentales para un feminismo marxista». *Revista Archivos de historia del movimiento obrero y la izquierda* 16: 37-69.
 
-3. **La violencia como categoría** — Galtung (triángulo: directa, estructural, cultural), Crettiez (relatividad y disputa por la nominación), Malešević (organización, micro-solidaridad, ideología), tradición marxista (Engels, Marx). El monopolio weberiano de la violencia y la pregunta por el actor privado.
-
-4. **Violencia empresarial: cinco dimensiones** — (i) Estructural: la posición asimétrica del capital y la dependencia estatal de la acumulación (Offe). (ii) Del trabajo: desgaste, accidentes, enfermedades, extensión de la jornada (Baylos Grau, Pérez Rey). (iii) Represiva: agresiones, espionaje, seguridad privada, listas negras, relación con fuerzas estatales. (iv) Cultural: interiorización del miedo, distribución discrecional de recompensas, estigmatización (Almeida, Silver). (v) Silente: delitos económicos de cuello blanco, fraude, evasión, daños ambientales (Sutherland, Naucke).
-
-5. **La pregunta organizadora** — ¿Qué hace posible que la violencia empresarial deje de ser un hecho silenciado y se convierta en objeto de justicia? El "umbral de la memoria" como problema historiográfico.
-
-**Bibliografía obligatoria:**
-
-- Galtung, J. (1990). Cultural violence. *Journal of Peace Research*, 27(3), 291-305.
-- Schrempf-Stirling, J., Palazzo, G., & Phillips, R. (2016). Historic corporate social responsibility. *Business & Society*, 55(6), 1-31.
-- Jasinski, A. (2023). El encanto del tanino (cap. 1: "Violencia empresarial"). Prometeo.
-
-**Bibliografía complementaria:**
-
-- Burawoy, M. (1989). El consentimiento en la producción (cap. 2). *Minerva*.
-- Crettiez, X. (2008). Les formes de la violence. La Découverte.
-- Malešević, S. (2017). *The rise of organized brutality*. Cambridge University Press.
-- Wettstein, F. (2020). Business and human rights. Cambridge University Press.
+**Fuentes:**
 
 ---
 
-### Clase 2 — El territorio del control: enclaves, company towns y paternalismo
+### Unidad 2 — Casos latinoamericanos durante el auge de la economía agro-minero exportadora (fines del siglo XIX-1929)
 
-**4 horas**
+Economía y producción en América Latina durante el período agro-minero exportador. Inserción de las economías periféricas en el mercado global. Procesos de trabajo y relaciones laborales en el capitalismo dependiente latinoamericano. El impacto de la "gran guerra" y la revolución rusa, hasta la crisis de 1929. El mundo rural, la manufactura y los primeros pasos industrializadores. Diferentes formas y usos de la violencia, y sus vínculos con el proceso de proletarización de la fuerza de trabajo. Estado, organizaciones empresariales y fuerzas represivas. Casos de estudio: La Forestal, La Patagonia y la Semana Trágica en Argentina; La Coruña en Chile; producción de bananas y la masacre de Magdalena y Santa Marta en Colombia; caucho, azúcar y trabajo indígena en Perú; las policías rurales en Cuba, México y Argentina; las luchas por la tierra en Bolivia y Argentina; minería y cemento en México; la masacre de Guayaquil de 1922.
 
-¿Dónde se ejerce la violencia empresarial? Esta clase desplaza la mirada de la fábrica al territorio: analiza las formas de control espacial que las empresas despliegan cuando la dominación no se agota en el taller sino que se extiende a la vivienda, el consumo, la educación, el ocio y la vida cotidiana. Se estudia el paternalismo industrial como estrategia de doble modelado (en la fábrica y en la casa), las company towns como dispositivos de control extensivo, y las formas en que los trabajadores se apropian, subvierten y desbordan esos dispositivos. Se introduce el caso del Putumayo como primer caso de violencia empresarial que alcanzó resonancia global, y se lo contrasta con La Forestal como caso de control paternalista de larga duración.
+**Lectura Obligatoria:**
 
-**Momentos:**
+- Álvarez Vallejos, Rolando. 2021. «La matanza de La Coruña. Chile, 1925». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Córdoba, Lorena, y Diego Villar. 2015. «El revés de la trama. Dos asesinatos caucheros». En *Capitalismo en las selvas. Enclaves industriales en el Chaco y Amazonía indígenas (1850-1950)*, de Lorena Córdoba, Federico Bossert, y Nicolás Richard. San Pedro de Atacama: Ediciones del Desierto.
+- Iñigo Carrera, Nicolás. 2021. «La Semana de enero de 1919 en Argentina». En *Masacres obreras y populares en América Latina durante el siglo XX*, 35-90. Buenos Aires: Imago Mundi.
+- Jasinski, Alejandro. 2013. *Revuelta obrera y masacre en La Forestal. Sindicalización y violencia empresaria en tiempos de Yrigoyen*. Buenos Aires: Biblos.
+- LeGrand, Catherine. 1983. «Campesinos y asalariados en la zona bananera de Santa Marta (1900-1935)». *Anuario colombiano de historia social y de la cultura*, n.o 11, 235-50.
+- López Calle, Pablo. 2004. «Paternalismo industrial y desarrollo del capitalismo: la fábrica de cementos El León de Guadalajara, 1900-1930». Madrid: Universidad Complutense de Madrid.
+- Posas, Mario. 1993. «La plantación bananera en Centroamérica (1870-1929)». En *Historia General de Centroamérica*, 4:111-65. Madrid: Flacso.
+- Sáenz López, Edgar. 2016. «Los rurales, la policía federal del general Porfirio Díaz». *Antropología. Revista interdisciplinaria del INAH*, n.o 101, 28-38.
+- Sariego, Juan Luis. 1988. *Enclaves y Minerales en el norte de México. Historia social de los mineros de Cananea y Nueva Rosita. 1900-1970*. México: Ediciones de la Casa Chata.
 
-1. **De la fábrica al territorio** — La frontera de control (Hyman). De Braverman al control del espacio. La fábrica-fortaleza, la fábrica-familia, la fábrica-máquina, la fábrica-democrática (De Gaudemar). El despotismo competitivo y la hegemonía monopólica (Burawoy).
+**Otros Casos:**
 
-2. **El paternalismo industrial** — Del patriarca benevolente al welfare capitalism (Tone). Ingeniería laboral, social y racial (Vergara). Paternalismo y capital extranjero. Racialización del espacio. El paternalismo como represivo: nunca sustituyó completamente las formas tradicionales de represión.
+**Referencia Generales:**
 
-3. **Company towns: más allá de los muros** — La vivienda como herramienta de inmovilización (Leite Lopes). Tipos: pueblos industriales, mineros, barrios obreros, ciudades dominadas. Control o ganancia: el intercambio asimétrico (seguridad vs. autonomía). Rituales de lealtad. El desbordamiento: barrios clandestinos, sedes sindicales, cultos no autorizados.
+- Caro, Jorge Enrique Elías. «La masacre obrera de 1928 en la zona bananera del Magdalena. Colombia. Una historia inconclusa». *Andes* 22 (2011): 26.
+- Córdoba, Lorena, y Federico Bossert. 2015. «El trabajo indígena en economías de enclave. Una visión comparativa (barracas caucheras e ingenios azucareros, siglos XiX y XX)». En *Capitalismo en las selvas. Enclaves industriales en el Chaco y Amazonía indígenas (1850-1950)*. San Pedro de Atacama: Ediciones del Desierto.
+- Gallego Jiménez, José Joaquín. 2011. «La protesta rural y los mecanismos para su represión por parte del Gobierno del Capitán General Camilo García de Polavieja en Cuba:(1890-1892)». *Americanía: Revista de Estudios Latinoamericanos*, n.o 1, 219-34.
+- Glade, William. 1991. «América Latina y la economía internacional, 1870-1914». En *Historia de América Latina. 7. América Latina: Economía y Sociedad, c. 1870-1930*, editado por Leslie Bethell, 1986.a ed. Vol. 7. Barcelona: Editorial Crìtica.
+- Gotkowitz, Laura. 2011. *La revolución antes de la Revolución. Luchas indígenas por tierra y justicia en Bolivia. 1880-1952*. La Paz: Plural Editores y Programa de Investigación Estratégica en Bolivia.
+- Hall, Michael, y Hobart Spalding. «La clase trabajadora urbana y los primeros movimientos obreros de América Latina, 1880-1930». En *Historia de América Latina*, 281-315.
+- Isais Contreras, Miguel Ángel. 2021. «Entre acordadas y gendarmes. La organización de la policía rural en Jalisco durante el siglo XIX». *Secuencia*, julio. https://doi.org/10.18234/secuencia.v0i111.1814.
+- Jasinski, Alejandro. 2022. «Apuntes sobre los orígenes de la Gendarmería en Argentina: entre fronteras "seguras" y el orden productivo». *Cuadernos de Marte*, n.o 22 (junio), 13-60.
+- Jasinski, Alejandro. 2022. «1924. Napalpí y la república negadora. Un expediente judicial como estrategia de poder». *Contenciosa*, n.o 12 (8 de noviembre de 2022): e0021. https://doi.org/10.14409/rc.10.12.e0021
+- Jasinski, Alejandro. 2023. *El encanto del tanino. La Forestal, la violencia empresarial y las luchas sociales en la Argentina del siglo XX*. Buenos Aires: Prometeo.
+- Martínez, Yolanda Díaz. 2010. «Violencia, control y disciplina laboral. El delito en La Habana en las primeras décadas del siglo XIX». *Millars*, n.o XXXIII, 229-42.
+- McGee Deutsch, S. M. (2005). *Las derechas: la extrema derecha en la Argentina, el Brasil y Chile, 1890-1939*, Editorial de la Universidad Nacional de Quilmes, Quilmes.
+- Rodas Chaves, Germán. 2021. «La masacre de Guayaquil del 15 de noviembre de 1922». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Scheinkman, L. (1). Empresarios, señoritas y obreras. Las escuelas de fábrica para obreras de la Liga Patriótica Argentina (1920-1928): ¿Una experiencia exitosa?. *Mora*, (24), 23-40. https://doi.org/10.34096/mora.n24.6300
 
-4. **Caso I: Los crímenes del Putumayo (1879-1912)** — La Casa Arana y la Peruvian Amazon Rubber Company. La "era del caucho" en la Amazonía peruana-colombiana-brasileña. Trabajo forzado, tortura, mutilación, exterminio de poblaciones indígenas huitoto, bora, ocaina, andoque y resígaro. El viaje de Roger Casement (1910) y el informe al Foreign Office. La Comisión Investigadora del Congreso peruano (1911). La visibilidad global del caso: ¿por qué Putumayo y no otros? Putumayo como "anti-company town": el territorio sin muros, la violencia sin paternalismo, la empresa sin fábrica. El contraste entre la violencia desnuda del caucho y la violencia paternalista del tanino.
+**Fuentes:**
 
-5. **Caso II: La Forestal (Argentina, 1900-1963)** — El encanto del tanino: la "gran familia" forestal como company town de larga duración. Paternalismo despótico (1900-1920), paternalismo autoritario (1922-1945), paternalismo de disolución (1945-1963). Violencia laboral, represiva, cultural y estructural. La masacre de 1921. La segmentación étnica (obraje/fábrica/campo). La deslocalización al África. Nostalgia del paternalismo: memorias en disputa.
-
-6. **Comparación Putumayo / La Forestal** — Dos modelos de violencia empresarial: la violencia sin disfraz (caucho) vs. la violencia paternalista (tanino). ¿Cuál es más efectiva? ¿Cuál es más difícil de judicializar? ¿Qué papel juega el territorio en cada caso?
-
-7. **Referencia uruguaya: Liebig's Extract of Meat Company y Fray Bentos** — El enclave frigorífico de la Liebig's en la costa del Uruguay (1859-1979) como company town de capital británico con rasgos comparables a La Forestal: población obrera dependiente, proveeduría, control del espacio, jerarquía racial (gerentes británicos, obreros inmigrantes y criollos), vigilancia y disciplina. Diferencias clave: la escala (un pueblo, no un territorio del tamaño de un país); la presencia del Estado uruguayo (más temprana y más reguladora que en el Chaco santafesino); la relación con el ciclo frigorífico y la inserción de Uruguay en la economía agroexportadora. ¿Hasta qué punto Fray Bentos fue un company town "típico" y hasta qué punto fue un caso atípico por el contexto estatal uruguayo?
-
-**Bibliografía obligatoria:**
-
-- Vergara, Á. (2013). Paternalismo industrial, empresa extranjera y campamentos mineros en América Latina. *Historia Crítica*, (49), 113-137.
-- Leite Lopes, J. S. (1996). Formas comparadas de inmovilización de la fuerza de trabajo. *Antropolítica*, (1), 279-296.
-- Taussig, M. (1987). *Shamanism, colonialism, and the wild man* (caps. 3-4). University of Chicago Press.
-
-**Bibliografía complementaria:**
-
-- De Gaudemar, J. P. (1991). *El orden y la producción* (cap. 2). Trotta.
-- Casement, R. (1911/2011). *The Amazon journal of Roger Casement*. Anaconda Editions.
-- Gould, J. (2014). The "cauchero" wars: indigenous resistance in the western Amazon, 1879-1912. En *Tensions of empire* (pp. 167-192). Stanford University Press.
-- Jasinski, A. (2023). *El encanto del tanino*. Prometeo.
-- Harteneck, M. (2024). *El pionero alemán y el quebracho*. Centro DIHA.
-
----
-
-### Clase 3 — El capital y las violencias: de las plantaciones a las dictaduras
-
-**4 horas**
-
-¿Cómo cambia la violencia empresarial cuando cambia el capital? Esta clase analiza la transformación de las formas de violencia en relación con los ciclos del capital y las formas políticas. Se estudian tres momentos: (i) el período agro-minero exportador (caucho, banano, azúcar), donde la violencia se despliega en la frontera extractiva y las plantaciones; (ii) el período de industrialización sustitutiva, donde el paternalismo y la negociación coexisten con la represión selectiva; (iii) las dictaduras del Cono Sur, donde la violencia estatal y la violencia empresarial se articulan en un nuevo régimen de terror. Se profundiza en los casos de las bananeras (Colombia) y las automotrices (Ford, VW), y se introduce el modelo de las cuatro condiciones del "umbral de la memoria".
-
-**Momentos:**
-
-1. **El período agro-minero exportador** — La frontera como espacio de violencia constitutiva. Los enclaves bananeros de la United Fruit Company: Magdalena y Santa Marta (1928). La Masacre de las Bananeras. Continuidad corporativa: de UFCo a Chiquita Brands. El caso de las plantaciones azucareras cubanas y la transición esclavitud-asalariado (Scott). La "era del caucho" en el Putumayo y la Amazonía brasileña: el contraste entre la violencia "salvaje" de la frontera y la violencia "civilizada" de las plantaciones establecidas.
-
-2. **El período de industrialización sustitutiva** — El paternalismo reconfigurado: del despotismo a la hegemonía. Loma Negra, Yarur, los enclaves petroleros. La sindicalización y los convenios colectivos como límite del control. La violencia selectiva: listas negras, espionaje, represión de líderes. El lockout como arma: La Forestal (1929, 1949-1950). La relación con el Estado: del Estado oligárquico al Estado social. **El batllismo como contrapunto uruguayo**: la temprana regulación estatal del trabajo en Uruguay (leyes de 8 horas, indemnización por despido, seguro de enfermedad) como límite estructural al paternalismo empresarial. ¿El Estado social uruguayo desplazó al patrón como proveedor de bienestar, o coexistió con él? ¿Qué violencia empresarial persistió bajo el batllismo?
-
-3. **Las dictaduras del Cono Sur: ¿un nuevo régimen de violencia empresarial?** — La articulación entre violencia estatal y violencia empresarial. Ford (Argentina): secuestro y tortura dentro de la fábrica. La "comisión interna" de Ford como dispositivo de identificación de "subversivos". Volkswagen (Brasil): esclavitud en la fazenda Santa Bárbara, complicidad con el DOI-CODI. Mercedes-Benz: desaparición de delegados sindicales. Yerbateros (Argentina): las "Cañadas" de Arias y la complicidad empresarial. **Uruguay y la dictadura (1973-1985)**: la represión a los trabajadores y la intervención de los entes autónomos; la ausencia de juicios penales por responsabilidad empresarial en crímenes de lesa humanidad; el contraste con Argentina y Brasil. ¿Dictadura como empresa? ¿Empresa como dictadura? El debate sobre la "responsabilidad empresarial en crímenes de lesa humanidad".
-
-4. **Las cuatro condiciones del umbral** — ¿Qué hace posible que la violencia empresarial se judicialice? (i) Memoria organizada: emprendedores de memoria, redes de sobrevivientes, organizaciones de derechos humanos. (ii) Investigación traducible: la producción historiográfica como condición de la prueba judicial. (iii) Innovador jurídico comprometido: jueces, fiscales, abogados que asumen el caso. (iv) Ventana política favorable: cambios de régimen, reformas judiciales, imprescriptibilidad. ¿Son necesarias? ¿Son suficientes? ¿Qué pasa cuando faltan?
-
-**Bibliografía obligatoria:**
-
-- Bouvier, V. M. (Ed.). (2009). *Las Masacre de las Bananeras* (selección). Palgrave Macmillan.
-- Jasinski, A. (2023). *El encanto del tanino* (cap. 5: "De la complicidad a la responsabilidad"). Prometeo.
-- Sikkink, K. (2016). La cascada de la justicia (cap. 3). *Taurus*.
-
-**Bibliografía complementaria:**
-
-- Bohoslavsky, J. P., & Bucholsky, M. (2020). *La responsabilidad empresarial en los crímenes de la dictadura*. Siglo XXI.
-- Payne, L. A., Pereira, A. W., & Reiter, B. (Eds.). (2020). *Transitional justice and corporate accountability from below*. Routledge.
-- Scott, R. (2001). *La emancipación de los esclavos en Cuba* (caps. 9-10). Editorial Caminos.
-- Grosescu, R. (2019). Transnational advocacy networks and corporate accountability. *International Journal of Transitional Justice*.
+- Cervera, José. «Informe con motivo de la Comisión a Villa Ana y Villa Guillermina a raíz del movimiento sedicioso ocurrido en éstas localidades.» Archivo General de la Provincia de Santa Fe. Archivo de Gobierno. Expedientes. Agosto 1921. Expediente N° 20.
+- Selección de Fotografías de La Forestal
+- Fragmento de la película *1922* de Martín Mauregui, link: https://historiaobrera.com.ar/retazos-de-historia-obrera/1922-2/
+- Selección de documentos judiciales por la sublevación de los obreros patagónicos, Argentina, 1922.
+- Selección de documentos empresariales y represivos vinculados a los hechos de la Semana Trágica, en Argentina. En AA.VV., *Entre la revolución y la tragedia. Fotografías, documentos y miradas sobre la Semana Trágica*, El Topo Blindado, 2020.
+- El Espectador, *Bananeras, el eco de una masacre 90 años después*, https://www.youtube.com/watch?v=5vjzZW0CPZE
+- Web de las Mesas de las Huelgas Patagónicas
 
 ---
 
-### Clase 4 — El historiador entre la memoria y la justicia
+### Unidad 3 — Casos latinoamericanos desde la crisis de 1929 al auge de la industrialización sustitutiva (1929-1973)
 
-**4 horas**
+Economía y producción en el período de entreguerras. Izquierdas y anticomunismo. Industrialización y estados de bienestar en la posguerra. Clase trabajadora y populismos. Impactos de las revoluciones boliviana y cubana. Estado, organizaciones empresariales y fuerzas represivas durante la Guerra Fría. Experiencias de control obrero de la producción. Casos: las masacres de mineros y las luchas campesinas en Bolivia; conflicto y represión contra los trabajadores del petróleo en Venezuela; explotación del tanino y el caucho en Paraguay y Argentina, de Puerto Casado a La Forestal; paternalismo industrial en Argentina: de La Forestal a Loma Negra; represión en el azúcar en República Dominicana; del "vapor del diablo" azucarero a los levantamientos y represión de campesinos en Brasil; la "anomalía argentina" como obstáculo a la acumulación de capital; la ofensiva empresarial de los años 40 y la masacre de trabajadores del cemento en Colombia; la represión de los indígenas comunistas en El Salvador; organización y represión contra los mineros mexicanos y chilenos; la experiencia de los textiles de Yarur en Chile: control obrero y cordones industriales.
 
-¿Qué hace el historiador cuando su investigación se cruza con la demanda de justicia? Esta clase aborda los problemas metodológicos, éticos y políticos de la investigación histórica sobre violencia empresarial. Se analizan las diferencias entre evidencia histórica y evidencia judicial, el rol del historiador como perito, amicus curiae o productor de informes de verdad, y las estrategias de olvido corporativo (destrucción de archivos, control de la narrativa, negación de la legitimidad de las acusaciones). Se discute la "traducción" como problema epistemológico: ¿qué se gana y qué se pierde cuando la investigación histórica se traduce al lenguaje del derecho?
+**Lectura Obligatoria:**
 
-**Momentos:**
+- Cajías de la Vega, Magdalena. (2021). «Las masacres en la historia de los mineros bolivianos y en la lucha por la defensa de la democracia». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Cassá, Roberto. (2021). «La represión de la huelga azucarera de La Romana (República Dominicana) de marzo de 1946». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Do Couto Neto e Lemos, Renato Luís (2020). «A aliança empresarial-militar no Brasil: anticomunismo e segurança nacional (1949-1964)». En *Empresariado e ditadura no Brasil*, editado por Pedro Henrique Pedreira Campos, Rafael Vaz da Motta Brandao, y Renato Luìs Do Couto Neto e Lemos. Rio de Janeiro: Consequência.
+- Gilly, Adolfo. (1990). «La anomalía argentina (Estado, Corporaciones y Trabajadores)». En *El Estado en América Latina: teoría y práctica*. México: Siglo XXI Editores.
+- Jasinski, Alejandro. (2023). *El encanto del tanino. La Forestal, la violencia empresarial y las luchas sociales en la Argentina del siglo XX*. Buenos Aires: Prometeo.
+- Leite Lopes, José Sergio. (1996) «Formas comparadas de imobilização da força de trabalho: fábricas com vila operária tradicionais e grandes projetos». *Lusotopie* 3, n.o 1 (1996): 285-98.
+- Mora Ramírez, Andrés. (2021). «El Salvador y el etnocidio de 1932: los orígenes de la locura». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Sáenz Rovner, Eduardo. (1992). *La ofensiva empresarial: industriales, políticos y violencia en los años 40 en Colombia*. Universidad Nacional de Colombia. CES.
+- Sariego, Juan Luis. (1988). *Enclaves y Minerales en el norte de México. Historia social de los mineros de Cananea y Nueva Rosita. 1900-1970*. México: Ediciones de la Casa Chata (Primera Parte, Cap. 8, pp. 247-286).
+- Simonassi, Silvia. (2020). "El problema de la productividad en Argentina: perspectivas locales y transnacionales entre el primer peronismo y el frondicismo", *Años 90: Revista do Programa de Pós-Graduação em História da Universidade Federal do Rio Grande do Sul*, Vol. 27, Nº 0, 2020.
+- Vergara, Ángela. (2021). «Represión y violencia contra pobladores y mineros bajo el gobierno de la Democracia Cristiana. Chile: El Salvador (1966) y Puerto Montt (1969)». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Winn, Peter. (2004). *Tejedores de la revolución. Los trabajadores de Yarur y la vía chilena al socialismo*. Santiago de Chile: Lom Ediciones (Cap. 2, pp. 59-86).
 
-1. **Evidencia histórica vs. evidencia judicial** — Formatos, estándares, temporalidades. El historiador busca comprensión; el tribunal busca atribución de responsabilidad. ¿Son compatibles? El "umbral de la prueba": ¿qué nivel de certeza exige la justicia y qué nivel ofrece la historia?
+**Otros Casos:**
 
-2. **El historiador en el proceso judicial** — Peritajes históricos, informes de verdad, amicus curiae. Experiencias latinoamericanas: CNV Brasil, Comisión de la Verdad Colombia, juicios de lesa humanidad Argentina, Juicio por la Verdad La Forestal. ¿Cuándo el historiador es testigo y cuándo es parte? La distinción entre reflexividad crítica y activación directa. **Uruguay**: la Comisión para la Paz, los trabajos de la Secretaría de Derechos Humanos, los archivos de la dictadura y el problema de la justicia transicional sin juicios penales por complicidad empresarial.
+**Referencia Generales:**
 
-3. **Archivos, olvido y poder corporativo** — Mena et al. (2016): estrategias de olvido corporativo intencional. Schrempf-Stirling et al. (2016): disputa de narrativas históricas, emprendedores de memoria, legitimidad de las acusaciones. El acceso a archivos como condición política. Empresas que destruyen, clasifican o controlan archivos. El caso Ford: archivos de la empresa como evidencia. El caso La Forestal: el archivo disperso.
+- Canova, Paola. 2015. «Los Ayoreo en las colonias menonitas. Análisis de un enclave agro-industrial en el Chaco paraguayo». En *Capitalismo en las selvas. Enclaves industriales en el Chaco y Amazonía indígenas (1850-1950)*, de Lorena Córdoba, Federico Bossert, y Nicolás Richard. San Pedro de Atacama: Ediciones del Desierto.
+- Casals, Marcelo. «Otros espacios, otras temporalidades. La Guerra Fría y la historiografía política latinoamericana».
+- Chonchol, Jacques. 1996. *Sistemas agrarios en América Latina. De la etapa prehispánica a la modernización conservadora*. 1994.a ed. Santiago de Chile: FCE - Fondo de Cultura Económica.
+- De Souza-Martins, José. «Los campesinos y la política en el Brasil». En *Historia política de los campesinos latinoamericanos*, de Pablo González Casanova. Siglo XXI Editores.
+- Frank, Andre Gunder. s. f. *Capitalismo y subdesarrollo en América Latina*.
+- Jáuregui González, Germán Andrés. 2021. «La huelga de los trabajadores de cementos El Cairo y la masacre de Santa Bárbara (Colombia)». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Knight, Alan, y Drinot. 2015. *La Gran Depresión en América Latina*. México: Fondo de Cultura Económica.
+- Laurell, Asa Cristina, y Mariano Noriega. *La salud en la fábrica. Estudio sobre industria Siderúrgica en México*. México: Ediciones Era, 1989.
+- Leite Lopes, José Sergio. 2011. *El Vapor del Diablo. El trabajo de los obreros del azúcar*. Grupo de Antropología del Trabajo, Colección Estudios de antropología del trabajo. Buenos Aires: Grupo de Antropología del Trabajo - Antropofagia.
+- Lemiez, Griselda. s. f. Relaciones laborales paternalistas en la industria del cemento. El caso de Calera Avellaneda, Olavarría, 1935-1973.
+- Neiburg, Federico. 1988. *Fábrica y Villa Obrera: historia social y antropológica de los obreros del cemento*. 2 vols. Buenos Aires: Centro Editor de América Latina.
+- Petinnâ, Vanni. 2018. *Historia mínima de la Guerra Fría en América Latina*. México: El Colegio de México.
+- Rivera Cusicanqui, Silvia. 1987. «Luchas campesinas en Bolivia: el movimiento katarista, 1970-1980». En *Bolivia hoy*, 129-68. México: Siglo XXI.
+- Rouquié, Alan, y Stephen Suffern. 1997. «Los militares y la política en América Latina desde 1930». En *Historia de América Latina. 12. Política y Sociedad desde 1930*, 1994.a ed., 12:281-340. Barcelona: Cambridge University Press, Editorial Crìtica.
+- Roxborough, Ian. 1997. «La clase trabajadora urbana y el movimiento obrero en América Latina desde 1930». En *Historia de América Latina. 12. Política y Sociedad desde 1930*, editado por Leslie Bethell, 1994.a ed. Barcelona: Cambridge University Press, Editorial Crìtica.
+- Villagra, Rodrigo, y Valentina Bonifacio. 2015. «Los maskoy de Puerto Casado y los angaité de Puerto Pinasco. Un recuento de los tiempos del tanino». En *Capitalismo en las selvas. Enclaves industriales en el Chaco y Amazonía indígenas (1850-1950)*. San Pedro de Atacama: Ediciones del Desierto.
 
-4. **La traducción como problema epistemológico** — ¿Cómo se traduce la investigación histórica al lenguaje del derecho? El artículo "La traducción, un territorio potente e inestable entre la historia y la justicia" (Jasinski, 2026): dos traducciones contrastadas (Ford y Las Marías). Napalpí como bisagra: la condena al Estado, la empresa como actor lateral. La Forestal: la traducción truncada. ¿Qué se pierde en la traducción? ¿Qué se gana?
+**Fuentes:**
 
-5. **Taller: el historiador y el caso Putumayo** — ¿Cómo investigar los crímenes del Putumayo hoy? ¿Qué archivos existen? ¿Quién los controla? ¿Qué tipo de evidencia judicial podría producirse? ¿Qué condiciones del umbral están presentes y cuáles faltan? Discusión colectiva a partir de las categorías del seminario.
-
-**Bibliografía obligatoria:**
-
-- Jasinski, A. (2026). La «traducción», un territorio potente e inestable entre la historia y la justicia. *Ensamblés. Revista de la UNGS*.
-- Mena, S., Rintamäki, J., & Spicer, A. (2016). On the forgetting of corporate irresponsibility. *Academy of Management Review*, 41(4), 720-738.
-
-**Bibliografía complementaria:**
-
-- Schrempf-Stirling, J., Palazzo, G., & Phillips, R. (2016). Historic corporate social responsibility. *Business & Society*, 55(6), 1-31.
-- Jelin, E. (2022). *Los trabajos de la memoria*. Siglo XXI.
-- Ricoeur, P. (2003). *La mémoire, l'histoire, l'oubli*. Seuil.
-- Traverso, E. (2023). *Le passé, modes d'emploi*. La Fabrique.
+- Comunicaciones de La Forestal a sus obreros, 1922.
+- Docudramas y Sucesos Argentinos del período peronista.
+- Documentos sobre la Revolución Boliviana. Publicados en Ariel Salcito y Juan Ignacio Hernández (comps.), *La Revolución Boliviana. Documentos fundamentales*. Buenos Aires: Newen Mapu, 2007 (selección)
+- Docuficción *Redes* (1936), de Fred Zinnemann y Emilio Gómez Muriel, link: https://archive.org/details/redes-1936-07-16-ve-hd o https://cinemaelizondo.club/peliculas-de-cine-mexicano/redes-1936/
+- Film *Las aguas bajan turbias* (1952) de Hugo del Carril o novela *El río oscuro*, de Alfredo Varela. Link: https://www.youtube.com/watch?v=31XZsNHa9s4 (Fragmentos)
+- Film *La revolución congelada*, de Raymundo Gleyzer, 1973 (Fragmentos).
 
 ---
 
-### Clase 5 — Memoria, verdad y reparación: las violencias del pasado en el presente
+### Unidad 4 — Casos latinoamericanos en un período de reestructuración capitalista neoliberal (1973- )
 
-**4 horas**
+La crisis de 1973 y las transformaciones del capitalismo: financiarización y neoliberalismo. Las dictaduras latinoamericanas y la represión sobre las clases trabajadoras. La responsabilidad o complicidad empresarial en los delitos de lesa humanidad. Dictaduras y beneficio económico. Las prácticas empresariales represivas. La ofensiva contra el estado de bienestar, los sindicatos y las leyes laborales. Desplazamientos forzados y violencia empresarial. Casos: la represión contra los siderúrgicos de Techint, las automotrices y los yerbateros en Argentina; empresarios, la guerra contrainsurgente y el genocidio en Guatemala; la guerra contra el indígena y el campesinado en Colombia; la represión sobre los trabajadores en Uruguay, el ataque contra los tejedores en Chile y contra el movimiento sindical en Perú; responsabilidad empresarial en el Cono Sur; la reestructuración tecnológica, la marginalidad social y los desplazamientos forzados como violencia del capital: los casos argentino y chileno. Las maquilas y el control de la frontera de Estados Unidos-México.
 
-¿Qué pasa cuando la violencia empresarial se convierte en objeto de memoria, verdad y reparación? Esta clase cierra el seminario analizando los procesos de judicialización, memorialización y reparación de la violencia empresarial en América Latina. Se comparan los casos según las cuatro condiciones del umbral, se discuten los límites de la justicia penal y las formas alternativas de reparación, y se reflexiona sobre la posición del historiador en el campo de la memoria y la justicia. Se cierra con una discusión sobre las continuidades entre la violencia del pasado y la del presente, y sobre la vigencia del problema en la América Latina contemporánea.
+**Lectura Obligatoria:**
 
-**Momentos:**
+- Almeida de Carvalho Silva, Marcelo (2020). «A expansão da Volkswagen do Brasil baseada em políticas econômicas e alinhamento ideológico». En *Empresariado e ditadura no Brasil*, editado por Pedro Henrique Pedreira Campos, Rafael Vaz da Motta Brandao, y Renato Luìs Do Couto Neto e Lemos. Rio de Janeiro: Consequência.
+- Álvarez Newman, Diego. (2012). «El toyotismo como sistema de flexibilización de la fuerza de trabajo: una mirada desde la construcción de productividad en los sujetos trabajadores de la fábrica japonesa (1994-2005)». *Si somos americanos* 12 (2): 181-201.
+- Basualdo, Victoria, María Alejandra Esponda, y Silvia Nassif (2021). «Responsabilidad empresarial en la última dictadura argentina: aportes a partir de casos de empresas agroindustriales en las regiones Noroeste y Noreste (1974-1983)». *Revista Latinoamericana de Trabajo y Trabajadores*, n.o 2: pp. 117-50.
+- Bautista Revelo, Ana Jimena. (2022). *Guerra contra el campesinado (1958-2019)*. Tomo 2: Patrones de violencia sociopolítica. Bogotá: Editorial Dejusticia (Cap. 9, pp. 83-102).
+- Campos, Pedro (2021). «Building the Dictatorship: Construction Companies and Industrialization in Brazil». En Basualdo, Victoria, Hartmut Berghoff, y Marcelo Bucheli, eds. *Big Business and Dictatorships in Latin America*. Springer.
+- Carrillo, Jorge (2000). «La importancia del impacto del TLC en la industria maquiladora en América Latina». En *Reestructuración productiva, mercado de trabajo y sindicatos en América Latina*. Buenos Aires: CLACSO.
+- Cuevas Molina, Rafael. (2021). «Genocidio en Guatemala en la década de 1980». En *Masacres obreras y populares en América Latina durante el siglo XX*, de Sergio Grez Toso y Jorge Elías Caro. Buenos Aires: Imago Mundi.
+- Hernández, Kelly Lytle. (2015). *¡La migra! Una historia de la patrulla fronteriza de Estados Unidos*. 2010. México: Fondo de Cultura Económica.
+- Hidalgo Silva, Robinson. (2024). La transformación de lo local. La empresa estatal COFOMAP bajo la dictadura civil-militar-empresarial (Los Ríos, Chile, 1977-1988). *Boletín americanista*, 89, 277-298.
+- Peláez, Pablo. (2024). *Disputas por la salud obrera y el control en la siderúrgica Dálmine-Siderca, del grupo Techint: estrategias de lucha y organización obrera y violencia estatal-empresarial (1974-1979)*. Tesis doctoral, UBA (Selección).
+- Secretaría de Derechos Humanos de la Nación, CELS, Programa Verdad y Justicia, y FLACSO (2015). *Responsabilidad empresarial en delitos de lesa humanidad. Represión a trabajadores durante el terrorismo de Estado*. 2 vols. Buenos Aires: InfoJus (Capítulo Ford).
 
-1. **Matriz comparativa** — Los casos del seminario en la matriz de las cuatro condiciones del umbral:
+**Otros Casos:**
 
-| Caso | Memoria organizada | Investigación traducible | Innovador jurídico | Ventana política | ¿Cruzó el umbral? |
-|------|-------------------|------------------------|-------------------|-----------------|-------------------|
-| Putumayo (caucho) | ¿? | ¿? | ¿? | ¿? | ¿? |
-| La Forestal (tanino) | Parcial | Sí | No | No | No |
-| Bananeras / Chiquita (banano) | Sí | Sí | Sí (EEUU + Col) | Sí | Parcial |
-| Ford (automotriz) | Sí | Sí | Sí | Sí (post-dictadura) | Sí (penal) |
-| VW (automotriz) | Sí | Sí | Sí | Parcial | Parcial (civil/laboral) |
-| Napalpí (masacre estatal-empresarial) | Sí | Sí | Sí | Sí | Parcial (contra el Estado) |
+**Referencia Generales:**
 
-2. **Justicia penal, justicia civil, justicia transicional** — Los alcances y límites de cada forma. La imprescriptibilidad como variable comparativa. La reparación económica, simbólica y territorial. ¿Alcanza la condena penal? ¿Alcanza la reparación económica? ¿Qué papel tiene la verdad histórica? **El contraste uruguayo**: la Ley de Caducidad (1986) y su impacto en la imposibilidad de juzgar la complicidad empresarial; el referéndum de 1989; la anulación de la Ley en 2011; los avances judiciales posteriores. ¿Qué condiciones del umbral estuvieron presentes y cuáles faltaron en Uruguay para la judicialización de la violencia empresarial durante la dictadura?
+- Barrera, Manuel, y Gonzalo Falabella, eds. 1990. *Sindicatos bajo regimenes militares. Argentina, Brasil, Chile*. Chile: Instituto de Investigaciones de las Naciones Unidas para el Desarrollo Social.
+- Arceo, Enrique, y Eduardo Basualdo. «Los cambios en los sectores dominantes en América Latina bajo el Neoliberalismo». *Neoliberalismo y sectores dominantes. Tendencias globales y experiencias nacionales*, 2006, 15-26.
+- Basualdo, Victoria, Hartmut Berghoff, y Marcelo Bucheli, eds. *Big Business and Dictatorships in Latin America*. Springer, 2021.
+- Beigel, Fernanda. 2006. «Vida, muerte y resurrección de las "teorías de la dependencia"». En *Crítica y teoría en el pensamiento social latinoamericano*, 287-326. Buenos Aires: CLACSO.
+- Bohoslavsky, Juan Pablo, ed. 2016. *El negocio del terrorismo de estado. Los cómplices económicos de la dictadura uruguaya*. Uruguay: Penguin Random House.
+- Correa, Larissa, Marcelo Almeida de Carvalho Silva, y Richard Martins, eds. *Repressão aos trabalhadores e responsabilidade empresarial nas ditaduras do Cone Sul*. Rio de Janeiro: PUC-Rio, 2022.
+- Domínguez, Diego, y Pablo Sabatino. 2008. «El conflicto por la tierra en la actualidad latinoamericana: del acceso a la tierra a la luchas por el territorio.» Documento de Trabajo. Buenos Aires: Clacso.
+- Drake, Paul. 1996. *Labor Movements and Dictatorship. The Southern Cone in comparative perspective*. The Johns Hopkins University Press.
+- Estevez, Alejandra, y San Romanelli Assumpçao. 2013. «Ditadura E Repressao Contra a Classe Trabalhadora». *Revista Anistia* 10 (julio):707.
+- Global Iniciative For Justice, Truth and Reconciliation. 2021. «Roles y responsabilidades del sector privado en procesos de justicia transicional. Los casos de Colombia, Guatemala y Argentina».
+- Harvey, David. 2004. «El nuevo imperialismo. Acumulación por desposesión». *Socialist Register, Clacso*, 2005.
+- Jasinski, Alejandro, y Victoria Basualdo. 2016. «La represión a los trabajadores y el movimiento sindical, 1974-1983». En *Represión estatal y violencia paraestatal en la historia reciente argentina*, G. Águila, S. Garaño y P. Scatizza (Coords.), 237-68. La Plata: UNLP.
+- Jasinski, Alejandro. 2018. «Para hablar sobre violencia empresarial. Terrorismo estatal y empresas en Argentina: un diálogo con Brasil». En *Más allá de "transiciones" y de "pérdidas". Los ochenta en América Latina*, Alejandro Schneider (Comp.). Buenos Aires: Imago Mundi.
+- Nun, José. 2010. «Sobre el concepto de masa marginal». *Lavboratorio*, n.o 23, 11.
+- Nun, José. 1969. «Superpoblación relativa, ejército industrial y masa marginal». *Revista Latinoamericana de Sociología* 5 (2).
+- Pedreira Campos, Pedro Henrique et al., eds. 2020. *Empresariado e ditadura no Brasil*. Rio de Janeiro: Consequência.
+- Piva, Adrián. 2024. «Las transformaciones en el capitalismo contemporáneo y los desafíos para la acción colectiva de los trabajadores. El caso argentino (1989-2019)». *Trabajo y sociedad* 25 (42): 249-75.
+- Porrini, Rodolfo. 2015. «Trabajadores y sindicatos uruguayos durante la dictadura (1973-1985). Consensos y resistencias». En *Primer Seminario Internacional Mundos do Trabalho e Ditaduras no Cone Sul*, 26. Río de Janeiro.
+- Ramirez, Hernán. 2010. «Empresários e política no Brasil: O Instituto de Pesquisas Econômicas e Sociais (IPES), 1961-1971». *Diálogos* 13 (1): 209-40.
+- Rozentino de Almeida, Gelsom. 2020. «Empresários, trabalhadores e ditadura no Brasil». En *Empresariado e ditadura no Brasil*. Rio de Janeiro: Consequência Editora.
+- Sader, Emir, y Pablo Gentili, eds. 2003. *La trama del neoliberalismo. Mercado, crisis y exclusión social*. Buenos Aires: CLACSO.
+- Secretaría de Derechos Humanos de la Nación, CELS, Programa Verdad y Justicia, y FLACSO. *Responsabilidad empresarial en delitos de lesa humanidad. Represión a trabajadores durante el terrorismo de Estado*. 2 vols. Buenos Aires: InfoJus, 2015.
+- Sulmont, Denis. 1981. «La evolución reciente del movimiento sindical en el Perú». Taller de Estudio Urbano Industriales del Programa Académico de Ciencias Sociales de la Pontificia Universidad Católica del Perú, 18.
+- Winn, Peter. s. f. *Victims of the chilean miracle. Workers and neoliberalism in the Pinochet Era, 1973-2002*.
 
-3. **Memoria y nostalgia: el paternalismo como espectro** — Las memorias nostálgicas del paternalismo (La Forestal, Loma Negra, company towns). La disputa entre "memoria contra memoria" (Jelin). La transposición de lo individual a lo cultural (A. Assmann). Las ciudades fantasmas. El patrimonio industrial como herramienta de reivindicación o de turistificación. La reanimación de la memoria: del archivo a la calle.
+**Fuentes:**
 
-4. **Las violencias del presente** — Trabajo esclavo contemporáneo en Brasil, Colombia, Argentina. Las maquilas. El extractivismo minero y la violencia contra comunidades indígenas. ¿Son las mismas violencias? ¿Qué conceptos del seminario sirven para pensar el presente?
+- Plataformas sobre la represión en Chile: https://cartografiasdelamemoria.cl y La Violencia en el Espacio
+- Film *Responsabilidad Empresarial* (https://mubi.com/es/ar/films/corporate-accountability).
+- Documentos del Ejército Argentino: Jefatura III de Operaciones del Estado Mayor General del Ejército, "Anexo 3 (Operaciones en el ámbito industrial)". Directiva del CJE Nro 504/77 (Continuación de la ofensiva contra la subversión durante el período 1977/78); "Marxismo y subversión en el ámbito laboral", producido por el Estado Mayor General del Ejército en 1976.
+- Documentación relativa al funcionamiento de la Agencia de Seguridad Privada OCVIE, Campana, Buenos Aires, Argentina, durante la última dictadura.
+- Documentación de la Dirección de Inteligencia de la Policía de la Provincia de Buenos Aires (DIPBA).
+- Expediente judicial sobre conflicto por insalubridad laboral en la fábrica Dálmine-Siderca, del Grupo Techint, entre 1974 y 1978.
+- Documental *Cidadao Boilesen* de Chaim Litewski, 2009. Link: https://www.youtube.com/watch?v=nTX6EOpUxvs
 
-5. **Cierre: la pregunta del historiador** — ¿Dónde están los historiadores? El historiador como productor de evidencia, como emprendedor de memoria, como actor en el campo de la reparación. La no neutralidad del oficio. La tensión entre rigor académico y compromiso político. La historia como condición de la justicia.
+---
 
-**Bibliografía obligatoria:**
+### Unidad 5 — Fuentes, archivos y metodología de investigación en la temática
 
-- Jelin, E. (2022). *Los trabajos de la memoria* (caps. 1 y 3). Siglo XXI.
-- Jasinski, A. (2024). La disciplina que supimos conseguir. *Claves. Revista de Historia*, (23).
+Archivos y fondos documentales útiles para la investigación de empresas y conflictividad laboral en América Latina. Limitaciones del acceso a archivos empresariales y archivos sindicales. Potencialidades del acercamiento interdisciplinario: articulaciones con la sociología laboral, la antropología del trabajo y la economía política. Las potencialidades de la historia oral. Potencialidades y limitaciones de las fuentes judiciales.
 
-**Bibliografía complementaria:**
+**Lectura Obligatoria:**
 
-- Assmann, A. (2016). *Shadows of trauma*. Fordham University Press.
-- Da Silva Catela, L., & Jelin, E. (Eds.). (2002). *Los archivos de la memoria*. Al Margen.
-- Bucholsky, M. (2022). Empresas y dictadura en el Cono Sur. *Revista de Estudios Sociales*.
-- Sikkink, K. (2016). *La cascada de la justicia*. Taurus.
+- Ghigliani, Pablo, Samanta Salvatori, Eleonora Bretal, Marcelo Raimundo, y Felipe Venero. 2017. «Descifrando lo indescifrable. Los tipos documentales del archivo de la Dirección de Inteligencia de la Policía de la Provincia de Buenos Aires (1957-1976)». *Revista Electrónica de Fuentes y Archivos (REFA)* 8.
+- Peláez, P. En prensa. "Desafíos para analizar los ciclos de movilización obrera, la represión estatal-empresarial, y los impactos sobre las condiciones laborales: aportes desde el caso de la siderúrgica Dálmine Siderca y el Grupo Techint"
+- Ruocco, Laura, y Agustín Nieto. (2012) «Las sentencias de los Tribunales del Trabajo como acervo documental para historiar los avatares del mundo obrero». *Revista Electrónica de Fuentes y Archivos*.
+- Basualdo, Victoria, y Silvia Nassif. (2019) «Fuentes y archivos para el estudio de procesos represivos contra sindicatos y trabajadores/as en Argentina en las dictaduras de la Guerra Fría». *Sociohistórica*, n.o 44: e090.
+
+**Otros Casos:**
+
+**Referencia Generales:**
+
+**Fuentes:**
+
+---
+
+## Modalidad de trabajo en clase
 
 ---
 
 ## Evaluación
 
-- **Trabajo final** (100%): ensayo analítico (6.000-8.000 palabras) que compare al menos dos casos de violencia empresarial en América Latina utilizando las categorías del seminario. Se valorará la capacidad de articulación conceptual, el uso de fuentes primarias o secundarias rigurosas, y la reflexión sobre los problemas metodológicos discutidos en las clases 1 y 4.
-- **Alternativa para doctorandos**: el trabajo final puede consistir en un avance de investigación (capítulo, artículo o ponencia) que incorpore las categorías del seminario a un caso propio.
+**Trabajo final** — Plazo: tres meses a partir de la finalización del seminario (prórroga posible, previa solicitud del estudiante).
+
+Opciones:
+
+1. **Ensayo analítico** (6.000-8.000 palabras) que compare al menos dos casos de violencia empresarial en América Latina, utilizando las categorías del seminario. Se valorará la capacidad de articulación conceptual, el uso de fuentes rigurosas y la reflexión sobre los problemas metodológicos discutidos en las unidades 1 y 5.
+
+2. **Comentario crítico bibliográfico** sobre un conjunto de textos del seminario, articulando los aportes y los límites de la historiografía sobre violencia empresarial.
+
+3. **Análisis de fuentes** a partir de un corpus documental (archivos empresariales, fuentes judiciales, historia oral, prensa), aplicando las categorías del seminario.
 
 ---
 
-## Bibliografía general del seminario
-
-### Sobre violencia empresarial: marco conceptual
-
-- Galtung, J. (1990). Cultural violence. *Journal of Peace Research*, 27(3), 291-305.
-- Jasinski, A. (2023). *El encanto del tanino. La Forestal, la violencia empresarial y las luchas sociales en la Argentina del siglo XX*. Prometeo.
-- Malešević, S. (2017). *The rise of organized brutality*. Cambridge University Press.
-- Schrempf-Stirling, J., Palazzo, G., & Phillips, R. (2016). Historic corporate social responsibility. *Business & Society*, 55(6), 1-31.
-- Wettstein, F. (2020). *Business and human rights*. Cambridge University Press.
-
-### Sobre control, paternalismo y company towns
-
-- Bourgois, P. (1994). *Banano, etnia y lucha social en Centro América*. DEI.
-- Burawoy, M. (1989). *El consentimiento en la producción*. Minerva.
-- De Gaudemar, J. P. (1991). *El orden y la producción*. Trotta.
-- Leite Lopes, J. S. (1996). Formas comparadas de inmovilización de la fuerza de trabajo. *Antropolítica*, (1), 279-296.
-- Vergara, Á. (2013). Paternalismo industrial, empresa extranjera y campamentos mineros en América Latina. *Historia Crítica*, (49), 113-137.
-
-### Sobre los casos
-
-- Bouvier, V. M. (Ed.). (2009). *Las Masacre de las Bananeras*. Palgrave Macmillan.
-- Casement, R. (1911/2011). *The Amazon journal of Roger Casement*. Anaconda Editions.
-- Gould, J. (2014). The "cauchero" wars. En *Tensions of empire*. Stanford University Press.
-- Gori, G. (1965/1991). *La Forestal, la tragedia del quebracho colorado*. Distribuidora Litar.
-- Scott, R. (2001). *La emancipación de los esclavos en Cuba*. Editorial Caminos.
-- Taussig, M. (1987). *Shamanism, colonialism, and the wild man*. University of Chicago Press.
-
-### Sobre empresas y dictaduras
-
-- Bohoslavsky, J. P., & Bucholsky, M. (2020). *La responsabilidad empresarial en los crímenes de la dictadura*. Siglo XXI.
-- Payne, L. A., Pereira, A. W., & Reiter, B. (Eds.). (2020). *Transitional justice and corporate accountability from below*. Routledge.
-
-### Sobre memoria, justicia e historiografía
-
-- Jelin, E. (2022). *Los trabajos de la memoria*. Siglo XXI.
-- Jasinski, A. (2026). La «traducción», un territorio potente e inestable entre la historia y la justicia. *Ensamblés*.
-- Jasinski, A. (2024). La disciplina que supimos conseguir. *Claves. Revista de Historia*, (23).
-- Mena, S., Rintamäki, J., & Spicer, A. (2016). On the forgetting of corporate irresponsibility. *Academy of Management Review*, 41(4), 720-738.
-- Ricoeur, P. (2003). *La mémoire, l'histoire, l'oubli*. Seuil.
-- Sikkink, K. (2016). *La cascada de la justicia*. Taurus.
-- Traverso, E. (2023). *Le passé, modes d'emploi*. La Fabrique.
-
-### Sobre el Putumayo
-
-- Casement, R. (1911/2011). *The Amazon journal of Roger Casement*. Anaconda Editions.
-- Gould, J. (2014). The "cauchero" wars: indigenous resistance in the western Amazon, 1879-1912. En *Tensions of empire* (pp. 167-192). Stanford University Press.
-- Taussig, M. (1987). *Shamanism, colonialism, and the wild man*. University of Chicago Press.
-- Dean, W. (1987). *Brazil and the struggle for rubber*. Cambridge University Press.
-- Stanfield, M. E. (1998). *Red rubber, bleeding trees*. University of New Mexico Press.
-- Huertas Castillo, B. (2004). *Indigenous peoples in isolation in the Peruvian Amazon*. IWGIA.
-- Chirif, A., & García Hierro, P. (2007). *Marcando territorio*. IWGIA.
-- Pizarro, R. (2025). Hábeas corpus por crímenes de la era del caucho en la Amazonía peruana. *Comisión de la Verdad* [en trámite].
-
-### Sobre Uruguay
-
-- Barrán, J. P., & Nahum, B. (1979-1987). *Historia rural del Uruguay moderno* (8 vols.). Ediciones de la Banda Oriental / EBO.
-- Jacob, R. (1981). *Breve historia de la industria en el Uruguay*. FCU.
-- Jung, C. (2019). *El color del trabajo*. Historia del trabajo, los trabajadores y el movimiento obrero en el Uruguay del siglo XX. Ediciones de la Banda Oriental.
-- Rodríguez, J. C. (2009). *Historia de la industria frigorífica en el Uruguay*. Universidad de la República.
-- Haberkorn, L. (2019). *El tiempo de la soy. Historias de la sojización en el Uruguay del siglo XXI*. Ediciones de la Banda Oriental.
-- Porrini, R. (2009). *La nueva derecha uruguaya: orígenes y perspectivas*. Coscoroba.
-- Lessa, A. (2017). *La justicia transicional en Uruguay: entre la memoria, la justicia y la democracia*. Universidad de la República.
-- Vairo, D. (2015). *El Frigorífico Anglo del Uruguay: Liebig's Extract of Meat Company*. Ediciones de la Banda Oriental.
-
----
-
-## Notas para el docente
-
-### Sobre los casos: criterios de selección
-
-Los casos del seminario no son exhaustivos sino estratégicos. Se seleccionaron siguiendo tres criterios:
-
-1. **Variedad de formas de violencia** — Putumayo (violencia represiva desnuda en frontera extractiva), La Forestal (violencia paternalista de larga duración), Bananeras (violencia estatal-empresarial en democracia), Automotrices (complicidad empresarial con terrorismo de Estado).
-
-2. **Variedad de trayectorias judiciales** — Casos que cruzaron el umbral (Ford), casos que lo cruzaron parcialmente (VW, Chiquita, Napalpí), casos que no lo cruzaron (La Forestal), casos donde el umbral está por explorarse (Putumayo).
-
-3. **Disponibilidad de historiografía** — Se priorizaron casos con producción historiográfica accesible, especialmente en español y portugués.
-
-Casos que quedaron fuera pero podrían incorporarse como material complementario: minas de Bolivia (Catavi, Siglo XX), petróleo en Venezuela (Maracaibo), Loma Negra (Argentina), Yarur (Chile), maquilas en la frontera México-EEUU, Guatemala (genocidio y empresas).
-
-### Sobre el Putumayo
-
-El caso del Putumayo se incluye como hilo conductor del seminario por tres razones:
-
-1. **Pertinencia temporal y temática** — La "era del caucho" (1879-1912) es contemporánea de otros procesos del seminario (La Forestal, Bananeras) y representa la forma más extrema de violencia empresarial en la frontera extractiva.
-
-2. **Resonancia global** — El caso Putumayo fue el primer caso de violencia empresarial que alcanzó visibilidad internacional a través del informe Casement, anticipando los debates contemporáneos sobre RSE y BHR.
-
-3. **Vigencia** — En 2025, jóvenes indígenas en Perú presentaron un hábeas corpus exigiendo una Comisión de la Verdad para los crímenes de la era del caucho. El caso no está cerrado.
-
-El Putumayo se trabaja en contraste con La Forestal (clase 2) para ilustrar dos modelos de violencia empresarial: la violencia sin disfraz (caucho) vs. la violencia paternalista (tanino). En la clase 4, se retoma como ejercicio de aplicación de las categorías del seminario. En la clase 5, se lo incluye en la matriz comparativa.
-
-### Sobre el formato intensivo
-
-Un seminario de 5 clases de 4 horas requiere una gestión cuidadosa del tiempo. Se sugiere:
-
-- Cada clase se organiza en 5-6 "momentos" de 35-45 minutos, con breves intervalos.
-- Los momentos 1-3 son expositivos (profesor); los momentos 4-5 combinan exposición y discusión colectiva.
-- Se recomienda encargar la bibliografía obligatoria como lectura previa a cada clase.
-- La clase 4 incluye un taller de aplicación que puede trabajarse en grupos.
-
-### Ajustes para el contexto uruguayo
-
-Uruguay tiene una tradición historiográfica fuerte en historia del trabajo y las relaciones laborales (Barrán-Nahum, Jacob, Jung, Porrini, Haberkorn). El seminario incorpora referencias uruguayas en cuatro momentos:
-
-1. **Fray Bentos / Liebig's (clase 2):** El enclave frigorífico de la Liebig's Extract of Meat Company (1859-1979) como company town de capital británico. Comparación con La Forestal: similitudes (proveeduría, jerarquía racial, control espacial) y diferencias (escala, presencia estatal, ciclo productivo). Fray Bentos como caso que permite pensar los límites del concepto de company town en un contexto de mayor regulación estatal.
-
-2. **Batllismo y paternalismo (clase 3):** La temprana legislación laboral uruguaya (ley de 8 horas de 1915, indemnización por despido de 1920, seguro de enfermedad) como límite estructural al paternalismo empresarial. ¿El Estado social uruguayo desplazó al patrón como proveedor de bienestar? ¿Qué violencia empresarial persistió bajo el batllismo? El contraste con Argentina, donde el Estado social llegó más tarde y el paternalismo empresarial perduró más.
-
-3. **Dictadura y justicia transicional (clases 3 y 5):** La represión a los trabajadores durante la dictadura uruguaya (1973-1985), la intervención de los entes autónomos, la Ley de Caducidad (1986) y su impacto en la imposibilidad de juzgar la complicidad empresarial. El contraste con Argentina (donde sí hubo juicios penales a empresas) y Brasil (donde los juicios avanzaron por vía civil/laboral).
-
-4. **Memoria y verdad (clase 5):** La tradición memorial uruguaya (Marcha del Silencio, Sitios de Memoria, archivos de la dictadura) y la ausencia de una reflexión específica sobre violencia empresarial dentro de esa tradición.
-
----
-
-*Programa en desarrollo. Versión preliminar, diciembre 2026.*
+## Bibliografía general
