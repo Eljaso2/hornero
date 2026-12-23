@@ -1064,7 +1064,11 @@ class HorneroConsulta extends HoComponent {
     }
     const diag = errDetail ? `\n\n🔧 Error: ${errDetail}` : '';
     const diagSummary = this._lastDiagSummary ? `\n\n📊 Diagnóstico:\n${this._lastDiagSummary}` : '';
-    return { role: 'hornero', sections: [{ title: 'Sin conexión al servidor', body: '⚠️ Sin conexión al servidor. No puedo acceder a la información histórica en este momento. Probá de nuevo en un minuto — si el servidor estaba en reposo, tarda unos segundos en arrancar.' + diag + diagSummary }], tags: ['consulta', 'offline'], persona: p, time: this._timeNow() };
+    // Show backend URL and auth status for easier debugging
+    const backendUrl = window.HorneroAPI ? window.HorneroAPI.getBackendUrl() : '?';
+    const hasToken = !!(window.horneroAuth && window.horneroAuth.getAccessToken());
+    const debugInfo = `\n\n🔍 Debug: backend=${backendUrl} auth=${hasToken ? 'sí' : 'NO'}`;
+    return { role: 'hornero', sections: [{ title: 'Sin conexión al servidor', body: '⚠️ Sin conexión al servidor. No puedo acceder a la información histórica en este momento. Probá de nuevo en un minuto — si el servidor estaba en reposo, tarda unos segundos en arrancar.' + diag + diagSummary + debugInfo }], tags: ['consulta', 'offline'], persona: p, time: this._timeNow() };
   }
 
   async _runSseDiag() {
