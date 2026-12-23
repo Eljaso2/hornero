@@ -150,27 +150,46 @@ async def startup_event():
 # IMPORTANT: "null" is included because iOS PWA standalone mode sends Origin: null
 # for cross-origin fetch requests (WebKit bug). Without this, CORS preflight fails
 # → "Failed to fetch" on all chat/API calls from installed PWA.
+#
+# ALSO: Private Network Access (PNA) preflight. Browsers send
+# Access-Control-Request-Private-Network: true in CORS preflight when crossing
+# network boundaries. Starlette's CORSMiddleware doesn't handle this header and
+# returns 400, which blocks ALL API requests → "Failed to fetch" on every chat.
+# We handle it with a custom middleware that intercepts PNA preflights BEFORE
+# the CORS middleware can reject them.
+import re as _re
+_CORS_ORIGIN_REGEX = r"https://eljaso2\.github\.io|http://localhost(:\d+)?|https://[a-z0-9-]+\.vscode-cdn\.net|vscode-webview://.*|null"
+
+# PNA middleware must be added FIRST (outermost) so it runs before CORSMiddleware
+@app.middleware("http")
+async def private_network_access_middleware(request: Request, call_next):
+    # Handle PNA preflight BEFORE CORS middleware can reject it with 400
+    if (request.method == "OPTIONS"
+        and request.headers.get("access-control-request-private-network") == "true"
+        and request.headers.get("origin")):
+        origin = request.headers.get("origin")
+        if _re.fullmatch(_CORS_ORIGIN_REGEX, origin):
+            # Return a valid 200 preflight response with PNA header
+            return Response(
+                status_code=200,
+                headers={
+                    "Access-Control-Allow-Origin": origin,
+                    "Access-Control-Allow-Methods": "POST, GET, DELETE, OPTIONS",
+                    "Access-Control-Allow-Headers": "*",
+                    "Access-Control-Allow-Private-Network": "true",
+                    "Access-Control-Max-Age": "600",
+                    "Vary": "Origin",
+                },
+            )
+    return await call_next(request)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origin_regex=r"https://eljaso2\.github\.io|http://localhost(:\d+)?|https://[a-z0-9-]+\.vscode-cdn\.net|vscode-webview://.*|null",
+    allow_origin_regex=_CORS_ORIGIN_REGEX,
     allow_credentials=False,
     allow_methods=["POST", "GET", "DELETE", "OPTIONS"],
     allow_headers=["*"],
 )
-
-
-# Private Network Access: browsers send Access-Control-Request-Private-Network: true
-# in CORS preflight when the request crosses network boundaries (public→private etc).
-# Starlette's CORSMiddleware doesn't handle this header, causing a 400 response
-# which blocks ALL cross-origin API requests → "Failed to fetch" in the app.
-# This middleware adds the required Access-Control-Allow-Private-Network response header.
-@app.middleware("http")
-async def private_network_access_middleware(request: Request, call_next):
-    response = await call_next(request)
-    # If this is a CORS preflight that requested private network access, allow it
-    if request.method == "OPTIONS" and request.headers.get("access-control-request-private-network") == "true":
-        response.headers["Access-Control-Allow-Private-Network"] = "true"
-    return response
 
 # ===== Auth router =====
 app.include_router(auth_router, prefix="/api/auth", tags=["auth"])
