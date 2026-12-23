@@ -983,7 +983,7 @@ def get_system_prompt_rag(formato: str, chunk_ids: list = None, clipping_items: 
             prompt += "\n\n" + chunks_text
     else:
         # No specific chunks matched — include topic guide so IA knows what it can discuss
-        available_topics = ", ".join(set(c["category"] for c in KB_CHUNKS))
+        available_topics = ", ".join(set(c.get("category","") for c in KB_CHUNKS))
         prompt += f"\n\nTEMAS DISPONIBLES: {available_topics}. Si la pregunta no coincide con ninguno, respondé lo que puedas y sugerí temas relacionados."
 
     # Inject documents catalog:

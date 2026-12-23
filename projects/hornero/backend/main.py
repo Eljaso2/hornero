@@ -1429,25 +1429,25 @@ async def get_knowledge_base(category: str = None, tipo: str = None):
     """
     chunks = ALL_CHUNKS
     if category:
-        chunks = [c for c in chunks if c["category"] == category]
+        chunks = [c for c in chunks if c.get("category") == category]
     if tipo:
-        chunks = [c for c in chunks if c["tipo"] == tipo]
+        chunks = [c for c in chunks if c.get("tipo") == tipo]
 
     # Strip full text for list view (return excerpt only)
     result = []
     for c in chunks:
-        excerpt = c["text"].strip()[:200] + "..." if len(c["text"].strip()) > 200 else c["text"].strip()
+        excerpt = c.get("text", "").strip()[:200] + "..." if len(c.get("text", "").strip()) > 200 else c.get("text", "").strip()
         result.append({
-            "id": c["id"],
-            "tipo": c["tipo"],
-            "category": c["category"],
-            "tags": c["tags"],
-            "title": c["title"],
+            "id": c.get("id", ""),
+            "tipo": c.get("tipo", ""),
+            "category": c.get("category", ""),
+            "tags": c.get("tags", []),
+            "title": c.get("title", c.get("id", "Sin título")),
             "excerpt": excerpt,
-            "sources": c["sources"],
+            "sources": c.get("sources", []),
             "quotes_count": len(c.get("quotes", [])),
-            "grade_access": c["grade_access"],
-            "vigencia": c["vigencia"],
+            "grade_access": c.get("grade_access", ""),
+            "vigencia": c.get("vigencia", ""),
             **({"pdf_url": c["pdf_url"]} if "pdf_url" in c else {}),
         })
 

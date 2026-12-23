@@ -182,9 +182,9 @@ def _compute_idf(chunks: list) -> dict:
     for chunk in chunks:
         # Build unique terms per document (don't count duplicates within same doc)
         searchable = (
-            chunk["title"] + " " +
-            chunk["text"] + " " +
-            " ".join(chunk["tags"]) + " " +
+            chunk.get("title","") + " " +
+            chunk.get("text","") + " " +
+            " ".join(chunk.get("tags",[])) + " " +
             chunk.get("author", "")
         ).lower()
         terms = set(searchable.split())
@@ -435,9 +435,9 @@ def keyword_search(query: str, max_chunks: int = 5, tenant: str = "aceiteros",
     scored = []
     for chunk in ALL_CHUNKS:
         # Build searchable text with different fields for weighted scoring
-        title_lower = chunk["title"].lower()
-        text_lower = chunk["text"].lower()
-        tags_lower = " ".join(chunk["tags"]).lower()
+        title_lower = chunk.get("title","").lower()
+        text_lower = chunk.get("text","").lower()
+        tags_lower = " ".join(chunk.get("tags",[])).lower()
         sources_lower = " ".join(chunk.get("sources", [])).lower()
         quotes_lower = " ".join(q.get("text", "") for q in chunk.get("quotes", [])).lower()
 

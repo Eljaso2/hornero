@@ -975,25 +975,25 @@ def rebuild_knowledge_base_string() -> str:
     lines = ["=== ORGANIZACIÓN SINDICAL ===", ""]
 
     # Organization chunks
-    org_chunks = [c for c in KB_CHUNKS if c["category"] == "organizacion" or (c["category"] == "referentes" and c["tipo"] == "documento")]
+    org_chunks = [c for c in KB_CHUNKS if c.get("category") == "organizacion" or (c.get("category") == "referentes" and c.get("tipo") == "documento")]
     for chunk in org_chunks:
-        lines.append(chunk["text"].strip())
+        lines.append(chunk.get("text","").strip())
         lines.append("")
 
     # Conditions chunks (empresa-level)
-    cond_chunks = [c for c in KB_CHUNKS if c["category"] == "condiciones" and c["tipo"] == "documento"]
+    cond_chunks = [c for c in KB_CHUNKS if c.get("category") == "condiciones" and c.get("tipo") == "documento"]
     for chunk in cond_chunks:
-        lines.append(chunk["text"].strip())
+        lines.append(chunk.get("text","").strip())
         lines.append("")
 
     lines.append("=== FUENTES DISPONIBLES ===")
     lines.append("")
 
     # Source chunks
-    source_chunks = [c for c in KB_CHUNKS if c["category"] not in ("organizacion",) and c["id"] not in ("kb-org-yofra", "kb-org-cremonte")]
+    source_chunks = [c for c in KB_CHUNKS if c.get("category","") not in ("organizacion",) and c.get("id","") not in ("kb-org-yofra", "kb-org-cremonte")]
     for chunk in source_chunks:
         lines.append(f"[FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}]")
-        lines.append(chunk["text"].strip())
+        lines.append(chunk.get("text","").strip())
         for q in chunk.get("quotes", []):
             lines.append(f"Quote: \"{q['text']}\"")
             lines.append(f"— {q['author']}")
@@ -1024,7 +1024,7 @@ def get_chunks_text(chunk_ids: list, max_chars_per_chunk: int = 6000) -> str:
     if not chunk_ids:
         return ""
 
-    chunks = [c for c in ALL_CHUNKS if c["id"] in chunk_ids]
+    chunks = [c for c in ALL_CHUNKS if c.get("id","") in chunk_ids]
     if not chunks:
         return ""
 
@@ -1050,7 +1050,7 @@ def get_chunks_text(chunk_ids: list, max_chars_per_chunk: int = 6000) -> str:
             lines.append(f"[{icon} FUENTE: {chunk.get('title', chunk.get('id', 'Sin título'))}] ({cat})")
 
         # Truncate chunk text to max_chars_per_chunk to prevent prompt bloat
-        text = chunk["text"].strip()
+        text = chunk.get("text","").strip()
         if len(text) > max_chars_per_chunk:
             text = text[:max_chars_per_chunk].rstrip()
             # Try to end at a sentence boundary (period followed by space)
