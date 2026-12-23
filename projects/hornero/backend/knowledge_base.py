@@ -1214,6 +1214,11 @@ def get_clipping_text(items: list) -> str:
                 short_bajada = f"({year_hint}) {short_bajada}"
             entry += f" — {short_bajada}"
         entry += f". Fuente: {fuente}, Fecha: {fecha}]"
+        # Include desarrollo excerpt for faithful citation
+        desarrollo = item.get("desarrollo", "").strip()
+        if desarrollo:
+            short_desarrollo = desarrollo[:800] + "..." if len(desarrollo) > 800 else desarrollo
+            entry += f"\nTexto: {short_desarrollo}"
         if tags:
             entry += f" Tags: {tags}"
         # Include image and source URL if available
@@ -1228,6 +1233,7 @@ def get_clipping_text(items: list) -> str:
     lines.append("")
     lines.append("REGLA DE CITACIÓN: Si usás datos de estas noticias, SIEMPRE citá la fuente visible entre paréntesis Chicago inline: (Sonido Gremial, 02/07/2026) o (InfoGremiales, 30/06/2026). Si la noticia no está en esta lista, no la mencionás.")
     lines.append("REGLA DE IMAGEN: Si la noticia que estás comentando tiene Foto, incluí SIEMPRE la URL en el campo \"image\" de tu JSON o section. Si tiene URL, incluíla en \"source_url\". El trabajador ve la imagen directamente en el chat.")
+    lines.append("REGLA V6.1 (hechos vs. versiones): distinguí siempre hechos de versiones/opiniones. Si algo es la versión de un actor (CGT, gobierno, empresarios), decilo explícitamente ('Según la CGT...' / 'El gobierno sostiene que...'). No presentes versiones como hechos. Ejemplo: 'FAL transfiere costos a trabajadores' es la versión de las centrales obreras, no un hecho; el hecho es que el FAL constituye fondos con contribuciones patronales.")
 
     return "\n".join(lines)
 
