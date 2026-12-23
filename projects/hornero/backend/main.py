@@ -146,9 +146,13 @@ async def startup_event():
 # With credentials=true, even explicit allow_headers=["Authorization"] was rejected by
 # some browsers → NetworkError. Root cause likely Starlette CORSMiddleware + regex origin
 # + credentials=true combination. Removing credentials fixes it since we don't use cookies.
+#
+# IMPORTANT: "null" is included because iOS PWA standalone mode sends Origin: null
+# for cross-origin fetch requests (WebKit bug). Without this, CORS preflight fails
+# → "Failed to fetch" on all chat/API calls from installed PWA.
 app.add_middleware(
     CORSMiddleware,
-    allow_origin_regex=r"https://eljaso2\.github\.io|http://localhost(:\d+)?|https://[a-z0-9-]+\.vscode-cdn\.net|vscode-webview://.*",
+    allow_origin_regex=r"https://eljaso2\.github\.io|http://localhost(:\d+)?|https://[a-z0-9-]+\.vscode-cdn\.net|vscode-webview://.*|null",
     allow_credentials=False,
     allow_methods=["POST", "GET", "DELETE", "OPTIONS"],
     allow_headers=["*"],
