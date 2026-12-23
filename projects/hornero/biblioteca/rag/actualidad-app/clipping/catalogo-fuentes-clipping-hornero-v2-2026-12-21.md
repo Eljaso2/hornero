@@ -32,6 +32,7 @@ Referencia operativa para V8. Cada fuente registra: **tipo**, **posición editor
 | ODSA-UCA | institucional / universidad privada | interés institucional | a evaluar | Tratar como fuente con interés institucional (V8.3) |
 | Cuentas X/IG de gremios (FAA, SIPREBA, ATE, UOM, UATRE) | de-parte | movimiento-obrero | media | Verificar cuenta oficial (V1.6); tag `fuente-de-parte` |
 | Comunicados de organizaciones | de-parte | según organización | a evaluar | Tratar como fuente de parte |
+| Business & Human Rights Resource Centre (BHRRC) | institucional | ninguna / derechos humanos | media-alta | Fuente secundaria para violencia empresarial grave y contracara. Accesible vía RSS: https://www.business-humanrights.org/en/feeds/latest-news/3/ (fetch directo 403). |
 
 ## Reglas de uso
 
@@ -42,3 +43,4 @@ Referencia operativa para V8. Cada fuente registra: **tipo**, **posición editor
 5. **Redes sociales:** solo cuentas oficiales verificadas (V1.6); se guarda captura.
 6. **Fiabilidad:** es orientativa; no reemplaza la verificación de cada afirmación (V8.2).
 7. **Cobertura:** cada edición debe incluir al menos una noticia sobre un sector no representado por los grandes sindicatos, si hay una verificable en la ventana (V8.5).
+8. **BHRRC:** en cada escaneo, leer el RSS de BHRRC y filtrar por "Argentina" y temas laborales (layoff, closure, workers, union, labour rights, dismissal, retrenchment, freedom of association). Si hay algo de Argentina en la ventana: entra seguro en la selección (prioridad E5.1, violencia empresarial grave). No se descarta por relevancia insuficiente. Si no hay nada de Argentina: se registra "BHRRC: sin entradas de Argentina en la ventana" en el checklist (Parte B). BHRRC se usa como fuente de contracara (invitación a la empresa + respuesta/no respuesta) y como fuente del hecho si cita la fuente primaria. Nivel de respaldo: medio con acceso (o documentación primaria si publica el documento legal). No cuenta como confirmación independiente si reproduce la misma denuncia que otra fuente. En la plantilla: `fuente` con `tipo: institucional`, `respaldo: medio-con-acceso`, `fuera_de_catalogo: false`.

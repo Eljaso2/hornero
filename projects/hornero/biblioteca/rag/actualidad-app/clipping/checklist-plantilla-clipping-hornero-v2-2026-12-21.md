@@ -102,6 +102,7 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Si se usaron redes sociales: se verificó cuenta oficial, se guardó captura, se trató como fuente de parte (V12.3).
 - [ ] Aprobación del usuario registrada; si no aprobó dentro de la ventana, no se publicó y se registró el estado (P1.3).
 - [ ] Si hay notas agrupadas: se registra el eje temático y los hechos que agrupa (E11).
+- [ ] BHRRC: se escaneó el RSS y se filtró por Argentina. Si hay entradas de Argentina en la ventana, entran en la selección. Si no, se registra "sin entradas de Argentina en la ventana".
 
 ## Parte C. Plantilla de nota con trazabilidad
 
