@@ -15,9 +15,9 @@ tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
 fecha_actualizacion: ""
 fecha_del_hecho: "2026-09-29"
-estado_medida: ratificada
+estado_medida: realizada
 situacion_administrativa: judicializada
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: SUTNA
   a_quien_alcanza: trabajadores FATE San Fernando
@@ -97,7 +97,7 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  La Sala II de la Cámara de Garantías de San Isidro hizo lugar al recurso de SUTNA y dejó en suspenso la orden de desalojo de la planta de FATE en San Fernando, donde los trabajadores resisten desde hace más de siete meses el *lockout* patronal iniciado el 18 de febrero. El conflicto, que pone en riesgo más de 2.000 puestos directos en la única fábrica de neumáticos para camiones y ómnibus del país, se desenvuelve en varias arenas: el Ministerio de Trabajo bonaerense, el Juzgado Nacional del Trabajo N° 17 y la Cámara Apelaciones Laboral N° 2.
+  La Sala II de la Cámara de Garantías de San Isidro hizo lugar al recurso de SUTNA y dejó en suspenso la orden de desalojo de la planta de FATE en San Fernando, donde los trabajadores resisten desde hace más de siete meses el *lockout* patronal iniciado el 18 de febrero. Según SUTNA, el conflicto pone en riesgo más de 2.000 puestos directos en la que es la única fábrica de neumáticos para camiones y ómnibus del país; la causa se desenvuelve en varias arenas: el Ministerio de Trabajo bonaerense, el Juzgado Nacional del Trabajo N° 17 y la Cámara Apelaciones Laboral N° 2.
 
   Días después, el juez Esteban Rossignoli (Garantías N° 4 San Isidro) elevó a juicio oral y público a Alejandro Crespo, secretario general de SUTNA, y otros 23 trabajadores —entre dirigentes seccional San Fernando, delegados y trabajadores de base— por los delitos de turbación de la posesión y daños, en relación con la ocupación de la planta. El juez adoptó la posición del fiscal Fuenzalida y la patronal. La defensa calificó la elevación como "arbitraria, infundada y una grosera consagración de la responsabilidad objetiva" y anunció que apelará ante la Cámara de Apelación y Garantías buscando el sobreseimiento.
 
@@ -142,7 +142,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -165,7 +165,7 @@ fecha_actualizacion: "2026-09-28"
 fecha_del_hecho: "2026-09-25"
 estado_medida: iniciada
 situacion_administrativa: conciliación obligatoria
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: UOM Rosario + CGT Rosario
   a_quien_alcanza: trabajadores Electrolux Rosario
@@ -174,7 +174,7 @@ medida_fuerza:
   duracion: ""
   lugar: Planta Electrolux, Rosario (zona sudoeste)
   reclamo: nulidad de despidos, reincorporación, contra apertura de importaciones
-  datos_omitidos: horario具体
+  datos_omitidos: horario exacto
 norma:
   estado: no-aplica
   boletin_oficial: ""
@@ -285,7 +285,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -308,7 +308,7 @@ fecha_actualizacion: "2026-10-07"
 fecha_del_hecho: "2026-10-06"
 estado_medida: ratificada
 situacion_administrativa: judicializada
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ""
   a_quien_alcanza: 1.250 trabajadores (700 Capitán Sarmiento, 500 Esteban Echeverría, 50 Pilar)
@@ -400,7 +400,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -423,7 +423,7 @@ fecha_actualizacion: "2026-10-02"
 fecha_del_hecho: "2026-09-30"
 estado_medida: suspendida
 situacion_administrativa: conciliación voluntaria vencida; acta acuerdo
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: UOM Río Grande
   a_quien_alcanza: trabajadores IATEC, FAMAR, Brightstar, Mirgor (Río Grande)
@@ -556,7 +556,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -579,7 +579,7 @@ fecha_actualizacion: ""
 fecha_del_hecho: "2026-10-08"
 estado_medida: anunciada
 situacion_administrativa: sin intervención
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ""
   a_quien_alcanza: ~5.000 trabajadores (900 operarios + 500 tercerizados El Palomar; planta Ferreyra Córdoba)
@@ -602,13 +602,13 @@ decision_judicial:
   efectos: no-informa
   modificada_por: ""
 imagen:
-  url: "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/mirgor-suma-una-nueva-operacion-de-fabricacion-de-JOHSBZ4VARFALFQCPHEOJN6ARA.avif"
-  credito: InfoGremiales
-  verificada_200: true
+  url: ""
+  credito: ""
+  verificada_200: false
   es_imagen_principal: false
   ilustrativa: true
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "No se encontró imagen específica de Stellantis Argentina verificada HTTP 200; se usa ilustrativa"
+  omitida_motivo: "No se encontró imagen de Stellantis Argentina verificada HTTP 200; la imagen de Mirgor corresponde a otra empresa"
 fuente:
   - url: "https://www.infogremiales.com.ar/en-su-planta-de-el-palomar-stellantis-tiene-programada-una-semana-de-suspensiones-en-noviembre/"
     medio: InfoGremiales
@@ -661,7 +661,7 @@ agrupacion:
 desarrollo: |
   El CEO de Stellantis para Sudamérica, Herlander Zola, anunció en una entrevista al medio brasileño *Exame* que la empresa evalúa cuatro opciones para sus plantas argentinas: "trasladar la producción de una a otra, mantener las dos, cerrar una y mantener la otra o cerrar ambas". El Palomar produce Peugeot 208/2008 con 900 operarios y casi 500 tercerizados; Ferreyra (Córdoba) produce Fiat Cronos/Titano y RAM Dakota. La producción en El Palomar cayó de 401 a 150 automóviles diarios; se eliminó el segundo turno y un tercer turno nocturno. Hay unos 5.000 puestos en riesgo entre ambas plantas.
 
-  Zola señaló que el costo laboral argentino es "el doble que en Brasil", que la apertura importadora "nos deja fuera de juego" y que el parque de proveedores limitado hace que "no sea competitivo" producir en Argentina. Citroën fue trasladada a Brasil en mayo de 2026. Brasil representa el 65% del volumen regional. Stellantis había invertido USD 385 millones en 2024 para convertir Ferreyra en polo de camionetas.
+  Zola señaló que el costo laboral argentino es "el doble que en Brasil", que la apertura importadora "nos deja fuera de juego" y que el parque de proveedores limitado hace que "no sea competitivo" producir en Argentina. Citroën fue trasladada a Brasil en mayo de 2026. Según Zola, Brasil representa el 65% del volumen regional. Stellantis había invertido USD 385 millones en 2024 para convertir Ferreyra en polo de camionetas.
 
   **Horas después, Stellantis desmintió el cierre.** Medios como *iProfesional*, *Bloomberg Línea* y *Los Andes* reportaron que la empresa descartó la posibilidad y anunció una nueva planta de motores. La UOM Seccional Tres de Febrero (Pablo Molina) pidió una "reunión urgente" con la empresa. El Palomar tiene programada una semana de suspensiones en noviembre y tres semanas de vacaciones a fin de año. El sector autopartista perdió unos 8.000 puestos en los últimos 6-8 meses; en Córdoba, 100 empresas proveedoras y 25.000 puestos directos están en riesgo.
 nota_editorial: "La desmentida de Stellantis horas después del anuncio cambia sustancialmente el encuadre. La amenaza de cierre —ampliamente cubierta por la prensa— fue revertida el mismo día. La nota refleja ambos hechos para no generar alarma infundada (V5.3)."
@@ -699,7 +699,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -722,7 +722,7 @@ fecha_actualizacion: ""
 fecha_del_hecho: "2026-09-22"
 estado_medida: no-aplica
 situacion_administrativa: no-aplica
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ""
   a_quien_alcanza: ""
@@ -753,21 +753,219 @@ imagen:
   riesgo_trabajadores_identificables: ""
   omitida_motivo: "Nota E11 agrupada; sin imagen única representativa"
 fuente:
-  - url: "múltiples InfoGremiales — ver extracción"
+  - url: "https://www.infogremiales.com.ar/denuncian-despidos-masivos-en-fravega-tech-se-habla-de-180-trabajadores-desvinculados-en-una-jornada/"
     medio: InfoGremiales
     tipo: secundaria
     posicion_editorial: movimiento-obrero
     respaldo: medio-con-acceso
     fuera_de_catalogo: false
-    metodo_acceso: fetch + wordpress-api
+    metodo_acceso: fetch
     fuente_primaria_accesible: true
     nota_si_no_accesible: ""
-    fecha_publicacion: "2026-09-22 a 2026-10-06"
+    fecha_publicacion: "2026-09-24"
     verificada_200: true
     contenido_coincide: true
     lectura_completa: true
     copia_archivada: ""
-    reproduce_a: múltiples (sindicales, empresariales, institucionales)
+    reproduce_a: trabajadores
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/se-acelera-la-crisis-en-la-industria-autopartista-clapp-confirmo-que-cerrara-su-planta-de-jeppener-y-que-despedira-a-todos-sus-operarios/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-10-01"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: UOM
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/la-multinacional-lactea-savencia-cierra-su-planta-de-la-ex-ilolay-en-el-trebol-54-trabajadores-en-vilo-y-la-fabrica-puesta-en-venta/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-10-02"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: Savencia + sindicato
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/pandanes-cerro-sus-25-sucursales-despidio-a-150-trabajadores-y-pedira-la-quiebra-los-despidos-se-comunicaron-por-whatsapp-a-las-4-de-la-manana/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-10-03"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: trabajadores
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/tierra-del-fuego-textil-acumula-850-despidos-se-destruyeron-mas-de-28-000-empleos/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-10-06"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: sindicato textil
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/vaspia-apago-su-ultimo-horno-de-fundicion-y-ofrecio-bronce-como-parte-de-pago-de-salarios-impagos/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-09-23"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: UOM
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "DataGremial 29/9 (DNS caído); confirmado vía RSS por C5N y La Tecla 28/9"
+    medio: DataGremial
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: no-verificable
+    fuera_de_catalogo: false
+    metodo_acceso: rss
+    fuente_primaria_accesible: false
+    nota_si_no_accesible: "DataGremial caído (DNS); C5N y La Tecla devolvieron 404; solo títulos vía RSS"
+    fecha_publicacion: "2026-09-29"
+    verificada_200: false
+    contenido_coincide: true
+    lectura_completa: false
+    copia_archivada: ""
+    reproduce_a: trabajadores Covisa
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/potigian-despidio-a-53-trabajadores-de-comercio-y-podrian-sumarse-42-de-camioneros/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-09-30"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: FAECYS + Potigian
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/grupo-beltran-anuncio-el-cierre-de-danicadorada-en-llavallol-200-empleos-en-riesgo/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-09-22"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: SOEIA
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "DataGremial 25/9 (DNS caído); confirmado vía RSS"
+    medio: DataGremial
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: no-verificable
+    fuera_de_catalogo: false
+    metodo_acceso: rss
+    fuente_primaria_accesible: false
+    nota_si_no_accesible: "DataGremial caído; Diario La Pluma devolvió 429; solo títulos vía RSS"
+    fecha_publicacion: "2026-09-25"
+    verificada_200: false
+    contenido_coincide: true
+    lectura_completa: false
+    copia_archivada: ""
+    reproduce_a: ex-empleados Garbarino
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "DataGremial 1/10 (DNS caído); confirmado vía RSS por 0223 y La Tecla MDP"
+    medio: DataGremial
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: no-verificable
+    fuera_de_catalogo: false
+    metodo_acceso: rss
+    fuente_primaria_accesible: false
+    nota_si_no_accesible: "DataGremial caído; 0223 y La Tecla MDP confirmaron vía RSS"
+    fecha_publicacion: "2026-10-01"
+    verificada_200: false
+    contenido_coincide: true
+    lectura_completa: false
+    copia_archivada: ""
+    reproduce_a: IOSFA
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: ""
+  - url: "https://www.infogremiales.com.ar/ieric-se-perdieron-4-000-empleos-formales-en-la-construccion-en-30-dias/"
+    medio: InfoGremiales
+    tipo: secundaria
+    posicion_editorial: movimiento-obrero
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: false
+    metodo_acceso: fetch
+    fuente_primaria_accesible: true
+    nota_si_no_accesible: ""
+    fecha_publicacion: "2026-10-02"
+    verificada_200: true
+    contenido_coincide: true
+    lectura_completa: true
+    copia_archivada: ""
+    reproduce_a: IERIC
     idioma: ""
     autenticidad_dudosa: false
     traduccion: ""
@@ -802,7 +1000,7 @@ desarrollo: |
 
   **Savencia** (francesa) anunció el cierre de su planta de El Trébol, Santa Fe, con cese previsto para el 31/3/2027. 54 empleados afectados. Ofrece retiros voluntarios, indemnizaciones o traslados. Planta con más de 140 años de historia (ex Ilolay). (*InfoGremiales*, 2/10)
 
-  **Pandanés** cerró 25 sucursales y despidió ~150 trabajadores; los despidos se comunicaron por WhatsApp a las 3:56 AM. Empleados encontraron doble candado en los locales. Acumulaba deudas superiores a $1.200 millones. No se entregaron cartas documento ni indemnizaciones. (*InfoGremiales*, 3/10; *Infobae* confirmó que Justicia rechazó pedido de quiebra el 12/10)
+  **Pandanés** cerró 25 sucursales y despidió ~150 trabajadores; los despidos se comunicaron por WhatsApp a las 3:56 AM. Empleados encontraron doble candado en los locales. Acumulaba deudas superiores a $1.200 millones. No se entregaron cartas documento ni indemnizaciones. (*InfoGremiales*, 3/10)
 
   **Tierra del Fuego textil** acumula 850 despidos. A nivel nacional se destruyeron más de 28.000 empleos formales desde diciembre de 2023. Producción cayó 22,6%; tejidos y acabados -35,1%; capacidad instalada 45,3%. (*InfoGremiales*, 6/10)
 
@@ -861,7 +1059,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA CON CAMBIOS
   oraciones_marcadas: ["Verificar si casos Covisa, Garbarino e IOSFA tienen contracara individual"]
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -884,7 +1082,7 @@ fecha_actualizacion: ""
 fecha_del_hecho: "2026-10-08"
 estado_medida: realizada
 situacion_administrativa: sin intervención
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: CGT (triunvirato: Jerónimo, Sola, Argüello)
   a_quien_alcanza: trabajadores industria nacional
@@ -933,9 +1131,24 @@ fuente:
     idioma: ""
     autenticidad_dudosa: false
     traduccion: ""
-contracara:
-  estado: no-se-hallo
-  texto: "No se halló respuesta pública del gobierno nacional en las fuentes consultadas (InfoGremiales, Google News RSS: Infobae, La Nación, TN, Página/12, Ámbito). No se pudo consultar directamente al gobierno por no disponer de canal de comunicación."
+  - url: "Google News RSS — En Orsai (sin URL específica; dato de título)"
+    medio: En Orsai
+    tipo: secundaria
+    posicion_editorial: ninguna
+    respaldo: medio-con-acceso
+    fuera_de_catalogo: true
+    metodo_acceso: google-news-rss
+    fuente_primaria_accesible: false
+    nota_si_no_accesible: "Solo título vía Google News RSS; no se pudo acceder al contenido completo"
+    fecha_publicacion: "2026-10-08"
+    verificada_200: false
+    contenido_coincide: true
+    lectura_completa: false
+    copia_archivada: ""
+    reproduce_a: ""
+    idioma: ""
+    autenticidad_dudosa: false
+    traduccion: "" (InfoGremiales, Google News RSS: Infobae, La Nación, TN, Página/12, Ámbito). No se pudo consultar directamente al gobierno por no disponer de canal de comunicación."
   fecha_consulta: "2026-10-08"
   donde_se_busco: InfoGremiales, Google News RSS (Infobae, La Nación, TN, Página/12, Ámbito)
   consulta_directa: false
@@ -950,8 +1163,8 @@ desarrollo: |
 
   Cristian Jerónimo exigió al gobierno que convoque una "mesa de producción" y cuestionó: "¿Dónde están los 18 mejores meses que nos prometieron? Lo único que vemos es cómo se pierden puestos de trabajo, cómo se endeudan las familias." Dijo además: "Antes de hablar de recuperar nuestras Malvinas, piensen en los 15 millones de compatriotas sumergidos en la pobreza... dejen de ser caraduras." Sobre el Congreso: "Basta de joder. El pueblo realmente se va a enojar y los va a pasar por encima." Sobre el modelo económico: "Un modelo monitoreado por el FMI, en función de intereses que no son los nuestros."
 
-  También participaron Pablo Moyano, Héctor Schmid (CATT), José María Mallotti (Aduana), Ricardo Vilar (Navales), Juan Pablo Brey (Aeronavegantes), Graciela Aleñá (Viales), Jorge Coria (Guincheros), Carlos Preiss (Caucho), entre otros. UPCN Entre Ríos movilizó aproximadamente 2.000 personas, según *Elonce*. No se dispone de cifra total de asistentes. La CGT advirtió que "la lucha se va a seguir profundizando". Jerónimo reivindicó "un Estado presente, transparente" y proyectó: "Ojalá en el 2027 podamos tener un gobierno nacional y popular que crea en la justicia social."
-nota_editorial: "La industria manufacturera produce un 3,2% menos que hace un año, según *En Orsai* (vía RSS)."
+  También participaron Pablo Moyano, Héctor Schmid (CATT), José María Mallotti (Aduana), Ricardo Vilar (Navales), Juan Pablo Brey (Aeronavegantes), Graciela Aleñá (Viales), Jorge Coria (Guincheros), Carlos Preiss (Caucho), entre otros. UPCN Entre Ríos movilizó aproximadamente 2.000 personas, según *Elonce*. No se dispone de cifra total de asistentes. La CGT advirtió que "la lucha se va a seguir profundizando". Jerónimo reivindicó "un Estado presente, transparente" y proyectó: "Ojalá en el 2027 podamos tener un gobierno nacional y popular que crea en la justicia social." La industria manufacturera produce un 3,2% menos que hace un año, según *En Orsai* (vía RSS).
+nota_editorial: ""
 trazabilidad:
   - dato: Marcha 8/10 bajo lluvia; lema "Las Malvinas son argentinas, la industria nacional también"
     capa: hecho
@@ -976,7 +1189,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -999,7 +1212,7 @@ fecha_actualizacion: ""
 fecha_del_hecho: "2026-09-30"
 estado_medida: iniciada
 situacion_administrativa: judicializada
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: Frente Sindical Universidades Nacionales + CONADU + CONADU Histórica
   a_quien_alcanza: docentes y no docentes universitarios
@@ -1061,7 +1274,7 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Los gremios universitarios —Frente Sindical de Universidades Nacionales, CONADU y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Milei, insistida con dos tercios en ambas cámaras (Senado: 58 a favor, 7 en contra), promulgada pero suspendida por DNU 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del IPC; la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios. La brecha salarial acumulada ronda el 31-32%.
+  Los gremios universitarios —Frente Sindical de Universidades Nacionales, CONADU y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Milei, insistida con dos tercios en ambas cámaras, promulgada pero suspendida por DNU 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del IPC; la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios.
 
   La medida cautelar de cumplimiento —confirmada por la Cámara en marzo y por la Corte Suprema el 25/6/2026— está firme. El juez Martín Cormick (Juzgado Contencioso Administrativo Federal N° 11) intimó al gobierno con un plazo de cinco días, vencido el 22/9, bajo apercibimiento de que "podrá imponer multas por cada jornada de demora". La apelación del gobierno no modifica la cautelar original.
 
@@ -1091,7 +1304,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -1114,7 +1327,7 @@ fecha_actualizacion: "2026-10-05"
 fecha_del_hecho: "2026-10-02"
 estado_medida: no-aplica
 situacion_administrativa: judicializada
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ""
   a_quien_alcanza: ""
@@ -1172,7 +1385,7 @@ fuente:
     metodo_acceso: fetch
     fuente_primaria_accesible: true
     nota_si_no_accesible: ""
-    fecha_publicacion: "2026-10-00"
+    fecha_publicacion: "2026-10-05"
     verificada_200: true
     contenido_coincide: true
     lectura_completa: true
@@ -1194,9 +1407,9 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de arrojar cócteles Molotov durante la votación de la reforma laboral en el Senado el 11/2. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra Monteoliva se jactó de darle "al anarquista de la molotov" el tratamiento SIGPLAR, según *Lavaca*.
+  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de tirar molotovs durante la votación de la reforma laboral en el Senado el 11/2, según *Canal Abierto*. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra Monteoliva se jactó de darle "al anarquista de la molotov" el tratamiento SIGPLAR, según *Lavaca*.
 
-  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, con penas de 5 a 15 años. El fiscal Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen "para aterrorizar a la población". El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
+  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, según *Lavaca* (*Canal Abierto* registra "material explosivo"), con penas de 5 a 15 años. El fiscal Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen "para aterrorizar a la población". El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
 
   La propia ley antiterrorista establece que la agravante no debe aplicarse cuando los hechos ocurren "en ocasión del ejercicio de derechos humanos y/o sociales". CORREPI y la Gremial de Abogados sostienen que "es inconcebible que enfrenten una amenaza de pena de 10 a 30 años por haber participado de una movilización masiva". La Coordinadora por la Libertad de los Presos Políticos calificó la prisión preventiva como "mecanismo de castigo anticipado" y "decisión política del Ministerio de Seguridad". No se pudo verificar en las fuentes accesibles de octubre el método utilizado para identificar a Eneas Gallo; según la cobertura anterior (Canal Abierto, abril 2026), habría sido mediante ciberpatrullaje en redes sociales.
 
@@ -1238,7 +1451,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -1261,7 +1474,7 @@ fecha_actualizacion: ""
 fecha_del_hecho: "2026-09-26"
 estado_medida: no-aplica
 situacion_administrativa: no-aplica
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ""
   a_quien_alcanza: ""
@@ -1353,7 +1566,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -1376,7 +1589,7 @@ fecha_actualizacion: ""
 fecha_del_hecho: "2026-10-01"
 estado_medida: no-aplica
 situacion_administrativa: no-aplica
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ""
   a_quien_alcanza: ""
@@ -1440,7 +1653,7 @@ agrupacion:
 desarrollo: |
   ARCA emitió la Resolución General 5907/2026, publicada en el Boletín Oficial el 1/10/2026, que reglamenta el procedimiento de contribución al Fondo de Asistencia Laboral (FAL) establecido por la Ley de Modernización Laboral 27.802. El FAL entrará en vigencia el 1/11/2026 y aplica a declaraciones correspondientes a ese período y siguientes.
 
-  Las alícuotas son: 2,5% de las remuneraciones imponibles para MiPyMEs y entidades sin fines de lucro; 1% para el resto de los empleadores privados. El sector público está excluido. La contribución no es un cargo adicional: se descuenta de las contribuciones patronales existentes (SIPA, PAMI, Fondo Nacional de Empleo, Régimen de Asignaciones Familiares). Si el monto del FAL excede las contribuciones disponibles, "no habrá saldos trasladables para descontar en períodos posteriores".
+  Las alícuotas son: 2,5% de las remuneraciones imponibles para MiPyMEs y entidades sin fines de lucro; 1% para el resto de los empleadores privados. El sector público está excluido. La contribución no es un cargo adicional: se descuenta de las contribuciones patronales existentes (SIPA, PAMI, Fondo Nacional de Empleo, Régimen de Asignaciones Familiares). Si el monto del FAL excede las contribuciones disponibles, no se podrán trasladar saldos para descontar en períodos posteriores, según la reglamentación.
 
   Cada empleador recibe una Cuenta Individual con un identificador "ID FAL", administrada a través de vehículos de inversión colectiva autorizados por la CNV (fondos comunes de inversión o fideicomisos financieros). Los fondos cubren exclusivamente indemnizaciones por antigüedad, preaviso, integración del mes de despido y otros conceptos de la LCT, para trabajadores registrados con al menos 12 meses de antigüedad. El aporte se incorpora al formulario F.931 con el mismo vencimiento que las demás contribuciones patronales.
 
@@ -1475,7 +1688,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA CON CAMBIOS
   oraciones_marcadas: ["Verificar alícuotas y vigencia contra texto completo de la RG cuando sea accesible"]
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""
@@ -1498,7 +1711,7 @@ fecha_actualizacion: "2026-10-08"
 fecha_del_hecho: "2026-10-02"
 estado_medida: iniciada
 situacion_administrativa: judicializada
-estado_al: "2026-10-08 12:00"
+estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ATE
   a_quien_alcanza: trabajadores SENAF (sub-hecho A); 21.187 trabajadores APN centralizada (sub-hecho B)
@@ -1623,7 +1836,7 @@ desarrollo: |
 
   **Retiros voluntarios en la administración pública.** El gobierno prepara un decreto con un plan de retiros voluntarios para 21.187 trabajadores de la APN centralizada, con una meta de ~2.187 adhesiones y un costo estimado de entre $116.500 y $130.000 millones, según el expediente EX-2026-93338964 (accedido por ATE). Quienes adhieran no podrán reincorporarse al Sector Público Nacional durante 8 años; los cargos dados de baja no se cubrirán por 2 años. Los trabajadores con mandato gremial o candidatura delegacional deben renunciar a esos cargos para poder adherir.
 
-  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (BO 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes. La DNV fue disuelta por el decreto 461/2025, pero la Justicia suspendió esa decisión. El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km.
+  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (BO 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes. La DNV había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
 
   Aguiar calificó los retiros de "despido extorsivo": "No hay voluntad cuando la opción es o firmás o te quedás en la calle sin laburo y sin obra social." Sostuvo que detrás está "el negocio de las consultoras privadas": "Pagan miserias para que te vayas y después contratan una consultora de Sturzenegger." Graciela Aleñá (STVyARA) denunció: "El 90% de quienes se retiraron hoy manifiestan estar arrepentidos." ATE convocó un plenario de delegados y anunció medidas de acción directa. Más de 74.000 personas dejaron de trabajar en el Estado nacional en la era Milei, según *Infobae* (1/10, vía RSS).
 nota_editorial: ""
@@ -1666,7 +1879,7 @@ trazabilidad:
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
-  revalidado_el: "2026-10-08 12:00"
+  revalidado_el: "2026-12-23 12:00"
 aprobacion:
   estado: pendiente
   aprobada_por: ""

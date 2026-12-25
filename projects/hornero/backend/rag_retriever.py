@@ -147,9 +147,12 @@ SYNONYM_GROUPS = [
     {"dnu", "decreto-urgencia", "70-2023", "decreto-necesidad-urgencia", "reforma-laboral"},
     {"ley-bases", "27-742", "ley-bases-y-puntos-de-partida"},
     # Ley 27.802 Modernización Laboral ↔ reforma laboral ↔ LCT modificada:
-    {"modernizacion-laboral", "27-802", "ley-modernizacion-laboral", "modifica-LCT"},
+    {"modernizacion-laboral", "27-802", "ley-modernizacion-laboral", "modifica-LCT",
+     "modernizacion", "modernización"},
     # Conexión transversal: cuando preguntan por "la reforma" quieren ver DNU + Ley Bases + 27.802
-    {"reforma-laboral", "dnu", "ley-bases", "modernizacion-laboral"},
+    # Includes un-hyphenated forms so "reforma laboral" (2 words) also triggers the group
+    {"reforma-laboral", "dnu", "ley-bases", "modernizacion-laboral",
+     "reforma", "modernizacion", "modernización"},
 ]
 
 
@@ -498,6 +501,19 @@ def keyword_search(query: str, max_chunks: int = 5, tenant: str = "aceiteros",
         if chunk_category in relevant_categories:
             score += 3.0
 
+        # Primary source bonus: when query asks about a law/decreto/CCT and chunk is that exact
+        # legal text (tipo=ley/decreto/cct), boost +15 so it outranks commentary about the law.
+        # This prevents O'Farrell-style analysis from beating the actual law text when the user
+        # asks "qué dice la ley" or "qué es la reforma laboral".
+        chunk_tipo = chunk.get("tipo", "")
+        legal_query_terms = {"ley", "decreto", "convenio", "cct", "artículo", "articulo",
+                             "norma", "resolución", "resolucion", "fallo", "sentencia",
+                             "reforma", "modernización", "modernizacion", "paritaria",
+                             "lct", "contrato de trabajo", "jurisprudencia"}
+        query_has_legal_intent = bool(all_terms & legal_query_terms)
+        if query_has_legal_intent and chunk_tipo in ("ley", "decreto", "cct"):
+            score += 15.0
+
         # Query-coverage bonus: reward chunks that match MANY different query terms
         # This prevents a chunk that matches "colectivo" + "acuerdo" + "negociación" + "convenio"
         # (all expanded synonyms) from beating one that matches "pliego" + "forestal" + "huelga"
@@ -694,7 +710,46 @@ def retrieve_for_query(query: str, formato: str, grade: str = "A",
     # Re-sort: within same score, primary sources come first
     filtered.sort(key=lambda c: (-c.get("_score", 0), _source_priority(c)))
 
-    return filtered[:result_limit]
+    # Step 7: Ensure key law articles are included when query mentions a specific law.
+    # When the user asks about "la reforma laboral" or "Ley 27.802", they need the
+    # articles that define the law's purpose and major changes — not random articles.
+    # KEY_LAW_ARTICLES maps law prefixes → critical article numbers to guarantee inclusion.
+    KEY_LAW_ARTICLES = {
+        "ley-27802-modernizacion-art-": [1, 2, 3, 51, 52, 53, 54, 55, 56, 217],
+        # art 1-3 = objeto/ámbito/vigencia, 51-56 = indemnizaciones+créditos, 217 = entrada en vigor
+    }
+    has_law_chunks = False
+    for prefix, art_nums in KEY_LAW_ARTICLES.items():
+        # Check if any chunk from this law is already in results
+        law_chunks_in_result = [c for c in filtered if c.get("id", "").startswith(prefix)]
+        if law_chunks_in_result:
+            has_law_chunks = True
+            # Replace generic law articles with key ones — the LLM needs the actual
+            # content of these specific articles, not random ones
+            existing_ids = {c.get("id", "") for c in filtered}
+            # Remove generic law chunks that are NOT key articles
+            key_ids = {f"{prefix}{n}" for n in art_nums}
+            generic_law = [c for c in filtered if c.get("id", "").startswith(prefix)
+                          and c.get("id", "") not in key_ids]
+            # Only remove if we have more than 2 generic ones (keep some diversity)
+            if len(generic_law) > 2:
+                for c in generic_law[2:]:
+                    filtered.remove(c)
+            # Add missing key articles
+            for art_num in art_nums:
+                key_id = f"{prefix}{art_num}"
+                if key_id not in existing_ids:
+                    key_chunk = next((c for c in ALL_CHUNKS if c.get("id") == key_id), None)
+                    if key_chunk:
+                        top_law_score = max(c.get("relevance_score", c.get("_score", 0))
+                                           for c in law_chunks_in_result)
+                        filtered.append({**key_chunk, "relevance_score": top_law_score + 1})
+                        existing_ids.add(key_id)
+
+    # Increase limit when law chunks present — the LLM needs enough articles to answer properly
+    effective_limit = result_limit + 5 if has_law_chunks else result_limit
+
+    return filtered[:effective_limit]
 
 
 def clipping_search(query: str, clipping_items: list, max_results: int = 5) -> list:
