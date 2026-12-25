@@ -714,7 +714,7 @@ aprobacion:
 id: 2026-10-08-edicion-15-e11-otros-cierres
 ventana_edicion: "2026-09-24 a 2026-10-08"
 titulo: «Otra ventana de cierres y despidos: 12 casos y tres cifras del industricidio»
-bajada: «Frávega Tech, la autopartista CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, la obra social IOSFA y UOCRA concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases.»
+bajada: «Frávega Tech, la autopartista CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, la obra social IOSFA y la construcción (UOCRA) concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -988,7 +988,7 @@ agrupacion:
     - Vaspia: apagó último horno, ~60 afectados, ofreció bronce como parte de pago (23-25/9)
     - Covisa (Caseros): 40 trabajadores; adelantaron vacaciones, planta cerrada al regreso; 4 meses de sueldo adeudados (28-29/9)
     - Potigian: 53 despidos comercio + 42 posibles Camioneros (30/9-1/10)
-    - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros y Empleados de la Industria Alimenticia (SOEIA) rechazó (22/9)
+    - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros y Empleados de la Industria Alimentaria (SOEIA) rechazó (22/9)
     - Garbarino: dueño quiere cobrar millonario mientras ex-empleados cobran $200 (25/9; desarrollo de quiebra previa marzo 2026)
     - IOSFA (obra social militar): 177 trabajadores en riesgo por disolución (1/10)
     - UOCRA (construcción): 4.000 empleos perdidos en 30 días (2/10)
@@ -1010,7 +1010,7 @@ desarrollo: |
 
   **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por «caída de un contrato de distribución»; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por Yacimientos Petrolíferos Fiscales (YPF). (*InfoGremiales* 30/9, *El Cronista* 1/10)
 
-  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. SOEIA rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
+  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. el Sindicato de Obreros y Empleados de la Industria Alimentaria (SOEIA) rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
 
   **Garbarino**: el dueño pretende cobrar una suma millonaria mientras a los ex empleados solo se les depositan $200. Quiebra declarada en marzo 2026; pasó de 5.000 empleados y 300 sucursales a 18 empleados y 3 locales. Desarrollo de quiebra previa. (*DataGremial* 25/9, *Diario La Pluma* 25/9 — ambos inaccesibles, confirmados vía RSS)
 
@@ -1407,9 +1407,9 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de tirar molotovs durante la votación de la reforma laboral en el Senado el 11/2, según *Canal Abierto*. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra de Seguridad de la Nación, Alejandra Monteoliva, se jactó de darle «al anarquista de la molotov» el tratamiento SIGPLAR, según *Lavaca*.
+  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de tirar molotovs durante la votación de la reforma laboral en el Senado el 11/2, según *Canal Abierto*. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad —Sistema Integral de Gestión para Personas de Alto Riesgo (SIGPLAR)— de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra de Seguridad de la Nación, Alejandra Monteoliva, se jactó de darle «al anarquista de la molotov» el tratamiento SIGPLAR, según *Lavaca*.
 
-  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, según *Lavaca* (*Canal Abierto* registra «material explosivo»), con penas de 5 a 15 años. El fiscal Carlos Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen «para aterrorizar a la población». El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones en lo Penal, Contravencional y de Faltas de la Ciudad habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
+  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, según *Lavaca* (*Canal Abierto* registra «material explosivo»), con penas de 5 a 15 años. El fiscal Carlos Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen «para aterrorizar a la población». El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
 
   La propia ley antiterrorista establece que la agravante no debe aplicarse cuando los hechos ocurren «en ocasión del ejercicio de derechos humanos y/o sociales». Coordinadora contra la Represión Policial e Institucional (CORREPI) y la Gremial de Abogados sostienen que «es inconcebible que enfrenten una amenaza de pena de 10 a 30 años por haber participado de una movilización masiva». La Coordinadora por la Libertad de los Presos Políticos calificó la prisión preventiva como «mecanismo de castigo anticipado» y «decisión política del Ministerio de Seguridad». No se pudo verificar en las fuentes accesibles de octubre el método utilizado para identificar a Eneas Gallo; según la cobertura anterior (Canal Abierto, abril 2026), habría sido mediante ciberpatrullaje en redes sociales.
 
@@ -1540,7 +1540,7 @@ desarrollo: |
 
   La CGT rechazó la iniciativa y sostuvo que el convenio por empresa es un mecanismo para vaciar de contenido la negociación colectiva, fragmentar el poder de negociación de los trabajadores y debilitar el financiamiento gremial —cuotas solidarias y contribuciones patronales—. Según la central, la asimetría de poder entre un empleador individual y un trabajador permite imponer condiciones por debajo de las conquistas históricas.
 
-  En un discurso anterior en Madrid (3/11/2025), ante la CEOE y la embajada argentina, Sturzenegger había sido explícito: «Cuando el convenio por empresa prevalece sobre el convenio sindical nacional, se desarticula toda la estructura gremial.» «El orden de prelación cambia el poder.»
+  En un discurso anterior en Madrid (3/11/2025), ante la Confederación Española de Organizaciones Empresariales (CEOE) y la embajada argentina, Sturzenegger había sido explícito: «Cuando el convenio por empresa prevalece sobre el convenio sindical nacional, se desarticula toda la estructura gremial.» «El orden de prelación cambia el poder.»
 nota_editorial: «El discurso de Sturzenegger en Madrid (3/11/2025) es anterior a la ventana pero se incluye como contexto directamente vinculante: en él explicitó el objetivo de desarticular la estructura gremial, lo que ilumina el significado de sus palabras en Córdoba.»
 trazabilidad:
   - dato: Discurso Bolsa Comercio Córdoba 26/9
@@ -1581,7 +1581,7 @@ aprobacion:
 id: 2026-10-08-edicion-15-fal-rg-5907
 ventana_edicion: "2026-09-24 a 2026-10-08"
 titulo: «FAL: ARCA reglamentó el fondo para indemnizaciones con alícuotas de 2,5% y 1%»
-bajada: «La Resolución General 5907/2026 establece que MiPyMEs aporten 2,5% y grandes empresas 1% de las contribuciones patronales al Fondo de Asistencia Laboral. Entrará en vigencia el 1/11. El aporte se descuenta de contribuciones existentes.»
+bajada: «La Resolución General 5907/2026 establece que Micro, Pequeñas y Medianas Empresas (MiPyMEs) aporten 2,5% y grandes empresas 1% de las contribuciones patronales al Fondo de Asistencia Laboral. Entrará en vigencia el 1/11. El aporte se descuenta de contribuciones existentes.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-01"
@@ -1836,7 +1836,7 @@ desarrollo: |
 
   **Retiros voluntarios en la administración pública.** El gobierno prepara un decreto con un plan de retiros voluntarios para 21.187 trabajadores de la Administración Pública Nacional (APN) centralizada, con una meta de ~2.187 adhesiones y un costo estimado de entre $116.500 y $130.000 millones, según el expediente EX-2026-93338964 (accedido por ATE). Quienes adhieran no podrán reincorporarse al Sector Público Nacional durante 8 años; los cargos dados de baja no se cubrirán por 2 años. Los trabajadores con mandato gremial o candidatura delegacional deben renunciar a esos cargos para poder adherir.
 
-  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (BO 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según el Instituto Nacional de Estadística y Censos, INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes, según *InfoGremiales* (7/10). La Dirección Nacional de Vialidad (DNV) había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
+  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (Boletín Oficial, BO, 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según el Instituto Nacional de Estadística y Censos, INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes, según *InfoGremiales* (7/10). La Dirección Nacional de Vialidad (DNV) había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
 
   Aguiar calificó los retiros de «despido extorsivo»: «No hay voluntad cuando la opción es o firmás o te quedás en la calle sin laburo y sin obra social.» Sostuvo que detrás está «el negocio de las consultoras privadas»: «Pagan miserias para que te vayas y después contratan una consultora de Sturzenegger.» Graciela Aleñá, secretaria general del Sindicato de Trabajadores Viales y Afines de la República Argentina (STVyARA), denunció: «El 90% de quienes se retiraron hoy manifiestan estar arrepentidos.» ATE convocó un plenario de delegados y anunció medidas de acción directa. Más de 74.000 personas dejaron de trabajar en el Estado nacional en la era Milei, según *Infobae* (1/10, vía RSS).
 nota_editorial: ""
