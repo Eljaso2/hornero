@@ -521,7 +521,7 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  El Grupo Mirgor —del que forman parte los hermanos Caputo— despidió aproximadamente 100 trabajadores el 30/9 y 1/10 en sus plantas de Río Grande (Tierra del Fuego), afectando a empleados de IATEC, FAMAR, Brightstar y Mirgor. Entre los despedidos hay delegados gremiales. Los telegramas invocan «necesaria reestructuración» y encuadran los ceses como despidos sin justa causa (Art. 245 LCT). Estos 100 despidos se suman a los ~300 de agosto, acumulando unas 400 cesantías en menos de dos meses.
+  El Grupo Mirgor —del que forman parte los hermanos Caputo— despidió aproximadamente 100 trabajadores el 30/9 y 1/10 en sus plantas de Río Grande (Tierra del Fuego), afectando a empleados de IATEC, FAMAR, Brightstar y Mirgor. Entre los despedidos hay delegados gremiales. Los telegramas invocan «necesaria reestructuración» y encuadran los ceses como despidos sin justa causa (Art. 245 de la Ley de Contrato de Trabajo (LCT)). Estos 100 despidos se suman a los ~300 de agosto, acumulando unas 400 cesantías en menos de dos meses.
 
   La conciliación voluntaria había vencido el 25/9 sin acuerdo. La empresa no pagó el plus de productividad adeudado desde inicio de año, incluso durante la conciliación obligatoria. El 2/10, Mirgor y UOM firmaron un acta dejando en suspenso los despidos hasta el 8/10 y convirtiéndolos en suspensiones con el 75% del salario neto (Art. 223 bis LCT). Ambas partes se comprometieron a mantener un ámbito de diálogo y negociación.
 
@@ -663,7 +663,7 @@ desarrollo: |
 
   Zola señaló que el costo laboral argentino es «el doble que en Brasil», que la apertura importadora «nos deja fuera de juego» y que el parque de proveedores limitado hace que «no sea competitivo» producir en Argentina. Citroën fue trasladada a Brasil en mayo de 2026. Según Zola, Brasil representa el 65% del volumen regional. Stellantis había invertido USD 385 millones en 2024 para convertir Ferreyra en polo de camionetas.
 
-  **Horas después, Stellantis desmintió el cierre.** Medios como *iProfesional*, *Bloomberg Línea* y *Los Andes* reportaron que la empresa descartó la posibilidad y anunció una nueva planta de motores. Pablo Molina, secretario general de la UOM Seccional Tres de Febrero, pidió una «reunión urgente» con la empresa. El Palomar tiene programada una semana de suspensiones en noviembre y tres semanas de vacaciones a fin de año. El sector autopartista perdió unos 8.000 puestos en los últimos 6-8 meses; en Córdoba, 100 empresas proveedoras y 25.000 puestos directos están en riesgo.
+  **Horas después, Stellantis desmintió el cierre.** Medios como *iProfesional*, *Bloomberg Línea* y *Los Andes* reportaron que la empresa descartó la posibilidad y anunció una nueva planta de motores. Pablo Molina, secretario general de la Unión Obrera Metalúrgica (UOM) Seccional Tres de Febrero, pidió una «reunión urgente» con la empresa. El Palomar tiene programada una semana de suspensiones en noviembre y tres semanas de vacaciones a fin de año. El sector autopartista perdió unos 8.000 puestos en los últimos 6-8 meses; en Córdoba, 100 empresas proveedoras y 25.000 puestos directos están en riesgo.
 nota_editorial: «La desmentida de Stellantis horas después del anuncio cambia sustancialmente el encuadre. La amenaza de cierre —ampliamente cubierta por la prensa— fue revertida el mismo día. La nota refleja ambos hechos para no generar alarma infundada (V5.3).»
 trazabilidad:
   - dato: CEO Zola: 4 opciones incluido cierre ambas plantas
@@ -714,7 +714,7 @@ aprobacion:
 id: 2026-10-08-edicion-15-e11-otros-cierres
 ventana_edicion: "2026-09-24 a 2026-10-08"
 titulo: «Otra ventana de cierres y despidos: 12 casos y tres cifras del industricidio»
-bajada: «Frávega Tech, CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, IOSFA y UOCRA concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases.»
+bajada: «Frávega Tech, la autopartista CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, la obra social IOSFA y UOCRA concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -981,7 +981,7 @@ agrupacion:
   eje_tematico: "Cierres empresariales y despidos masivos del 24/9 al 8/10/2026, excluyendo Electrolux, Granja Tres Arroyos y Mirgor (notas individuales)"
   hechos:
     - Frávega Tech: ~180 desvinculaciones en una jornada (24/9)
-    - CLAPP: cierre definitivo planta Jeppener, desvinculación total (1/10)
+    - CLAPP (autopartista): cierre definitivo planta Jeppener, desvinculación total (1/10)
     - Savencia: cierre planta El Trébol, 54 afectados (2/10)
     - Pandanés: cierre 25 sucursales, ~150 despidos por WhatsApp a las 3:56 AM (3/10)
     - TDF textil: 850 despidos acumulados (6/10)
@@ -990,8 +990,8 @@ agrupacion:
     - Potigian: 53 despidos comercio + 42 posibles Camioneros (30/9-1/10)
     - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros y Empleados de la Industria Alimenticia (SOEIA) rechazó (22/9)
     - Garbarino: dueño quiere cobrar millonario mientras ex-empleados cobran $200 (25/9; desarrollo de quiebra previa marzo 2026)
-    - IOSFA: 177 trabajadores en riesgo por disolución (1/10)
-    - UOCRA: 4.000 empleos construcción perdidos en 30 días (2/10)
+    - IOSFA (obra social militar): 177 trabajadores en riesgo por disolución (1/10)
+    - UOCRA (construcción): 4.000 empleos perdidos en 30 días (2/10)
   justificacion_extension: "Agrupación E11: 12 hechos conexos por eje temático (cierres y despidos de la ventana). Cada hecho tiene su párrafo, su fuente y su atribución. Sin inferencia causal entre ellos. Extensión justificada por cantidad de hechos documentados."
 desarrollo: |
   **Frávega Tech** desvinculó aproximadamente 180 personas en una sola jornada (24/9). Un trabajador despedido reportó «77 en el sector tecnológico y unos 300 en sucursales». La empresa no emitió comunicación oficial. Creada hace 3 años, contaba con ~500 personas en productos digitales. (*InfoGremiales*, 24/9)
@@ -1074,7 +1074,7 @@ aprobacion:
 id: 2026-10-08-edicion-15-cgt-marcha-industria
 ventana_edicion: "2026-09-24 a 2026-10-08"
 titulo: «CGT: marcha por industria nacional bajo lluvia y sin paro general»
-bajada: «El 8/10, la central movilizó desde SMATA hasta el ex Ministerio de Industria. Jerónimo: '¿Dónde están los 18 mejores meses?'. Sin cifra de asistentes. Dos marchas convocadas para octubre; paro general descartado.»
+bajada: «El 8/10, la central movilizó desde SMATA hasta el ex Ministerio de Industria. Jerónimo: «¿Dónde están los 18 mejores meses?». Sin cifra de asistentes. Dos marchas convocadas para octubre; paro general descartado.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -1274,11 +1274,11 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Los gremios universitarios —Frente Sindical de Universidades Nacionales, Congreso Nacional de Docentes Universitarios (CONADU) y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Milei, insistida con dos tercios en ambas cámaras, promulgada pero suspendida por DNU 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del Índice de Precios al Consumidor (IPC); la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios.
+  Los gremios universitarios —Frente Sindical de Universidades Nacionales, Federación Nacional de Docentes Universitarios (CONADU) y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Milei, insistida con dos tercios en ambas cámaras, promulgada pero suspendida por DNU 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del Índice de Precios al Consumidor (IPC); la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios.
 
   La medida cautelar de cumplimiento —confirmada por la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal en marzo y por la Corte Suprema el 25/6/2026— está firme. El juez Martín Cormick (Juzgado Contencioso Administrativo Federal N° 11) intimó al gobierno con un plazo de cinco días, vencido el 22/9, bajo apercibimiento de que «podrá imponer multas por cada jornada de demora». La apelación del gobierno no modifica la cautelar original.
 
-  Daniel Ricci, secretario general de la Federación de Docentes Universitarios (FEDUN), señaló: «No estamos defendiendo solamente nuestros salarios: estamos defendiendo la universidad pública, la ciencia, la tecnología y un modelo de país con desarrollo, soberanía y futuro.» Clara Chevalier, secretaria general del Congreso Nacional de Docentes Universitarios (CONADU), declaró: «Lo colectivo está bajo asedio.» El gobierno sostiene que ya cumplió la cautelar y anunció que apelará.
+  Daniel Ricci, secretario general de la Federación de Docentes Universitarios (FEDUN), señaló: «No estamos defendiendo solamente nuestros salarios: estamos defendiendo la universidad pública, la ciencia, la tecnología y un modelo de país con desarrollo, soberanía y futuro.» Clara Chevalier, secretaria general de la Federación Nacional de Docentes Universitarios (CONADU), declaró: «Lo colectivo está bajo asedio.» El gobierno sostiene que ya cumplió la cautelar y anunció que apelará.
 nota_editorial: «Las astreintes de $100.000 diarios al jefe de Gabinete Diego Santilli, impuestas el 14/10, están fuera de la ventana y no se incluyen. La Marcha Federal Universitaria del 15/10 también queda fuera.»
 trazabilidad:
   - dato: Paro 72h desde 30/9
@@ -1409,7 +1409,7 @@ agrupacion:
 desarrollo: |
   Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de tirar molotovs durante la votación de la reforma laboral en el Senado el 11/2, según *Canal Abierto*. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra de Seguridad de la Nación, Alejandra Monteoliva, se jactó de darle «al anarquista de la molotov» el tratamiento SIGPLAR, según *Lavaca*.
 
-  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, según *Lavaca* (*Canal Abierto* registra «material explosivo»), con penas de 5 a 15 años. El fiscal Carlos Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen «para aterrorizar a la población». El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara Nacional de Apelaciones en lo Penal Contravencional habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
+  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, según *Lavaca* (*Canal Abierto* registra «material explosivo»), con penas de 5 a 15 años. El fiscal Carlos Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen «para aterrorizar a la población». El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones en lo Penal, Contravencional y de Faltas de la Ciudad habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
 
   La propia ley antiterrorista establece que la agravante no debe aplicarse cuando los hechos ocurren «en ocasión del ejercicio de derechos humanos y/o sociales». Coordinadora contra la Represión Policial e Institucional (CORREPI) y la Gremial de Abogados sostienen que «es inconcebible que enfrenten una amenaza de pena de 10 a 30 años por haber participado de una movilización masiva». La Coordinadora por la Libertad de los Presos Políticos calificó la prisión preventiva como «mecanismo de castigo anticipado» y «decisión política del Ministerio de Seguridad». No se pudo verificar en las fuentes accesibles de octubre el método utilizado para identificar a Eneas Gallo; según la cobertura anterior (Canal Abierto, abril 2026), habría sido mediante ciberpatrullaje en redes sociales.
 
@@ -1657,7 +1657,7 @@ desarrollo: |
 
   Cada empleador recibe una Cuenta Individual con un identificador «ID FAL», administrada a través de vehículos de inversión colectiva autorizados por la Comisión Nacional de Valores (CNV) (fondos comunes de inversión o fideicomisos financieros). Los fondos cubren exclusivamente indemnizaciones por antigüedad, preaviso, integración del mes de despido y otros conceptos de la LCT, para trabajadores registrados con al menos 12 meses de antigüedad. El aporte se incorpora al formulario F.931 con el mismo vencimiento que las demás contribuciones patronales.
 
-  Unos 250.000 empleadores aún no eligieron su fondo de indemnizaciones, lo que representa un negocio potencial para bancos y ALyCs, según *El Cronista* (30/9, vía RSS).
+  Unos 250.000 empleadores aún no eligieron su fondo de indemnizaciones, lo que representa un negocio potencial para bancos y Agentes de Liquidación y Compensación (ALyCs), según *El Cronista* (30/9, vía RSS).
 nota_editorial: «El texto completo de la RG 5907 no fue accesible vía fetch; los datos normativos fueron confirmados por múltiples medios vía Google News RSS (El Cronista, Ámbito, iProfesional, Infobae, todos 1-2/10).»
 trazabilidad:
   - dato: RG 5907/2026 publicada BO 1/10
@@ -1830,7 +1830,7 @@ agrupacion:
     - Vialidad 2a etapa retiros voluntarios, Resolución 1220/2026 (5-7/10)
   justificacion_extension: "Agrupación E11: dos sub-hechos conexos por eje temático (ajuste estatal). Cada hecho con su párrafo, su fuente y su atribución. Sin inferencia causal entre ellos. Extensión justificada por cantidad de hechos documentados."
 desarrollo: |
-  **Recorte salarial en SENAF.** La ministra de Capital Humano, Sandra Pettovello, aplicó un recorte repentino de entre el 40% y el 50% en los salarios de trabajadores de la Secretaría Nacional de Niñez, Adolescencia y Familia (SENAF). Los trabajadores se enteraron el mismo día en que debían cobrar. Los ítems que se pretende descontar forman parte integral del salario y tienen carácter alimentario, según la Asociación de Trabajadores del Estado (ATE). Los ajustes se profundizaron desde junio de 2026 bajo una «reestructuración de áreas administrativas» que ATE caracteriza como vaciamiento camuflado. Rodolfo Aguiar, secretario general de ATE Nacional, denunció: «Están persiguiendo a los trabajadores. Pretenden castigar a los delegados gremiales por alzar a la voz.» Agregó: «Con las prácticas antisindicales se fabrica miedo, y el miedo, tarde o temprano, se organiza y vuelve.» Los principales perjudicados son afiliados de ATE, especialmente delegados. ATE se movilizó al Ministerio de Capital Humano en rechazo al recorte.
+  **Recorte salarial en SENAF.** La ministra de Capital Humano, Sandra Pettovello, aplicó un recorte repentino de entre el 40% y el 50% en los salarios de trabajadores de la Secretaría Nacional de Niñez, Adolescencia y Familia (SENAF). Los trabajadores se enteraron el mismo día en que debían cobrar. Los ítems que se pretende descontar forman parte integral del salario y tienen carácter alimentario, según la Asociación de Trabajadores del Estado (ATE). Los ajustes se profundizaron desde junio de 2026 bajo una «reestructuración de áreas administrativas» que ATE Nacional caracteriza como vaciamiento camuflado. Rodolfo Aguiar, secretario general de ATE Nacional, denunció: «Están persiguiendo a los trabajadores. Pretenden castigar a los delegados gremiales por alzar a la voz.» Agregó: «Con las prácticas antisindicales se fabrica miedo, y el miedo, tarde o temprano, se organiza y vuelve.» Los principales perjudicados son afiliados de ATE, especialmente delegados. ATE se movilizó al Ministerio de Capital Humano en rechazo al recorte.
 
   «Fuente de parte: ATE (Rodolfo Aguiar, secretario general)»
 
