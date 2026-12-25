@@ -37,6 +37,9 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Cuando se menciona un tribunal, se especifica cuál (Cámara Nacional de Apelaciones del Trabajo, Cámara de Apelaciones y Garantías de San Isidro, etc.), no "la Cámara" a secas (V6.6).
 - [ ] Si un hecho tiene fecha y la nota la menciona, la fecha está (no "días después" sin fecha) (V2.1).
 - [ ] Consistencia: moneda unificada (USD), denominación de organizaciones unificada entre notas, nombre de tribunal unificado dentro de la nota (P3.4).
+- [ ] Términos técnicos, metáforas o categorías no evidentes para el lector no especializado están explicados parentéticamente (V4.8).
+- [ ] Si la noticia es parte de un proceso más amplio, la nota establece un marco mínimo en las primeras líneas (E2).
+- [ ] Si se describen hechos de violencia empresarial, no se califican jurídicamente como voz propia («lockout», «persecución») salvo que exista acto formal que lo respalde (V7.3).
 
 ### Piezas especiales (E9, E10, E11)
 - [ ] Si es índice/sumario: `tipo_pieza: indice`, nota editorial de navegación ("Este índice cubre el período..."), no se le aplican V2.4/V2.5 (E9).
