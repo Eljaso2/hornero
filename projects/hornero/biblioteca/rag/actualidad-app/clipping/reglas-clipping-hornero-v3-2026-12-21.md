@@ -469,6 +469,12 @@ P3.1. **Cursiva en nombres de medios.** En el cuerpo (desarrollo, bajada, títul
 
 P3.2. **Extranjerismos en cursiva.** Las palabras o expresiones en otro idioma que no estén castellanizadas van en cursiva con `<em>` (por ejemplo, `<em>lockout</em>`, `<em>lock-in</em>`, `<em>per saltum</em>`, `<em>home office</em>`, `<em>compliance</em>`, `<em>outsourcing</em>`). Las que ya están incorporadas al castellano (por ejemplo, "líder", "fútbol", "chalet", "carné") van en redonda. Ante la duda, se consulta el Diccionario de la Real Academia Española (DLE): si la palabra está en el DLE como castellana, va en redonda; si no, en cursiva con `<em>`. Los nombres propios de empresas, organismos, leyes y personas no se rigen por esta regla (van en redonda, salvo P3.1 para medios).
 
+P3.3. **Comillas.** Las citas textuales y las menciones entrecomilladas usan comillas españolas angulares «» como primer nivel. Si hay un entrecomillado dentro de otro, el segundo nivel usa comillas inglesas dobles " " (o, si no se pueden tipear, comillas simples ' '). Prohibidas las comillas rectas (" ") y las comillas inglesas (" ") como primer nivel. No se cambian las comillas que estén dentro de código, URLs, JSON keys ni bloques preformateados: solo el texto legible.
+
+Ejemplo: «El Gobierno vuelve a presentar una propuesta que está completamente alejada de lo que necesitamos», declaró Ricci. Con cita anidada: «Dijo "no vamos a aceptar" y se retiró».
+
+P3.4. **Consistencia.** Moneda unificada (USD, no US$ mixto). Denominación de organizaciones unificada entre notas (si se usa «STVyARA» en una nota, no usar «Viales» en otra para el mismo sindicato). Nombre de tribunal unificado dentro de la nota (no «Cámara de Garantías» en un párrafo y «Cámara de Apelación y Garantías» en otro).
+
 ## V12. Acceso a fuentes y métodos de búsqueda
 
 V12.1. Al escanear fuentes, probar en este orden: (1) fetch directo; (2) RSS; (3) API de WordPress; (4) Google News RSS; (5) user-agent de navegador; (6) Wayback Machine; (7) redes sociales vía espejos (Nitter, Imginn) o búsqueda en Google; (8) sitios de sindicatos y cámaras; (9) buscadores alternativos (DuckDuckGo, Bing, Brave); (10) si ninguno funciona, registrar la limitación y seguir.

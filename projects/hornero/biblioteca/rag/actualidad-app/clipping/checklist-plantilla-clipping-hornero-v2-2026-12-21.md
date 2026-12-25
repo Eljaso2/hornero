@@ -32,6 +32,11 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] La nota no narra eventos posteriores a su fecha; si hay referencia a una nota posterior, es solo de navegación ("ver nota X"), sin describir qué pasó después (V2.4).
 - [ ] No se usa información posterior para corregir retrospectivamente el estado de conocimiento de la nota (V2.5).
 - [ ] Versiones de parte presentadas como hechos: listadas por el auditor para decisión del editor (no bloquean la aprobación) (V5.3).
+- [ ] Cada persona se identifica con nombre completo y cargo/rol la primera vez que aparece en la nota (V4.7). Cada organización se identifica con nombre completo la primera vez (V4.7 extendido).
+- [ ] Si la nota trata sobre un proceso judicial: se mencionan todas las instancias/arenas relevantes (V6.5), no solo algunas.
+- [ ] Cuando se menciona un tribunal, se especifica cuál (Cámara Nacional de Apelaciones del Trabajo, Cámara de Apelaciones y Garantías de San Isidro, etc.), no "la Cámara" a secas (V6.6).
+- [ ] Si un hecho tiene fecha y la nota la menciona, la fecha está (no "días después" sin fecha) (V2.1).
+- [ ] Consistencia: moneda unificada (USD), denominación de organizaciones unificada entre notas, nombre de tribunal unificado dentro de la nota (P3.4).
 
 ### Piezas especiales (E9, E10, E11)
 - [ ] Si es índice/sumario: `tipo_pieza: indice`, nota editorial de navegación ("Este índice cubre el período..."), no se le aplican V2.4/V2.5 (E9).
@@ -84,6 +89,8 @@ Se muestra junto a cada nota en el paso de aprobación. Marcar antes de aprobar.
 - [ ] Revisión de sintaxis y gramática corrida (P3): mayúscula después de punto, concordancia de número y género, palabras duplicadas, puntuación, artículos/preposiciones correctas, oraciones completas.
 - [ ] Nombres de medios en cursiva en el cuerpo (*InfoGremiales*, *Página/12*, etc.); no en cursiva sindicatos, empresas, organismos, leyes, personas; no se aplica en campos `fuente`/`fuentes`/metadatos (P3.1).
 - [ ] Extranjerismos no castellanizados en cursiva (*lockout*, *per saltum*, *home office*, etc.); castellanizados en redonda; ante la duda, consultar DLE (P3.2).
+- [ ] Comillas españolas «» como primer nivel; sin comillas rectas ni inglesas como primer nivel (P3.3).
+- [ ] Consistencia: moneda unificada, denominación de organizaciones unificada entre notas, nombre de tribunal unificado dentro de la nota (P3.4).
 
 ## Parte B. Checklist de edición completa
 

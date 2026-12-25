@@ -8,8 +8,8 @@
 ```yaml
 id: 2026-10-08-edicion-15-fate-desalojo-juicio
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "FATE: justicia suspendió el desalojo y elevó a juicio a 24 trabajadores"
-bajada: "La Cámara de Garantías de San Isidro dejó en suspenso la orden de desalojo de la planta. Días después, otro juez elevó a juicio oral a Crespo y otros 23 trabajadores por la ocupación. SUTNA denuncia criminalización de la protesta."
+titulo: «FATE: justicia suspendió el desalojo y elevó a juicio a 24 trabajadores»
+bajada: «La Cámara de Apelaciones y Garantías de San Isidro dejó en suspenso la orden de desalojo de la planta. El 6/10, el Juzgado de Garantías N° 4 de San Isidro elevó a juicio oral a Crespo y otros 23 trabajadores por la ocupación. SUTNA denuncia criminalización de la protesta.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -86,7 +86,7 @@ fuente:
     traduccion: ""
 contracara:
   estado: incluida
-  texto: "La fiscal Fuenzalida impulsó la elevación a juicio; el juez Rossignoli adoptó su posición. No se halló respuesta pública de FATE/Madanes en las fuentes consultadas (InfoGremiales, Google News RSS: La Nación, Urgente24, Mundo Gremial). No se pudo consultar directamente a la empresa por no disponer de canal de comunicación directo."
+  texto: "El fiscal Ricardo Fuenzalida impulsó la elevación a juicio; el juez Esteban Rossignoli adoptó su posición. No se halló respuesta pública de FATE/Madanes en las fuentes consultadas (InfoGremiales, Google News RSS: La Nación, Urgente24, Mundo Gremial). No se pudo consultar directamente a la empresa por no disponer de canal de comunicación directo."
   fecha_consulta: "2026-10-08"
   donde_se_busco: InfoGremiales, Google News RSS (La Nación, Urgente24, Mundo Gremial)
   consulta_directa: false
@@ -97,18 +97,18 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  La Sala II de la Cámara de Garantías de San Isidro hizo lugar al recurso de SUTNA y dejó en suspenso la orden de desalojo de la planta de FATE en San Fernando, donde los trabajadores resisten desde hace más de siete meses el *lockout* patronal iniciado el 18 de febrero. Según SUTNA, el conflicto pone en riesgo más de 2.000 puestos directos en la que es la única fábrica de neumáticos para camiones y ómnibus del país; la causa se desenvuelve en varias arenas: el Ministerio de Trabajo bonaerense, el Juzgado Nacional del Trabajo N° 17 y la Cámara Apelaciones Laboral N° 2.
+  La Sala II de la Cámara de Apelaciones y Garantías de San Isidro hizo lugar al recurso del Sindicato Único de Trabajadores del Neumático de Argentina (SUTNA) y dejó en suspenso la orden de desalojo de la planta de FATE (Fábrica Argentina de Neumáticos) en San Fernando, donde los trabajadores resisten desde hace más de siete meses el *lockout* patronal iniciado el 18 de febrero. Según SUTNA, el conflicto pone en riesgo más de 2.000 puestos directos en la que es la única fábrica de neumáticos para camiones y ómnibus del país; la causa se desenvuelve en varias arenas: el Ministerio de Trabajo bonaerense, el Juzgado Nacional del Trabajo N° 17, la Cámara Nacional de Apelaciones del Trabajo, la Cámara de Apelaciones y Garantías de San Isidro y el Juzgado de Garantías N° 4 de San Isidro.
 
-  Días después, el juez Esteban Rossignoli (Garantías N° 4 San Isidro) elevó a juicio oral y público a Alejandro Crespo, secretario general de SUTNA, y otros 23 trabajadores —entre dirigentes seccional San Fernando, delegados y trabajadores de base— por los delitos de turbación de la posesión y daños, en relación con la ocupación de la planta. El juez adoptó la posición del fiscal Fuenzalida y la patronal. La defensa calificó la elevación como "arbitraria, infundada y una grosera consagración de la responsabilidad objetiva" y anunció que apelará ante la Cámara de Apelación y Garantías buscando el sobreseimiento.
+  El 6/10, el juez Esteban Rossignoli (Juzgado de Garantías N° 4 de San Isidro) elevó a juicio oral y público a Alejandro Crespo, secretario general de SUTNA, y otros 23 trabajadores —entre dirigentes de la seccional San Fernando, delegados y trabajadores de base— por los delitos de turbación de la posesión y daños, en relación con la ocupación de la planta. El juez adoptó la posición del fiscal Ricardo Fuenzalida y la empresa FATE. La defensa de Crespo y los otros 23 calificó la elevación como «arbitraria, infundada y una grosera consagración de la responsabilidad objetiva» y anunció que apelará ante la Cámara de Apelaciones y Garantías de San Isidro buscando el sobreseimiento.
 
-  SUTNA denunció "criminalización de la protesta" y sostuvo que "el fuero penal está actuando como la fuerza de choque de la corporación". Crespo declaró: "Madanes tendrá mucho dinero y poder, pero los trabajadores tenemos la razón". Según el gremio, trabajadores con 20, 30 y hasta 40 años de antigüedad son tratados como criminales. SUTNA convocó una movilización al Juzgado de Trabajo N° 17 para exigir el pago de salarios adeudados.
+  SUTNA denunció «criminalización de la protesta» y sostuvo que «el fuero penal está actuando como la fuerza de choque de la corporación». Crespo declaró: «Madanes tendrá mucho dinero y poder, pero los trabajadores tenemos la razón». Según el gremio, trabajadores con 20, 30 y hasta 40 años de antigüedad son tratados como criminales. SUTNA convocó una movilización para el 15/10 al Juzgado Nacional del Trabajo N° 17 para exigir el pago de salarios adeudados.
 nota_editorial: ""
 trazabilidad:
   - dato: Cámara Garantías San Isidro suspendió desalojo
     capa: hecho
     atribuido_a: resolución judicial
     fuente_url: "https://www.infogremiales.com.ar/la-justicia-hizo-lugar-al-recurso-presentado-por-el-gremio-y-dejo-en-suspenso-el-desalojo-de-la-planta-de-fate/"
-    pasaje: "la Cámara de Garantías de San Isidro suspendió el desalojo"
+    pasaje: "la Cámara de Apelaciones y Garantías de San Isidro suspendió el desalojo"
   - dato: Juez Rossignoli elevó a juicio a 24 trabajadores
     capa: hecho
     atribuido_a: resolución judicial
@@ -156,8 +156,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-electrolux-rosario
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Electrolux cierra su planta de Rosario: ~200 despidos y conciliación hasta el 20/10"
-bajada: "La empresa comunicó el cierre definitivo y su paso a un modelo de importación desde Brasil. No cumplió el Procedimiento Preventivo de Crisis. El Ministerio de Trabajo de Santa Fe dictó conciliación obligatoria."
+titulo: «Electrolux cierra su planta de Rosario: ~200 despidos y conciliación hasta el 20/10»
+bajada: «La empresa comunicó el cierre definitivo y su paso a un modelo de importación desde Brasil. No cumplió el Procedimiento Preventivo de Crisis. El Ministerio de Trabajo de Santa Fe dictó conciliación obligatoria.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-09-25"
@@ -247,9 +247,9 @@ agrupacion:
 desarrollo: |
   Electrolux comunicó el 25/9 el cierre definitivo de su planta de Rosario, donde producía línea blanca bajo las marcas Electrolux y Gafa. La empresa despidió aproximadamente 200 trabajadores; la planta pasó de más de 800 empleados en 2023 a unos 200 a fines de 2025 y solo ~100 antes del cierre. La producción de heladeras había cesado en mayo; solo quedaban freezers y lavarropas. Los telegramas de despido llegaron minutos antes de una reunión para presentar al nuevo gerente de RRHH.
 
-  La UOM Rosario calificó los despidos de "absolutamente ilegales" por no haberse tramitado el Procedimiento Preventivo de Crisis (Ley 24.013). El abogado Pablo Cerra definió el cierre como "totalmente sorpresivo" y sostuvo que el planteo de fondo es la nulidad de los despidos. El secretario general Antonio Donello exigió "terminar con la política de apertura de importaciones, apostar a la producción nacional y reincorporar a los despedidos". La CGT Rosario convocó un paro regional y movilización; su secretario general Miguel Vivas declaró: "No es una movilización de un gremio o sector; es una movilización de toda una región."
+  La Unión Obrera Metalúrgica (UOM) Rosario calificó los despidos de «absolutamente ilegales» por no haberse tramitado el Procedimiento Preventivo de Crisis (Ley 24.013). El abogado de la UOM, Pablo Cerra, definió el cierre como «totalmente sorpresivo» y sostuvo que el planteo de fondo es la nulidad de los despidos. El secretario general de la UOM Rosario, Antonio Donello, exigió «terminar con la política de apertura de importaciones, apostar a la producción nacional y reincorporar a los despedidos». La Confederación General del Trabajo (CGT) Rosario convocó un paro regional y movilización; su secretario general Miguel Vivas declaró: «No es una movilización de un gremio o sector; es una movilización de toda una región.»
 
-  El Ministerio de Trabajo de Santa Fe dictó conciliación obligatoria hasta el 20/10, suspendiendo los despidos. Durante la conciliación, los trabajadores cobran salario sin concurrir a la planta. La producción de línea blanca en Rosario cayó un 80% respecto de 2012; en febrero 2025, por primera vez en décadas, las ventas de heladeras importadas superaron a las nacionales. Electrolux justificó el cierre como parte de "una evolución hacia un modelo de abastecimiento global" y pasará a importar desde Brasil.
+  El Ministerio de Trabajo de Santa Fe dictó conciliación obligatoria hasta el 20/10, suspendiendo los despidos. Durante la conciliación, los trabajadores cobran salario sin concurrir a la planta. La producción de línea blanca en Rosario cayó un 80% respecto de 2012; en febrero 2025, por primera vez en décadas, las ventas de heladeras importadas superaron a las nacionales. Electrolux justificó el cierre como parte de «una evolución hacia un modelo de abastecimiento global» y pasará a importar desde Brasil.
 nota_editorial: ""
 trazabilidad:
   - dato: Cierre definitivo planta Rosario, ~200 despidos
@@ -299,8 +299,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-granja-tres-arroyos
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Granja Tres Arroyos ratificó 1.250 despidos; la justicia embargó USD 13,5 millones"
-bajada: "Vencida la conciliación sin acuerdo, la empresa ratificó los ceses. El juez indisponibilizó fondos y exigió aclarar otros USD 16 millones en el exterior. Trabajadores reclaman cuatro meses de salarios adeudados."
+titulo: «Granja Tres Arroyos ratificó 1.250 despidos; la justicia embargó USD 13,5 millones»
+bajada: «Vencida la conciliación sin acuerdo, la empresa ratificó los ceses. El juez indisponibilizó fondos y exigió aclarar otros USD 16 millones en el exterior. Trabajadores reclaman cuatro meses de salarios adeudados.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-06"
@@ -370,9 +370,9 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Granja Tres Arroyos cerró sin acuerdo la última audiencia en el Ministerio de Trabajo de La Plata y ratificó los 1.250 despidos comunicados a comienzos de septiembre. Los ceses afectan a 700 trabajadores en Capitán Sarmiento, 500 en Esteban Echeverría y 50 en Pilar. El total de desvinculaciones a nivel nacional supera 1.700. La empresa —que arrastra una deuda estimada de US$350,9 millones y solicitó concurso preventivo hace menos de un mes— justificó la medida alegando la necesidad de "adecuar la estructura a la actividad disponible y preservar la continuidad". Su apoderado, Walter Carrizo, declaró en la audiencia que la empresa "mantiene y ratifica las decisiones oportunamente comunicadas".
+  Granja Tres Arroyos cerró sin acuerdo la última audiencia en el Ministerio de Trabajo de La Plata y ratificó los 1.250 despidos comunicados a comienzos de septiembre. Los ceses afectan a 700 trabajadores en Capitán Sarmiento, 500 en Esteban Echeverría y 50 en Pilar. El total de desvinculaciones a nivel nacional supera 1.700. La empresa —que arrastra una deuda estimada de USD 350,9 millones y solicitó concurso preventivo hace menos de un mes— justificó la medida alegando la necesidad de «adecuar la estructura a la actividad disponible y preservar la continuidad». Su apoderado, Walter Carrizo, declaró en la audiencia que la empresa «mantiene y ratifica las decisiones oportunamente comunicadas».
 
-  El Juzgado Comercial N° 21 dispuso la indisponibilidad de USD 13,5 millones depositados en el Banco de Comercio, dentro del marco de denuncias de vaciamiento. El juez Germán Páez Castañeda ordenó además que la empresa aclare el destino de otros USD 16 millones en Eurobanco y cómo se compatibilizan con sus dificultades para cumplir obligaciones laborales. Granja Tres Arroyos rechazó las denuncias de vaciamiento y atribuyó parte de sus problemas financieros a "la afectación de fondos y cobranzas vinculadas con obligaciones previas a las presentaciones concursales".
+  El Juzgado Comercial N° 21 dispuso la indisponibilidad de USD 13,5 millones depositados en el Banco de Comercio, dentro del marco de denuncias de vaciamiento. El juez Germán Páez Castañeda ordenó además que la empresa aclare el destino de otros USD 16 millones en Eurobanco y cómo se compatibilizan con sus dificultades para cumplir obligaciones laborales. Granja Tres Arroyos rechazó las denuncias de vaciamiento y atribuyó parte de sus problemas financieros a «la afectación de fondos y cobranzas vinculadas con obligaciones previas a las presentaciones concursales».
 
   Los trabajadores reclaman cuatro meses de salarios adeudados y el aguinaldo. La ratificación de despidos tras el vencimiento de la conciliación sin acuerdo marca un punto de inflexión en el conflicto.
 nota_editorial: ""
@@ -392,11 +392,11 @@ trazabilidad:
     atribuido_a: Walter Carrizo, apoderado GTA
     fuente_url: "https://www.infogremiales.com.ar/granja-tres-arroyos-vencio-la-conciliacion-y-quedaron-firmes-1-250-despidos-en-tres-plantas-bonaerenses/"
     pasaje: "mantiene y ratifica las decisiones oportunamente comunicadas"
-  - dato: Deuda US$350,9M; +1.700 desvinculaciones nacional
+  - dato: Deuda USD 350,9M; +1.700 desvinculaciones nacional
     capa: hecho
     atribuido_a: datos del concurso
     fuente_url: "https://www.infogremiales.com.ar/granja-tres-arroyos-vencio-la-conciliacion-y-quedaron-firmes-1-250-despidos-en-tres-plantas-bonaerenses/"
-    pasaje: "deuda estimada de US$350,9 millones... más de 1.700 desvinculaciones"
+    pasaje: "deuda estimada de USD 350,9 millones... más de 1.700 desvinculaciones"
 auditoria:
   recomendacion: APTA
   oraciones_marcadas: []
@@ -414,8 +414,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-mirgor-caputo
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Mirgor (Caputo): 100 despidos más, 400 acumulados; los convirtieron en suspensiones"
-bajada: "El grupo despidió a ~100 trabajadores en Río Grande, incluidos delegados. UOM logró un acta que convirtió los despidos en suspensiones hasta el 8/10 con 75% del salario. Se acumulan 400 cesantías en dos meses."
+titulo: «Mirgor (Caputo): 100 despidos más, 400 acumulados; los convirtieron en suspensiones»
+bajada: «El grupo despidió a ~100 trabajadores en Río Grande, incluidos delegados. UOM logró un acta que convirtió los despidos en suspensiones hasta el 8/10 con 75% del salario. Se acumulan 400 cesantías en dos meses.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-01"
@@ -510,7 +510,7 @@ fuente:
     traduccion: ""
 contracara:
   estado: incluida
-  texto: "Telegramas de Mirgor invocan 'necesaria reestructuración de la actividad fabril' y encuadran los ceses como despido sin justa causa (Art. 245 LCT). Empresa no pagó plus productividad adeudado desde inicio de año."
+  texto: "Telegramas de Mirgor invocan 'necesaria reestructuración de la actividad fabril' y encuadran los ceses como despido sin justa causa (Art. 245 de la Ley de Contrato de Trabajo (LCT)). Empresa no pagó plus productividad adeudado desde inicio de año."
   fecha_consulta: "2026-10-08"
   donde_se_busco: InfoGremiales, Provincia 23 (telegramas citados)
   consulta_directa: false
@@ -521,11 +521,11 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  El Grupo Mirgor —del que forman parte los hermanos Caputo— despidió aproximadamente 100 trabajadores el 30/9 y 1/10 en sus plantas de Río Grande (Tierra del Fuego), afectando a empleados de IATEC, FAMAR, Brightstar y Mirgor. Entre los despedidos hay delegados gremiales. Los telegramas invocan "necesaria reestructuración" y encuadran los ceses como despidos sin justa causa (Art. 245 LCT). Estos 100 despidos se suman a los ~300 de agosto, acumulando unas 400 cesantías en menos de dos meses.
+  El Grupo Mirgor —del que forman parte los hermanos Caputo— despidió aproximadamente 100 trabajadores el 30/9 y 1/10 en sus plantas de Río Grande (Tierra del Fuego), afectando a empleados de IATEC, FAMAR, Brightstar y Mirgor. Entre los despedidos hay delegados gremiales. Los telegramas invocan «necesaria reestructuración» y encuadran los ceses como despidos sin justa causa (Art. 245 LCT). Estos 100 despidos se suman a los ~300 de agosto, acumulando unas 400 cesantías en menos de dos meses.
 
   La conciliación voluntaria había vencido el 25/9 sin acuerdo. La empresa no pagó el plus de productividad adeudado desde inicio de año, incluso durante la conciliación obligatoria. El 2/10, Mirgor y UOM firmaron un acta dejando en suspenso los despidos hasta el 8/10 y convirtiéndolos en suspensiones con el 75% del salario neto (Art. 223 bis LCT). Ambas partes se comprometieron a mantener un ámbito de diálogo y negociación.
 
-  La UOM Río Grande interpreta que los despidos tienen un componente disciplinario orientado a "desarticular la organización obrera". El secretario adjunto Marcos Linares vinculó los despidos al reclamo del plus de productividad: "Esto surge tras iniciar un reclamo legítimo". Las plantas operan "a media marcha". Desde la asunción de Milei, el régimen de promoción industrial fueguino perdió la mitad de los empleos; las proyecciones indican que pueden quedar no más de 3.000 puestos el próximo año. Los intendentes de Ushuaia (Vuoto) y Río Grande (Pérez) repudiaron los despidos: "Esta provincia no se construyó con telegramas. Se construyó con trabajo."
+  La Unión Obrera Metalúrgica (UOM) Río Grande interpreta que los despidos tienen un componente disciplinario orientado a «desarticular la organización obrera». El secretario adjunto de la UOM Río Grande, Marcos Linares, vinculó los despidos al reclamo del plus de productividad: «Esto surge tras iniciar un reclamo legítimo». Las plantas operan «a media marcha». Desde la asunción de Milei, el régimen de promoción industrial fueguino perdió la mitad de los empleos; las proyecciones indican que pueden quedar no más de 3.000 puestos el próximo año. El intendente de Ushuaia, Walter Vuoto, y el intendente de Río Grande, Martín Pérez, repudiaron los despidos: «Esta provincia no se construyó con telegramas. Se construyó con trabajo.»
 nota_editorial: ""
 trazabilidad:
   - dato: ~100 despidos 30/9-1/10; incluidos delegados
@@ -570,8 +570,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-stellantis-cierre-fabricas
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Stellantis amenaza con cerrar 2 fábricas en Argentina y luego desmiente"
-bajada: "El CEO Zola anunció cuatro opciones para las plantas de El Palomar y Ferreyra, incluido el cierre de ambas. Horas después, la empresa descartó la posibilidad. Hay 5.000 empleos en riesgo y suspensiones programadas."
+titulo: «Stellantis amenaza con cerrar 2 fábricas en Argentina y luego desmiente»
+bajada: «El CEO Zola anunció cuatro opciones para las plantas de El Palomar y Ferreyra, incluido el cierre de ambas. Horas después, la empresa descartó la posibilidad. Hay 5.000 empleos en riesgo y suspensiones programadas.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -659,12 +659,12 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  El CEO de Stellantis para Sudamérica, Herlander Zola, anunció en una entrevista al medio brasileño *Exame* que la empresa evalúa cuatro opciones para sus plantas argentinas: "trasladar la producción de una a otra, mantener las dos, cerrar una y mantener la otra o cerrar ambas". El Palomar produce Peugeot 208/2008 con 900 operarios y casi 500 tercerizados; Ferreyra (Córdoba) produce Fiat Cronos/Titano y RAM Dakota. La producción en El Palomar cayó de 401 a 150 automóviles diarios; se eliminó el segundo turno y un tercer turno nocturno. Hay unos 5.000 puestos en riesgo entre ambas plantas.
+  El CEO de Stellantis para Sudamérica, Herlander Zola, anunció en una entrevista al medio brasileño *Exame* que la empresa evalúa cuatro opciones para sus plantas argentinas: «trasladar la producción de una a otra, mantener las dos, cerrar una y mantener la otra o cerrar ambas». El Palomar produce Peugeot 208/2008 con 900 operarios y casi 500 tercerizados; Ferreyra (Córdoba) produce Fiat Cronos/Titano y RAM Dakota. La producción en El Palomar cayó de 401 a 150 automóviles diarios; se eliminó el segundo turno y un tercer turno nocturno. Hay unos 5.000 puestos en riesgo entre ambas plantas.
 
-  Zola señaló que el costo laboral argentino es "el doble que en Brasil", que la apertura importadora "nos deja fuera de juego" y que el parque de proveedores limitado hace que "no sea competitivo" producir en Argentina. Citroën fue trasladada a Brasil en mayo de 2026. Según Zola, Brasil representa el 65% del volumen regional. Stellantis había invertido USD 385 millones en 2024 para convertir Ferreyra en polo de camionetas.
+  Zola señaló que el costo laboral argentino es «el doble que en Brasil», que la apertura importadora «nos deja fuera de juego» y que el parque de proveedores limitado hace que «no sea competitivo» producir en Argentina. Citroën fue trasladada a Brasil en mayo de 2026. Según Zola, Brasil representa el 65% del volumen regional. Stellantis había invertido USD 385 millones en 2024 para convertir Ferreyra en polo de camionetas.
 
-  **Horas después, Stellantis desmintió el cierre.** Medios como *iProfesional*, *Bloomberg Línea* y *Los Andes* reportaron que la empresa descartó la posibilidad y anunció una nueva planta de motores. La UOM Seccional Tres de Febrero (Pablo Molina) pidió una "reunión urgente" con la empresa. El Palomar tiene programada una semana de suspensiones en noviembre y tres semanas de vacaciones a fin de año. El sector autopartista perdió unos 8.000 puestos en los últimos 6-8 meses; en Córdoba, 100 empresas proveedoras y 25.000 puestos directos están en riesgo.
-nota_editorial: "La desmentida de Stellantis horas después del anuncio cambia sustancialmente el encuadre. La amenaza de cierre —ampliamente cubierta por la prensa— fue revertida el mismo día. La nota refleja ambos hechos para no generar alarma infundada (V5.3)."
+  **Horas después, Stellantis desmintió el cierre.** Medios como *iProfesional*, *Bloomberg Línea* y *Los Andes* reportaron que la empresa descartó la posibilidad y anunció una nueva planta de motores. Pablo Molina, secretario general de la UOM Seccional Tres de Febrero, pidió una «reunión urgente» con la empresa. El Palomar tiene programada una semana de suspensiones en noviembre y tres semanas de vacaciones a fin de año. El sector autopartista perdió unos 8.000 puestos en los últimos 6-8 meses; en Córdoba, 100 empresas proveedoras y 25.000 puestos directos están en riesgo.
+nota_editorial: «La desmentida de Stellantis horas después del anuncio cambia sustancialmente el encuadre. La amenaza de cierre —ampliamente cubierta por la prensa— fue revertida el mismo día. La nota refleja ambos hechos para no generar alarma infundada (V5.3).»
 trazabilidad:
   - dato: CEO Zola: 4 opciones incluido cierre ambas plantas
     capa: hecho
@@ -713,8 +713,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-e11-otros-cierres
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Otra ventana de cierres y despidos: 12 casos y tres cifras del industricidio"
-bajada: "Frávega Tech, CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, IOSFA y UOCRA concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases."
+titulo: «Otra ventana de cierres y despidos: 12 casos y tres cifras del industricidio»
+bajada: «Frávega Tech, CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, IOSFA y UOCRA concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -988,15 +988,15 @@ agrupacion:
     - Vaspia: apagó último horno, ~60 afectados, ofreció bronce como parte de pago (23-25/9)
     - Covisa (Caseros): 40 trabajadores; adelantaron vacaciones, planta cerrada al regreso; 4 meses de sueldo adeudados (28-29/9)
     - Potigian: 53 despidos comercio + 42 posibles Camioneros (30/9-1/10)
-    - Dánica/Dorada (Llavallol): cierre previsto 30/9; SOEIA rechazó (22/9)
+    - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros y Empleados de la Industria Alimenticia (SOEIA) rechazó (22/9)
     - Garbarino: dueño quiere cobrar millonario mientras ex-empleados cobran $200 (25/9; desarrollo de quiebra previa marzo 2026)
     - IOSFA: 177 trabajadores en riesgo por disolución (1/10)
     - UOCRA: 4.000 empleos construcción perdidos en 30 días (2/10)
   justificacion_extension: "Agrupación E11: 12 hechos conexos por eje temático (cierres y despidos de la ventana). Cada hecho tiene su párrafo, su fuente y su atribución. Sin inferencia causal entre ellos. Extensión justificada por cantidad de hechos documentados."
 desarrollo: |
-  **Frávega Tech** desvinculó aproximadamente 180 personas en una sola jornada (24/9). Un trabajador despedido reportó "77 en el sector tecnológico y unos 300 en sucursales". La empresa no emitió comunicación oficial. Creada hace 3 años, contaba con ~500 personas en productos digitales. (*InfoGremiales*, 24/9)
+  **Frávega Tech** desvinculó aproximadamente 180 personas en una sola jornada (24/9). Un trabajador despedido reportó «77 en el sector tecnológico y unos 300 en sucursales». La empresa no emitió comunicación oficial. Creada hace 3 años, contaba con ~500 personas en productos digitales. (*InfoGremiales*, 24/9)
 
-  **CLAPP** confirmó el cierre definitivo de su planta de Jeppener (Brandsen) y la desvinculación total del personal restante, a partir del 30/11. Empresa con más de 50 años, proveedora exclusiva del Grupo Stellantis. En abril ya habían despedido 35 de 70 trabajadores; quedaban 26. (*InfoGremiales*, 1/10)
+  **Compañía Latinoamericana de Auto Partes y Productos (CLAPP)** confirmó el cierre definitivo de su planta de Jeppener (Brandsen) y la desvinculación total del personal restante, a partir del 30/11. Empresa con más de 50 años, proveedora exclusiva del Grupo Stellantis. En abril ya habían despedido 35 de 70 trabajadores; quedaban 26. (*InfoGremiales*, 1/10)
 
   **Savencia** (francesa) anunció el cierre de su planta de El Trébol, Santa Fe, con cese previsto para el 31/3/2027. 54 empleados afectados. Ofrece retiros voluntarios, indemnizaciones o traslados. Planta con más de 140 años de historia (ex Ilolay). (*InfoGremiales*, 2/10)
 
@@ -1008,18 +1008,18 @@ desarrollo: |
 
   **Covisa** (fábrica de vidrios, Caseros): 40 trabajadores. La empresa adelantó las vacaciones; al regresar, la planta estaba cerrada. Se adeudan 4 meses de salarios. No recibieron telegrama de despido. (*DataGremial* 29/9, confirmado por C5N y *La Tecla* 28/9 vía RSS)
 
-  **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por "caída de un contrato de distribución"; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por YPF. (*InfoGremiales* 30/9, *El Cronista* 1/10)
+  **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por «caída de un contrato de distribución»; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por Yacimientos Petrolíferos Fiscales (YPF). (*InfoGremiales* 30/9, *El Cronista* 1/10)
 
-  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. SOEIA rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): "tercerizará la producción"; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
+  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. SOEIA rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
 
   **Garbarino**: el dueño pretende cobrar una suma millonaria mientras a los ex empleados solo se les depositan $200. Quiebra declarada en marzo 2026; pasó de 5.000 empleados y 300 sucursales a 18 empleados y 3 locales. Desarrollo de quiebra previa. (*DataGremial* 25/9, *Diario La Pluma* 25/9 — ambos inaccesibles, confirmados vía RSS)
 
-  **IOSFA** (hoteles militares, Mar del Plata): 177 trabajadores en riesgo por disolución del organismo decretada por el gobierno. (*DataGremial* 1/10, confirmado por *0223* y *La Tecla MDP* vía RSS)
+  **Instituto de Obra Social de las Fuerzas Armadas (IOSFA)** (hoteles militares, Mar del Plata): 177 trabajadores en riesgo por disolución del organismo decretada por el gobierno. (*DataGremial* 1/10, confirmado por *0223* y *La Tecla MDP* vía RSS)
 
-  **UOCRA/construcción**: según IERIC, se perdieron 4.000 empleos formales en 30 días (julio). Empleo quedó 11,5% bajo el promedio histórico: 352.511 puestos vs media de 398.380. (*InfoGremiales*, 2/10)
+  **Unión Obrera de la Construcción de la República Argentina (UOCRA)/construcción**: según el Instituto de Estadística de la Industria de la Construcción (IERIC), se perdieron 4.000 empleos formales en 30 días (julio). Empleo quedó 11,5% bajo el promedio histórico: 352.511 puestos vs media de 398.380. (*InfoGremiales*, 2/10)
 
   **Tres cifras del industricidio:** (1) Se proyectan 9 cierres de empresas manufactureras por día para el resto de 2026 —es una proyección, no un dato duro de registros oficiales— según *DataGremial* (26/9). (2) Más de 106.000 puestos registrados destruidos desde la Ley Bases (junio 2024), con más de 31.000 empresas cerradas, según *DataGremial* (5/10). (3) Argentina perdió 36.000 puestos de empleo desde la aprobación de la reforma laboral (junio 2026), según *Infobae* (6/10). Las cifras de 106.000 y 36.000 miden períodos diferentes.
-nota_editorial: "Los datos de DataGremial (9 cierres/día, 106K puestos) se basan en sus títulos vía Google News RSS; el sitio está caído (DNS) y no se pudo acceder al contenido completo. La cifra de 9 cierres/día es una proyección, no un dato duro. Las cifras de 106.000 y 36.000 miden períodos distintos (desde junio 2024 vs junio 2026)."
+nota_editorial: «Los datos de DataGremial (9 cierres/día, 106K puestos) se basan en sus títulos vía Google News RSS; el sitio está caído (DNS) y no se pudo acceder al contenido completo. La cifra de 9 cierres/día es una proyección, no un dato duro. Las cifras de 106.000 y 36.000 miden períodos distintos (desde junio 2024 vs junio 2026).»
 trazabilidad:
   - dato: Frávega Tech ~180 desvinculaciones
     capa: hecho
@@ -1073,8 +1073,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-cgt-marcha-industria
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "CGT: marcha por industria nacional bajo lluvia y sin paro general"
-bajada: "El 8/10, la central movilizó desde SMATA hasta el ex Ministerio de Industria. Jerónimo: '¿Dónde están los 18 mejores meses?'. Sin cifra de asistentes. Dos marchas convocadas para octubre; paro general descartado."
+titulo: «CGT: marcha por industria nacional bajo lluvia y sin paro general»
+bajada: «El 8/10, la central movilizó desde SMATA hasta el ex Ministerio de Industria. Jerónimo: '¿Dónde están los 18 mejores meses?'. Sin cifra de asistentes. Dos marchas convocadas para octubre; paro general descartado.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -1159,11 +1159,11 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  La CGT marchó el miércoles 8/10 bajo lluvia "en defensa de la industria nacional", desde la sede de SMATA (Av. Belgrano 665) hasta el ex Ministerio de Industria en el microcentro porteño. La consigna fue "Las Malvinas son argentinas, la industria nacional también". El triunvirato completo —Cristian Jerónimo, Jorge Sola y Octavio Argüello— encabezó la movilización. La central descartó un paro general pero convocó dos movilizaciones para octubre: la del 8/10 por la industria y otra el 15/10 en el marco de la Marcha Federal Universitaria.
+  La Confederación General del Trabajo (CGT) marchó el miércoles 8/10 bajo lluvia «en defensa de la industria nacional», desde la sede del Sindicato de Mecánicos y Afines del Transporte Automotor (SMATA) (Av. Belgrano 665) hasta el ex Ministerio de Industria en el microcentro porteño. La consigna fue «Las Malvinas son argentinas, la industria nacional también». El triunvirato completo —Cristian Jerónimo, Jorge Sola y Octavio Argüello— encabezó la movilización. La central descartó un paro general pero convocó dos movilizaciones para octubre: la del 8/10 por la industria y otra el 15/10 en el marco de la Marcha Federal Universitaria.
 
-  Cristian Jerónimo exigió al gobierno que convoque una "mesa de producción" y cuestionó: "¿Dónde están los 18 mejores meses que nos prometieron? Lo único que vemos es cómo se pierden puestos de trabajo, cómo se endeudan las familias." Dijo además: "Antes de hablar de recuperar nuestras Malvinas, piensen en los 15 millones de compatriotas sumergidos en la pobreza... dejen de ser caraduras." Sobre el Congreso: "Basta de joder. El pueblo realmente se va a enojar y los va a pasar por encima." Sobre el modelo económico: "Un modelo monitoreado por el FMI, en función de intereses que no son los nuestros."
+  Cristian Jerónimo exigió al gobierno que convoque una «mesa de producción» y cuestionó: «¿Dónde están los 18 mejores meses que nos prometieron? Lo único que vemos es cómo se pierden puestos de trabajo, cómo se endeudan las familias.» Dijo además: «Antes de hablar de recuperar nuestras Malvinas, piensen en los 15 millones de compatriotas sumergidos en la pobreza... dejen de ser caraduras.» Sobre el Congreso: «Basta de joder. El pueblo realmente se va a enojar y los va a pasar por encima.» Sobre el modelo económico: «Un modelo monitoreado por el Fondo Monetario Internacional (FMI), en función de intereses que no son los nuestros.»
 
-  También participaron Pablo Moyano, Héctor Schmid (CATT), José María Mallotti (Aduana), Ricardo Vilar (Navales), Juan Pablo Brey (Aeronavegantes), Graciela Aleñá (Viales), Jorge Coria (Guincheros), Carlos Preiss (Caucho), entre otros. UPCN Entre Ríos movilizó aproximadamente 2.000 personas, según *Elonce*. No se dispone de cifra total de asistentes. La CGT advirtió que "la lucha se va a seguir profundizando". Jerónimo reivindicó "un Estado presente, transparente" y proyectó: "Ojalá en el 2027 podamos tener un gobierno nacional y popular que crea en la justicia social." La industria manufacturera produce un 3,2% menos que hace un año, según *En Orsai* (vía RSS).
+  También participaron Pablo Moyano, secretario general del Sindicato de Camioneros; Héctor Schmid, secretario general de la Cámara Argentina de Trabajadores de Telemercado (CATT); José María Mallotti, secretario general del Sindicato de Aduana; Ricardo Vilar, secretario general del Sindicato de Obreros Navales; Juan Pablo Brey, secretario general de la Asociación de Aeronavegantes de Argentina; Graciela Aleñá, secretaria general del Sindicato de Trabajadores Viales y Afines de la República Argentina (STVyARA); Jorge Coria, secretario general del Sindicato de Obreros Guincheros de la República Argentina; Carlos Preiss, secretario general del Sindicato del Caucho, entre otros. La Unión del Personal Civil de la Nación (UPCN) Entre Ríos movilizó aproximadamente 2.000 personas, según *Elonce*. No se dispone de cifra total de asistentes. La CGT advirtió que «la lucha se va a seguir profundizando». Jerónimo reivindicó «un Estado presente, transparente» y proyectó: «Ojalá en el 2027 podamos tener un gobierno nacional y popular que crea en la justicia social.» La industria manufacturera produce un 3,2% menos que hace un año, según *En Orsai* (vía RSS).
 nota_editorial: ""
 trazabilidad:
   - dato: Marcha 8/10 bajo lluvia; lema "Las Malvinas son argentinas, la industria nacional también"
@@ -1203,8 +1203,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-universidad-paro-financiamiento
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Universidad: paro de 72 horas ante el incumplimiento de la Ley de Financiamiento"
-bajada: "Los gremios convocaron un paro de 48 a 72 horas desde el 30/9. El gobierno ofrece un 3% cuando la ley manda un 33,4%. La cautelar está firme desde la Corte Suprema; el juez Cormick intimó al Estado con apercibimiento de multas."
+titulo: «Universidad: paro de 72 horas ante el incumplimiento de la Ley de Financiamiento»
+bajada: «Los gremios convocaron un paro de 48 a 72 horas desde el 30/9. El gobierno ofrece un 3% cuando la ley manda un 33,4%. La cautelar está firme desde la Corte Suprema; el juez Cormick intimó al Estado con apercibimiento de multas.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-09-30"
@@ -1274,12 +1274,12 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Los gremios universitarios —Frente Sindical de Universidades Nacionales, CONADU y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Milei, insistida con dos tercios en ambas cámaras, promulgada pero suspendida por DNU 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del IPC; la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios.
+  Los gremios universitarios —Frente Sindical de Universidades Nacionales, Congreso Nacional de Docentes Universitarios (CONADU) y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Milei, insistida con dos tercios en ambas cámaras, promulgada pero suspendida por DNU 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del Índice de Precios al Consumidor (IPC); la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios.
 
-  La medida cautelar de cumplimiento —confirmada por la Cámara en marzo y por la Corte Suprema el 25/6/2026— está firme. El juez Martín Cormick (Juzgado Contencioso Administrativo Federal N° 11) intimó al gobierno con un plazo de cinco días, vencido el 22/9, bajo apercibimiento de que "podrá imponer multas por cada jornada de demora". La apelación del gobierno no modifica la cautelar original.
+  La medida cautelar de cumplimiento —confirmada por la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal en marzo y por la Corte Suprema el 25/6/2026— está firme. El juez Martín Cormick (Juzgado Contencioso Administrativo Federal N° 11) intimó al gobierno con un plazo de cinco días, vencido el 22/9, bajo apercibimiento de que «podrá imponer multas por cada jornada de demora». La apelación del gobierno no modifica la cautelar original.
 
-  Daniel Ricci (FEDUN) señaló: "No estamos defendiendo solamente nuestros salarios: estamos defendiendo la universidad pública, la ciencia, la tecnología y un modelo de país con desarrollo, soberanía y futuro." Clara Chevalier (CONADU) declaró: "Lo colectivo está bajo asedio." El gobierno sostiene que ya cumplió la cautelar y anunció que apelará.
-nota_editorial: "Las astreintes de $100.000 diarios al jefe de Gabinete Diego Santilli, impuestas el 14/10, están fuera de la ventana y no se incluyen. La Marcha Federal Universitaria del 15/10 también queda fuera."
+  Daniel Ricci, secretario general de la Federación de Docentes Universitarios (FEDUN), señaló: «No estamos defendiendo solamente nuestros salarios: estamos defendiendo la universidad pública, la ciencia, la tecnología y un modelo de país con desarrollo, soberanía y futuro.» Clara Chevalier, secretaria general del Congreso Nacional de Docentes Universitarios (CONADU), declaró: «Lo colectivo está bajo asedio.» El gobierno sostiene que ya cumplió la cautelar y anunció que apelará.
+nota_editorial: «Las astreintes de $100.000 diarios al jefe de Gabinete Diego Santilli, impuestas el 14/10, están fuera de la ventana y no se incluyen. La Marcha Federal Universitaria del 15/10 también queda fuera.»
 trazabilidad:
   - dato: Paro 72h desde 30/9
     capa: hecho
@@ -1318,8 +1318,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-dos-presos-antiterrorista
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Dos trabajadores presos por protestar contra la reforma laboral, bajo figura antiterrorista"
-bajada: "Milton Tolomeo y Eneas Gallo llevan meses en prisión preventiva. El fiscal Stornelli logró que se les aplique la agravante antiterrorista: las penas se duplican a 10-30 años. La propia ley limita su uso cuando se trata del ejercicio de derechos sociales."
+titulo: «Dos trabajadores presos por protestar contra la reforma laboral, bajo figura antiterrorista»
+bajada: «Milton Tolomeo y Eneas Gallo llevan meses en prisión preventiva. El fiscal Carlos Stornelli logró que se les aplique la agravante antiterrorista: las penas se duplican a 10-30 años. La propia ley limita su uso cuando se trata del ejercicio de derechos sociales.»
 tipo_pieza: denuncia-comunicado
 tags: [posicion-movimiento-obrero, fuente-de-parte]
 fecha_publicacion: "2026-10-02"
@@ -1396,7 +1396,7 @@ fuente:
     traduccion: ""
 contracara:
   estado: incluida
-  texto: "Versión de la contraparte (fiscalía/juez Lijo). La fiscalía (Stornelli) imputó a ambos como coautores de intimidación pública, resistencia a la autoridad y tenencia de material incendiario. El juez Lijo aceptó la agravante antiterrorista en el auto de elevación a juicio. Un juez previo y la Cámara Penal Contravencional habían descartado la calificación terrorista, pero Stornelli replanteó su acusación. Otros dos imputados (Oscar 'Homero' Aguirre y Néstor Barrera) fueron excarcelados pero siguen procesados. [Esta versión se presenta como voz del contrincante procesal, no como equilibrio de la denuncia (V7).]"
+  texto: "Versión de la contraparte (fiscalía/juez Lijo). La fiscalía (Carlos Stornelli) imputó a ambos como coautores de intimidación pública, resistencia a la autoridad y tenencia de material incendiario. El juez Lijo aceptó la agravante antiterrorista en el auto de elevación a juicio. Un juez previo y la Cámara Penal Contravencional habían descartado la calificación terrorista, pero Stornelli replanteó su acusación. Otros dos imputados (Oscar 'Homero' Aguirre y Néstor Barrera) fueron excarcelados pero siguen procesados. [Esta versión se presenta como voz del contrincante procesal, no como equilibrio de la denuncia (V7).]"
   fecha_consulta: "2026-10-08"
   donde_se_busco: Canal Abierto, Lavaca
   consulta_directa: false
@@ -1407,16 +1407,16 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de tirar molotovs durante la votación de la reforma laboral en el Senado el 11/2, según *Canal Abierto*. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra Monteoliva se jactó de darle "al anarquista de la molotov" el tratamiento SIGPLAR, según *Lavaca*.
+  Milton Tolomeo (39, masajista y guardavidas) y Eneas Gallo (36, repartidor de Rappi) llevan meses en prisión preventiva en el penal de Marcos Paz, acusados de tirar molotovs durante la votación de la reforma laboral en el Senado el 11/2, según *Canal Abierto*. Milton fue detenido el 14/2; durante un mes estuvo en el sector de alta peligrosidad (SIGPLAR) de Ezeiza, incomunicado, con 20 horas de encierro diario junto a personas condenadas por narcotráfico. Eneas fue detenido el 18/3. La ministra de Seguridad de la Nación, Alejandra Monteoliva, se jactó de darle «al anarquista de la molotov» el tratamiento SIGPLAR, según *Lavaca*.
 
-  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, según *Lavaca* (*Canal Abierto* registra "material explosivo"), con penas de 5 a 15 años. El fiscal Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen "para aterrorizar a la población". El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara de Apelaciones habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
+  Los cargos son intimidación pública, resistencia a la autoridad y tenencia de material incendiario, según *Lavaca* (*Canal Abierto* registra «material explosivo»), con penas de 5 a 15 años. El fiscal Carlos Stornelli solicitó la agravante del Art. 41 quinquies del Código Penal (ley antiterrorista), que duplica las penas cuando los actos se cometen «para aterrorizar a la población». El juez Ariel Lijo la aceptó en el auto de elevación a juicio. La pena potencial se eleva así a 10-30 años. Un juez previo y la Cámara Nacional de Apelaciones en lo Penal Contravencional habían desestimado la calificación terrorista, pero Stornelli replanteó su acusación.
 
-  La propia ley antiterrorista establece que la agravante no debe aplicarse cuando los hechos ocurren "en ocasión del ejercicio de derechos humanos y/o sociales". CORREPI y la Gremial de Abogados sostienen que "es inconcebible que enfrenten una amenaza de pena de 10 a 30 años por haber participado de una movilización masiva". La Coordinadora por la Libertad de los Presos Políticos calificó la prisión preventiva como "mecanismo de castigo anticipado" y "decisión política del Ministerio de Seguridad". No se pudo verificar en las fuentes accesibles de octubre el método utilizado para identificar a Eneas Gallo; según la cobertura anterior (Canal Abierto, abril 2026), habría sido mediante ciberpatrullaje en redes sociales.
+  La propia ley antiterrorista establece que la agravante no debe aplicarse cuando los hechos ocurren «en ocasión del ejercicio de derechos humanos y/o sociales». Coordinadora contra la Represión Policial e Institucional (CORREPI) y la Gremial de Abogados sostienen que «es inconcebible que enfrenten una amenaza de pena de 10 a 30 años por haber participado de una movilización masiva». La Coordinadora por la Libertad de los Presos Políticos calificó la prisión preventiva como «mecanismo de castigo anticipado» y «decisión política del Ministerio de Seguridad». No se pudo verificar en las fuentes accesibles de octubre el método utilizado para identificar a Eneas Gallo; según la cobertura anterior (Canal Abierto, abril 2026), habría sido mediante ciberpatrullaje en redes sociales.
 
-  Eva del Rosario, pareja de Milton: "Dudo mucho que un terrorista se levante todos los días a las cinco de la mañana para ir a trabajar." Vanessa Polini, pareja de Eneas: "¿Desde cuándo gritar en la calle es pecado?" Milton, en un audio desde prisión: "Soy un pluriempleado precarizado más."
+  Eva del Rosario, pareja de Milton: «Dudo mucho que un terrorista se levante todos los días a las cinco de la mañana para ir a trabajar.» Vanessa Polini, pareja de Eneas: «¿Desde cuándo gritar en la calle es pecado?» Milton, en un audio desde prisión: «Soy un pluriempleado precarizado más.»
 
   «Fuente de parte: CORREPI, Gremial de Abogados y Coordinadora por la Libertad de los Presos Políticos»
-nota_editorial: "La figura antiterrorista (Art. 41 quinquies) fue aprobada en 2011 durante el gobierno de CFK; su aplicación a protestas sociales es objeto de debate jurídico."
+nota_editorial: «La figura antiterrorista (Art. 41 quinquies) fue aprobada en 2011 durante el gobierno de CFK; su aplicación a protestas sociales es objeto de debate jurídico.»
 trazabilidad:
   - dato: Milton detenido 14/2; Eneas 18/3; ambos Marcos Paz
     capa: hecho
@@ -1443,7 +1443,7 @@ trazabilidad:
     atribuido_a: CORREPI + Gremial de Abogados
     fuente_url: "https://canalabierto.com.ar/2026/10/02/lanzan-un-petitorio-por-la-libertad-de-milton-tolomeo-y-eneas-gallo-presos-por-protestar-contra-la-reforma-laboral/"
     pasaje: "Es inconcebible que enfrenten una amenaza de pena de 10 a 30 años... por una movilización masiva"
-  - dato: Milton SIGPLAR Ezeiza 1 mes; Monteoliva "al anarquista de la molotov"
+  - dato: Milton SIGPLAR Ezeiza 1 mes; Alejandra Monteoliva "al anarquista de la molotov"
     capa: hecho
     atribuido_a: Lavaca / Ministerio de Seguridad
     fuente_url: "https://lavaca.org/protesta-social/pedido-de-libertad-para-dos-detenidos-hace-cuatro-meses-por-manifestar-contra-la-ley-bases/"
@@ -1465,8 +1465,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-sturzenegger-convenios-empresa
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Sturzenegger a empresarios: 'Si hacen convenio por empresa, no le pagan nada a nadie'"
-bajada: "El ministro de Desregulación instó a empresarios en Córdoba a usar la Ley 27.802 para negociar convenios por empresa. La CGT advierte que el mecanismo vacía la negociación colectiva y fragmenta el poder de los trabajadores."
+titulo: «Sturzenegger a empresarios: 'Si hacen convenio por empresa, no le pagan nada a nadie'»
+bajada: «El ministro de Desregulación instó a empresarios en Córdoba a usar la Ley 27.802 para negociar convenios por empresa. La CGT advierte que el mecanismo vacía la negociación colectiva y fragmenta el poder de los trabajadores.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-09-28"
@@ -1536,12 +1536,12 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  El ministro de Desregulación, Federico Sturzenegger, instó a empresarios en la Bolsa de Comercio de Córdoba (26/9) a avanzar con convenios por empresa al amparo de la Ley de Modernización Laboral 27.802. Sus palabras textuales: "Si hago el convenio por empresa no le tengo que pagar nada a nadie, no hay cosas sindicales, nada." "Tienen ustedes un espacio para sentarse con sus trabajadores y decir 'vamos a hacer un convenio por empresa'." "Toda esa plata se la pueden devolver a sus propios trabajadores, pueden armar el régimen laboral que ustedes quieran." "No digo que sea sencillo, es complejo eso, pero esa puerta quedó abierta." El Ministerio de Desregulación difundió el discurso por sus redes sociales.
+  El ministro de Desregulación, Federico Sturzenegger, instó a empresarios en la Bolsa de Comercio de Córdoba (26/9) a avanzar con convenios por empresa al amparo de la Ley de Modernización Laboral 27.802. Sus palabras textuales: «Si hago el convenio por empresa no le tengo que pagar nada a nadie, no hay cosas sindicales, nada.» «Tienen ustedes un espacio para sentarse con sus trabajadores y decir 'vamos a hacer un convenio por empresa'.» «Toda esa plata se la pueden devolver a sus propios trabajadores, pueden armar el régimen laboral que ustedes quieran.» «No digo que sea sencillo, es complejo eso, pero esa puerta quedó abierta.» El Ministerio de Desregulación difundió el discurso por sus redes sociales.
 
   La CGT rechazó la iniciativa y sostuvo que el convenio por empresa es un mecanismo para vaciar de contenido la negociación colectiva, fragmentar el poder de negociación de los trabajadores y debilitar el financiamiento gremial —cuotas solidarias y contribuciones patronales—. Según la central, la asimetría de poder entre un empleador individual y un trabajador permite imponer condiciones por debajo de las conquistas históricas.
 
-  En un discurso anterior en Madrid (3/11/2025), ante la CEOE y la embajada argentina, Sturzenegger había sido explícito: "Cuando el convenio por empresa prevalece sobre el convenio sindical nacional, se desarticula toda la estructura gremial." "El orden de prelación cambia el poder."
-nota_editorial: "El discurso de Sturzenegger en Madrid (3/11/2025) es anterior a la ventana pero se incluye como contexto directamente vinculante: en él explicitó el objetivo de desarticular la estructura gremial, lo que ilumina el significado de sus palabras en Córdoba."
+  En un discurso anterior en Madrid (3/11/2025), ante la CEOE y la embajada argentina, Sturzenegger había sido explícito: «Cuando el convenio por empresa prevalece sobre el convenio sindical nacional, se desarticula toda la estructura gremial.» «El orden de prelación cambia el poder.»
+nota_editorial: «El discurso de Sturzenegger en Madrid (3/11/2025) es anterior a la ventana pero se incluye como contexto directamente vinculante: en él explicitó el objetivo de desarticular la estructura gremial, lo que ilumina el significado de sus palabras en Córdoba.»
 trazabilidad:
   - dato: Discurso Bolsa Comercio Córdoba 26/9
     capa: hecho
@@ -1580,8 +1580,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-fal-rg-5907
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "FAL: ARCA reglamentó el fondo para indemnizaciones con alícuotas de 2,5% y 1%"
-bajada: "La Resolución General 5907/2026 establece que MiPyMEs aporten 2,5% y grandes empresas 1% de las contribuciones patronales al Fondo de Asistencia Laboral. Entrará en vigencia el 1/11. El aporte se descuenta de contribuciones existentes."
+titulo: «FAL: ARCA reglamentó el fondo para indemnizaciones con alícuotas de 2,5% y 1%»
+bajada: «La Resolución General 5907/2026 establece que MiPyMEs aporten 2,5% y grandes empresas 1% de las contribuciones patronales al Fondo de Asistencia Laboral. Entrará en vigencia el 1/11. El aporte se descuenta de contribuciones existentes.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-01"
@@ -1651,14 +1651,14 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  ARCA emitió la Resolución General 5907/2026, publicada en el Boletín Oficial el 1/10/2026, que reglamenta el procedimiento de contribución al Fondo de Asistencia Laboral (FAL) establecido por la Ley de Modernización Laboral 27.802. El FAL entrará en vigencia el 1/11/2026 y aplica a declaraciones correspondientes a ese período y siguientes.
+  la Administradora Federal de Ingresos Públicos (ARCA) emitió la Resolución General 5907/2026, publicada en el Boletín Oficial el 1/10/2026, que reglamenta el procedimiento de contribución al Fondo de Asistencia Laboral (FAL) establecido por la Ley de Modernización Laboral 27.802. El FAL entrará en vigencia el 1/11/2026 y aplica a declaraciones correspondientes a ese período y siguientes.
 
-  Las alícuotas son: 2,5% de las remuneraciones imponibles para MiPyMEs y entidades sin fines de lucro; 1% para el resto de los empleadores privados. El sector público está excluido. La contribución no es un cargo adicional: se descuenta de las contribuciones patronales existentes (SIPA, PAMI, Fondo Nacional de Empleo, Régimen de Asignaciones Familiares). Si el monto del FAL excede las contribuciones disponibles, no se podrán trasladar saldos para descontar en períodos posteriores, según la reglamentación.
+  Las alícuotas son: 2,5% de las remuneraciones imponibles para MiPyMEs y entidades sin fines de lucro; 1% para el resto de los empleadores privados. El sector público está excluido. La contribución no es un cargo adicional: se descuenta de las contribuciones patronales existentes (Sistema Integrado Previsional Argentino (SIPA), Programa de Atención Médica Integral (PAMI), Fondo Nacional de Empleo, Régimen de Asignaciones Familiares). Si el monto del FAL excede las contribuciones disponibles, no se podrán trasladar saldos para descontar en períodos posteriores, según la reglamentación.
 
-  Cada empleador recibe una Cuenta Individual con un identificador "ID FAL", administrada a través de vehículos de inversión colectiva autorizados por la CNV (fondos comunes de inversión o fideicomisos financieros). Los fondos cubren exclusivamente indemnizaciones por antigüedad, preaviso, integración del mes de despido y otros conceptos de la LCT, para trabajadores registrados con al menos 12 meses de antigüedad. El aporte se incorpora al formulario F.931 con el mismo vencimiento que las demás contribuciones patronales.
+  Cada empleador recibe una Cuenta Individual con un identificador «ID FAL», administrada a través de vehículos de inversión colectiva autorizados por la Comisión Nacional de Valores (CNV) (fondos comunes de inversión o fideicomisos financieros). Los fondos cubren exclusivamente indemnizaciones por antigüedad, preaviso, integración del mes de despido y otros conceptos de la LCT, para trabajadores registrados con al menos 12 meses de antigüedad. El aporte se incorpora al formulario F.931 con el mismo vencimiento que las demás contribuciones patronales.
 
   Unos 250.000 empleadores aún no eligieron su fondo de indemnizaciones, lo que representa un negocio potencial para bancos y ALyCs, según *El Cronista* (30/9, vía RSS).
-nota_editorial: "El texto completo de la RG 5907 no fue accesible vía fetch; los datos normativos fueron confirmados por múltiples medios vía Google News RSS (El Cronista, Ámbito, iProfesional, Infobae, todos 1-2/10)."
+nota_editorial: «El texto completo de la RG 5907 no fue accesible vía fetch; los datos normativos fueron confirmados por múltiples medios vía Google News RSS (El Cronista, Ámbito, iProfesional, Infobae, todos 1-2/10).»
 trazabilidad:
   - dato: RG 5907/2026 publicada BO 1/10
     capa: hecho
@@ -1702,8 +1702,8 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-e11-ajuste-estatal
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: "Ajuste estatal: recorte salarial 40-50% en SENAF y plan de retiros voluntarios"
-bajada: "Pettovello aplicó un recorte de entre el 40% y el 50% en salarios de la SENAF. ATE denuncia persecución a delegados. Simultáneamente, el gobierno prepara un decreto de retiros voluntarios para 21.187 trabajadores con prohibición de reincorporación por 8 años."
+titulo: «Ajuste estatal: recorte salarial 40-50% en SENAF y plan de retiros voluntarios»
+bajada: «Pettovello aplicó un recorte de entre el 40% y el 50% en salarios de la SENAF. ATE denuncia persecución a delegados. Simultáneamente, el gobierno prepara un decreto de retiros voluntarios para 21.187 trabajadores con prohibición de reincorporación por 8 años.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero, fuente-de-parte]
 fecha_publicacion: "2026-10-02"
@@ -1830,15 +1830,15 @@ agrupacion:
     - Vialidad 2a etapa retiros voluntarios, Resolución 1220/2026 (5-7/10)
   justificacion_extension: "Agrupación E11: dos sub-hechos conexos por eje temático (ajuste estatal). Cada hecho con su párrafo, su fuente y su atribución. Sin inferencia causal entre ellos. Extensión justificada por cantidad de hechos documentados."
 desarrollo: |
-  **Recorte salarial en SENAF.** Sandra Pettovello, a través del Ministerio de Capital Humano, aplicó un recorte repentino de entre el 40% y el 50% en los salarios de trabajadores de la Secretaría Nacional de Niñez, Adolescencia y Familia (SENAF). Los trabajadores se enteraron el mismo día en que debían cobrar. Los ítems que se pretende descontar forman parte integral del salario y tienen carácter alimentario, según ATE. Los ajustes se profundizaron desde junio de 2026 bajo una "reestructuración de áreas administrativas" que ATE caracteriza como vaciamiento camuflado. Rodolfo Aguiar, secretario general de ATE Nacional, denunció: "Están persiguiendo a los trabajadores. Pretenden castigar a los delegados gremiales por alzar a la voz." Agregó: "Con las prácticas antisindicales se fabrica miedo, y el miedo, tarde o temprano, se organiza y vuelve." Los principales perjudicados son afiliados de ATE, especialmente delegados. ATE se movilizó al Ministerio de Capital Humano en rechazo al recorte.
+  **Recorte salarial en SENAF.** La ministra de Capital Humano, Sandra Pettovello, aplicó un recorte repentino de entre el 40% y el 50% en los salarios de trabajadores de la Secretaría Nacional de Niñez, Adolescencia y Familia (SENAF). Los trabajadores se enteraron el mismo día en que debían cobrar. Los ítems que se pretende descontar forman parte integral del salario y tienen carácter alimentario, según la Asociación de Trabajadores del Estado (ATE). Los ajustes se profundizaron desde junio de 2026 bajo una «reestructuración de áreas administrativas» que ATE caracteriza como vaciamiento camuflado. Rodolfo Aguiar, secretario general de ATE Nacional, denunció: «Están persiguiendo a los trabajadores. Pretenden castigar a los delegados gremiales por alzar a la voz.» Agregó: «Con las prácticas antisindicales se fabrica miedo, y el miedo, tarde o temprano, se organiza y vuelve.» Los principales perjudicados son afiliados de ATE, especialmente delegados. ATE se movilizó al Ministerio de Capital Humano en rechazo al recorte.
 
   «Fuente de parte: ATE (Rodolfo Aguiar, secretario general)»
 
-  **Retiros voluntarios en la administración pública.** El gobierno prepara un decreto con un plan de retiros voluntarios para 21.187 trabajadores de la APN centralizada, con una meta de ~2.187 adhesiones y un costo estimado de entre $116.500 y $130.000 millones, según el expediente EX-2026-93338964 (accedido por ATE). Quienes adhieran no podrán reincorporarse al Sector Público Nacional durante 8 años; los cargos dados de baja no se cubrirán por 2 años. Los trabajadores con mandato gremial o candidatura delegacional deben renunciar a esos cargos para poder adherir.
+  **Retiros voluntarios en la administración pública.** El gobierno prepara un decreto con un plan de retiros voluntarios para 21.187 trabajadores de la Administración Pública Nacional (APN) centralizada, con una meta de ~2.187 adhesiones y un costo estimado de entre $116.500 y $130.000 millones, según el expediente EX-2026-93338964 (accedido por ATE). Quienes adhieran no podrán reincorporarse al Sector Público Nacional durante 8 años; los cargos dados de baja no se cubrirán por 2 años. Los trabajadores con mandato gremial o candidatura delegacional deben renunciar a esos cargos para poder adherir.
 
-  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (BO 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes. La DNV había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
+  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (BO 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según el Instituto Nacional de Estadística y Censos, INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes, según *InfoGremiales* (7/10). La Dirección Nacional de Vialidad (DNV) había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
 
-  Aguiar calificó los retiros de "despido extorsivo": "No hay voluntad cuando la opción es o firmás o te quedás en la calle sin laburo y sin obra social." Sostuvo que detrás está "el negocio de las consultoras privadas": "Pagan miserias para que te vayas y después contratan una consultora de Sturzenegger." Graciela Aleñá (STVyARA) denunció: "El 90% de quienes se retiraron hoy manifiestan estar arrepentidos." ATE convocó un plenario de delegados y anunció medidas de acción directa. Más de 74.000 personas dejaron de trabajar en el Estado nacional en la era Milei, según *Infobae* (1/10, vía RSS).
+  Aguiar calificó los retiros de «despido extorsivo»: «No hay voluntad cuando la opción es o firmás o te quedás en la calle sin laburo y sin obra social.» Sostuvo que detrás está «el negocio de las consultoras privadas»: «Pagan miserias para que te vayas y después contratan una consultora de Sturzenegger.» Graciela Aleñá, secretaria general del Sindicato de Trabajadores Viales y Afines de la República Argentina (STVyARA), denunció: «El 90% de quienes se retiraron hoy manifiestan estar arrepentidos.» ATE convocó un plenario de delegados y anunció medidas de acción directa. Más de 74.000 personas dejaron de trabajar en el Estado nacional en la era Milei, según *Infobae* (1/10, vía RSS).
 nota_editorial: ""
 trazabilidad:
   - dato: Recorte 40-50% en SENAF; trabajadores se enteraron día de cobro
