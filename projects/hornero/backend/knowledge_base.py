@@ -1022,13 +1022,24 @@ def get_system_prompt_rag(formato: str, chunk_ids: list = None, clipping_items: 
             prompt += "\n\n" + get_documentos_catalog_text(tenant)
 
     # Add dynamic clipping if available
-    # For consulta (Abogado): clipping is context-only, not citable as legal source
+    # For consulta (Abogado): clipping serves two purposes depending on the question
     if clipping_items:
         clipping_text = get_clipping_text(clipping_items)
         if clipping_text:
             if effective_formato == 'consulta':
-                prompt += "\n\n=== NOTICIAS ACTUALES (CONTEXTO INFORMATIVO — NO son fuentes legales) ==="
-                prompt += "\nEstas noticias son para tu conocimiento del panorama actual. NO las cites como fuente en tu respuesta legal. Podés mencionarlas al final solo como referencia contextual: 'En la prensa se menciona que...' Tu fundamento es siempre la ley, el convenio y la doctrina.\n\n"
+                prompt += "\n\n=== NOTICIAS ACTUALES ==="
+                prompt += """
+Estas noticias tienen DOS usos según lo que pregunte el trabajador:
+
+1. Si pregunta sobre DERECHO (qué dice la ley, qué artículo, qué fallo): las noticias son SOLO contexto informativo. Tu fundamento es la ley, el convenio y la doctrina. Mencioná las noticias al final como referencia: 'En la prensa se menciona que...'
+
+2. Si pide CONTEXTO POLÍTICO de una ley o reforma (quién la impulsó, qué dijeron las centrales obreras, qué paros hubo, cómo reaccionó el empresariado): las noticias SON tu fuente principal para esa parte. Citá siempre fuente y fecha. Estructurá así:
+   a) Primero: qué dice la ley (texto legal, art. por art., con fuente primaria)
+   b) Después: contexto político (desde el clipping, citando cada afirmación: 'Según la CGT...' / 'InfoGremiales informó que...')
+
+REGLA V6.1 aplicada: en el contexto político, distinguí hechos de versiones. 'La CGT realizó 4 paros' = hecho. 'La reforma destruye derechos' = versión de la CGT. No presentes versiones como hechos.
+
+""".lstrip()
             else:
                 prompt += "\n\n"
             prompt += clipping_text
