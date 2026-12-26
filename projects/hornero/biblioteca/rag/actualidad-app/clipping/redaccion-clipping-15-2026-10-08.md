@@ -988,7 +988,7 @@ agrupacion:
     - Vaspia: apagó último horno, ~60 afectados, ofreció bronce como parte de pago (23-25/9)
     - Covisa (Caseros): 40 trabajadores; adelantaron vacaciones, planta cerrada al regreso; 4 meses de sueldo adeudados (28-29/9)
     - Potigian: 53 despidos comercio + 42 posibles Camioneros (30/9-1/10)
-    - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros de la Extracción Aceitera e Industrialización Alimentaria (SOEIA) rechazó (22/9)
+    - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros y Empleados de la Industria Aceitera de Capital Federal y Gran Buenos Aires (SOEIA) rechazó (22/9)
     - Garbarino: dueño quiere cobrar millonario mientras ex-empleados cobran $200 (25/9; desarrollo de quiebra previa marzo 2026)
     - IOSFA (obra social militar): 177 trabajadores en riesgo por disolución (1/10)
     - UOCRA (construcción): 4.000 empleos perdidos en 30 días (2/10)
@@ -1010,7 +1010,7 @@ desarrollo: |
 
   **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por «caída de un contrato de distribución»; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por Yacimientos Petrolíferos Fiscales (YPF). (*InfoGremiales* 30/9, *El Cronista* 1/10)
 
-  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. el Sindicato de Obreros de la Extracción Aceitera e Industrialización Alimentaria (SOEIA) rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
+  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. El Sindicato de Obreros y Empleados de la Industria Aceitera de Capital Federal y Gran Buenos Aires (SOEIA) rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
 
   **Garbarino**: el dueño pretende cobrar una suma millonaria mientras a los ex empleados solo se les depositan $200. Quiebra declarada en marzo 2026; pasó de 5.000 empleados y 300 sucursales a 18 empleados y 3 locales. Desarrollo de quiebra previa. (*DataGremial* 25/9, *Diario La Pluma* 25/9 — ambos inaccesibles, confirmados vía RSS)
 
