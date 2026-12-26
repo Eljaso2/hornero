@@ -988,7 +988,7 @@ agrupacion:
     - Vaspia: apagó último horno, ~60 afectados, ofreció bronce como parte de pago (23-25/9)
     - Covisa (Caseros): 40 trabajadores; adelantaron vacaciones, planta cerrada al regreso; 4 meses de sueldo adeudados (28-29/9)
     - Potigian: 53 despidos comercio + 42 posibles Camioneros (30/9-1/10)
-    - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros y Empleados de la Industria Alimentaria (SOEIA) rechazó (22/9)
+    - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros de la Extracción Aceitera e Industrialización Alimentaria (SOEIA) rechazó (22/9)
     - Garbarino: dueño quiere cobrar millonario mientras ex-empleados cobran $200 (25/9; desarrollo de quiebra previa marzo 2026)
     - IOSFA (obra social militar): 177 trabajadores en riesgo por disolución (1/10)
     - UOCRA (construcción): 4.000 empleos perdidos en 30 días (2/10)
@@ -1010,7 +1010,7 @@ desarrollo: |
 
   **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por «caída de un contrato de distribución»; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por Yacimientos Petrolíferos Fiscales (YPF). (*InfoGremiales* 30/9, *El Cronista* 1/10)
 
-  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. el Sindicato de Obreros y Empleados de la Industria Alimentaria (SOEIA) rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
+  **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. el Sindicato de Obreros de la Extracción Aceitera e Industrialización Alimentaria (SOEIA) rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
 
   **Garbarino**: el dueño pretende cobrar una suma millonaria mientras a los ex empleados solo se les depositan $200. Quiebra declarada en marzo 2026; pasó de 5.000 empleados y 300 sucursales a 18 empleados y 3 locales. Desarrollo de quiebra previa. (*DataGremial* 25/9, *Diario La Pluma* 25/9 — ambos inaccesibles, confirmados vía RSS)
 
@@ -1714,7 +1714,7 @@ situacion_administrativa: judicializada
 estado_al: "2026-12-23 12:00"
 medida_fuerza:
   quien_convoca: ATE
-  a_quien_alcanza: trabajadores SENAF (sub-hecho A); 21.187 trabajadores APN centralizada (sub-hecho B)
+  a_quien_alcanza: trabajadores SENAF (sub-hecho A); 21.187 trabajadores de la Administración Pública Nacional (APN) centralizada (sub-hecho B)
   fecha: "2026-10-02"
   horario: ""
   duracion: ""
@@ -1836,7 +1836,7 @@ desarrollo: |
 
   **Retiros voluntarios en la administración pública.** El gobierno prepara un decreto con un plan de retiros voluntarios para 21.187 trabajadores de la Administración Pública Nacional (APN) centralizada, con una meta de ~2.187 adhesiones y un costo estimado de entre $116.500 y $130.000 millones, según el expediente EX-2026-93338964 (accedido por ATE). Quienes adhieran no podrán reincorporarse al Sector Público Nacional durante 8 años; los cargos dados de baja no se cubrirán por 2 años. Los trabajadores con mandato gremial o candidatura delegacional deben renunciar a esos cargos para poder adherir.
 
-  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (Boletín Oficial, BO, 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según el Instituto Nacional de Estadística y Censos, INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes, según *InfoGremiales* (7/10). La Dirección Nacional de Vialidad (DNV) había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
+  En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (Boletín Oficial, 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según el Instituto Nacional de Estadística y Censos, INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes, según *InfoGremiales* (7/10). La Dirección Nacional de Vialidad (DNV) había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
 
   Aguiar calificó los retiros de «despido extorsivo»: «No hay voluntad cuando la opción es o firmás o te quedás en la calle sin laburo y sin obra social.» Sostuvo que detrás está «el negocio de las consultoras privadas»: «Pagan miserias para que te vayas y después contratan una consultora de Sturzenegger.» Graciela Aleñá, secretaria general del Sindicato de Trabajadores Viales y Afines de la República Argentina (STVyARA), denunció: «El 90% de quienes se retiraron hoy manifiestan estar arrepentidos.» ATE convocó un plenario de delegados y anunció medidas de acción directa. Más de 74.000 personas dejaron de trabajar en el Estado nacional en la era Milei, según *Infobae* (1/10, vía RSS).
 nota_editorial: ""
