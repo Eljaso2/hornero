@@ -521,11 +521,11 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  El Grupo Mirgor —del que forman parte los hermanos Caputo— despidió aproximadamente 100 trabajadores el 30/9 y 1/10 en sus plantas de Río Grande (Tierra del Fuego), afectando a empleados de IATEC, FAMAR, Brightstar y Mirgor. Entre los despedidos hay delegados gremiales. Los telegramas invocan «necesaria reestructuración» y encuadran los ceses como despidos sin justa causa (Art. 245 de la Ley de Contrato de Trabajo (LCT)). Estos 100 despidos se suman a los ~300 de agosto, acumulando unas 400 cesantías en menos de dos meses.
+  El Grupo Mirgor —del que forman parte los hermanos Caputo, entre ellos el ministro de Economía Luis Caputo— despidió aproximadamente 100 trabajadores el 30/9 y 1/10 en sus plantas de Río Grande (Tierra del Fuego), afectando a empleados de IATEC, FAMAR, Brightstar y Mirgor. Entre los despedidos hay delegados gremiales. Los telegramas invocan «necesaria reestructuración» y encuadran los ceses como despidos sin justa causa (Art. 245 de la Ley de Contrato de Trabajo (LCT)). Estos 100 despidos se suman a los ~300 de agosto, acumulando unas 400 cesantías en menos de dos meses.
 
   La conciliación voluntaria había vencido el 25/9 sin acuerdo. La empresa no pagó el plus de productividad adeudado desde inicio de año, incluso durante la conciliación obligatoria. El 2/10, Mirgor y UOM firmaron un acta dejando en suspenso los despidos hasta el 8/10 y convirtiéndolos en suspensiones con el 75% del salario neto (Art. 223 bis LCT). Ambas partes se comprometieron a mantener un ámbito de diálogo y negociación.
 
-  La Unión Obrera Metalúrgica (UOM) Río Grande interpreta que los despidos tienen un componente disciplinario orientado a «desarticular la organización obrera». El secretario adjunto de la UOM Río Grande, Marcos Linares, vinculó los despidos al reclamo del plus de productividad: «Esto surge tras iniciar un reclamo legítimo». Las plantas operan «a media marcha». Desde la asunción de Milei, el régimen de promoción industrial fueguino perdió la mitad de los empleos; las proyecciones indican que pueden quedar no más de 3.000 puestos el próximo año. El intendente de Ushuaia, Walter Vuoto, y el intendente de Río Grande, Martín Pérez, repudiaron los despidos: «Esta provincia no se construyó con telegramas. Se construyó con trabajo.»
+  La Unión Obrera Metalúrgica (UOM) Río Grande interpreta que los despidos tienen un componente disciplinario orientado a «desarticular la organización obrera». El secretario adjunto de la UOM Río Grande, Marcos Linares, vinculó los despidos al reclamo del plus de productividad: «Esto surge tras iniciar un reclamo legítimo». Las plantas operan «a media marcha». Desde la asunción de Javier Milei, el régimen de promoción industrial fueguino perdió la mitad de los empleos; las proyecciones indican que pueden quedar no más de 3.000 puestos el próximo año. El intendente de Ushuaia, Walter Vuoto, y el intendente de Río Grande, Martín Pérez, repudiaron los despidos: «Esta provincia no se construyó con telegramas. Se construyó con trabajo.»
 nota_editorial: ""
 trazabilidad:
   - dato: ~100 despidos 30/9-1/10; incluidos delegados
@@ -714,7 +714,7 @@ aprobacion:
 id: 2026-10-08-edicion-15-e11-otros-cierres
 ventana_edicion: "2026-09-24 a 2026-10-08"
 titulo: «Otra ventana de cierres y despidos: 12 casos y tres cifras del industricidio»
-bajada: «Frávega Tech, la autopartista CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, la obra social IOSFA y la construcción (UOCRA) concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases.»
+bajada: «Frávega Tech, la autopartista CLAPP, Savencia, Pandanés, TDF textil, Vaspia, Covisa, Potigian, Dánica, Garbarino, la obra social IOSFA y la construcción (UOCRA) concentran la destrucción de empleo. Nueve cierres diarios proyectados; 106.000 puestos destruidos desde la Ley Bases (Ley 27.742).»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
 fecha_publicacion: "2026-10-08"
@@ -987,7 +987,7 @@ agrupacion:
     - TDF textil: 850 despidos acumulados (6/10)
     - Vaspia: apagó último horno, ~60 afectados, ofreció bronce como parte de pago (23-25/9)
     - Covisa (Caseros): 40 trabajadores; adelantaron vacaciones, planta cerrada al regreso; 4 meses de sueldo adeudados (28-29/9)
-    - Potigian: 53 despidos comercio + 42 posibles Camioneros (30/9-1/10)
+    - Potigian: 53 despidos comercio + 42 posibles del Sindicato de Camioneros (30/9-1/10)
     - Dánica/Dorada (Llavallol): cierre previsto 30/9; Sindicato de Obreros y Empleados de la Industria Aceitera de Capital Federal y Gran Buenos Aires (SOEIA) rechazó (22/9)
     - Garbarino: dueño quiere cobrar millonario mientras ex-empleados cobran $200 (25/9; desarrollo de quiebra previa marzo 2026)
     - IOSFA (obra social militar): 177 trabajadores en riesgo por disolución (1/10)
@@ -1008,7 +1008,7 @@ desarrollo: |
 
   **Covisa** (fábrica de vidrios, Caseros): 40 trabajadores. La empresa adelantó las vacaciones; al regresar, la planta estaba cerrada. Se adeudan 4 meses de salarios. No recibieron telegrama de despido. (*DataGremial* 29/9, confirmado por C5N y *La Tecla* 28/9 vía RSS)
 
-  **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por «caída de un contrato de distribución»; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por Yacimientos Petrolíferos Fiscales (YPF). (*InfoGremiales* 30/9, *El Cronista* 1/10)
+  **Potigian** despidió 53 trabajadores de comercio; podrían sumarse 42 del Sindicato de Camioneros (~95 total). Telegramas llegaron durante el feriado del Día del Empleado de Comercio. Empresa justificó por «caída de un contrato de distribución»; *iProfesional* (vía RSS) atribuye los despidos a compras canceladas por Yacimientos Petrolíferos Fiscales (YPF). (*InfoGremiales* 30/9, *El Cronista* 1/10)
 
   **Dánica/Dorada** (Llavallol): Grupo Beltrán anunció cierre previsto para el 30/9. El Sindicato de Obreros y Empleados de la Industria Aceitera de Capital Federal y Gran Buenos Aires (SOEIA) rechazó y solicitó audiencia en Ministerio de Trabajo bonaerense. *Clarin* (vía RSS): «tercerizará la producción»; *iProfesional* (vía RSS): 200 empleos, solo pagará mitad de indemnizaciones. (*InfoGremiales* 22/9, *Clarin* 22/9, *iProfesional* 23/9)
 
@@ -1018,7 +1018,7 @@ desarrollo: |
 
   **Unión Obrera de la Construcción de la República Argentina (UOCRA)/construcción**: según el Instituto de Estadística de la Industria de la Construcción (IERIC), se perdieron 4.000 empleos formales en 30 días (julio). Empleo quedó 11,5% bajo el promedio histórico: 352.511 puestos vs media de 398.380. (*InfoGremiales*, 2/10)
 
-  **Tres cifras del industricidio:** (1) Se proyectan 9 cierres de empresas manufactureras por día para el resto de 2026 —es una proyección, no un dato duro de registros oficiales— según *DataGremial* (26/9). (2) Más de 106.000 puestos registrados destruidos desde la Ley Bases (junio 2024), con más de 31.000 empresas cerradas, según *DataGremial* (5/10). (3) Argentina perdió 36.000 puestos de empleo desde la aprobación de la reforma laboral (junio 2026), según *Infobae* (6/10). Las cifras de 106.000 y 36.000 miden períodos diferentes.
+  **Tres cifras del industricidio:** (1) Se proyectan 9 cierres de empresas manufactureras por día para el resto de 2026 —es una proyección, no un dato duro de registros oficiales— según *DataGremial* (26/9). (2) Más de 106.000 puestos registrados destruidos desde la Ley Bases (Ley 27.742, junio 2024), con más de 31.000 empresas cerradas, según *DataGremial* (5/10). (3) Argentina perdió 36.000 puestos de empleo desde la aprobación de la reforma laboral (junio 2026), según *Infobae* (6/10). Las cifras de 106.000 y 36.000 miden períodos diferentes.
 nota_editorial: «Los datos de DataGremial (9 cierres/día, 106K puestos) se basan en sus títulos vía Google News RSS; el sitio está caído (DNS) y no se pudo acceder al contenido completo. La cifra de 9 cierres/día es una proyección, no un dato duro. Las cifras de 106.000 y 36.000 miden períodos distintos (desde junio 2024 vs junio 2026).»
 trazabilidad:
   - dato: Frávega Tech ~180 desvinculaciones
@@ -1274,9 +1274,9 @@ agrupacion:
   hechos: []
   justificacion_extension: ""
 desarrollo: |
-  Los gremios universitarios —Frente Sindical de Universidades Nacionales, Federación Nacional de Docentes Universitarios (CONADU) y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Milei, insistida con dos tercios en ambas cámaras, promulgada pero suspendida por DNU 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del Índice de Precios al Consumidor (IPC); la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios.
+  Los gremios universitarios —Frente Sindical de Universidades Nacionales, Federación Nacional de Docentes Universitarios (CONADU) y CONADU Histórica— convocaron un paro de 72 horas a partir del 30/9 si el gobierno no cumplía la Ley 27.795 de financiamiento universitario. La ley, sancionada por el Congreso en 2025, fue vetada por Javier Milei, insistida con dos tercios en ambas cámaras, promulgada pero suspendida por Decreto de Necesidad y Urgencia (DNU) 759/2025. Los artículos 5 y 6 ordenan actualizar las remuneraciones de docentes y no docentes según la variación del Índice de Precios al Consumidor (IPC); la recomposición mandada es del 33,4%. La última propuesta oficial fue un 3%, rechazada por los gremios.
 
-  La medida cautelar de cumplimiento —confirmada por la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal en marzo y por la Corte Suprema el 25/6/2026— está firme. El juez Martín Cormick (Juzgado Contencioso Administrativo Federal N° 11) intimó al gobierno con un plazo de cinco días, vencido el 22/9, bajo apercibimiento de que «podrá imponer multas por cada jornada de demora». La apelación del gobierno no modifica la cautelar original.
+  La medida cautelar de cumplimiento —confirmada por la Cámara Nacional de Apelaciones en lo Contencioso Administrativo Federal en marzo y por la Corte Suprema de Justicia de la Nación (CSJN) el 25/6/2026— está firme. El juez Martín Cormick (Juzgado Contencioso Administrativo Federal N° 11) intimó al gobierno con un plazo de cinco días, vencido el 22/9, bajo apercibimiento de que «podrá imponer multas por cada jornada de demora». La apelación del gobierno no modifica la cautelar original.
 
   Daniel Ricci, secretario general de la Federación de Docentes Universitarios (FEDUN), señaló: «No estamos defendiendo solamente nuestros salarios: estamos defendiendo la universidad pública, la ciencia, la tecnología y un modelo de país con desarrollo, soberanía y futuro.» Clara Chevalier, secretaria general de la Federación Nacional de Docentes Universitarios (CONADU), declaró: «Lo colectivo está bajo asedio.» El gobierno sostiene que ya cumplió la cautelar y anunció que apelará.
 nota_editorial: «Las astreintes de $100.000 diarios al jefe de Gabinete Diego Santilli, impuestas el 14/10, están fuera de la ventana y no se incluyen. La Marcha Federal Universitaria del 15/10 también queda fuera.»
@@ -1538,7 +1538,7 @@ agrupacion:
 desarrollo: |
   El ministro de Desregulación, Federico Sturzenegger, instó a empresarios en la Bolsa de Comercio de Córdoba (26/9) a avanzar con convenios por empresa al amparo de la Ley de Modernización Laboral 27.802. Sus palabras textuales: «Si hago el convenio por empresa no le tengo que pagar nada a nadie, no hay cosas sindicales, nada.» «Tienen ustedes un espacio para sentarse con sus trabajadores y decir 'vamos a hacer un convenio por empresa'.» «Toda esa plata se la pueden devolver a sus propios trabajadores, pueden armar el régimen laboral que ustedes quieran.» «No digo que sea sencillo, es complejo eso, pero esa puerta quedó abierta.» El Ministerio de Desregulación difundió el discurso por sus redes sociales.
 
-  La CGT rechazó la iniciativa y sostuvo que el convenio por empresa es un mecanismo para vaciar de contenido la negociación colectiva, fragmentar el poder de negociación de los trabajadores y debilitar el financiamiento gremial —cuotas solidarias y contribuciones patronales—. Según la central, la asimetría de poder entre un empleador individual y un trabajador permite imponer condiciones por debajo de las conquistas históricas.
+  La Confederación General del Trabajo (CGT) rechazó la iniciativa y sostuvo que el convenio por empresa es un mecanismo para vaciar de contenido la negociación colectiva, fragmentar el poder de negociación de los trabajadores y debilitar el financiamiento gremial —cuotas solidarias y contribuciones patronales—. Según la central, la asimetría de poder entre un empleador individual y un trabajador permite imponer condiciones por debajo de las conquistas históricas.
 
   En un discurso anterior en Madrid (3/11/2025), ante la Confederación Española de Organizaciones Empresariales (CEOE) y la embajada argentina, Sturzenegger había sido explícito: «Cuando el convenio por empresa prevalece sobre el convenio sindical nacional, se desarticula toda la estructura gremial.» «El orden de prelación cambia el poder.»
 nota_editorial: «El discurso de Sturzenegger en Madrid (3/11/2025) es anterior a la ventana pero se incluye como contexto directamente vinculante: en él explicitó el objetivo de desarticular la estructura gremial, lo que ilumina el significado de sus palabras en Córdoba.»
@@ -1580,7 +1580,7 @@ aprobacion:
 ```yaml
 id: 2026-10-08-edicion-15-fal-rg-5907
 ventana_edicion: "2026-09-24 a 2026-10-08"
-titulo: «FAL: ARCA reglamentó el fondo para indemnizaciones con alícuotas de 2,5% y 1%»
+titulo: «FAL: la Agencia de Recaudación y Control Aduanero (ARCA) reglamentó el fondo para indemnizaciones con alícuotas de 2,5% y 1%»
 bajada: «La Resolución General 5907/2026 establece que Micro, Pequeñas y Medianas Empresas (MiPyMEs) aporten 2,5% y grandes empresas 1% de las contribuciones patronales al Fondo de Asistencia Laboral. Entrará en vigencia el 1/11. El aporte se descuenta de contribuciones existentes.»
 tipo_pieza: informativa
 tags: [posicion-movimiento-obrero]
@@ -1838,7 +1838,7 @@ desarrollo: |
 
   En Vialidad Nacional, se abrió una segunda etapa de retiros voluntarios mediante la Resolución 1220/2026 (Boletín Oficial, 5/10), con prohibición de reincorporación por 5 años. La planta se redujo un 26,5% desde diciembre de 2023: de 5.704 a 4.191 empleados (según el Instituto Nacional de Estadística y Censos, INDEC). La primera etapa registró 609 adhesiones sobre ~900 agentes, según *InfoGremiales* (7/10). La Dirección Nacional de Vialidad (DNV) había sido disuelta mediante el decreto 461/2025, pero la Justicia suspendió esa decisión, según *InfoGremiales* (7/10). El contexto es el traspaso de rutas a provincias y la concesión por peaje de más de 9.000 km de corredores viales.
 
-  Aguiar calificó los retiros de «despido extorsivo»: «No hay voluntad cuando la opción es o firmás o te quedás en la calle sin laburo y sin obra social.» Sostuvo que detrás está «el negocio de las consultoras privadas»: «Pagan miserias para que te vayas y después contratan una consultora de Sturzenegger.» Graciela Aleñá, secretaria general del Sindicato de Trabajadores Viales y Afines de la República Argentina (STVyARA), denunció: «El 90% de quienes se retiraron hoy manifiestan estar arrepentidos.» ATE convocó un plenario de delegados y anunció medidas de acción directa. Más de 74.000 personas dejaron de trabajar en el Estado nacional en la era Milei, según *Infobae* (1/10, vía RSS).
+  Aguiar calificó los retiros de «despido extorsivo»: «No hay voluntad cuando la opción es o firmás o te quedás en la calle sin laburo y sin obra social.» Sostuvo que detrás está «el negocio de las consultoras privadas»: «Pagan miserias para que te vayas y después contratan una consultora de Sturzenegger.» Graciela Aleñá, secretaria general del Sindicato de Trabajadores Viales y Afines de la República Argentina (STVyARA), denunció: «El 90% de quienes se retiraron hoy manifiestan estar arrepentidos.» ATE convocó un plenario de delegados y anunció medidas de acción directa. Más de 74.000 personas dejaron de trabajar en el Estado nacional en la era de Javier Milei, según *Infobae* (1/10, vía RSS).
 nota_editorial: ""
 trazabilidad:
   - dato: Recorte 40-50% en SENAF; trabajadores se enteraron día de cobro
