@@ -602,13 +602,13 @@ decision_judicial:
   efectos: no-informa
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/STELLANTIS.jpg"
+  credito: InfoGremiales
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "No se encontró imagen de Stellantis Argentina verificada HTTP 200; la imagen de Mirgor corresponde a otra empresa"
+  omitida_motivo: ""
 fuente:
   - url: "https://www.infogremiales.com.ar/en-su-planta-de-el-palomar-stellantis-tiene-programada-una-semana-de-suspensiones-en-noviembre/"
     medio: InfoGremiales
@@ -745,13 +745,13 @@ decision_judicial:
   efectos: no-informa
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://www.infogremiales.com.ar/wp-content/uploads/2023/04/monotech-1.jpg"
+  credito: InfoGremiales
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "Nota E11 agrupada; sin imagen única representativa"
+  omitida_motivo: ""
 fuente:
   - url: "https://www.infogremiales.com.ar/denuncian-despidos-masivos-en-fravega-tech-se-habla-de-180-trabajadores-desvinculados-en-una-jornada/"
     medio: InfoGremiales
@@ -1105,13 +1105,13 @@ decision_judicial:
   efectos: no-informa
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/jeronimo-cgt-industria-scaled.jpeg"
+  credito: InfoGremiales
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "No se encontró imagen verificada HTTP 200 de la marcha del 8/10"
+  omitida_motivo: ""
 fuente:
   - url: "https://www.infogremiales.com.ar/jeronimo-en-la-marcha-de-la-cgt-donde-estan-los-18-mejores-meses-que-nos-prometieron-lo-unico-que-vemos-es-como-se-pierden-puestos-de-trabajo-como-se-endeudan-las-familias/"
     medio: InfoGremiales
@@ -1235,13 +1235,13 @@ decision_judicial:
   efectos: provisionales
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://www.infogremiales.com.ar/wp-content/uploads/2016/12/7baf013bd09c48ec4310cbaa79f7d01d9e41c1a2.jpeg"
+  credito: InfoGremiales
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "No se encontró imagen verificada HTTP 200 del paro del 30/9"
+  omitida_motivo: ""
 fuente:
   - url: "https://www.infogremiales.com.ar/docentes-universitarios-convocan-a-un-paro-de-entre-48-y-72-horas-si-el-gobierno-sigue-sin-cumplir-la-ley-de-financiamiento/"
     medio: InfoGremiales
@@ -1350,13 +1350,13 @@ decision_judicial:
   efectos: provisionales
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://canalabierto.com.ar/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-02-at-1.36.28-PM.jpeg"
+  credito: Canal Abierto
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "Riesgo de identificar a los imputados; no se publica imagen"
+  omitida_motivo: ""
 fuente:
   - url: "https://canalabierto.com.ar/2026/10/02/lanzan-un-petitorio-por-la-libertad-de-milton-tolomeo-y-eneas-gallo-presos-por-protestar-contra-la-reforma-laboral/"
     medio: Canal Abierto
@@ -1497,13 +1497,13 @@ decision_judicial:
   efectos: no-informa
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/Sturzenegger-Bolsa-de-Comercio-de-Cordoba.jpg"
+  credito: InfoGremiales
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "No se encontró imagen verificada HTTP 200 del discurso en Córdoba"
+  omitida_motivo: ""
 fuente:
   - url: "https://www.infogremiales.com.ar/sturzenegger-abrio-la-puerta-a-los-convenios-por-empresa-no-le-tienen-que-pagar-nada-a-nadie-no-hay-cosas-sindicales/"
     medio: InfoGremiales
@@ -1612,13 +1612,13 @@ decision_judicial:
   efectos: no-informa
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/fondo-de-asistencia-laboral-fal.jpg"
+  credito: InfoGremiales
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "No se encontró imagen verificada HTTP 200 del FAL"
+  omitida_motivo: ""
 fuente:
   - url: "Resolución General 5907/2026 (BO 1/10/2026)"
     medio: Boletín Oficial / ARCA
@@ -1734,13 +1734,13 @@ decision_judicial:
   efectos: no-informa
   modificada_por: ""
 imagen:
-  url: ""
-  credito: ""
-  verificada_200: false
-  es_imagen_principal: false
-  ilustrativa: true
+  url: "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/5f6ca3a2-2df1-4d5f-a03c-f5a1da946dc7.jpg"
+  credito: InfoGremiales
+  verificada_200: true
+  es_imagen_principal: true
+  ilustrativa: false
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: "No se encontró imagen verificada HTTP 200"
+  omitida_motivo: ""
 fuente:
   - url: "https://www.infogremiales.com.ar/pettovello-activo-en-capital-humano-un-recorte-repentino-en-salarios-de-entre-el-40-y-el-50-los-items-que-pretenden-descontar-forman-parte-del-salario-y-tienen-caracter-alimentario/"
     medio: InfoGremiales
