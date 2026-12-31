@@ -237,6 +237,9 @@ Artículo
 Autor 
 Jasinski Alejandro, “El Régimen Social de La Forestal en sus primeras décadas. Condiciones de vida en el chaco santafesino (1900-1920)”, En Folia Histórica del Nordeste, N° 20, Instituto de Investigaciones Geohistóricas, Instituto de Historia-Facultad de Humanidades Conicet-UNNE, 2012. ISSN: 0325-8238
 
+Artículo
+Autor
+Jasinski Alejandro, “La disciplina que supimos conseguir. «Violencia empresarial» y nostalgia del «paternalismo industrial» británico en el Chaco santafesino”, Claves. Revista de Historia, Vol. 12, N.° 23, pp. 1–35, segundo semestre de 2026. ISSN: 2393-6584. DOI: 10.25032/crh.12i23.2897. Instituto de Historia, FHCE, Universidad de la República, Uruguay. https://ojs.fhce.edu.uy/index.php/claves/issue/view/179
 
 
 Informes oficiales
