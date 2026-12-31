@@ -44,7 +44,7 @@ Institución: TEA – Taller Escuela Agencia, Buenos Aires
 Período: 2001–2003
 
 4. INSERCIÓN INSTITUCIONAL – INVESTIGACIÓN
-5.1 Secretaría de Derechos Humanos de la Nación
+4.1 Secretaría de Derechos Humanos de la Nación
 Cargo: Investigador – Dirección Nacional de Asuntos Jurídicos en Materia de Derechos Humanos (ex Programa Verdad y Justicia)
 Institución: Ministerio de Justicia y Derechos Humanos de la Nación, Argentina
 Período: 2013–2025
@@ -68,13 +68,13 @@ d) Violencia institucional y desapariciones en democracia
 	•	Coautor del Informe sobre la búsqueda de Iván Eladio Torres Millacura, presentado ante el Juzgado Federal Nº 1 de Caleta Olivia y ante la Corte Interamericana de Derechos Humanos (caso "Torres Millacura y Otros vs. Argentina").
 	•	Participación en audiencias ante la Corte IDH (25 de octubre de 2022).
 
-5.2 Ministerio de Ciencia, Tecnología e Innovación – PICT
+4.2 Ministerio de Ciencia, Tecnología e Innovación – PICT
 Rol: Investigador integrante
 Proyecto: "Historia de la represión en la Argentina: conflictos, procesos políticos, actores y agencias estatales (1902–2001)"
 Directores: Dra. Marina Franco y Dr. Ernesto Bohoslavsky
 Período: 2023–presente
 
-5.3 Universidad de Buenos Aires – UBACYT
+4.3 Universidad de Buenos Aires – UBACYT
 Rol: Investigador integrante
 Proyecto: "Frágiles democracias en la historia contemporánea de América Latina (1954-2019))"
 Director: Dr. Alejandro Schneider
@@ -82,37 +82,43 @@ Código: 20020220300068BA
 Unidad de radicación: Instituto Interdisciplinario de Estudios e Investigaciones de América Latina (INDEAL)
 Período: 2011–presente
 
-5.4 CONICET – Beca de Posgrado
+4.4 CONICET – Beca de Posgrado
 Tipo: Beca de Posgrado Tipo I – Doctorado en Historia, FFyL/UBA
 Período: 2011–2014 (renunciada)
 
-5.5 Ministerio de Cultura y Patrimonio, Provincia de Santa Fe
+4.5 Ministerio de Cultura y Patrimonio, Provincia de Santa Fe
 Rol: Integrante de Comisión de Arqueología
 Actividades: Participación en relevamientos arqueológicos. En curso.
 Período: En curso
 
-5.6 Instituto Tricontinental de Investigación Social
+4.6 Instituto Tricontinental de Investigación Social
 Rol: Coordinador e investigador
 Proyecto: Investigación histórica sobre acceso a la tierra y desocupación en Argentina. Producción de Cuadernos (8 proyectados).
 Período: 2021–presente
 Sitio: https://thetricontinental.org/es/
 
-5.7 Estancia Internacional – Investigador Visitante
+4.7 Estancia Internacional – Alemania (Universidad de Konstanz)
 Institución: Universidad de Konstanz, Alemania – Centro de Investigación Eberle / Graduate School 'Post-Eurocentric Europe'
 Rol: Investigador Visitante
 Período: 15 de enero – 26 de febrero de 2026
 Actividades: Investigación sobre violencia empresarial y políticas de reparación en América Latina; dos presentaciones: (1) Master Class ante el Graduate School 'Post-Eurocentric Europe' y (2) conferencia ante el Latin American Konstanz Forum (KOLAF). Título: "Beyond the Threshold of Memory: Mass Violence, Corporate Responsibility and Reparation Politics in Latin America (Argentina, Colombia, Brazil)"
 Link: https://www.uni-konstanz.de/forschen/forschungseinrichtungen/zentrum-fuer-kulturwissenschaftliche-forschung/veranstaltungen/veranstaltungen-detail/termin/beyond-the-threshold-of-memory-mass-violence-corporate-responsibility-and-reparation-politics-in-latin-america-argentina-colombia-brazil-1/
 
-5.8 Transferencia (como investigador independiente)
+4.8 Transferencia (como investigador independiente)
 Institución: Justicia Federal de Resistencia 
 Rol: Perito Investigador designado en la causa “Unidad de Derechos Humanos s/ inicia investigación de oficio sobre Masacre de Zapallar (1933)”, Expediente FF Nº 81/14 “B”. Elaboración de “Informe pericial histórico para la Justicia Federal de Resistencia. Masacre en El Zapallar (Chaco, 1933)”, 123 pp. Informe presentado e incorporado a la causa.
 Link: https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
 Período: 2026
 
+4.9 Estancia Internacional – Francia (CNRS)
+Institución: CNRS – Mondes Amériques, Archivos y Anthropologie d'Amériques, París
+Rol: Visiting Fellow (CNRS AAP 1 Consolidation)
+Período: Octubre de 2026
+Investigadores anfitriones: Dr. Ernesto Bohoslavsky (Mondes Américains, CNRS) y Dra. Sabrina Melenotte (IRD)
+Actividades: Consolidación del eje de violencia empresarial dentro de la Red de Estudios sobre Masacres en América Latina; avance del artículo "Beyond the Threshold of Memory"; preparación de proyecto Horizon Europe EU-CELAC.
 
 5. DOCENCIA
-6.1 Universidad de Buenos Aires – Posgrado (Maestría)
+5.1 Universidad de Buenos Aires – Posgrado (Maestría)
 Docente Titular – Procesos Sociales en América Latina
 Programa: Maestría en Estudios Latinoamericanos del Trabajo, FFyL-UBA
 Cotitular: Prof. Pablo Volkind
@@ -125,7 +131,7 @@ Programa: Maestría en Estudios Latinoamericanos del Trabajo, FFyL-UBA
 Docente titular: Prof. Alejandro Schneider
 Período: 2021–2022
 
-6.2 Universidad de Buenos Aires – Grado (Licenciatura)
+5.2 Universidad de Buenos Aires – Grado (Licenciatura)
 Docente Adjunto Interino – Seminario de Investigación
 Materia: "Control laboral y violencia empresarial en América Latina en el siglo XX. Debates, conceptos, archivos"
 Carrera: Licenciatura en Historia, FFyL-UBA
@@ -139,20 +145,20 @@ Ayudante Adscripto – Historia de América III
 Cátedra: Cátedra Schneider, FFyL-UBA
 Período: 2010–2012
 
-6.3 Universidad de San Pablo (USP), Brasil
+5.3 Universidad de San Pablo (USP), Brasil
 Docente Titular – Seminario de Verano (Summer School)
 Materia: "Empresas y trabajadores en Dictadura. Transformaciones productivas y violaciones a los derechos humanos. Aportes desde el caso argentino"
 Institución: Facultad de Filosofía, Letras y Ciencias Humanas, USP, San Pablo
 Co-docente: Prof. Pablo Peláez
 Período: Enero 2018
 
-6.4 Docencia Independiente
+5.4 Docencia Independiente
 Seminario Permanente de Historia del Norte de Santa Fe
 Modalidad: Virtual – 8 encuentros
 Codocente: Lic. Luciano Sánchez
 Período: 2026
 Carácter: Independiente
-6.5 Utrecht University – Summer School (Países Bajos)
+5.5 Utrecht University – Summer School (Países Bajos)
 Lecturer – Advocacy for Academic Freedom and Human Rights
 Subtítulo: "Internationalization in a fragmented world"
 Institución: Utrecht University – Faculty of Law, Economics and Governance (en colaboración con Ruhr University Bochum, Utrecht Network y COST Action 23149 "Democratization at Stake")
@@ -161,7 +167,7 @@ Nivel: Advanced Master | ECTS: 3
 Directores del curso: Bart van de Laar (Utrecht University) e Iris Vernekohl (Ruhr University Bochum)
 Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-and-human-rights
 
-6.6 Docencia en Nivel Secundario y Terciario (selección)
+5.6 Docencia en Nivel Secundario y Terciario (selección)
 	•	Escuela Juan Salvador Gaviota – Titular, Medios Audiovisuales (Polimodal, 2004–2005)
 	•	Colegio Reconquista (Público) – Titular, Taller de Periodismo en 3º año / Lengua (2005)
 	•	Colegio Salesiano San Juan Evangelista de La Boca – Suplente, Educación Cívica, 1° y 3° año (24 hs)
@@ -186,18 +192,15 @@ Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-a
 	•	Jasinski, Alejandro (2012). "En busca del mundo ypefiano perdido. La experiencia de la UTD-Gral Mosconi (Salta)". En Iuorno, G. y Pasquali, L. (eds.), Resistencias al proceso de embate neoliberal en Argentina, UNCo-UNR, Prohistoria, 1ª ed.. ISBN: 978-987-1855-18-6
 
 6.4 Capítulos de Libro – Coautor
-	•	Jasinski, Alejandro (en prensa). Capítulo de libro [UBACYT]. Proyecto UBACYT, Instituto Interdisciplinario de Estudios e Investigaciones de América Latina (INDEAL), UBA. [Título y datos editoriales a confirmar]
 	•	Basualdo, V. y Jasinski, A. (2016). "La represión a los trabajadores y el movimiento sindical, 1974–1983". En Águila, G.; Garaño, S.; Scatizza, P. (coords.), Represión estatal y violencia paraestatal en la historia reciente argentina. UNLP, La Plata. pp. 237–268. ISBN: 978-950-34-1308-1. Reproducido en dossier del Programa Interuniversitario de Historia Política.
 	•	Jasinski, A. y Gorzalzani, M. (2009). "Introducción". En Solanas, F., Causa Sur, Editorial Planeta, Buenos Aires. 350 pp. ISBN: 978-950-49-2093-9
 
 6.5 Artículos en Revistas Académicas con Referato
+	•	Jasinski, Alejandro (2026). "La disciplina que supimos conseguir. «Violencia empresarial» y nostalgia del «paternalismo industrial» británico en el Chaco santafesino". Claves. Revista de Historia, Vol. 12, N.° 23, pp. 1–35. ISSN: 2393-6584. DOI: 10.25032/crh.12i23.2897. Instituto de Historia, FHCE, UDELAR. https://ojs.fhce.edu.uy/index.php/claves/issue/view/179
 	•	Jasinski, Alejandro (2022). "1924. Napalpí y la República Negadora. Un expediente judicial como estrategia de poder". Contenciosa, Nº 12, Año 10, Enero–Noviembre de 2022, UNL, Santa Fe. ISSN: 2347-0011. https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/Contenciosa/issue/view/960
 	•	Jasinski, Alejandro (2022). "Apuntes sobre los orígenes de la Gendarmería en Argentina: entre fronteras 'seguras' y el orden productivo". Cuadernos de Marte, Año 13, Nº 22, Buenos Aires. https://publicaciones.sociales.uba.ar/index.php/cuadernosdemarte/index
 	•	Jasinski, Alejandro (2012). "Ciclo de protestas obreras, revuelta y masacre en territorios de La Forestal (1918–1921). Dossier documental". Estudios del Trabajo, Nº 43/44, 1° y 2° semestre 2012, ASET. ISSN: 0327-5744
 	•	Jasinski, Alejandro (2012). "El Régimen Social de La Forestal en sus primeras décadas. Condiciones de vida en el chaco santafesino (1900–1920)". Folia Histórica del Nordeste, Nº 20, IIGHI-CONICET/UNNE, 2012. ISSN: 0325-8238
-
-	•	Jasinski, Alejandro (2026). "La disciplina que supimos conseguir. «Violencia empresarial» y nostalgia del «paternalismo industrial» británico en el Chaco santafesino". Claves. Revista de Historia, Vol. 12, N.° 23, pp. 1–35. ISSN: 2393-6584. DOI: 10.25032/crh.12i23.2897. Instituto de Historia, FHCE, UDELAR. https://ojs.fhce.edu.uy/index.php/claves/issue/view/179
-	•	Jasinski, Alejandro (en prensa). "La «traducción», un territorio potente e inestable entre la historia y la justicia". Ensamblés. Revista de la Universidad Nacional de General Sarmiento.
 
 6.6 Informes Oficiales (selección)
 	•	Jasinski, Alejandro (2026). “Informe pericial histórico para la Justicia Federal de Resistencia. Masacre en El Zapallar (Chaco, 1933)” [Informe histórico]. 123 pp. Presentado ante el Juzgado Federal de Resistencia, Chaco. Causa "Unidad de Derechos Humanos s/ investigación de oficio sobre Masacre de El Zapallar (1933)", Expediente FF Nº 81/14 "B". https://www.fiscales.gob.ar/lesa-humanidad/resistencia-incorporaron-un-informe-pericial-de-un-historiador-en-la-causa-que-investiga-la-masacre-de-el-zapallar/
@@ -283,10 +286,10 @@ Las producciones históricas del autor han servido de base para las siguientes o
 	•	Red de Estudios sobre Masacres en América Latina – Integrante y coordinador. Sede: Mondes Amériques, Archivos y Anthropologie d'Amériques. Desde 2025.
 
 11. EVALUACIÓN ACADÉMICA
-10.1 Evaluación de Tesis
+11.1 Evaluación de Tesis
 	•	Jurado de defensa de tesis de Maestría en Historia Social Argentina y Latinoamericana: Álvarez, Carlos, "El movimiento obrero rosarino entre 1906 y 1913", Universidad Nacional de Rosario, 2024.
 
-13.2 Evaluación de Artículos Académicos (Referee / Par Evaluador)
+11.2 Evaluación de Artículos Académicos (Referee / Par Evaluador)
 	•	Journal of Genocide Research (Internacional). Artículo evaluado: "Intergenerational Transformative Memorialization for Colonial Crimes: Indigenous-Led Truth Trials as Decolonial Praxis", 2026.
 	•	Journal of Latin American Studies (Internacional). Artículo evaluado: "A History of Violence: Sugar Workers in Tucumán (Argentina) from Military Dictatorships to the Neoliberal Revolution", Cambridge University Press, 2026.
 	•	Revista Austral de Ciencias Sociales (Chile)
@@ -296,47 +299,47 @@ Las producciones históricas del autor han servido de base para las siguientes o
 	•	Historia, Voces y Memoria – Programa de Historia Oral, FFyL-UBA. Artículo evaluado: "Terrorismo de Estado y trabajadores...", agosto de 2016.
 
 12. ESTANCIAS Y ACTIVIDADES INTERNACIONALES
-13.1 Alemania – Universidad de Konstanz (2026)
+12.1 Alemania – Universidad de Konstanz (2026)
 Período: 15 enero – 26 febrero de 2026
 Rol: Investigador Visitante, Centro Eberle / Graduate School 'Post-Eurocentric Europe'
 Actividades: Investigación sobre violencia empresarial y políticas de reparación en América Latina. Dos presentaciones: (1) Master Class ante el Graduate School 'Post-Eurocentric Europe' y (2) conferencia ante el Latin American Konstanz Forum (KOLAF). Título: "Beyond the Threshold of Memory: Mass Violence, Corporate Responsibility and Reparation Politics in Latin America (Argentina, Colombia, Brazil)"
 Link: https://www.uni-konstanz.de/forschen/forschungseinrichtungen/zentrum-fuer-kulturwissenschaftliche-forschung/veranstaltungen/veranstaltungen-detail/termin/beyond-the-threshold-of-memory-mass-violence-corporate-responsibility-and-reparation-politics-in-latin-america-argentina-colombia-brazil-1/
 
-13.2 Alemania – Universidad de Konstanz (2023)
+12.2 Alemania – Universidad de Konstanz (2023)
 Período: 16–18 septiembre de 2023
 Rol: Co-organizador
 Actividad: Workshop: "Restitución y reparación para los pueblos indígenas en el marco del colonialismo en Sudamérica"
 Co-organizadores: Kirsten Mahlke, Valeria Vegh Weis y Elizabeth Gómez Alcorta
 
-13.3 Brasil – Universidad de San Pablo (2018)
+12.3 Brasil – Universidad de San Pablo (2018)
 Período: Enero de 2018
 Rol: Docente titular
 Actividad: Seminario de Verano (Summer School): "Empresas y trabajadores en Dictadura. Transformaciones productivas y violaciones a los derechos humanos. Aportes desde el caso argentino", Facultad de Filosofía, Letras y Ciencias Humanas, USP
 
-13.4 Francia – CNRS Mondes Amériques (2026)
+12.4 Francia – CNRS Mondes Amériques (2026)
 Período: Octubre de 2026
 Rol: Visiting Fellow (CNRS AAP 1 Consolidation)
 Institución: CNRS – Mondes Amériques, Archivos y Anthropologie d'Amériques, París
 Investigadores anfitriones: Dr. Ernesto Bohoslavsky (Mondes Américains, CNRS) y Dra. Sabrina Melenotte (IRD)
 Actividades: Consolidación del eje de violencia empresarial dentro de la Red de Estudios sobre Masacres en América Latina; avance del artículo "Beyond the Threshold of Memory"; preparación de proyecto Horizon Europe EU-CELAC.
 
-13.5 Países Bajos – Utrecht University (2026)
+12.5 Países Bajos – Utrecht University (2026)
 Período: 13–14 agosto (componente online) + 17–21 agosto 2026 (componente presencial)
 Rol: Lecturer
 Actividad: Summer School "Advocacy for Academic Freedom and Human Rights — Internationalization in a fragmented world". Curso Advanced Master (3 ECTS), organizado por Utrecht University – Faculty of Law, Economics and Governance, en colaboración con Ruhr University Bochum, Utrecht Network y COST Action 23149 "Democratization at Stake"
 Link: https://utrechtsummerschool.nl/courses/law/advocacy-for-academic-freedom-and-human-rights
 
-13.6 Francia – Université Paris Cité / URMIS (2026)
+12.6 Francia – Université Paris Cité / URMIS (2026)
 Período: 13 de octubre de 2026
 Rol: Conferencista invitado
 Actividad: "Corporate Violence in Latin America in the 20th Century: Between Memory, History, and Justice (Argentina, Brazil, and Colombia)". Université Paris Cité, URMIS – Bâtiment Olympe de Gouges, Place Paul Ricoeur 75013, Sala 628.
 
-13.7 Francia – EHESS / Campus Condorcet (2026)
+12.7 Francia – EHESS / Campus Condorcet (2026)
 Período: 15 de octubre de 2026
 Rol: Conferencista invitado
 Actividad: "La historiografía de las masacres frente a las demandas de las víctimas y de la justicia". EHESS, Campus Condorcet, Sala A402.
 
-13.8 Francia – Université Picardie Jules Verne, Amiens (2026)
+12.8 Francia – Université Picardie Jules Verne, Amiens (2026)
 Período: 21–22 de octubre de 2026
 Rol: Expositor
 Actividad: Coloquio "Penser l'Amérique latine: débats transdisciplinaires. À 50 ans du coup d'État en Argentine". Co-organizado por CEHA (UPJV) y Mondes Américains (EHESS). Presentación: "«Violencia empresarial», aproximaciones a un concepto historiográfico esquivo a la luz de la última dictadura argentina".
@@ -496,7 +499,7 @@ Ruso: A2 – Tres años cursados y aprobados en el Centro Cultural Sábato (UBA)
 	•	Coloquio Internacional de Historiadores. Lateinamerika-Institut, Freie Universität Berlin (LAI-FUB), 19 de enero de 2027.
 	•	Seminario intensivo (20 hs). Maestría en Historia, Facultad de Humanidades, Universidad de la República (UDELAR), Montevideo, Uruguay, mayo de 2027.
 	•	Panel en SOLCHA (Sociedad Latinoamericana y del Caribe de Historia Ambiental). Mendoza, septiembre de 2027.
-	•	Jasinski, Alejandro (2026). "La disciplina que supimos conseguir. «Violencia empresarial» y nostalgia del «paternalismo industrial» británico en el Chaco santafesino". Claves. Revista de Historia, Vol. 12, N.° 23, pp. 1–35. ISSN: 2393-6584. DOI: 10.25032/crh.12i23.2897. Instituto de Historia, FHCE, UDELAR. https://ojs.fhce.edu.uy/index.php/claves/issue/view/179
+•	Jasinski, Alejandro (en prensa). Capítulo de libro [UBACYT]. Proyecto UBACYT, INDEAL, UBA. [Título y datos editoriales a confirmar]
 	•	Jasinski, Alejandro (en prensa). "La «traducción», un territorio potente e inestable entre la historia y la justicia". Ensamblés. Revista de la Universidad Nacional de General Sarmiento.
 
 Nota: Este es el CV Maestro completo. Para presentaciones específicas (CONICET, SIGEVA, beca, concurso, perfil académico internacional), se elaboran versiones abreviadas seleccionando las secciones relevantes.
