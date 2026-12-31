@@ -254,7 +254,6 @@ Artículos de opinión, crónicas y análisis histórico-político en medios nac
 	•	Sitio www.elhistoriador.com.ar (CAICYT-CONICET, ISSN 1851-5843). Preparación de contenidos para libros y web. 2011–2014.
 	•	Investigación sobre publicaciones femeninas en Argentina (La Vanguardia / Vida Femenina, 1935–1940), a cargo de la Dra. Laura Pasquali, Investigadora ISHIR-CONICET/UNR. Junio 2010.
 
-
 7. SEMINARIOS DE POSGRADO CURSADOS
 (Aprobados en el marco del Doctorado en Historia – FFyL/UBA)
 	•	"Teorías y debates sobre el estado capitalista" – Dres. Alberto Bonnet y Laura Álvarez. FFyL-UBA, 2016 (36 hs). Aprobado.
@@ -499,7 +498,6 @@ Ruso: A2 – Tres años cursados y aprobados en el Centro Cultural Sábato (UBA)
 	•	Coloquio Internacional de Historiadores. Lateinamerika-Institut, Freie Universität Berlin (LAI-FUB), 19 de enero de 2027.
 	•	Seminario intensivo (20 hs). Maestría en Historia, Facultad de Humanidades, Universidad de la República (UDELAR), Montevideo, Uruguay, mayo de 2027.
 	•	Panel en SOLCHA (Sociedad Latinoamericana y del Caribe de Historia Ambiental). Mendoza, septiembre de 2027.
-•	Jasinski, Alejandro (en prensa). Capítulo de libro [UBACYT]. Proyecto UBACYT, INDEAL, UBA. [Título y datos editoriales a confirmar]
 	•	Jasinski, Alejandro (en prensa). "La «traducción», un territorio potente e inestable entre la historia y la justicia". Ensamblés. Revista de la Universidad Nacional de General Sarmiento.
 
 Nota: Este es el CV Maestro completo. Para presentaciones específicas (CONICET, SIGEVA, beca, concurso, perfil académico internacional), se elaboran versiones abreviadas seleccionando las secciones relevantes.
