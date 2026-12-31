@@ -748,10 +748,10 @@ imagen:
   url: "https://www.infogremiales.com.ar/wp-content/uploads/2023/04/monotech-1.jpg"
   credito: InfoGremiales
   verificada_200: true
-  es_imagen_principal: true
-  ilustrativa: false
+  es_imagen_principal: false
+  ilustrativa: true
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: ""
+  omitida_motivo: "Imagen ilustrativa: corresponde a Frávega Tech, no representa los 12 casos"
 fuente:
   - url: "https://www.infogremiales.com.ar/denuncian-despidos-masivos-en-fravega-tech-se-habla-de-180-trabajadores-desvinculados-en-una-jornada/"
     medio: InfoGremiales
@@ -1238,10 +1238,10 @@ imagen:
   url: "https://www.infogremiales.com.ar/wp-content/uploads/2016/12/7baf013bd09c48ec4310cbaa79f7d01d9e41c1a2.jpeg"
   credito: InfoGremiales
   verificada_200: true
-  es_imagen_principal: true
-  ilustrativa: false
+  es_imagen_principal: false
+  ilustrativa: true
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: ""
+  omitida_motivo: "Imagen ilustrativa reciclada (2016), no del artículo fuente"
 fuente:
   - url: "https://www.infogremiales.com.ar/docentes-universitarios-convocan-a-un-paro-de-entre-48-y-72-horas-si-el-gobierno-sigue-sin-cumplir-la-ley-de-financiamiento/"
     medio: InfoGremiales
@@ -1355,7 +1355,7 @@ imagen:
   verificada_200: true
   es_imagen_principal: true
   ilustrativa: false
-  riesgo_trabajadores_identificables: ""
+  riesgo_trabajadores_identificables: "evaluada — imagen de petitorio público, sin identificación individual clara de los imputados"
   omitida_motivo: ""
 fuente:
   - url: "https://canalabierto.com.ar/2026/10/02/lanzan-un-petitorio-por-la-libertad-de-milton-tolomeo-y-eneas-gallo-presos-por-protestar-contra-la-reforma-laboral/"
@@ -1615,10 +1615,10 @@ imagen:
   url: "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/fondo-de-asistencia-laboral-fal.jpg"
   credito: InfoGremiales
   verificada_200: true
-  es_imagen_principal: true
-  ilustrativa: false
+  es_imagen_principal: false
+  ilustrativa: true
   riesgo_trabajadores_identificables: ""
-  omitida_motivo: ""
+  omitida_motivo: "Sin fuente web; imagen ilustrativa"
 fuente:
   - url: "Resolución General 5907/2026 (BO 1/10/2026)"
     medio: Boletín Oficial / ARCA

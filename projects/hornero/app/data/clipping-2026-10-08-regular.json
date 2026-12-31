@@ -59,7 +59,9 @@
         "verificada_200": true,
         "es_imagen_principal": true,
         "ilustrativa": false,
-        "riesgo_trabajadores_identificables": ""
+        "riesgo_trabajadores_identificables": "",
+        "descripcion": "Fábrica FATE en San Fernando",
+        "fecha": "2026-09-29"
       },
       "contracara": {
         "estado": "incluida",
@@ -125,7 +127,9 @@
         "verificada_200": true,
         "es_imagen_principal": true,
         "ilustrativa": false,
-        "riesgo_trabajadores_identificables": ""
+        "riesgo_trabajadores_identificables": "",
+        "descripcion": "Planta Electrolux Rosario (imagen de InfoGremiales, no del artículo fuente)",
+        "fecha": "2026-09-24"
       },
       "contracara": {
         "estado": "incluida",
@@ -177,7 +181,9 @@
         "verificada_200": true,
         "es_imagen_principal": true,
         "ilustrativa": false,
-        "riesgo_trabajadores_identificables": ""
+        "riesgo_trabajadores_identificables": "",
+        "descripcion": "Planta de Granja Tres Arroyos",
+        "fecha": "2026-09-30"
       },
       "contracara": {
         "estado": "incluida",
@@ -249,7 +255,9 @@
         "verificada_200": true,
         "es_imagen_principal": true,
         "ilustrativa": false,
-        "riesgo_trabajadores_identificables": "evaluada — imagen de protesta general, sin identificación individual clara"
+        "riesgo_trabajadores_identificables": "evaluada — imagen de protesta general, sin identificación individual clara",
+        "descripcion": "Protesta frente a planta Mirgor (imagen de InfoGremiales, no del artículo fuente)",
+        "fecha": "2026-10-01"
       },
       "contracara": {
         "estado": "incluida",
@@ -309,7 +317,9 @@
         "ilustrativa": false,
         "riesgo_trabajadores_identificables": "",
         "url": "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/STELLANTIS.jpg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Planta Stellantis en El Palomar",
+        "fecha": "2026-10-08"
       },
       "contracara": {
         "estado": "incluida",
@@ -418,10 +428,12 @@
         "credito": "InfoGremiales",
         "verificada_200": true,
         "es_imagen_principal": true,
-        "ilustrativa": false,
+        "ilustrativa": true,
         "riesgo_trabajadores_identificables": "",
         "url": "https://www.infogremiales.com.ar/wp-content/uploads/2023/04/monotech-1.jpg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Cierre de planta industrial (imagen ilustrativa: Frávega Tech)",
+        "fecha": "2026-09-24"
       },
       "contracara": {
         "estado": "no-corresponde",
@@ -500,7 +512,9 @@
         "ilustrativa": false,
         "riesgo_trabajadores_identificables": "",
         "url": "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/jeronimo-cgt-industria-scaled.jpeg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Cristian Jerónimo en marcha CGT por industria nacional",
+        "fecha": "2026-10-08"
       },
       "contracara": {
         "estado": "no-se-hallo",
@@ -551,10 +565,12 @@
         "credito": "InfoGremiales",
         "verificada_200": true,
         "es_imagen_principal": true,
-        "ilustrativa": false,
+        "ilustrativa": true,
         "riesgo_trabajadores_identificables": "",
         "url": "https://www.infogremiales.com.ar/wp-content/uploads/2016/12/7baf013bd09c48ec4310cbaa79f7d01d9e41c1a2.jpeg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Movilización por financiamiento universitario (imagen ilustrativa, reciclada)",
+        "fecha": "2026-09-30"
       },
       "contracara": {
         "estado": "incluida",
@@ -618,9 +634,11 @@
         "verificada_200": true,
         "es_imagen_principal": true,
         "ilustrativa": false,
-        "riesgo_trabajadores_identificables": "",
+        "riesgo_trabajadores_identificables": "evaluada — imagen de petitorio público, sin identificación individual clara de los imputados",
         "url": "https://canalabierto.com.ar/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-02-at-1.36.28-PM.jpeg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Petitorio por la libertad de Milton Tolomeo y Eneas Gallo",
+        "fecha": "2026-10-02"
       },
       "contracara": {
         "estado": "incluida",
@@ -674,7 +692,9 @@
         "ilustrativa": false,
         "riesgo_trabajadores_identificables": "",
         "url": "https://www.infogremiales.com.ar/wp-content/uploads/2026/09/Sturzenegger-Bolsa-de-Comercio-de-Cordoba.jpg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Federico Sturzenegger en la Bolsa de Comercio de Córdoba",
+        "fecha": "2026-09-28"
       },
       "contracara": {
         "estado": "incluida",
@@ -722,10 +742,12 @@
         "credito": "InfoGremiales",
         "verificada_200": true,
         "es_imagen_principal": true,
-        "ilustrativa": false,
+        "ilustrativa": true,
         "riesgo_trabajadores_identificables": "",
         "url": "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/fondo-de-asistencia-laboral-fal.jpg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Fondo de Asistencia Laboral (imagen ilustrativa)",
+        "fecha": "2026-10-01"
       },
       "contracara": {
         "estado": "no-se-hallo",
@@ -804,7 +826,9 @@
         "ilustrativa": false,
         "riesgo_trabajadores_identificables": "",
         "url": "https://www.infogremiales.com.ar/wp-content/uploads/2026/10/5f6ca3a2-2df1-4d5f-a03c-f5a1da946dc7.jpg",
-        "omitida_motivo": ""
+        "omitida_motivo": "",
+        "descripcion": "Movilización de ATE contra ajuste en la administración pública",
+        "fecha": "2026-10-08"
       },
       "contracara": {
         "estado": "incluida",
